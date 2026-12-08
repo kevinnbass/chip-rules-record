@@ -1,0 +1,14 @@
+claim_id	sentence	record_rows
+C01	The Commerce rule adding Huawei to the Entity List was effective May 16, 2019.	list-date; listed; E5; E6; E7
+C02	Skyworks ceased all shipments to Huawei and its affiliates as of the date Huawei was added to the Entity List.	sky-stop; E8
+C03	In fiscal 2019 Skyworks incurred a $66.1 million inventory-related charge due to lower expected demand as a result of Huawei being added to the Entity List.	sky-charge; sky-year; E9; E10; E11; E14
+C04	TSMC says the U.S. tightened its export control measures against Huawei in May 2020 and again in August 2020.	tsmc-rules; E15; E16
+C05	TSMC says it discontinued shipment of products to Huawei from September 15, 2020, to comply with the rules.	tsmc-stop; E22; E23
+C06	Canalys estimated that Huawei, including Honor, shipped 33.3 million smartphones in mainland China in Q4 2019 and 18.8 million in Q4 2020.	canalys-units; canalys-period; canalys-scope; E17; E18; E19; E20; E21
+C07	Canalys said Huawei was unable to fulfil demand in the foreseeable future.	canalys-fill
+C08	Huawei put the Mate 60 Pro on sale on August 29, 2023.	mate-launch; E24; E25; E26; E27; E30
+C09	TechInsights found that the chip in the Mate 60 Pro is manufactured by SMIC, a Chinese foundry.	mate-chip; mate-chip-origin; E28; E29; E31; E32
+C10	Qualcomm says that on May 7, 2024 Commerce informed it that it was revoking its license to export 4G and certain other integrated circuit products to Huawei, effective immediately.	qcom-revoke; E33; E34; E35; E36
+C11	Qualcomm reported product revenues from Huawei of approximately $560 million in fiscal 2024 before the revocation, and said it did not expect any further product revenues from Huawei.	qcom-sales; qcom-expect; E37; E38; E39; E42; E43
+C12	On May 21, 2023, the Cyberspace Administration of China told operators of critical information infrastructure to stop buying Micron products, citing cybersecurity risks.	cac-date; cac-rule; cac-reason; E44; E45; E46; E53
+C13	On June 16, 2023, Micron estimated that about half of its revenue from customers headquartered in mainland China and Hong Kong was at risk.	mu-risk; mu-risk-scope; mu-risk-date; E47; E48; E49; E50

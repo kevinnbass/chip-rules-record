@@ -1,0 +1,12 @@
+claim_id	sentence	record_rows
+C01	Chipmaking equipment that left the United States for mainland China in January to September 2026 was down 62.2% by value from the same months a year earlier.	R01
+C02	Worldwide U.S. shipments under the same heading rose.	R02
+C03	Commerce restricted exports of certain machines used to make advanced chips in China in October 2022.	R03
+C04	ChinaData's republication of China Customs shows $39.71 billion in imports under the heading "Machines for semiconductor manufacture" in January to October 2026, down 3.4% from the same months a year earlier.	R04;R20
+C05	China Customs lists where its imports were declared to come from.	R05
+C06	Imports declared as from Singapore were up 19.7%.	R07
+C07	Imports from every other origin on the figure were down, the United States among them.	R06;R08;R09;R10
+C08	Nikkei Asia reported U.S. chip equipment makers expanding manufacturing capacity in Southeast Asia.	R14
+C09	SEMI and SEAJ report $49.31 billion billed to buyers in China for new chipmaking equipment in 2025.	R11;R13
+C10	In 2022 it was $28.27 billion.	R12
+C11	Oregon says Lam hired 11 people through December 2025 for its lab project in Tualatin, Oregon.	R15

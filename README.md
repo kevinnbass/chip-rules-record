@@ -1,0 +1,113 @@
+# The chip rules and what they cost: the record behind eleven figures
+
+Figures on the U.S. export controls on chips and chipmaking tools, China's controls on minerals, and what each side's rules did, built from public records (the Federal Register, Census Bureau and China Customs statistics, company filings, government reports, published articles), with the records, sources, build scripts and checks to rebuild each figure. `chip-rules-record` is a working name.
+
+## Start here
+
+- [AGENTS.md](AGENTS.md): layout, commands, how to trace a number end to end, what never to do
+- [REPRODUCE.md](REPRODUCE.md): the steps to rebuild every figure and check it
+- [NOTICE](NOTICE): what the data are and what is not reproduced here
+- [POSTED.md](POSTED.md): which figures have been posted (none yet)
+- [llms.txt](llms.txt): a short index of this repository
+
+## Figures
+
+### Chipmaking tools: what left America
+
+![Chipmaking tools: what left America](figures/chipmaking_tools_what_left_america/figure.png)
+
+A figure of chipmaking equipment trade: U.S. exports under heading 8486 to mainland China in January to September 2026, down 62.2% (Census Bureau); China's imports under the same heading by declared origin in January to October 2026 (China Customs via ChinaData); and SEMI and SEAJ billings to buyers in China in 2025 and 2022.
+
+Record: 20 record rows from 22 sources, with the 398 trade cells behind its trade totals; 36 drawn strings and 11 factual sentences, each tied to its rows. [REPRODUCE](figures/chipmaking_tools_what_left_america/REPRODUCE.md) · [AUDIT](figures/chipmaking_tools_what_left_america/AUDIT.md) · [LIMITS](figures/chipmaking_tools_what_left_america/LIMITS.md)
+
+### What the chip rules bought
+
+![What the chip rules bought](figures/what_the_chip_rules_bought/figure.png)
+
+A figure that sets the price of the China chip rules (Nvidia's $4.5 billion charge, AMD's MI308 charges and reversal) beside what is measured of their payoff (Hayakawa's estimated 56% drop in U.S. processor exports to China, Epoch AI's seven-month average gap between U.S. and Chinese models) and finds no estimate of the months the rules bought.
+
+Record: 11 record rows from 7 sources; 59 drawn strings and 11 factual sentences, each tied to its rows. [REPRODUCE](figures/what_the_chip_rules_bought/REPRODUCE.md) · [AUDIT](figures/what_the_chip_rules_bought/AUDIT.md) · [LIMITS](figures/what_the_chip_rules_bought/LIMITS.md)
+
+### Military AI: which program did the chip rules slow?
+
+![Military AI: which program did the chip rules slow?](figures/military_ai_which_program/figure.png)
+
+A figure of the public records on Chinese military AI and the U.S. chip rules: the Pentagon's 2025 report, a PLA research lab's request for 16 Nvidia H100s, the PLA General Hospital's local deployment of DeepSeek R1, the Financial Times' report of DeepSeek's R2 delay, and Georgetown's study of 2,857 PLA award notices. None documents a delay in a military program.
+
+Record: 6 record rows from 6 sources; 58 drawn strings and 7 factual sentences, each tied to its rows. [REPRODUCE](figures/military_ai_which_program/REPRODUCE.md) · [AUDIT](figures/military_ai_which_program/AUDIT.md) · [LIMITS](figures/military_ai_which_program/LIMITS.md)
+
+### Chips for minerals
+
+![Chips for minerals](figures/chips_for_minerals/figure.png)
+
+A figure of what followed Washington's December 2, 2024 chip rules: the next day China said it would in principle not license gallium, germanium and antimony exports to the United States. Rows give U.S. germanium metal imports and price (USGS), United States Antimony's antimony revenue and LightPath's account of its germanium costs.
+
+Record: 9 record rows from 7 sources; 47 drawn strings and 10 factual sentences, each tied to its rows. [REPRODUCE](figures/chips_for_minerals/REPRODUCE.md) · [AUDIT](figures/chips_for_minerals/AUDIT.md) · [LIMITS](figures/chips_for_minerals/LIMITS.md)
+
+### Rare earths and the Pentagon's waivers
+
+![Rare earths and the Pentagon's waivers](figures/rare_earths_pentagon_waivers/figure.png)
+
+A figure of the record on the Defense Department's ban on Chinese magnets and tungsten: the laws of 2018 and 2021 and the moved start date, the July 2026 order on waivers, Bloomberg's December 4, 2026 report on waivers in urgent cases, MP Materials' and eVAC's magnet plants, China's share of U.S. rare earth imports, and Beijing's April 2025 licenses, still in force.
+
+Record: 21 record rows from 15 sources; 63 drawn strings and 14 factual sentences, each tied to its rows. [REPRODUCE](figures/rare_earths_pentagon_waivers/REPRODUCE.md) · [AUDIT](figures/rare_earths_pentagon_waivers/AUDIT.md) · [LIMITS](figures/rare_earths_pentagon_waivers/LIMITS.md)
+
+### American mineral plants, place by place
+
+![American mineral plants, place by place](figures/american_mineral_plants_by_place/figure.png)
+
+A figure of six American plants and firms reached by China's export permits and listings, place by place: Syrah in Vidalia, Louisiana; AXT in Fremont, California; MP Materials and its Northlake, Texas plant; eVAC in Sumter, South Carolina; USA Rare Earth in Stillwater, Oklahoma. Each row gives what happened, whom it reached and what the records show.
+
+Record: 21 record rows from 15 sources; 71 drawn strings and 19 factual sentences, each tied to its rows. [REPRODUCE](figures/american_mineral_plants_by_place/REPRODUCE.md) · [AUDIT](figures/american_mineral_plants_by_place/AUDIT.md) · [LIMITS](figures/american_mineral_plants_by_place/LIMITS.md)
+
+### The toolmakers: what they told investors
+
+![The toolmakers: what they told investors](figures/toolmakers_what_they_told_investors/figure.png)
+
+A figure of what five American makers of chipmaking tools (Lam Research, KLA, Applied Materials, MKS Instruments, Entegris) told investors the October 7, 2022 chip rules would cost them, row by row: each company's forecast or reported hit, the place the record puts its people, and what the calls and filings leave uncounted.
+
+Record: 30 facts from 16 sources; 59 drawn strings and 9 factual sentences, each tied to its rows. [REPRODUCE](figures/toolmakers_what_they_told_investors/REPRODUCE.md) · [AUDIT](figures/toolmakers_what_they_told_investors/AUDIT.md) · [LIMITS](figures/toolmakers_what_they_told_investors/LIMITS.md)
+
+### Tarbell and the TIME100 AI
+
+![Tarbell and the TIME100 AI](figures/tarbell_and_the_time100/figure.png)
+
+A figure of the ties between the Tarbell Fellowship's funders and the 25 profiles of TIME's 2026 AI list that carried a byline from one of two reporters who held Tarbell fellowships: the funders behind the fellowship, their grants to honorees' work or institutions, and whether each TIME page named Tarbell.
+
+Record: 18 facts from 41 sources; 47 drawn strings and 17 factual sentences, each tied to its rows. [REPRODUCE](figures/tarbell_and_the_time100/REPRODUCE.md) · [AUDIT](figures/tarbell_and_the_time100/AUDIT.md) · [LIMITS](figures/tarbell_and_the_time100/LIMITS.md)
+
+### DeepSeek on Huawei
+
+![DeepSeek on Huawei](figures/deepseek_on_huawei/figure.png)
+
+A figure of DeepSeek's own record of serving its open-weight model on Huawei Ascend chips: the release dates of the model, the Ascend code and the DeepInfer software, DeepSeek's December 1, 2026 estimates of off-peak revenue per accelerator-hour on Huawei and Nvidia setups, and which parts of the serving code are public.
+
+Record: 21 facts from 13 sources; 37 drawn strings and 12 factual sentences, each tied to its rows. [REPRODUCE](figures/deepseek_on_huawei/REPRODUCE.md) · [AUDIT](figures/deepseek_on_huawei/AUDIT.md) · [LIMITS](figures/deepseek_on_huawei/LIMITS.md)
+
+### Yangtze Memory after the listing
+
+![Yangtze Memory after the listing](figures/ymtc_after_the_listing/figure.png)
+
+A figure of Yangtze Memory after its December 16, 2022 addition to the Entity List: its revenue, net result and staff from its draft prospectus, its NAND sales by quarter, its share of world and Chinese NAND revenue in the trackers' estimates, the licenses its Korean rivals needed for their plants in China, and SK hynix's held-up equipment and dropped Marcy, New York plant.
+
+Record: 75 facts from 21 sources; 133 drawn strings and 15 factual sentences, each tied to its rows. [REPRODUCE](figures/ymtc_after_the_listing/REPRODUCE.md) · [AUDIT](figures/ymtc_after_the_listing/AUDIT.md) · [LIMITS](figures/ymtc_after_the_listing/LIMITS.md)
+
+### Chip designers cut off from Huawei
+
+![Chip designers cut off from Huawei](figures/chip_designers_cut_off_from_huawei/figure.png)
+
+A figure of what followed Huawei's May 2019 addition to the Entity List, in the order it happened: Skyworks' inventory charge, TSMC's halt in shipments, Huawei's phone shipments in China in Canalys's estimates, the Mate 60 Pro with a chip made by SMIC, Commerce's revocation of Qualcomm's license, and Beijing's order against Micron.
+
+Record: 29 facts from 15 sources; 55 drawn strings and 13 factual sentences, each tied to its rows. [REPRODUCE](figures/chip_designers_cut_off_from_huawei/REPRODUCE.md) · [AUDIT](figures/chip_designers_cut_off_from_huawei/AUDIT.md) · [LIMITS](figures/chip_designers_cut_off_from_huawei/LIMITS.md)
+
+## What each figure does not show
+
+Each figure's LIMITS.md says what its tables show, gives word for word the limits printed on it, and lists what it does not show.
+
+## Layout
+
+- `figures/<slug>/`: one folder per figure, with its own REPRODUCE.md, AUDIT.md, LIMITS.md and MANIFEST.sha256; each REPRODUCE.md lists every file of its folder and what it is for.
+- `sources/sources.tsv`: every source of every figure here (178 rows), with the figure that uses it, its public address, the date saved and the sha256 of the copy read.
+- `MANIFEST.sha256`: sha256 and size of every file in this tree.
+
+Corrections are welcome as issues: name the figure, and the drawn string (`elements.tsv`) or the record row.

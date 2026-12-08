@@ -1,0 +1,38 @@
+element_id	kind	text	fact_ids
+E1	text (model)	DeepSeek V4.1 Flash	deepinfer-qa-model
+E2	text (title1)	DeepSeek serves its open-weight model	deepinfer-qa-model weights-mit deepinfer-both
+E3	text (title2)	on Huawei and shares the code	deepinfer-both readme-offline
+E4	panel number	1	
+E5	text (panel1)	DeepSeek builds for Huawei.	sept30-ascend parent-readme readme-ascend
+E6	text (event1_date)	Sep 10, 2026	v41-live
+E7	text (event1)	Model joins paid API	v41-live v41-pricing
+E8	text (event2_date)	Sep 30, 2026	sept30-ascend
+E9	text (event2)	Ascend code released	sept30-ascend
+E10	text (event3_date)	Oct 20, 2026	parent-commit-date parent-readme
+E11	text (event3)	Nvidia + Huawei support	parent-readme parent-commit-date
+E12	mark	three dots on a time line, the first grey, the other two in the Huawei colour	v41-live sept30-ascend parent-commit-date
+E13	panel number	2	
+E14	text (panel2)	Huawei chips serve live requests.	deepinfer-both ithome-live
+E15	text (panel2_note)	DeepSeek’s estimated off-peak revenue per accelerator-hour	offpeak-rates
+E16	vendor (rates.tsv)	Huawei Ascend	offpeak-rates rates-date
+E17	configuration (rates.tsv)	950DT-PC16 UBL128	offpeak-rates rates-date
+E18	bar	Huawei Ascend: bar of 578 of 1560 px (rate / larger rate)	offpeak-rates rates-date
+E19	estimate date (rates.tsv)	Dec 1, 2026	offpeak-rates rates-date
+E20	rate (rates.tsv)	$17.60	offpeak-rates rates-date
+E21	vendor (rates.tsv)	Nvidia	offpeak-rates rates-date
+E22	configuration (rates.tsv)	SM100	offpeak-rates rates-date
+E23	bar	Nvidia: bar of 1560 of 1560 px (rate / larger rate)	offpeak-rates rates-date
+E24	estimate date (rates.tsv)	Dec 1, 2026	offpeak-rates rates-date
+E25	rate (rates.tsv)	$47.50	offpeak-rates rates-date
+E26	computed ratio (rates.tsv)	Nvidia’s setup shows about 2.7× Huawei’s off-peak revenue per accelerator-hour.	offpeak-rates
+E27	panel number	3	
+E28	text (panel3)	Other labs can use the offline code.	readme-offline weights-mit
+E29	text (deepinfer)	DeepInfer	readme-offline
+E30	text (deepinfer_date)	Dec 1, 2026 update	rates-date
+E31	text (published)	Published	readme-offline
+E32	text (published_detail)	Code to run the model offline	readme-offline
+E33	text (internal)	Partly internal	qa-internal
+E34	text (internal_detail)	Cache and request routing	qa-internal-scope
+E35	mark	a branch from DeepInfer to two dots: Published (Huawei colour), Partly internal (grey)	readme-offline qa-internal
+E36	text (foot)	Serving estimates. Receipts, costs and training hardware are separate.	offpeak-rates
+E37	text (credit)	Sources · DeepSeek’s release notes, DeepInfer Q&A and live data table via IT Home	

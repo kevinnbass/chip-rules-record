@@ -1,0 +1,12 @@
+claim_id	sentence	record_rows
+C01	In April 2025 H20 exports to China came to need a U.S. license.	R01
+C02	Nvidia, of Santa Clara, California, booked a $4.5 billion charge for "excess inventory and purchase obligations".	R02
+C03	Nvidia's filing ties the charge to that license requirement.	R02
+C04	MI308 exports to China came to need a U.S. license too, in April 2025.	R03
+C05	AMD said that requirement led it to book about $800 million in "inventory and related charges".	R04
+C06	AMD began shipping under licenses and reversed about $360 million.	R05
+C07	In October 2022 Commerce tightened the chip rules.	R06
+C08	Kazunobu Hayakawa, an economist, estimated a 56% drop in the "quantities of processors" the U.S. exported to China and Hong Kong, against what his model estimates would have shipped otherwise.	R07
+C09	Hayakawa's data run through September 2023.	R08
+C10	Epoch AI's January 2026 study found that "Chinese models have trailed US capabilities by an average of seven months" since 2023.	R09
+C11	No study was found that uses the performance of models China actually released to estimate how much the chip rules since October 2022 held them back; the studies found measure exports, training runs or training compute.	R06;R07;R10;R11

@@ -1,0 +1,22 @@
+element_id	number_drawn	row_id	row_value	row_label	row_date	source_id
+E03	62.2	R01	$734 million	January to September 2026; down 62.2% from $1.944 billion	2026-09	census-exdb-202609
+E06	2026	R01	$734 million	January to September 2026; down 62.2% from $1.944 billion	2026-09	census-exdb-202609
+E07	62.2	R01	$734 million	January to September 2026; down 62.2% from $1.944 billion	2026-09	census-exdb-202609
+E08	734	R01	$734 million	January to September 2026; down 62.2% from $1.944 billion	2026-09	census-exdb-202609
+E08	1.944	R01	$734 million	January to September 2026; down 62.2% from $1.944 billion	2026-09	census-exdb-202609
+E08	2025	R01	$734 million	January to September 2026; down 62.2% from $1.944 billion	2026-09	census-exdb-202609
+E10	2026	R04	$39.71 billion	January to October 2026; down 3.4%	2026-10	chinadata-8486-world
+E14	10.51	R06	$10.51 billion	down 9.6% on the year	2026-10	chinadata-8486-japan
+E15	9.6	R06	$10.51 billion	down 9.6% on the year	2026-10	chinadata-8486-japan
+E17	7.45	R07	$7.45 billion	up 19.7% on the year	2026-10	chinadata-8486-singapore
+E18	19.7	R07	$7.45 billion	up 19.7% on the year	2026-10	chinadata-8486-singapore
+E21	6.22	R08	$6.22 billion	down 13.7% on the year	2026-10	chinadata-8486-netherlands
+E22	13.7	R08	$6.22 billion	down 13.7% on the year	2026-10	chinadata-8486-netherlands
+E24	3.90	R09	$3.90 billion	down 2.2% on the year	2026-10	chinadata-8486-south-korea
+E25	2.2	R09	$3.90 billion	down 2.2% on the year	2026-10	chinadata-8486-south-korea
+E28	1.93	R10	$1.93 billion	down 27.7% on the year	2026-10	chinadata-8486-united-states
+E29	27.7	R10	$1.93 billion	down 27.7% on the year	2026-10	chinadata-8486-united-states
+E32	49.31	R11	$49.31 billion	billed, 2025	2025	seaj-2025
+E33	2025	R11	$49.31 billion	billed, 2025	2025	seaj-2025
+E33	28.27	R12	$28.27 billion	billed, 2022	2022	seaj-2023
+E33	2022	R12	$28.27 billion	billed, 2022	2022	seaj-2023

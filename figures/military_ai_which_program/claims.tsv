@@ -1,0 +1,8 @@
+claim_id	sentence	record_rows
+C01	The Pentagon's 2025 report says that in 2024 "China's AI sector remained constrained by its limited access to high-performance AI accelerators."	R01
+C02	Georgetown researchers found that in May 2025 a research lab of the PLA requested 16 Nvidia H100 chips, "which are export controlled".	R02
+C03	In March 2025 the PLA General Hospital was reported to be running DeepSeek R1 on Huawei Ascend hardware.	R03
+C04	In August 2025 the Financial Times reported, citing unnamed sources, that DeepSeek delayed R2 "after failing to train it using Huawei's chips".	R04
+C05	Another source cited delays in labeling data.	R04
+C06	In September 2025 Georgetown's Center for Security and Emerging Technology reported studying 2,857 AI-related award notices that the PLA published between January 2023 and December 2024.	R05
+C07	No documented delay in a Chinese military AI program caused by the U.S. chip rules was found in the Pentagon report, Commerce's rules or Georgetown's procurement studies.	R01;R02;R05;R06

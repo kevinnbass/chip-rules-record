@@ -1,0 +1,26 @@
+element_id	number_drawn	row_id	row_value	row_label	row_date	source_id
+E06	2018	R01	2018	enacted	2018-08-13	publ-115-232
+E07	2023	R05	6 years	enacted	2023-12-22	publ-118-31
+E10	2021	R02	mined, refined, separated, melted,	the law's words	2021-01-01	publ-116-283
+E12	1	R06	Jan. 1, 2027	start of the reach back to the mine	2024-05-30	fr-2024-11513
+E12	2027	R06	Jan. 1, 2027	start of the reach back to the mine	2024-05-30	fr-2024-11513
+E14	1	R04	January 1, 2026	start date before the change	2023-04-27	fr-2023-08646
+E14	2026	R04	January 1, 2026	start date before the change	2023-04-27	fr-2023-08646
+E16	2026	R07	Approved plan	needed for a waiver from January 1, 2027	2026-07-20	eo-14415
+E24	1	R07	Approved plan	needed for a waiver from January 1, 2027	2026-07-20	eo-14415
+E24	2027	R07	Approved plan	needed for a waiver from January 1, 2027	2026-07-20	eo-14415
+E25	4	R09	Waivers	in urgent cases (reported)	2026-12-04	bloomberg-2026-12-04
+E26	2026	R07	Approved plan	needed for a waiver from January 1, 2027	2026-07-20	eo-14415
+E35	2026	R07	Approved plan	needed for a waiver from January 1, 2027	2026-07-20	eo-14415
+E37	10	R13	1,500	projected direct jobs (more than)	2026-02-26	mp-northlake-2026-02-26
+E40	130	R15	130	employed	2026-07-16	evac-sumter-opening
+E42	1,500	R13	1,500	projected direct jobs (more than)	2026-02-26	mp-northlake-2026-02-26
+E44	2028	R14	2028	expected start of commissioning	2026-02-26	mp-northlake-2026-02-26
+E45	2021	R16	71%	share of U.S. imports	2021 to 2024	usgs-mcs2026-rare-earths
+E46	2024	R16	71%	share of U.S. imports	2021 to 2024	usgs-mcs2026-rare-earths
+E50	2021	R16	71%	share of U.S. imports	2021 to 2024	usgs-mcs2026-rare-earths
+E50	2024	R16	71%	share of U.S. imports	2021 to 2024	usgs-mcs2026-rare-earths
+E51	71	R16	71%	share of U.S. imports	2021 to 2024	usgs-mcs2026-rare-earths
+E55	2025	R18	April 2025	export license required	2025-04-04	mofcom-2025-18
+E59	10	R19	January 10, 2027	the pause of the wider controls runs through	2026-11-09	mofcom-2026-pause
+E59	2027	R19	January 10, 2027	the pause of the wider controls runs through	2026-11-09	mofcom-2026-pause

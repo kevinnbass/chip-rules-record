@@ -1,0 +1,10 @@
+claim_id	sentence	record_rows
+C01	The Commerce rules on advanced computing and semiconductor manufacturing items took effect on October 7, 2022.	P22; P22S; E6; E7; E8
+C02	After the rules, Lam Research said it had ceased shipments and support as the rules required.	LSTOP; E9
+C03	On Oct. 19, 2022, Lam estimated the calendar 2023 revenue impact of the restrictions at $2 billion to $2.5 billion.	L22; L22D; E14; E15; E16
+C04	In its quarterly report for the period ended December 31, 2024, KLA said it reduced its remaining performance obligations, which consist primarily of sales orders, by about $430 million.	KB; KBRPO; KBDATE; E20
+C05	KLA gave as the reason that it could not ship the products ordered by affected customers without an export license.	KB; E22
+C06	Applied Materials said that in its fiscal fourth quarter of 2022 the new rules reduced its Semi Systems and AGS revenue by about $280 million.	A280; A280DATE; E30
+C07	On Nov. 17, 2022, Applied expected the rules to reduce that revenue by about $490 million in fiscal Q1 2023, as part of its guidance for the next quarter.	A490; A490P; A280DATE; E31; E32; E33
+C08	The record places the toolmakers' people in Tualatin, Oregon (Lam), Milpitas, California and Ann Arbor, Michigan (KLA), Austin, Texas (Applied), Andover, Massachusetts (MKS) and Chaska, Minnesota (Entegris).	LJOBSITE; KW; KJOBSITE; AJOB; MJOB; EJOB; E10; E18; E19; E27; E35; E43
+C09	A City of Austin document records that Applied Materials states it employs over 5,500 people in the Austin area.	AJOB; E28

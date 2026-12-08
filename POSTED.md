@@ -1,0 +1,17 @@
+# POSTED
+
+No figure in this repository has been posted yet. When one is, its row gains the post's address and time, and the file posted must equal `figure.png` by sha256.
+
+| figure | figure.png (sha256) | posted |
+|---|---|---|
+| chipmaking_tools_what_left_america | `602dbae3f801cf525a75fb6465a4be87dbe6a0e27cb18df17c4d95a7b92f9039` | not yet |
+| what_the_chip_rules_bought | `cbb9cb3b30c454161818968b60d6f862f0eb9fd77758b0ec4890ee2ce405aae8` | not yet |
+| military_ai_which_program | `945e1a2aee57d767910ac45ddb93d485e8eb67e215e7fe688b8c2337bfe7f4bc` | not yet |
+| chips_for_minerals | `c04bc815757030ae9592b8cd1f1eb106d85c5160133753222a1cc05f34e32449` | not yet |
+| rare_earths_pentagon_waivers | `f7baf3da8a0b39eda683c2840a6dfab8dbd8206a5a1bf977e5f16bf7f99c232d` | not yet |
+| american_mineral_plants_by_place | `6dfae33a25e0ee7896c7f7ac2c10b0d28284ef54b5c80ff01555137578eedafb` | not yet |
+| toolmakers_what_they_told_investors | `22309af3514b6af6f37a8fc6f7483b26079041c63215f1f14d28608604519ead` | not yet |
+| tarbell_and_the_time100 | `f5ec35accff366da05b3c642008347140967907eb64718bf15aee253ae803b93` | not yet |
+| deepseek_on_huawei | `dda4384b549220d2e4d5b4113006222dd81a698eee913560ceec9e01a73afb38` | not yet |
+| ymtc_after_the_listing | `b007a7db89748d63842912b2a518129b45dc6f9c62f97801f2c5f2db5994dd0e` | not yet |
+| chip_designers_cut_off_from_huawei | `5b0c8a7ab27a517ea29e53525385cf3538943d3419b7182545d21adec68db3d2` | not yet |

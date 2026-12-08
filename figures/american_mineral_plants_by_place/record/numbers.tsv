@@ -1,0 +1,24 @@
+element_id	number_drawn	row_id	row_value	row_label	row_date	source_id
+E07	2022	R01	2022	loan commitment	2022-07	syrah-vidalia
+E14	92	R03	92	direct employees	2026-03-31	syrah-quarterly-2026-q1
+E16	2026	R03	92	direct employees	2026-03-31	syrah-quarterly-2026-q1
+E17	4	R04	February 4, 2025	in force from	2025-02-04	mofcom-2025-indium
+E18	2025	R04	February 4, 2025	in force from	2025-02-04	mofcom-2025-indium
+E27	5.873	R05	$5.873 million	drop in North American sales, 2024 to 2025	2026-03-17	axt-10k-2025
+E29	7.581	R05	$5.873 million	drop in North American sales, 2024 to 2025	2026-03-17	axt-10k-2025
+E29	1.708	R05	$5.873 million	drop in North American sales, 2024 to 2025	2026-03-17	axt-10k-2025
+E30	2024	R05	$5.873 million	drop in North American sales, 2024 to 2025	2026-03-17	axt-10k-2025
+E30	2025	R05	$5.873 million	drop in North American sales, 2024 to 2025	2026-03-17	axt-10k-2025
+E32	2025	R04	February 4, 2025	in force from	2025-02-04	mofcom-2025-indium
+E38	68	R12	$68 million	reported price-floor income, first nine months of 2026	2026-09-30	mp-10q-2026-q3
+E40	2026	R12	$68 million	reported price-floor income, first nine months of 2026	2026-09-30	mp-10q-2026-q3
+E44	2028	R14	2028	expected start of commissioning	2026-09-30	mp-10q-2026-q3
+E46	1,500	R13	1,500	projected direct jobs (more than)	2026-02-26	mp-northlake-2026-02-26
+E48	2026	R13	1,500	projected direct jobs (more than)	2026-02-26	mp-northlake-2026-02-26
+E50	2025	R04	February 4, 2025	in force from	2025-02-04	mofcom-2025-indium
+E55	130	R16	130	employed full-time in manufacturing	2026-07-16	evac-sumter-opening
+E58	2026	R16	130	employed full-time in manufacturing	2026-07-16	evac-sumter-opening
+E59	22	R17	June 22, 2026	added to the list	2026-06-22	mofcom-2026-export-control-list
+E60	2026	R17	June 22, 2026	added to the list	2026-06-22	mofcom-2026-export-control-list
+E66	2026	R19	third quarter of 2026	magnet sales began	2026-09-30	usar-10q-2026-q3
+E69	12	R18	Sourcing hit	access to materials from China	2026-11-12	usar-10q-2026-q3

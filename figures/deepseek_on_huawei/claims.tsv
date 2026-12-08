@@ -1,0 +1,13 @@
+claim_id	sentence	record_rows
+C01	On September 10, 2026, DeepSeek V4.1 Flash went live on the DeepSeek API, with peak and off-peak pricing.	v41-live; v41-pricing; E6; E7
+C02	On September 30, 2026, DeepSeek open-sourced core components for the Huawei Ascend platform.	sept30-ascend; E8; E9
+C03	The first commit of DeepInfer, the software behind the DeepSeek V4.1 Flash inference service, is dated 2026-10-20, and its first README names Huawei Ascend NPUs and Nvidia GPUs.	parent-commit-date; parent-readme; deepinfer-qa-model; E10; E11
+C04	DeepSeek says the service runs on both Nvidia and Huawei Ascend platforms.	deepinfer-both; E14
+C05	A commit dated 2026-12-01 added DeepSeek's estimates of off-peak revenue per accelerator-hour: US$17.60 for its Huawei Ascend setup and US$47.50 for its Nvidia setup.	offpeak-rates; rates-date; rates.tsv; E15; E16; E17; E19; E20; E21; E22; E25
+C06	In those estimates the Nvidia setup shows about 2.7 times the Huawei setup's off-peak revenue per accelerator-hour.	rates.tsv; E26
+C08	The open-source release provides offline inference; the KV cache management and load balancing code is not yet fully open-sourced.	readme-offline; qa-internal; qa-internal-scope; E31; E32; E33; E34
+C09	The model weights are licensed under the MIT License.	weights-mit
+C10	Anthropic's policy submission, published Mar 6, 2025, recommended controlling the H20 chips.	anthropic-h20; anthropic-date
+C11	Anthropic wrote that export controls will slow adversarial development of powerful AI and let the United States keep a durable lead in frontier AI.	anthropic-lead
+C12	On April 9, 2025, the U.S. government told Nvidia it requires a license to export its H20 to China.	h20-license
+C13	Nvidia reported that the PRC government restricted the H20 sales Washington licensed from August 2025 and the H200 sales it licensed from February 2026.	h20-prc; h200-prc

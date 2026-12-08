@@ -1,0 +1,56 @@
+element_id	kind	text	fact_ids	record_row
+E1	title	Washington stopped Qualcomm’s chip sales to Huawei after Huawei had already put a chip made in China in its phones.	qcom-revoke mate-launch mate-chip mate-chip-origin	figure_rows.tsv line 2
+E2	column	What happened		figure_rows.tsv line 3
+E3	column	Who it reached		figure_rows.tsv line 4
+E4	column	What the records show		figure_rows.tsv line 5
+E5	month	May	list-date listed	figure_rows.tsv line 6
+E6	year	2019	list-date listed	figure_rows.tsv line 6
+E7	action	Commerce blacklists Huawei	listed	figure_rows.tsv line 7
+E8	who	Skyworks	sky-stop	figure_rows.tsv line 8
+E9	amount	$66.1M	sky-charge	figure_rows.tsv line 9
+E10	metric	Booked inventory charge	sky-charge	figure_rows.tsv line 10
+E11	period	Fiscal 2019	sky-year sky-charge	figure_rows.tsv line 11
+E12	place1	Newbury Park, California	sky-jobs	figure_rows.tsv line 12
+E13	by	Skyworks filing		figure_rows.tsv line 13
+E14	said	“due to lower expected demand” after the listing	sky-charge	figure_rows.tsv line 14
+E15	year	2020	tsmc-rules	figure_rows.tsv line 15
+E16	action	Washington tightens the Huawei rules	tsmc-rules	figure_rows.tsv line 16
+E17	who	Huawei and Honor	canalys-units	figure_rows.tsv line 17
+E18	amount	33.3M → 18.8M	canalys-units canalys-period	figure_rows.tsv line 18
+E19	metric	Phone shipments · Canalys estimates	canalys-scope canalys-units	figure_rows.tsv line 19
+E20	period	Fourth quarter · 2019 to 2020	canalys-period	figure_rows.tsv line 20
+E21	place1	Mainland China	canalys-scope	figure_rows.tsv line 21
+E22	by	TSMC said		figure_rows.tsv line 22
+E23	said	It stopped shipping to Huawei in September	tsmc-stop	figure_rows.tsv line 23
+E24	month	August	mate-launch	figure_rows.tsv line 25
+E25	year	2023	mate-launch	figure_rows.tsv line 25
+E26	action	Huawei puts phone on sale	mate-launch	figure_rows.tsv line 26
+E27	who	Huawei Mate 60 Pro	mate-launch mate-chip	figure_rows.tsv line 27
+E28	amount	SMIC chip	mate-chip mate-chip-origin	figure_rows.tsv line 28
+E29	metric	Made in China	mate-chip mate-chip-origin	figure_rows.tsv line 29
+E30	period	August 2023 launch	mate-launch	figure_rows.tsv line 30
+E31	by	TechInsights teardown		figure_rows.tsv line 31
+E32	said	Identified SMIC as the chipmaker	mate-chip mate-chip-origin	figure_rows.tsv line 32
+E33	month	May 7	qcom-revoke	figure_rows.tsv line 34
+E34	year	2024	qcom-revoke	figure_rows.tsv line 34
+E35	action	Commerce revokes its chip license	qcom-revoke	figure_rows.tsv line 35
+E36	who	Qualcomm	qcom-revoke	figure_rows.tsv line 36
+E37	amount	$560M	qcom-sales	figure_rows.tsv line 37
+E38	metric	Huawei sales before the cutoff	qcom-sales	figure_rows.tsv line 38
+E39	period	Fiscal 2024	qcom-sales	figure_rows.tsv line 39
+E40	place1	San Diego	qcom-jobs	figure_rows.tsv line 40
+E41	by	Qualcomm said		figure_rows.tsv line 41
+E42	said	It expected no more Huawei product revenue	qcom-expect	figure_rows.tsv line 42
+E43	amount_prefix	About	qcom-sales	figure_rows.tsv line 43
+E44	month	May 21	cac-date	figure_rows.tsv line 44
+E45	year	2023	cac-date	figure_rows.tsv line 44
+E46	action	Beijing tells critical operators to stop buying	cac-rule	figure_rows.tsv line 45
+E47	who	Micron	mu-risk mu-risk-scope	figure_rows.tsv line 46
+E48	amount	About half	mu-risk mu-risk-scope	figure_rows.tsv line 47
+E49	metric	Mainland China & Hong Kong customer revenue at risk	mu-risk mu-risk-scope	figure_rows.tsv line 48
+E50	period	Micron estimate · June 16, 2023	mu-risk-date mu-risk	figure_rows.tsv line 49
+E51	by	Micron said		figure_rows.tsv line 50
+E52	said	Its estimate included sales through distributors	mu-risk-scope	figure_rows.tsv line 51
+E53	divider	And Beijing’s own order	cac-rule	figure_rows.tsv line 53
+E54	foot	I haven’t found a filing or a layoff notice that ties specific US jobs at these companies to the restrictions.	warn-qcom int-layoffs int-cost sky-woburn-reason	figure_rows.tsv line 54
+E55	credit	Sources · Commerce, Skyworks, TSMC, Canalys, Huawei, TechInsights, Qualcomm, China’s internet regulator and Micron.		figure_rows.tsv line 55

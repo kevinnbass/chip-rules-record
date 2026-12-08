@@ -1,0 +1,26 @@
+series	period	value_as_printed	unit	fact_id
+revenue	2023	1,874,380.21	10,000 yuan	F22
+revenue	2024	4,520,321.51	10,000 yuan	F22
+revenue	2025	6,318,462.42	10,000 yuan	F22
+revenue	Jan–Mar 2026	4,704,231.49	10,000 yuan	F22
+net_result	2023	-1,918,064.00	10,000 yuan	F23
+net_result	2024	677,074.52	10,000 yuan	F23
+net_result	2025	1,421,073.80	10,000 yuan	F23
+net_result	Jan–Mar 2026	3,337,887.88	10,000 yuan	F23
+employees	2023	10,804	people at period end	F24
+employees	2024	12,890	people at period end	F24
+employees	2025	15,321	people at period end	F24
+employees	Jan–Mar 2026	15,422	people at period end	F24
+nand_sales	2023 Q1	186,789.22	10,000 yuan	F33
+nand_sales	2023 Q2	369,129.65	10,000 yuan	F34
+nand_sales	2023 Q3	456,542.52	10,000 yuan	F35
+nand_sales	2023 Q4	397,699.65	10,000 yuan	F36
+nand_sales	2024 Q1	841,684.59	10,000 yuan	F33
+nand_sales	2024 Q2	1,006,677.16	10,000 yuan	F34
+nand_sales	2024 Q3	1,035,760.39	10,000 yuan	F35
+nand_sales	2024 Q4	1,103,888.20	10,000 yuan	F36
+nand_sales	2025 Q1	916,900.32	10,000 yuan	F33
+nand_sales	2025 Q2	1,353,201.87	10,000 yuan	F34
+nand_sales	2025 Q3	1,396,736.32	10,000 yuan	F35
+nand_sales	2025 Q4	1,999,129.86	10,000 yuan	F36
+nand_sales	2026 Q1	4,523,775.73	10,000 yuan	F33

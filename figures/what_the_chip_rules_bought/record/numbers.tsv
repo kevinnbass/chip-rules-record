@@ -1,0 +1,17 @@
+element_id	number_drawn	row_id	row_value	row_label	row_date	source_id
+E02	4.5	R02	$4.5 billion	charge booked, first quarter of fiscal 2026	2025-05-28	nvidia-10q-2025-05-28
+E08	2025	R01	April 2025	license requirement	2025-04-09	nvidia-10q-2025-05-28
+E14	4.5	R02	$4.5 billion	charge booked, first quarter of fiscal 2026	2025-05-28	nvidia-10q-2025-05-28
+E16	2026	R02	$4.5 billion	charge booked, first quarter of fiscal 2026	2025-05-28	nvidia-10q-2025-05-28
+E18	2025	R01	April 2025	license requirement	2025-04-09	nvidia-10q-2025-05-28
+E23	800	R04	$800 million	initial charges, approximately, fiscal 2025	2025	amd-10k-2025
+E25	360	R05	$360 million	reversed, approximately	2025	amd-10k-2025
+E26	2025	R04	$800 million	initial charges, approximately, fiscal 2025	2025	amd-10k-2025
+E28	2022	R06	October 2022	rule published	2024-12-02	bis-2024-12-02
+E34	56	R07	56%	estimated drop in quantities of processors	2022-10	hayakawa-ide-2026
+E37	2023	R08	September 2023	data run through	2023-09	hayakawa-ide-2026
+E39	2026	R09	7 months	average gap measured	2026-01-02	epoch-us-vs-china-eci
+E45	7	R09	7 months	average gap measured	2026-01-02	epoch-us-vs-china-eci
+E48	2023	R09	7 months	average gap measured	2026-01-02	epoch-us-vs-china-eci
+E50	2022	R06	October 2022	rule published	2024-12-02	bis-2024-12-02
+E54	2022	R06	October 2022	rule published	2024-12-02	bis-2024-12-02

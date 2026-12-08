@@ -1,0 +1,17 @@
+NOTICE
+
+The data in this repository are public records compiled from the sources named in each figure's sources.tsv and in
+sources/sources.tsv: the Federal Register and U.S. public laws, an executive order, Census Bureau and U.S. Geological
+Survey statistics, China's customs statistics (as republished by ChinaData) and Ministry of Commerce notices, Eurostat,
+company filings with the SEC and companies' own pages and code repositories, a company's draft prospectus, state and
+federal reports, grant lists of foundations, published studies and press reports. Names, places and amounts are given
+as the sources print them.
+
+Saved third-party pages are not reproduced: each figure's sources.tsv gives each page's public address, the date it was
+saved and the sha256 of the copy that was read, and the record gives the words each row or fact rests on.
+
+The code, the records and the figures are by the repository's author. Their licence is to be stated by the author;
+until then, no licence is granted beyond what the law allows without one.
+
+No font is included. The figures use Inter and Inter Display (Rasmus Andersson; SIL Open Font License 1.1), Noto Sans
+and, for one Chinese quotation, Noto Sans CJK (SIL Open Font License 1.1), installed on the system.

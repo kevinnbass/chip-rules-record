@@ -1,0 +1,65 @@
+part	row	field	text	fact_ids
+title	0	head_black	The China hawks owe Americans an accounting of what we got for	
+title	0	head_red	the chip orders their rules blocked.	
+column	0	column1	WHAT HAPPENED	
+column	0	column2	THE TOOLMAKERS	
+column	0	column3	WHAT THEY FORECAST	
+act	0	mon	October 7	P22
+act	0	yr	2022	P22
+act	0	did	The new chip rules	P22 P22S
+row	1	who	Lam Research	LSTOP L22
+row	1	place1	Tualatin, Oregon	LJOBSITE LJOB
+row	1	detail	Hired 11 full-time for its lab project	LJOB
+row	1	by	LAM'S FILING	
+row	1	said	“further impacted equipment demand”	LMEM
+row	1	num	$2B to $2.5B	L22
+row	1	size	range	
+row	1	unit	forecast revenue hit	L22
+row	1	sub	Oct. 19, 2022 · for calendar 2023	L22D L22
+row	2	who	KLA	K22D
+row	2	place1	Milpitas, California	KW
+row	2	place2	Ann Arbor, Michigan	KJOBSITE
+row	2	detail	About $430M taken out of its order backlog	KB KBRPO
+row	2	by	KLA'S FILING	
+row	2	said	Orders couldn't ship without licenses	KB
+row	2	num	$600M to $900M	K22
+row	2	size	range	
+row	2	unit	forecast gross revenue hit	K22
+row	2	sub	Oct. 26, 2022 · for calendar 2023	K22D K22
+row	3	who	Applied Materials	A280 A490
+row	3	place1	Austin, Texas	AJOB
+row	3	detail	Employed over 5,500 people in the Austin area	AJOB
+row	3	by	APPLIED REPORTED	
+row	3	said	About $280M less, October 2022 quarter	A280 A280DATE
+row	3	num	$490M	A490
+row	3	unit	forecast hit before mitigation	A490
+row	3	sub	Forecast November 2022 · next quarter	A280DATE A490P
+row	4	who	MKS	M22
+row	4	place1	Andover, Massachusetts	MJOB
+row	4	detail	An average of 231 employees at one site	MJOB
+row	4	by	LATER ESTIMATE	
+row	4	said	$200M to $250M less in 2023	M23
+row	4	num	$250M to $350M	M22
+row	4	size	range	
+row	4	unit	forecast annualized revenue hit	M22
+row	4	sub	November 2022	M22D
+row	5	who	Entegris	E22
+row	5	place1	Chaska, Minnesota	EJOB
+row	5	detail	507 employees, the city's estimate for 2024	EJOB EJOBDATE
+row	5	pre	ABOUT	E22
+row	5	num	$20M	E22
+row	5	unit	forecast hit per quarter	E22
+row	5	sub	in 2023 · filed February 2023	E22 E22D
+close	0	mon	What I read	
+close	0	yr		
+close	0	did	The calls and filings	
+close	0	who	They don't tell me how many American jobs these rules cost or how much safer we are.	
+close	0	by	STILL OPEN	
+close	0	said	What never shipped, and what was cleared to ship later	
+close	0	num	No count	
+close	0	size	words	
+close	0	ghost	True	
+close	0	unit	of jobs lost or security gained	
+close	0	sub	in the calls and filings I read	
+foot	0	foot1	Lam reported China at 26% of its revenue in fiscal 2023 and 42% in fiscal 2024.	LSHARES LYEARS
+credit	0	credit	Sources: Federal Register · company calls and filings · Oregon's development agency · California WARN · Austin · OSHA · Chaska	

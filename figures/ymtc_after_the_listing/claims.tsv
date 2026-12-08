@@ -1,0 +1,16 @@
+claim_id	sentence	record_rows
+C01	The Entity List rule adding Yangtze Memory Technologies Co., Ltd. is effective December 16, 2022.	F03; F04; F30
+C02	Under the listing, a license is required for all items subject to the EAR, with a review policy of presumption of denial.	F05
+C03	A TrendForce release dated 16 December 2022 said Yangtze Memory was at risk of exiting the 3D NAND market by 2024.	F07; F08
+C04	Yangtze Memory's draft prospectus shows a 2023 net loss attributable to owners of the parent of about 19.2 billion yuan.	F23; books_bn_yuan.tsv:2023
+C05	The prospectus gives as reasons for the 2023 loss low sales volume and prices, the second production line being under construction, and high research spending.	F31; F71
+C06	After the capital increase of February 2023, Yangtze Memory's main shareholders trace to the Hubei and Wuhan state asset commissions and the national IC funds I and II.	F26; F27; F28; F29
+C07	In 2024 the company turned a profit, and its second production line reached full output.	F51; F52; F23; books_bn_yuan.tsv
+C08	Yangtze Memory's quarterly NAND sales in the prospectus rose from the first quarter of 2023 to the first quarter of 2026.	F33; F34; F35; F36; nand_sales_by_quarter_bn_yuan.tsv
+C09	Yangtze Memory and its subsidiaries had 10,804 employees at the end of 2023 and 15,422 at the end of March 2026.	F24; F25; books_bn_yuan.tsv
+C10	Gartner estimates published by KIET put Yangtze Memory at 3.61% of world NAND revenue in 2022 and 8.9% in 2024.	F42; F43; shares.tsv
+C11	Samsung and SK Hynix are required to seek U.S. licenses annually to install U.S.-made equipment in their plants in China.	F72
+C12	Reuters reported that these limits restricted their ability to refit their factories and contributed to loss of market share to Yangtze Memory.	F73; F58; F55
+C14	Yangtze Memory's prospectus says the export controls on key equipment and materials constrained Chinese chip firms' purchases of equipment and raw materials, and pushed China's key equipment and materials industries to diversify faster.	F74; F32
+C15	Reuters reported on Nov. 6, 2026 that Yangtze Memory plans to source as much as 70% of the equipment for a planned fourth factory from domestic suppliers.	F40; F41
+C16	Reuters reported that Yangtze Memory held only preliminary discussions with suppliers and remains reliant on overseas suppliers for some sophisticated tools.	F54; F75

@@ -1,0 +1,60 @@
+element_id	kind	text	fact_ids	record_row
+E1	title	The China hawks owe Americans an accounting of what we got for		figure_rows.tsv line 2
+E2	title	the chip orders their rules blocked.		figure_rows.tsv line 3
+E3	column	WHAT HAPPENED		figure_rows.tsv line 4
+E4	column	THE TOOLMAKERS		figure_rows.tsv line 5
+E5	column	WHAT THEY FORECAST		figure_rows.tsv line 6
+E6	mon	October 7	P22	figure_rows.tsv line 7
+E7	yr	2022	P22	figure_rows.tsv line 8
+E8	did	The new chip rules	P22 P22S	figure_rows.tsv line 9
+E9	who	Lam Research	LSTOP L22	figure_rows.tsv line 10
+E10	place1	Tualatin, Oregon	LJOBSITE LJOB	figure_rows.tsv line 11
+E11	detail	Hired 11 full-time for its lab project	LJOB	figure_rows.tsv line 12
+E12	by	LAM'S FILING		figure_rows.tsv line 13
+E13	said	“further impacted equipment demand”	LMEM	figure_rows.tsv line 14
+E14	num	$2B to $2.5B	L22	figure_rows.tsv line 15
+E15	unit	forecast revenue hit	L22	figure_rows.tsv line 17
+E16	sub	Oct. 19, 2022 · for calendar 2023	L22D L22	figure_rows.tsv line 18
+E17	who	KLA	K22D	figure_rows.tsv line 19
+E18	place1	Milpitas, California	KW	figure_rows.tsv line 20
+E19	place2	Ann Arbor, Michigan	KJOBSITE	figure_rows.tsv line 21
+E20	detail	About $430M taken out of its order backlog	KB KBRPO	figure_rows.tsv line 22
+E21	by	KLA'S FILING		figure_rows.tsv line 23
+E22	said	Orders couldn't ship without licenses	KB	figure_rows.tsv line 24
+E23	num	$600M to $900M	K22	figure_rows.tsv line 25
+E24	unit	forecast gross revenue hit	K22	figure_rows.tsv line 27
+E25	sub	Oct. 26, 2022 · for calendar 2023	K22D K22	figure_rows.tsv line 28
+E26	who	Applied Materials	A280 A490	figure_rows.tsv line 29
+E27	place1	Austin, Texas	AJOB	figure_rows.tsv line 30
+E28	detail	Employed over 5,500 people in the Austin area	AJOB	figure_rows.tsv line 31
+E29	by	APPLIED REPORTED		figure_rows.tsv line 32
+E30	said	About $280M less, October 2022 quarter	A280 A280DATE	figure_rows.tsv line 33
+E31	num	$490M	A490	figure_rows.tsv line 34
+E32	unit	forecast hit before mitigation	A490	figure_rows.tsv line 35
+E33	sub	Forecast November 2022 · next quarter	A280DATE A490P	figure_rows.tsv line 36
+E34	who	MKS	M22	figure_rows.tsv line 37
+E35	place1	Andover, Massachusetts	MJOB	figure_rows.tsv line 38
+E36	detail	An average of 231 employees at one site	MJOB	figure_rows.tsv line 39
+E37	by	LATER ESTIMATE		figure_rows.tsv line 40
+E38	said	$200M to $250M less in 2023	M23	figure_rows.tsv line 41
+E39	num	$250M to $350M	M22	figure_rows.tsv line 42
+E40	unit	forecast annualized revenue hit	M22	figure_rows.tsv line 44
+E41	sub	November 2022	M22D	figure_rows.tsv line 45
+E42	who	Entegris	E22	figure_rows.tsv line 46
+E43	place1	Chaska, Minnesota	EJOB	figure_rows.tsv line 47
+E44	detail	507 employees, the city's estimate for 2024	EJOB EJOBDATE	figure_rows.tsv line 48
+E45	pre	ABOUT	E22	figure_rows.tsv line 49
+E46	num	$20M	E22	figure_rows.tsv line 50
+E47	unit	forecast hit per quarter	E22	figure_rows.tsv line 51
+E48	sub	in 2023 · filed February 2023	E22 E22D	figure_rows.tsv line 52
+E49	closing row mon	What I read		figure_rows.tsv line 53
+E50	closing row did	The calls and filings		figure_rows.tsv line 55
+E51	closing row who	They don't tell me how many American jobs these rules cost or how much safer we are.		figure_rows.tsv line 56
+E52	closing row by	STILL OPEN		figure_rows.tsv line 57
+E53	closing row said	What never shipped, and what was cleared to ship later		figure_rows.tsv line 58
+E54	closing row num	No count		figure_rows.tsv line 59
+E55	closing row unit	of jobs lost or security gained		figure_rows.tsv line 62
+E56	closing row sub	in the calls and filings I read		figure_rows.tsv line 63
+E57	foot	Lam reported China at 26% of its revenue in fiscal 2023 and 42% in fiscal 2024.	LSHARES LYEARS	figure_rows.tsv line 64
+E58	credit	Sources: Federal Register · company calls and filings · Oregon's development agency · California WARN · Austin · OSHA · Chaska		figure_rows.tsv line 65
+E59	mark	one place pin per place name; one arrow per row		

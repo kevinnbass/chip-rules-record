@@ -1,0 +1,18 @@
+claim_id	sentence	record_rows
+C01	Two reporters who held Tarbell fellowships, Harry Booth and Tharin Pillay, had bylines on 25 of the profiles of TIME's 2026 AI list, published Aug. 27, 2026.	tarbell-booth; tarbell-pillay; two_reporter_profiles.tsv; time100_ai_2026_profiles.tsv; E37; E38; E42
+C02	Anthropic announced on May 28, 2021 that it raised $124 million in its Series A.	series-a-1; series-a-2; E8; E9
+C03	Jaan Tallinn led the round, and Dustin Moskovitz took part in it.	series-a-3; series-a-4; E10; E11; E12; E13
+C04	The Survival and Flourishing Fund was seeded by donations from Jaan Tallinn.	sff-home-5; E16
+C05	In its 2024 round the Survival and Flourishing Fund recommended $520,000 from Tallinn for the Tarbell Fellowship.	grants.tsv:sff-2024-tarbell; E17; E18; E19
+C06	Good Ventures was created by Cari Tuna and Dustin Moskovitz.	good-ventures-founders
+C07	Coefficient Giving calls Good Ventures its founding and most significant partner.	coefficient-partner; E25
+C08	In 2023, as Open Philanthropy, Coefficient Giving recommended money for the Tarbell Fellowship and operating costs; the award is listed at $999,000.	grants.tsv:cg-16424-training-for-good; E26; E27; E28
+C09	The Survival and Flourishing Fund recommended money for METR, the group of honoree Beth Barnes, and for Encode, the group of honoree Sunny Gandhi.	grants.tsv:sff-2024-metr; grants.tsv:sff-2025-encode; E20; E21; E22; E23
+C10	Coefficient Giving backed the research of honoree Owain Evans.	grants.tsv:cg-17062-evans; grants.tsv:cg-37054-truthful-ai; E29; E30
+C11	Coefficient Giving backed the AI Index at Stanford HAI, where honoree Fei-Fei Li works, and Neil Thompson's research at MIT CSAIL, where honoree Daniela Rus works.	grants.tsv:cg-12198-ai-index; grants.tsv:cg-24626-thompson; ai-index-hai; thompson-mit; E31; E32; E33; E34
+C12	Five of the 25 profiles matched a grant on one of the two funders' grant lists (funder_match 'grant list' in the record).	two_reporter_profiles.tsv; E14
+C13	Andy Masley discloses a grant from Coefficient Giving to support his writing; with him, 6 of the 25 profiles had a funding overlap.	masley-grant; two_reporter_profiles.tsv; E6; E35; E36
+C14	Masley's TIME profile does not mention the grant.	masley-profile-no-funder; two_reporter_profiles.tsv:Andy Masley
+C15	TIME's May 14, 2026 profile of Tallinn, by Pillay, carried a note naming the Tarbell Center and its funding from the Survival and Flourishing Fund.	time-may-disclosure; E39; E40; E41
+C16	Checked on Dec. 5, 2026, none of the 25 profile pages named Tarbell.	two_reporter_profiles.tsv; E1; E43
+C17	Pillay's TIME author page, which carries no date, says he is supported by the Tarbell Fellowship.	pillay-bio; E44; E45

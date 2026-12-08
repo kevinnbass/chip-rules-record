@@ -1,0 +1,399 @@
+series	year	key	value	unit	source_id
+china_customs_world	2025	2025-01	4177315443	USD	chinadata-8486-world
+china_customs_world	2025	2025-02	2701595121	USD	chinadata-8486-world
+china_customs_world	2025	2025-03	4131641870	USD	chinadata-8486-world
+china_customs_world	2025	2025-04	3567323056	USD	chinadata-8486-world
+china_customs_world	2025	2025-05	3137540462	USD	chinadata-8486-world
+china_customs_world	2025	2025-06	4275689024	USD	chinadata-8486-world
+china_customs_world	2025	2025-07	4735660020	USD	chinadata-8486-world
+china_customs_world	2025	2025-08	3821011197	USD	chinadata-8486-world
+china_customs_world	2025	2025-09	6306060131	USD	chinadata-8486-world
+china_customs_world	2025	2025-10	4271955156	USD	chinadata-8486-world
+china_customs_world	2026	2026-01	3338045780	USD	chinadata-8486-world
+china_customs_world	2026	2026-02	2040373134	USD	chinadata-8486-world
+china_customs_world	2026	2026-03	4226467257	USD	chinadata-8486-world
+china_customs_world	2026	2026-04	3402944270	USD	chinadata-8486-world
+china_customs_world	2026	2026-05	2873082930	USD	chinadata-8486-world
+china_customs_world	2026	2026-06	4172268645	USD	chinadata-8486-world
+china_customs_world	2026	2026-07	4494121083	USD	chinadata-8486-world
+china_customs_world	2026	2026-08	4618460950	USD	chinadata-8486-world
+china_customs_world	2026	2026-09	5542357524	USD	chinadata-8486-world
+china_customs_world	2026	2026-10	5000717756	USD	chinadata-8486-world
+china_customs_united_states	2025	2025-01	374869075	USD	chinadata-8486-united-states
+china_customs_united_states	2025	2025-02	214046794	USD	chinadata-8486-united-states
+china_customs_united_states	2025	2025-03	261239165	USD	chinadata-8486-united-states
+china_customs_united_states	2025	2025-04	306118416	USD	chinadata-8486-united-states
+china_customs_united_states	2025	2025-05	234902161	USD	chinadata-8486-united-states
+china_customs_united_states	2025	2025-06	277529733	USD	chinadata-8486-united-states
+china_customs_united_states	2025	2025-07	394535562	USD	chinadata-8486-united-states
+china_customs_united_states	2025	2025-08	262433886	USD	chinadata-8486-united-states
+china_customs_united_states	2025	2025-09	181908067	USD	chinadata-8486-united-states
+china_customs_united_states	2025	2025-10	159741833	USD	chinadata-8486-united-states
+china_customs_united_states	2026	2026-01	160382863	USD	chinadata-8486-united-states
+china_customs_united_states	2026	2026-02	111994014	USD	chinadata-8486-united-states
+china_customs_united_states	2026	2026-03	150835689	USD	chinadata-8486-united-states
+china_customs_united_states	2026	2026-04	265815587	USD	chinadata-8486-united-states
+china_customs_united_states	2026	2026-05	180401074	USD	chinadata-8486-united-states
+china_customs_united_states	2026	2026-06	216119378	USD	chinadata-8486-united-states
+china_customs_united_states	2026	2026-07	215545456	USD	chinadata-8486-united-states
+china_customs_united_states	2026	2026-08	179911970	USD	chinadata-8486-united-states
+china_customs_united_states	2026	2026-09	207833919	USD	chinadata-8486-united-states
+china_customs_united_states	2026	2026-10	238821958	USD	chinadata-8486-united-states
+china_customs_japan	2025	2025-01	928041335	USD	chinadata-8486-japan
+china_customs_japan	2025	2025-02	777335733	USD	chinadata-8486-japan
+china_customs_japan	2025	2025-03	1362704667	USD	chinadata-8486-japan
+china_customs_japan	2025	2025-04	1312810249	USD	chinadata-8486-japan
+china_customs_japan	2025	2025-05	845828080	USD	chinadata-8486-japan
+china_customs_japan	2025	2025-06	1153363694	USD	chinadata-8486-japan
+china_customs_japan	2025	2025-07	1293641872	USD	chinadata-8486-japan
+china_customs_japan	2025	2025-08	1161788294	USD	chinadata-8486-japan
+china_customs_japan	2025	2025-09	1656608482	USD	chinadata-8486-japan
+china_customs_japan	2025	2025-10	1139650850	USD	chinadata-8486-japan
+china_customs_japan	2026	2026-01	724793031	USD	chinadata-8486-japan
+china_customs_japan	2026	2026-02	545514602	USD	chinadata-8486-japan
+china_customs_japan	2026	2026-03	1311218375	USD	chinadata-8486-japan
+china_customs_japan	2026	2026-04	1047790233	USD	chinadata-8486-japan
+china_customs_japan	2026	2026-05	626749468	USD	chinadata-8486-japan
+china_customs_japan	2026	2026-06	1086474919	USD	chinadata-8486-japan
+china_customs_japan	2026	2026-07	1275681300	USD	chinadata-8486-japan
+china_customs_japan	2026	2026-08	1067519901	USD	chinadata-8486-japan
+china_customs_japan	2026	2026-09	1337563083	USD	chinadata-8486-japan
+china_customs_japan	2026	2026-10	1491303730	USD	chinadata-8486-japan
+china_customs_netherlands	2025	2025-01	839768045	USD	chinadata-8486-netherlands
+china_customs_netherlands	2025	2025-02	372997981	USD	chinadata-8486-netherlands
+china_customs_netherlands	2025	2025-03	882029820	USD	chinadata-8486-netherlands
+china_customs_netherlands	2025	2025-04	299007810	USD	chinadata-8486-netherlands
+china_customs_netherlands	2025	2025-05	280320258	USD	chinadata-8486-netherlands
+china_customs_netherlands	2025	2025-06	758078278	USD	chinadata-8486-netherlands
+china_customs_netherlands	2025	2025-07	778700729	USD	chinadata-8486-netherlands
+china_customs_netherlands	2025	2025-08	665836395	USD	chinadata-8486-netherlands
+china_customs_netherlands	2025	2025-09	1333088968	USD	chinadata-8486-netherlands
+china_customs_netherlands	2025	2025-10	994016632	USD	chinadata-8486-netherlands
+china_customs_netherlands	2026	2026-01	508950285	USD	chinadata-8486-netherlands
+china_customs_netherlands	2026	2026-02	332639797	USD	chinadata-8486-netherlands
+china_customs_netherlands	2026	2026-03	806677550	USD	chinadata-8486-netherlands
+china_customs_netherlands	2026	2026-04	121759160	USD	chinadata-8486-netherlands
+china_customs_netherlands	2026	2026-05	297216413	USD	chinadata-8486-netherlands
+china_customs_netherlands	2026	2026-06	832600164	USD	chinadata-8486-netherlands
+china_customs_netherlands	2026	2026-07	826287911	USD	chinadata-8486-netherlands
+china_customs_netherlands	2026	2026-08	931688532	USD	chinadata-8486-netherlands
+china_customs_netherlands	2026	2026-09	974230170	USD	chinadata-8486-netherlands
+china_customs_netherlands	2026	2026-10	583494620	USD	chinadata-8486-netherlands
+china_customs_south_korea	2025	2025-01	436119029	USD	chinadata-8486-south-korea
+china_customs_south_korea	2025	2025-02	327483044	USD	chinadata-8486-south-korea
+china_customs_south_korea	2025	2025-03	309275002	USD	chinadata-8486-south-korea
+china_customs_south_korea	2025	2025-04	355012959	USD	chinadata-8486-south-korea
+china_customs_south_korea	2025	2025-05	349343662	USD	chinadata-8486-south-korea
+china_customs_south_korea	2025	2025-06	382011114	USD	chinadata-8486-south-korea
+china_customs_south_korea	2025	2025-07	357172892	USD	chinadata-8486-south-korea
+china_customs_south_korea	2025	2025-08	328872900	USD	chinadata-8486-south-korea
+china_customs_south_korea	2025	2025-09	780634334	USD	chinadata-8486-south-korea
+china_customs_south_korea	2025	2025-10	363755873	USD	chinadata-8486-south-korea
+china_customs_south_korea	2026	2026-01	289211351	USD	chinadata-8486-south-korea
+china_customs_south_korea	2026	2026-02	199508724	USD	chinadata-8486-south-korea
+china_customs_south_korea	2026	2026-03	414993829	USD	chinadata-8486-south-korea
+china_customs_south_korea	2026	2026-04	321496543	USD	chinadata-8486-south-korea
+china_customs_south_korea	2026	2026-05	331738244	USD	chinadata-8486-south-korea
+china_customs_south_korea	2026	2026-06	376497647	USD	chinadata-8486-south-korea
+china_customs_south_korea	2026	2026-07	417014990	USD	chinadata-8486-south-korea
+china_customs_south_korea	2026	2026-08	480788407	USD	chinadata-8486-south-korea
+china_customs_south_korea	2026	2026-09	477735324	USD	chinadata-8486-south-korea
+china_customs_south_korea	2026	2026-10	592667890	USD	chinadata-8486-south-korea
+china_customs_singapore	2025	2025-01	855937810	USD	chinadata-8486-singapore
+china_customs_singapore	2025	2025-02	307913181	USD	chinadata-8486-singapore
+china_customs_singapore	2025	2025-03	349294193	USD	chinadata-8486-singapore
+china_customs_singapore	2025	2025-04	525893997	USD	chinadata-8486-singapore
+china_customs_singapore	2025	2025-05	539155357	USD	chinadata-8486-singapore
+china_customs_singapore	2025	2025-06	878435114	USD	chinadata-8486-singapore
+china_customs_singapore	2025	2025-07	859546399	USD	chinadata-8486-singapore
+china_customs_singapore	2025	2025-08	402955459	USD	chinadata-8486-singapore
+china_customs_singapore	2025	2025-09	938514506	USD	chinadata-8486-singapore
+china_customs_singapore	2025	2025-10	562500621	USD	chinadata-8486-singapore
+china_customs_singapore	2026	2026-01	809442378	USD	chinadata-8486-singapore
+china_customs_singapore	2026	2026-02	257819267	USD	chinadata-8486-singapore
+china_customs_singapore	2026	2026-03	501561654	USD	chinadata-8486-singapore
+china_customs_singapore	2026	2026-04	936655067	USD	chinadata-8486-singapore
+china_customs_singapore	2026	2026-05	702316384	USD	chinadata-8486-singapore
+china_customs_singapore	2026	2026-06	764435340	USD	chinadata-8486-singapore
+china_customs_singapore	2026	2026-07	979232256	USD	chinadata-8486-singapore
+china_customs_singapore	2026	2026-08	640540920	USD	chinadata-8486-singapore
+china_customs_singapore	2026	2026-09	897559525	USD	chinadata-8486-singapore
+china_customs_singapore	2026	2026-10	955891326	USD	chinadata-8486-singapore
+census_exports_8486_china	2025	18486100000570010202509 (line 4114)	4773245	USD	census-exdb-202509
+census_exports_8486_china	2025	18486100000570020202509 (line 4115)	51332	USD	census-exdb-202509
+census_exports_8486_china	2025	18486100000570028202509 (line 4116)	25170	USD	census-exdb-202509
+census_exports_8486_china	2025	18486100000570031202509 (line 4117)	35939	USD	census-exdb-202509
+census_exports_8486_china	2025	18486100000570039202509 (line 4118)	2233411	USD	census-exdb-202509
+census_exports_8486_china	2025	18486100000570041202509 (line 4119)	752663	USD	census-exdb-202509
+census_exports_8486_china	2025	18486100000570055202509 (line 4120)	182380	USD	census-exdb-202509
+census_exports_8486_china	2025	18486200000570004202509 (line 4407)	5824648	USD	census-exdb-202509
+census_exports_8486_china	2025	18486200000570010202509 (line 4408)	479076185	USD	census-exdb-202509
+census_exports_8486_china	2025	18486200000570011202509 (line 4409)	69000	USD	census-exdb-202509
+census_exports_8486_china	2025	18486200000570016202509 (line 4410)	168011	USD	census-exdb-202509
+census_exports_8486_china	2025	18486200000570017202509 (line 4411)	585000	USD	census-exdb-202509
+census_exports_8486_china	2025	18486200000570020202509 (line 4412)	996587	USD	census-exdb-202509
+census_exports_8486_china	2025	18486200000570026202509 (line 4413)	16522	USD	census-exdb-202509
+census_exports_8486_china	2025	18486200000570027202509 (line 4414)	240100700	USD	census-exdb-202509
+census_exports_8486_china	2025	18486200000570028202509 (line 4415)	106244609	USD	census-exdb-202509
+census_exports_8486_china	2025	18486200000570029202509 (line 4416)	300000	USD	census-exdb-202509
+census_exports_8486_china	2025	18486200000570030202509 (line 4417)	11702704	USD	census-exdb-202509
+census_exports_8486_china	2025	18486200000570031202509 (line 4418)	1253396	USD	census-exdb-202509
+census_exports_8486_china	2025	18486200000570038202509 (line 4419)	16236	USD	census-exdb-202509
+census_exports_8486_china	2025	18486200000570039202509 (line 4420)	307863997	USD	census-exdb-202509
+census_exports_8486_china	2025	18486200000570041202509 (line 4421)	1555961	USD	census-exdb-202509
+census_exports_8486_china	2025	18486200000570053202509 (line 4422)	635087	USD	census-exdb-202509
+census_exports_8486_china	2025	18486200000570055202509 (line 4423)	406314397	USD	census-exdb-202509
+census_exports_8486_china	2025	18486300000570027202509 (line 4494)	87360	USD	census-exdb-202509
+census_exports_8486_china	2025	18486300000570039202509 (line 4495)	395236	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400010570027202509 (line 4528)	269513	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400010570028202509 (line 4529)	73184	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400010570039202509 (line 4530)	53542	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400010570041202509 (line 4531)	58315	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400010570055202509 (line 4532)	3026951	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400020570010202509 (line 4604)	6495185	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400020570011202509 (line 4605)	103920	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400020570020202509 (line 4606)	32090	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400020570026202509 (line 4607)	21569	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400020570027202509 (line 4608)	3596979	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400020570028202509 (line 4609)	687770	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400020570039202509 (line 4610)	1090000	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400020570055202509 (line 4611)	198659	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400030570004202509 (line 4755)	1054199	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400030570007202509 (line 4756)	109939	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400030570010202509 (line 4757)	2186310	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400030570017202509 (line 4758)	215245	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400030570020202509 (line 4759)	84922	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400030570026202509 (line 4760)	11875	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400030570027202509 (line 4761)	4646022	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400030570028202509 (line 4762)	7415806	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400030570030202509 (line 4763)	89925	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400030570031202509 (line 4764)	100165	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400030570039202509 (line 4765)	1125400	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400030570041202509 (line 4766)	278467	USD	census-exdb-202509
+census_exports_8486_china	2025	18486400030570055202509 (line 4767)	103384	USD	census-exdb-202509
+census_exports_8486_china	2025	18486900000570002202509 (line 5259)	36000	USD	census-exdb-202509
+census_exports_8486_china	2025	18486900000570004202509 (line 5260)	4346975	USD	census-exdb-202509
+census_exports_8486_china	2025	18486900000570007202509 (line 5261)	650028	USD	census-exdb-202509
+census_exports_8486_china	2025	18486900000570009202509 (line 5262)	536215	USD	census-exdb-202509
+census_exports_8486_china	2025	18486900000570010202509 (line 5263)	17993233	USD	census-exdb-202509
+census_exports_8486_china	2025	18486900000570011202509 (line 5264)	493955	USD	census-exdb-202509
+census_exports_8486_china	2025	18486900000570017202509 (line 5265)	104886	USD	census-exdb-202509
+census_exports_8486_china	2025	18486900000570020202509 (line 5266)	15747833	USD	census-exdb-202509
+census_exports_8486_china	2025	18486900000570026202509 (line 5267)	220521	USD	census-exdb-202509
+census_exports_8486_china	2025	18486900000570027202509 (line 5268)	49309996	USD	census-exdb-202509
+census_exports_8486_china	2025	18486900000570028202509 (line 5269)	85571877	USD	census-exdb-202509
+census_exports_8486_china	2025	18486900000570029202509 (line 5270)	130338	USD	census-exdb-202509
+census_exports_8486_china	2025	18486900000570030202509 (line 5271)	8699388	USD	census-exdb-202509
+census_exports_8486_china	2025	18486900000570031202509 (line 5272)	8094833	USD	census-exdb-202509
+census_exports_8486_china	2025	18486900000570038202509 (line 5273)	31592	USD	census-exdb-202509
+census_exports_8486_china	2025	18486900000570039202509 (line 5274)	8932581	USD	census-exdb-202509
+census_exports_8486_china	2025	18486900000570041202509 (line 5275)	19563960	USD	census-exdb-202509
+census_exports_8486_china	2025	18486900000570053202509 (line 5276)	76431	USD	census-exdb-202509
+census_exports_8486_china	2025	18486900000570054202509 (line 5277)	54102	USD	census-exdb-202509
+census_exports_8486_china	2025	18486900000570055202509 (line 5278)	18189484	USD	census-exdb-202509
+census_exports_8486_china	2025	18486900000570080202509 (line 5279)	894159	USD	census-exdb-202509
+census_exports_8486_china	2025	28486100000570027202509 (line 17981)	3100	USD	census-exdb-202509
+census_exports_8486_china	2025	28486100000570028202509 (line 17982)	75000	USD	census-exdb-202509
+census_exports_8486_china	2025	28486100000570041202509 (line 17983)	19250	USD	census-exdb-202509
+census_exports_8486_china	2025	28486200000570004202509 (line 18144)	64582	USD	census-exdb-202509
+census_exports_8486_china	2025	28486200000570007202509 (line 18145)	17460	USD	census-exdb-202509
+census_exports_8486_china	2025	28486200000570009202509 (line 18146)	77412	USD	census-exdb-202509
+census_exports_8486_china	2025	28486200000570010202509 (line 18147)	5478542	USD	census-exdb-202509
+census_exports_8486_china	2025	28486200000570017202509 (line 18148)	86161	USD	census-exdb-202509
+census_exports_8486_china	2025	28486200000570020202509 (line 18149)	205411	USD	census-exdb-202509
+census_exports_8486_china	2025	28486200000570027202509 (line 18150)	20205759	USD	census-exdb-202509
+census_exports_8486_china	2025	28486200000570028202509 (line 18151)	7943927	USD	census-exdb-202509
+census_exports_8486_china	2025	28486200000570030202509 (line 18152)	165281	USD	census-exdb-202509
+census_exports_8486_china	2025	28486200000570031202509 (line 18153)	58686	USD	census-exdb-202509
+census_exports_8486_china	2025	28486200000570036202509 (line 18154)	85000	USD	census-exdb-202509
+census_exports_8486_china	2025	28486200000570039202509 (line 18155)	661534	USD	census-exdb-202509
+census_exports_8486_china	2025	28486200000570041202509 (line 18156)	1690148	USD	census-exdb-202509
+census_exports_8486_china	2025	28486200000570053202509 (line 18157)	1110000	USD	census-exdb-202509
+census_exports_8486_china	2025	28486200000570055202509 (line 18158)	2585950	USD	census-exdb-202509
+census_exports_8486_china	2025	28486400010570028202509 (line 18229)	4693	USD	census-exdb-202509
+census_exports_8486_china	2025	28486400010570053202509 (line 18230)	25000	USD	census-exdb-202509
+census_exports_8486_china	2025	28486400020570010202509 (line 18253)	109969	USD	census-exdb-202509
+census_exports_8486_china	2025	28486400030570004202509 (line 18350)	56333	USD	census-exdb-202509
+census_exports_8486_china	2025	28486400030570010202509 (line 18351)	1455840	USD	census-exdb-202509
+census_exports_8486_china	2025	28486400030570020202509 (line 18352)	1293387	USD	census-exdb-202509
+census_exports_8486_china	2025	28486400030570026202509 (line 18353)	11875	USD	census-exdb-202509
+census_exports_8486_china	2025	28486400030570027202509 (line 18354)	225352	USD	census-exdb-202509
+census_exports_8486_china	2025	28486400030570028202509 (line 18355)	7646706	USD	census-exdb-202509
+census_exports_8486_china	2025	28486400030570030202509 (line 18356)	9492	USD	census-exdb-202509
+census_exports_8486_china	2025	28486400030570031202509 (line 18357)	343370	USD	census-exdb-202509
+census_exports_8486_china	2025	28486400030570039202509 (line 18358)	344828	USD	census-exdb-202509
+census_exports_8486_china	2025	28486400030570041202509 (line 18359)	611036	USD	census-exdb-202509
+census_exports_8486_china	2025	28486400030570055202509 (line 18360)	45852	USD	census-exdb-202509
+census_exports_8486_china	2025	28486900000570004202509 (line 18651)	231042	USD	census-exdb-202509
+census_exports_8486_china	2025	28486900000570007202509 (line 18652)	95121	USD	census-exdb-202509
+census_exports_8486_china	2025	28486900000570009202509 (line 18653)	45390	USD	census-exdb-202509
+census_exports_8486_china	2025	28486900000570010202509 (line 18654)	1712027	USD	census-exdb-202509
+census_exports_8486_china	2025	28486900000570020202509 (line 18655)	3717762	USD	census-exdb-202509
+census_exports_8486_china	2025	28486900000570027202509 (line 18656)	6696551	USD	census-exdb-202509
+census_exports_8486_china	2025	28486900000570028202509 (line 18657)	28102104	USD	census-exdb-202509
+census_exports_8486_china	2025	28486900000570030202509 (line 18658)	218483	USD	census-exdb-202509
+census_exports_8486_china	2025	28486900000570031202509 (line 18659)	816078	USD	census-exdb-202509
+census_exports_8486_china	2025	28486900000570039202509 (line 18660)	366869	USD	census-exdb-202509
+census_exports_8486_china	2025	28486900000570041202509 (line 18661)	3656164	USD	census-exdb-202509
+census_exports_8486_china	2025	28486900000570053202509 (line 18662)	62435	USD	census-exdb-202509
+census_exports_8486_china	2025	28486900000570055202509 (line 18663)	1867379	USD	census-exdb-202509
+census_exports_8486_china	2025	28486900000570080202509 (line 18664)	82657	USD	census-exdb-202509
+census_exports_8486_china	2026	18486100000570010202609 (line 4095)	3659000	USD	census-exdb-202609
+census_exports_8486_china	2026	18486100000570020202609 (line 4096)	20700	USD	census-exdb-202609
+census_exports_8486_china	2026	18486100000570041202609 (line 4097)	128770	USD	census-exdb-202609
+census_exports_8486_china	2026	18486100000570053202609 (line 4098)	5820	USD	census-exdb-202609
+census_exports_8486_china	2026	18486100000570055202609 (line 4099)	14400	USD	census-exdb-202609
+census_exports_8486_china	2026	18486200000570004202609 (line 4397)	604658	USD	census-exdb-202609
+census_exports_8486_china	2026	18486200000570007202609 (line 4398)	36084	USD	census-exdb-202609
+census_exports_8486_china	2026	18486200000570010202609 (line 4399)	133495349	USD	census-exdb-202609
+census_exports_8486_china	2026	18486200000570011202609 (line 4400)	82494	USD	census-exdb-202609
+census_exports_8486_china	2026	18486200000570016202609 (line 4401)	300000	USD	census-exdb-202609
+census_exports_8486_china	2026	18486200000570017202609 (line 4402)	149312	USD	census-exdb-202609
+census_exports_8486_china	2026	18486200000570020202609 (line 4403)	1972348	USD	census-exdb-202609
+census_exports_8486_china	2026	18486200000570027202609 (line 4404)	117742371	USD	census-exdb-202609
+census_exports_8486_china	2026	18486200000570028202609 (line 4405)	21743906	USD	census-exdb-202609
+census_exports_8486_china	2026	18486200000570029202609 (line 4406)	3780000	USD	census-exdb-202609
+census_exports_8486_china	2026	18486200000570030202609 (line 4407)	1738461	USD	census-exdb-202609
+census_exports_8486_china	2026	18486200000570031202609 (line 4408)	4855499	USD	census-exdb-202609
+census_exports_8486_china	2026	18486200000570033202609 (line 4409)	40320	USD	census-exdb-202609
+census_exports_8486_china	2026	18486200000570039202609 (line 4410)	49587490	USD	census-exdb-202609
+census_exports_8486_china	2026	18486200000570041202609 (line 4411)	1277865	USD	census-exdb-202609
+census_exports_8486_china	2026	18486200000570053202609 (line 4412)	463591	USD	census-exdb-202609
+census_exports_8486_china	2026	18486200000570055202609 (line 4413)	16533180	USD	census-exdb-202609
+census_exports_8486_china	2026	18486300000570041202609 (line 4485)	27149	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400010570010202609 (line 4517)	2600000	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400010570027202609 (line 4518)	176742	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400010570028202609 (line 4519)	47358	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400010570041202609 (line 4520)	3105	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400020570010202609 (line 4601)	9610563	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400020570011202609 (line 4602)	35800	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400020570020202609 (line 4603)	234740	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400020570026202609 (line 4604)	279596	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400020570027202609 (line 4605)	552661	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400020570028202609 (line 4606)	125700	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400020570029202609 (line 4607)	24008	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400020570031202609 (line 4608)	62561	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400020570039202609 (line 4609)	7031950	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400020570041202609 (line 4610)	647206	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400030570007202609 (line 4759)	17117	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400030570010202609 (line 4760)	749924	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400030570017202609 (line 4761)	1436623	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400030570020202609 (line 4762)	391809	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400030570027202609 (line 4763)	2672918	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400030570028202609 (line 4764)	8000904	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400030570030202609 (line 4765)	23750	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400030570031202609 (line 4766)	60150	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400030570035202609 (line 4767)	20656	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400030570038202609 (line 4768)	241423	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400030570039202609 (line 4769)	322100	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400030570041202609 (line 4770)	2559982	USD	census-exdb-202609
+census_exports_8486_china	2026	18486400030570055202609 (line 4771)	471900	USD	census-exdb-202609
+census_exports_8486_china	2026	18486900000570004202609 (line 5272)	2908901	USD	census-exdb-202609
+census_exports_8486_china	2026	18486900000570007202609 (line 5273)	58163	USD	census-exdb-202609
+census_exports_8486_china	2026	18486900000570009202609 (line 5274)	177629	USD	census-exdb-202609
+census_exports_8486_china	2026	18486900000570010202609 (line 5275)	27319701	USD	census-exdb-202609
+census_exports_8486_china	2026	18486900000570011202609 (line 5276)	2068498	USD	census-exdb-202609
+census_exports_8486_china	2026	18486900000570017202609 (line 5277)	29932	USD	census-exdb-202609
+census_exports_8486_china	2026	18486900000570018202609 (line 5278)	290982	USD	census-exdb-202609
+census_exports_8486_china	2026	18486900000570020202609 (line 5279)	11459698	USD	census-exdb-202609
+census_exports_8486_china	2026	18486900000570026202609 (line 5280)	205630	USD	census-exdb-202609
+census_exports_8486_china	2026	18486900000570027202609 (line 5281)	50681263	USD	census-exdb-202609
+census_exports_8486_china	2026	18486900000570028202609 (line 5282)	84374477	USD	census-exdb-202609
+census_exports_8486_china	2026	18486900000570029202609 (line 5283)	227136	USD	census-exdb-202609
+census_exports_8486_china	2026	18486900000570030202609 (line 5284)	6948465	USD	census-exdb-202609
+census_exports_8486_china	2026	18486900000570031202609 (line 5285)	5822323	USD	census-exdb-202609
+census_exports_8486_china	2026	18486900000570032202609 (line 5286)	32532	USD	census-exdb-202609
+census_exports_8486_china	2026	18486900000570038202609 (line 5287)	41989	USD	census-exdb-202609
+census_exports_8486_china	2026	18486900000570039202609 (line 5288)	4806676	USD	census-exdb-202609
+census_exports_8486_china	2026	18486900000570041202609 (line 5289)	27972781	USD	census-exdb-202609
+census_exports_8486_china	2026	18486900000570052202609 (line 5290)	2644	USD	census-exdb-202609
+census_exports_8486_china	2026	18486900000570054202609 (line 5291)	11495	USD	census-exdb-202609
+census_exports_8486_china	2026	18486900000570055202609 (line 5292)	10459802	USD	census-exdb-202609
+census_exports_8486_china	2026	18486900000570080202609 (line 5293)	405952	USD	census-exdb-202609
+census_exports_8486_china	2026	28486100000570027202609 (line 18575)	248000	USD	census-exdb-202609
+census_exports_8486_china	2026	28486100000570039202609 (line 18576)	69300	USD	census-exdb-202609
+census_exports_8486_china	2026	28486200000570004202609 (line 18740)	129787	USD	census-exdb-202609
+census_exports_8486_china	2026	28486200000570010202609 (line 18741)	11883324	USD	census-exdb-202609
+census_exports_8486_china	2026	28486200000570020202609 (line 18742)	79682	USD	census-exdb-202609
+census_exports_8486_china	2026	28486200000570027202609 (line 18743)	10715153	USD	census-exdb-202609
+census_exports_8486_china	2026	28486200000570028202609 (line 18744)	8762920	USD	census-exdb-202609
+census_exports_8486_china	2026	28486200000570030202609 (line 18745)	459771	USD	census-exdb-202609
+census_exports_8486_china	2026	28486200000570031202609 (line 18746)	203345	USD	census-exdb-202609
+census_exports_8486_china	2026	28486200000570039202609 (line 18747)	1713336	USD	census-exdb-202609
+census_exports_8486_china	2026	28486200000570041202609 (line 18748)	1510857	USD	census-exdb-202609
+census_exports_8486_china	2026	28486200000570052202609 (line 18749)	6000	USD	census-exdb-202609
+census_exports_8486_china	2026	28486200000570053202609 (line 18750)	385000	USD	census-exdb-202609
+census_exports_8486_china	2026	28486200000570055202609 (line 18751)	3519425	USD	census-exdb-202609
+census_exports_8486_china	2026	28486400010570027202609 (line 18815)	30709	USD	census-exdb-202609
+census_exports_8486_china	2026	28486400020570027202609 (line 18848)	30991	USD	census-exdb-202609
+census_exports_8486_china	2026	28486400020570028202609 (line 18849)	30000	USD	census-exdb-202609
+census_exports_8486_china	2026	28486400020570029202609 (line 18850)	742251	USD	census-exdb-202609
+census_exports_8486_china	2026	28486400030570010202609 (line 18955)	886483	USD	census-exdb-202609
+census_exports_8486_china	2026	28486400030570020202609 (line 18956)	113491	USD	census-exdb-202609
+census_exports_8486_china	2026	28486400030570027202609 (line 18957)	612828	USD	census-exdb-202609
+census_exports_8486_china	2026	28486400030570028202609 (line 18958)	5539244	USD	census-exdb-202609
+census_exports_8486_china	2026	28486400030570029202609 (line 18959)	59950	USD	census-exdb-202609
+census_exports_8486_china	2026	28486400030570030202609 (line 18960)	209035	USD	census-exdb-202609
+census_exports_8486_china	2026	28486400030570031202609 (line 18961)	55174	USD	census-exdb-202609
+census_exports_8486_china	2026	28486400030570041202609 (line 18962)	361296	USD	census-exdb-202609
+census_exports_8486_china	2026	28486400030570055202609 (line 18963)	259499	USD	census-exdb-202609
+census_exports_8486_china	2026	28486900000570004202609 (line 19277)	86253	USD	census-exdb-202609
+census_exports_8486_china	2026	28486900000570010202609 (line 19278)	2061435	USD	census-exdb-202609
+census_exports_8486_china	2026	28486900000570020202609 (line 19279)	16039172	USD	census-exdb-202609
+census_exports_8486_china	2026	28486900000570024202609 (line 19280)	4379	USD	census-exdb-202609
+census_exports_8486_china	2026	28486900000570027202609 (line 19281)	9594944	USD	census-exdb-202609
+census_exports_8486_china	2026	28486900000570028202609 (line 19282)	14442541	USD	census-exdb-202609
+census_exports_8486_china	2026	28486900000570030202609 (line 19283)	973595	USD	census-exdb-202609
+census_exports_8486_china	2026	28486900000570031202609 (line 19284)	1300643	USD	census-exdb-202609
+census_exports_8486_china	2026	28486900000570035202609 (line 19285)	2663	USD	census-exdb-202609
+census_exports_8486_china	2026	28486900000570038202609 (line 19286)	9069	USD	census-exdb-202609
+census_exports_8486_china	2026	28486900000570039202609 (line 19287)	714399	USD	census-exdb-202609
+census_exports_8486_china	2026	28486900000570041202609 (line 19288)	3539179	USD	census-exdb-202609
+census_exports_8486_china	2026	28486900000570055202609 (line 19289)	3624749	USD	census-exdb-202609
+census_exports_8486_china	2026	28486900000570080202609 (line 19290)	60410	USD	census-exdb-202609
+census_exports_8486_world	2025	18486100000 (line 7)	139333805	USD	census-world-202509
+census_exports_8486_world	2025	18486200000 (line 8)	7775439437	USD	census-world-202509
+census_exports_8486_world	2025	18486300000 (line 9)	7503706	USD	census-world-202509
+census_exports_8486_world	2025	18486400010 (line 10)	13545173	USD	census-world-202509
+census_exports_8486_world	2025	18486400020 (line 11)	58241511	USD	census-world-202509
+census_exports_8486_world	2025	18486400030 (line 12)	303534206	USD	census-world-202509
+census_exports_8486_world	2025	18486900000 (line 13)	4425913860	USD	census-world-202509
+census_exports_8486_world	2025	28486100000 (line 74)	1458799	USD	census-world-202509
+census_exports_8486_world	2025	28486200000 (line 75)	562265155	USD	census-world-202509
+census_exports_8486_world	2025	28486300000 (line 76)	734672	USD	census-world-202509
+census_exports_8486_world	2025	28486400010 (line 77)	2701321	USD	census-world-202509
+census_exports_8486_world	2025	28486400020 (line 78)	2850557	USD	census-world-202509
+census_exports_8486_world	2025	28486400030 (line 79)	102176739	USD	census-world-202509
+census_exports_8486_world	2025	28486900000 (line 80)	911055624	USD	census-world-202509
+census_exports_8486_world	2026	18486100000 (line 7)	80808187	USD	census-world-202609
+census_exports_8486_world	2026	18486200000 (line 8)	7605427401	USD	census-world-202609
+census_exports_8486_world	2026	18486300000 (line 9)	6902174	USD	census-world-202609
+census_exports_8486_world	2026	18486400010 (line 10)	9054258	USD	census-world-202609
+census_exports_8486_world	2026	18486400020 (line 11)	74325125	USD	census-world-202609
+census_exports_8486_world	2026	18486400030 (line 12)	310536664	USD	census-world-202609
+census_exports_8486_world	2026	18486900000 (line 13)	5274746002	USD	census-world-202609
+census_exports_8486_world	2026	28486100000 (line 74)	18511915	USD	census-world-202609
+census_exports_8486_world	2026	28486200000 (line 75)	1056616773	USD	census-world-202609
+census_exports_8486_world	2026	28486300000 (line 76)	240411	USD	census-world-202609
+census_exports_8486_world	2026	28486400010 (line 77)	1809236	USD	census-world-202609
+census_exports_8486_world	2026	28486400020 (line 78)	15722889	USD	census-world-202609
+census_exports_8486_world	2026	28486400030 (line 79)	108830032	USD	census-world-202609
+census_exports_8486_world	2026	28486900000 (line 80)	1081773656	USD	census-world-202609
+eurostat_nl_to_cn_8486	2025	2025-01 (cell 360)	367855069	EUR	eurostat-nl-cn-8486
+eurostat_nl_to_cn_8486	2025	2025-02 (cell 361)	697974518	EUR	eurostat-nl-cn-8486
+eurostat_nl_to_cn_8486	2025	2025-03 (cell 362)	468349732	EUR	eurostat-nl-cn-8486
+eurostat_nl_to_cn_8486	2025	2025-04 (cell 363)	282844100	EUR	eurostat-nl-cn-8486
+eurostat_nl_to_cn_8486	2025	2025-05 (cell 364)	485413171	EUR	eurostat-nl-cn-8486
+eurostat_nl_to_cn_8486	2025	2025-06 (cell 365)	669870848	EUR	eurostat-nl-cn-8486
+eurostat_nl_to_cn_8486	2025	2025-07 (cell 366)	578329925	EUR	eurostat-nl-cn-8486
+eurostat_nl_to_cn_8486	2025	2025-08 (cell 367)	470115403	EUR	eurostat-nl-cn-8486
+eurostat_nl_to_cn_8486	2025	2025-09 (cell 368)	1041667264	EUR	eurostat-nl-cn-8486
+eurostat_nl_to_cn_8486	2026	2026-01 (cell 372)	30125241	EUR	eurostat-nl-cn-8486
+eurostat_nl_to_cn_8486	2026	2026-02 (cell 373)	314924103	EUR	eurostat-nl-cn-8486
+eurostat_nl_to_cn_8486	2026	2026-03 (cell 374)	399953605	EUR	eurostat-nl-cn-8486
+eurostat_nl_to_cn_8486	2026	2026-04 (cell 375)	61123357	EUR	eurostat-nl-cn-8486
+eurostat_nl_to_cn_8486	2026	2026-05 (cell 376)	57930328	EUR	eurostat-nl-cn-8486
+eurostat_nl_to_cn_8486	2026	2026-06 (cell 377)	445528100	EUR	eurostat-nl-cn-8486
+eurostat_nl_to_cn_8486	2026	2026-07 (cell 378)	509708569	EUR	eurostat-nl-cn-8486
+eurostat_nl_to_cn_8486	2026	2026-08 (cell 379)	735696118	EUR	eurostat-nl-cn-8486
+eurostat_nl_to_cn_8486	2026	2026-09 (cell 380)	718016986	EUR	eurostat-nl-cn-8486

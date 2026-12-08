@@ -1,0 +1,25 @@
+# chip-rules-record
+
+> Figures on the U.S. chip export controls, China's mineral controls and what each did, built from public records, with each figure's record, sources (address, date saved, sha256), build scripts and checks.
+
+## Start here
+- [AGENTS.md](AGENTS.md): layout, commands, tracing a number
+- [REPRODUCE.md](REPRODUCE.md): rebuild and check every figure
+- [README.md](README.md): the figures
+
+## Figures
+- [figures/chipmaking_tools_what_left_america/REPRODUCE.md](figures/chipmaking_tools_what_left_america/REPRODUCE.md): Chipmaking tools: what left America
+- [figures/what_the_chip_rules_bought/REPRODUCE.md](figures/what_the_chip_rules_bought/REPRODUCE.md): What the chip rules bought
+- [figures/military_ai_which_program/REPRODUCE.md](figures/military_ai_which_program/REPRODUCE.md): Military AI: which program did the chip rules slow?
+- [figures/chips_for_minerals/REPRODUCE.md](figures/chips_for_minerals/REPRODUCE.md): Chips for minerals
+- [figures/rare_earths_pentagon_waivers/REPRODUCE.md](figures/rare_earths_pentagon_waivers/REPRODUCE.md): Rare earths and the Pentagon's waivers
+- [figures/american_mineral_plants_by_place/REPRODUCE.md](figures/american_mineral_plants_by_place/REPRODUCE.md): American mineral plants, place by place
+- [figures/toolmakers_what_they_told_investors/REPRODUCE.md](figures/toolmakers_what_they_told_investors/REPRODUCE.md): The toolmakers: what they told investors
+- [figures/tarbell_and_the_time100/REPRODUCE.md](figures/tarbell_and_the_time100/REPRODUCE.md): Tarbell and the TIME100 AI
+- [figures/deepseek_on_huawei/REPRODUCE.md](figures/deepseek_on_huawei/REPRODUCE.md): DeepSeek on Huawei
+- [figures/ymtc_after_the_listing/REPRODUCE.md](figures/ymtc_after_the_listing/REPRODUCE.md): Yangtze Memory after the listing
+- [figures/chip_designers_cut_off_from_huawei/REPRODUCE.md](figures/chip_designers_cut_off_from_huawei/REPRODUCE.md): Chip designers cut off from Huawei
+
+## Data
+- [sources/sources.tsv](sources/sources.tsv): every source of every figure
+- [MANIFEST.sha256](MANIFEST.sha256): sha256 of every file

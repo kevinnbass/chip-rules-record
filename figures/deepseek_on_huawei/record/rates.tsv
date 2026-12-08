@@ -1,0 +1,3 @@
+row	vendor	configuration	usd_per_accelerator_hour_off_peak	estimate_date	fact_ids
+1	Huawei Ascend	950DT-PC16 UBL128	17.60	2026-12-01	offpeak-rates rates-date
+2	Nvidia	SM100	47.50	2026-12-01	offpeak-rates rates-date

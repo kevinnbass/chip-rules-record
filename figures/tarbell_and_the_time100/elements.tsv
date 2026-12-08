@@ -1,0 +1,48 @@
+element_id	kind	text	fact_ids
+E1	mark	25 cells, 0 filled: one per profile, filled where the page names Tarbell	two_reporter_profiles.tsv
+E2	bar	Survival and Flourishing Fund bar at 52.0% of the track (amount / $1,000,000)	grants.tsv:sff-2024-tarbell
+E3	bar	Coefficient Giving bar at 99.9% of the track (amount / $1,000,000)	grants.tsv:cg-16424-training-for-good
+E4	kicker	TIME100 AI · Aug. 27, 2026	time100_ai_2026_profiles.tsv
+E5	headline	TIME left Tarbell out of profiles with ties to Tarbell funders	two_reporter_profiles.tsv grants.tsv
+E6	deck (computed)	6 of 25 profiles had a funding overlap. 0 of 25 pages named Tarbell.	time100_ai_2026_profiles.tsv two_reporter_profiles.tsv
+E7	panel title	Two investors in Anthropic’s Series A had ties to Tarbell’s funders	series-a-3 series-a-4 sff-home-7 good-ventures-founders
+E8	amount	$124 million	series-a-2
+E9	date	May 28, 2021	series-a-1
+E10	name	Jaan Tallinn	series-a-3
+E11	label	Led the round	series-a-3
+E12	name	Dustin Moskovitz	series-a-4
+E13	label	Took part	series-a-4
+E14	panel title	Fellowship funders also backed honorees’ work or their institutions	grants.tsv two_reporter_profiles.tsv
+E15	funder	Survival and Flourishing Fund	sff-home-5
+E16	relation	Tallinn’s donations seeded the fund through the Berkeley Existential Risk Initiative.	sff-home-5 sff-home-6 sff-home-7
+E17	amount	$520,000 recommended	grants.tsv:sff-2024-tarbell
+E18	year	2024	grants.tsv:sff-2024-tarbell
+E19	scope	Tarbell Fellowship via Players Philanthropy Fund	grants.tsv:sff-2024-tarbell
+E20	honoree	Beth Barnes	two_reporter_profiles.tsv
+E21	grant	METR, $204,000 recommended (2024)	grants.tsv:sff-2024-metr
+E22	honoree	Sunny Gandhi	two_reporter_profiles.tsv
+E23	grant	Encode, $516,000 recommended (2025)	grants.tsv:sff-2025-encode
+E24	funder	Coefficient Giving	coefficient-partner
+E25	relation	Moskovitz and Cari Tuna’s Good Ventures is Coefficient’s most significant partner.	good-ventures-founders coefficient-partner
+E26	amount	$999,000 listed	grants.tsv:cg-16424-training-for-good
+E27	date	Sept. 26, 2023	grants.tsv:cg-16424-training-for-good
+E28	scope	Tarbell Fellowship and operating costs via Training for Good	grants.tsv:cg-16424-training-for-good
+E29	honoree	Owain Evans	two_reporter_profiles.tsv
+E30	grant	Research and Truthful AI	grants.tsv:cg-17062-evans grants.tsv:cg-37054-truthful-ai
+E31	honoree	Fei-Fei Li	two_reporter_profiles.tsv
+E32	grant	AI Index at Stanford HAI	grants.tsv:cg-12198-ai-index ai-index-hai
+E33	honoree	Daniela Rus	two_reporter_profiles.tsv
+E34	grant	Neil Thompson’s research at MIT	grants.tsv:cg-24626-thompson thompson-mit
+E35	honoree	Andy Masley	two_reporter_profiles.tsv
+E36	grant	Writing grant he disclosed himself	masley-grant
+E37	count (computed)	25 of 95 profiles	time100_ai_2026_profiles.tsv
+E38	note	carried a byline from Harry Booth or Tharin Pillay, who held Tarbell fellowships.	time100_ai_2026_profiles.tsv tarbell-booth tarbell-pillay
+E39	panel title	TIME named the fellowship in May on Tallinn’s profile	time-may-disclosure
+E40	date	May 14, 2026	time-may-disclosure
+E41	case	Tallinn profile named Tarbell and its funder.	time-may-disclosure
+E42	date	Aug. 27, 2026	time100_ai_2026_profiles.tsv
+E43	case (computed)	Tarbell named on 0 of 25 pages checked Dec. 5, 2026.	two_reporter_profiles.tsv
+E44	case	Linked TIME bio	pillay-bio
+E45	case	Pillay’s undated bio mentions the fellowship.	pillay-bio
+E46	foot	The grant records leave payment for individual TIME profiles open.	grants.tsv
+E47	credit	TIME, Tarbell, Anthropic, both funders’ grant lists, Good Ventures, Stanford HAI, MIT CSAIL and Masley’s disclosure.	

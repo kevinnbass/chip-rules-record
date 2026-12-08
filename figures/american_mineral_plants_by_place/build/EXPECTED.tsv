@@ -1,0 +1,4 @@
+output	sha256	rule
+elements.tsv	aba1789f1d53bcfb52e7f5f96343d4ea7e09a977651d1c7fb90b9e57ad0548e0	bytes
+numbers.tsv	8a9e5ef6f4ec99cf49350bd47e37141b86d72f6efed51339836b8dc6397cc416	bytes
+figure.png	6dfae33a25e0ee7896c7f7ac2c10b0d28284ef54b5c80ff01555137578eedafb	bytes on the author's machine; elsewhere build/pixeldiff.py tolerance

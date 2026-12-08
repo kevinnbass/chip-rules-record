@@ -1,0 +1,24 @@
+element_id	number_drawn	row_id	row_value	row_label	row_date	source_id
+E01	2024	R01	December 2, 2024	rule in effect	2024-12-02	fr-2024-28270
+E06	3	R02	December 3, 2024	announced	2024-12-03	mofcom-2024-46
+E07	2024	R02	December 3, 2024	announced	2024-12-03	mofcom-2024-46
+E13	21,000	R04	21,000 → 7,000	kilograms imported, 2024 to 2025 (estimate)	2024 to 2025	usgs-mcs2026
+E13	7,000	R04	21,000 → 7,000	kilograms imported, 2024 to 2025 (estimate)	2024 to 2025	usgs-mcs2026
+E15	2024	R04	21,000 → 7,000	kilograms imported, 2024 to 2025 (estimate)	2024 to 2025	usgs-mcs2026
+E15	2025	R04	21,000 → 7,000	kilograms imported, 2024 to 2025 (estimate)	2024 to 2025	usgs-mcs2026
+E19	1,991	R06	$1,991 → $4,100	per kilogram, 2024 to 2025	2024 to 2025	usgs-mcs2026
+E19	4,100	R06	$1,991 → $4,100	per kilogram, 2024 to 2025	2024 to 2025	usgs-mcs2026
+E21	2024	R06	$1,991 → $4,100	per kilogram, 2024 to 2025	2024 to 2025	usgs-mcs2026
+E21	2025	R06	$1,991 → $4,100	per kilogram, 2024 to 2025	2024 to 2025	usgs-mcs2026
+E25	11.1	R07	$11.1M → $35.4M	antimony segment revenue, 2024 to 2025	2024 to 2025	usac-8k-2026-01
+E25	35.4	R07	$11.1M → $35.4M	antimony segment revenue, 2024 to 2025	2024 to 2025	usac-8k-2026-01
+E27	2024	R07	$11.1M → $35.4M	antimony segment revenue, 2024 to 2025	2024 to 2025	usac-8k-2026-01
+E27	2025	R07	$11.1M → $35.4M	antimony segment revenue, 2024 to 2025	2024 to 2025	usac-8k-2026-01
+E30	214	R08	214	U.S. employees	2026-06-30	lightpath-10k-2026
+E30	2026	R08	214	U.S. employees	2026-06-30	lightpath-10k-2026
+E32	2023	R09	Two years	up to, to qualify a redesign	2026-09-30	lightpath-10q-2026-09
+E37	2	R01	December 2, 2024	rule in effect	2024-12-02	fr-2024-28270
+E38	2024	R02	December 3, 2024	announced	2024-12-03	mofcom-2024-46
+E40	2024	R01	December 2, 2024	rule in effect	2024-12-02	fr-2024-28270
+E45	2	R01	December 2, 2024	rule in effect	2024-12-02	fr-2024-28270
+E45	3	R02	December 3, 2024	announced	2024-12-03	mofcom-2024-46

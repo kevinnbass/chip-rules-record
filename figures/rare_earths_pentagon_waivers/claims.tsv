@@ -1,0 +1,15 @@
+claim_id	sentence	record_rows
+C01	Bloomberg reported on December 4, 2026 that Pentagon officials told major contractors waivers would be granted in "urgent cases".	R09
+C02	Bloomberg's unnamed sources said suppliers warned they could not deliver missiles, ammunition and engines using only domestic and allied supplies.	R10;R11
+C03	In 2018 Congress barred Defense Department purchases of certain magnets and tungsten melted or produced in China, Russia, Iran or North Korea.	R01
+C04	In 2021 Congress extended the bar to material "mined, refined, separated, melted" in those countries.	R02;R03
+C05	That extension starts on January 1, 2027.	R06
+C06	Congress pushed that start back a year, from January 1, 2026.	R04;R05;R06
+C07	President Trump's order of July 2026 says to "cease to issue waivers" for unavailable material on January 1, 2027, except under an approved plan.	R07;R08
+C08	MP Materials' 10X magnet plant is under construction in Northlake, Texas.	R13;R21
+C09	MP Materials projected "more than 1,500 direct manufacturing and engineering jobs" there and expects commissioning to start in 2028.	R13;R14
+C10	eVAC's magnet plant in Sumter, South Carolina employed 130 people.	R15
+C11	The U.S. Geological Survey put China's share of U.S. imports of rare earth compounds and metals at 71%, from 2021 to 2024.	R16;R17
+C12	In April 2025 China put certain rare earths and magnets under export license.	R18
+C13	China has paused its wider export controls of October 2025 through January 10, 2027.	R19
+C14	China's April 2025 licenses still apply.	R20

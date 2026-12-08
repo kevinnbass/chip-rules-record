@@ -1,0 +1,55 @@
+part	row	field	text	fact_ids
+title	0	title	Washington |stopped Qualcomm’s chip sales|\n|to Huawei| after Huawei had already put\na chip made in China in its phones.	qcom-revoke mate-launch mate-chip mate-chip-origin
+column	0	column1	What happened	
+column	0	column2	Who it reached	
+column	0	column3	What the records show	
+row	1	date	May 2019	list-date listed
+row	1	action	Commerce blacklists Huawei	listed
+row	1	who	Skyworks	sky-stop
+row	1	amount	$66.1M	sky-charge
+row	1	metric	Booked inventory charge	sky-charge
+row	1	period	Fiscal 2019	sky-year sky-charge
+row	1	place1	Newbury Park, California	sky-jobs
+row	1	by	Skyworks filing	
+row	1	said	“due to lower expected demand” after the listing	sky-charge
+row	2	date	2020	tsmc-rules
+row	2	action	Washington tightens the Huawei rules	tsmc-rules
+row	2	who	Huawei and Honor	canalys-units
+row	2	amount	33.3M → 18.8M	canalys-units canalys-period
+row	2	metric	Phone shipments · Canalys estimates	canalys-scope canalys-units
+row	2	period	Fourth quarter · 2019 to 2020	canalys-period
+row	2	place1	Mainland China	canalys-scope
+row	2	by	TSMC said	
+row	2	said	It stopped shipping to Huawei in September	tsmc-stop
+row	2	amount_style	range	
+row	3	date	August 2023	mate-launch
+row	3	action	Huawei puts phone on sale	mate-launch
+row	3	who	Huawei Mate 60 Pro	mate-launch mate-chip
+row	3	amount	SMIC chip	mate-chip mate-chip-origin
+row	3	metric	Made in China	mate-chip mate-chip-origin
+row	3	period	August 2023 launch	mate-launch
+row	3	by	TechInsights teardown	
+row	3	said	Identified SMIC as the chipmaker	mate-chip mate-chip-origin
+row	3	amount_style	outline	
+row	4	date	May 7, 2024	qcom-revoke
+row	4	action	Commerce revokes its chip license	qcom-revoke
+row	4	who	Qualcomm	qcom-revoke
+row	4	amount	$560M	qcom-sales
+row	4	metric	Huawei sales before the cutoff	qcom-sales
+row	4	period	Fiscal 2024	qcom-sales
+row	4	place1	San Diego	qcom-jobs
+row	4	by	Qualcomm said	
+row	4	said	It expected no more Huawei product revenue	qcom-expect
+row	4	amount_prefix	About	qcom-sales
+row	5	date	May 21, 2023	cac-date
+row	5	action	Beijing tells critical\noperators to stop buying	cac-rule
+row	5	who	Micron	mu-risk mu-risk-scope
+row	5	amount	About half	mu-risk mu-risk-scope
+row	5	metric	Mainland China & Hong Kong\ncustomer revenue at risk	mu-risk mu-risk-scope
+row	5	period	Micron estimate · June 16, 2023	mu-risk-date mu-risk
+row	5	by	Micron said	
+row	5	said	Its estimate included sales through distributors	mu-risk-scope
+row	5	amount_style	words	
+row	5	divider	And Beijing’s own order	cac-rule
+foot	0	foot1	I haven’t found a filing or a layoff notice that ties specific US jobs at these companies to the restrictions.	warn-qcom int-layoffs int-cost sky-woburn-reason
+credit	0	credit	Sources · Commerce, Skyworks, TSMC, Canalys, Huawei, TechInsights, Qualcomm, China’s internet regulator and Micron.	

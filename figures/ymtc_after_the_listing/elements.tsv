@@ -1,0 +1,134 @@
+element_id	kind	text	fact_ids
+E1	kicker	NAND flash memory · U.S. export rules, 2022–2026	F01 F03 F16 F21
+E2	h1	U.S. chip controls pushed China to find new suppliers. They held up tools a planned New York plant needed.	F32 F41 F21 F60 F62 F64
+E3	text num	1	
+E4	text 	Washington tightened the rules for both	F01 F03 F11 F16 F17 F19
+E5	text tick	2022	
+E6	text tick	2023	
+E7	text tick	2024	
+E8	text tick	2025	
+E9	text tick	2026	
+E10	text 	Yangtze Memory	F04
+E11	text 	U.S. blacklist (Entity List) · Dec. 16, 2022	F03 F04
+E12	text 	Covered items: license required, presumed denial. Diversion risk: Huawei and Hikvision.	F05 F06
+E13	text 	TrendForce warned of a 3D NAND exit risk by 2024.	F07 F08
+E14	text 	SK hynix Dalian, China	F12 F17
+E15	text 	Tool permission ended Dec. 31, 2025	F09 F10 F11 F13 F14 F15 F16 F17
+E16	text 	Tool cap	F18 F19
+E17	text 	NOV. 3, 2026 Extra tools held up	F20 F21
+E18	text 	OCT. 7, 2022 License rule for advanced NAND plants in China.	F01 F02
+E19	text num	2	
+E20	text 	Yangtze Memory recovered as capacity and prices rose	F37 F38 F39 F51 F52
+E21	text 	Quarterly NAND sales · billion yuan	nand_sales_by_quarter_bn_yuan.tsv
+E22	text tick	20	
+E23	text tick	40	
+E24	text tick	0	
+E25	text 	BLACKLISTED DEC. 16, 2022	F03 F04
+E26	text 	2022: not reported	F33
+E27	text qval	1.9	nand_sales_by_quarter_bn_yuan.tsv:2023 Q1
+E28	text qlab	Q1	
+E29	text qval	3.7	nand_sales_by_quarter_bn_yuan.tsv:2023 Q2
+E30	text qlab	Q2	
+E31	text qval	4.6	nand_sales_by_quarter_bn_yuan.tsv:2023 Q3
+E32	text qlab	Q3	
+E33	text qval	4.0	nand_sales_by_quarter_bn_yuan.tsv:2023 Q4
+E34	text qlab	Q4	
+E35	text qval	8.4	nand_sales_by_quarter_bn_yuan.tsv:2024 Q1
+E36	text qlab	Q1	
+E37	text qval	10.1	nand_sales_by_quarter_bn_yuan.tsv:2024 Q2
+E38	text qlab	Q2	
+E39	text qval	10.4	nand_sales_by_quarter_bn_yuan.tsv:2024 Q3
+E40	text qlab	Q3	
+E41	text qval	11.0	nand_sales_by_quarter_bn_yuan.tsv:2024 Q4
+E42	text qlab	Q4	
+E43	text qval	9.2	nand_sales_by_quarter_bn_yuan.tsv:2025 Q1
+E44	text qlab	Q1	
+E45	text qval	13.5	nand_sales_by_quarter_bn_yuan.tsv:2025 Q2
+E46	text qlab	Q2	
+E47	text qval	14.0	nand_sales_by_quarter_bn_yuan.tsv:2025 Q3
+E48	text qlab	Q3	
+E49	text qval	20.0	nand_sales_by_quarter_bn_yuan.tsv:2025 Q4
+E50	text qlab	Q4	
+E51	text qval	45.2	nand_sales_by_quarter_bn_yuan.tsv:2026 Q1
+E52	text qlab	Q1	
+E53	text yearlab	2023	
+E54	text yearlab	2024	
+E55	text yearlab	2025	
+E56	text yearlab	2026	
+E57	text 	Quarter	
+E58	text 	Year	
+E59	text 	Total sales, bn yuan	books_bn_yuan.tsv
+E60	text 	Net result, bn yuan	books_bn_yuan.tsv
+E61	text 	Employees	books_bn_yuan.tsv
+E62	text sval	18.7	books_bn_yuan.tsv:2023
+E63	text sval	loss of 19.2	books_bn_yuan.tsv:2023
+E64	text sval	10,804	books_bn_yuan.tsv:2023
+E65	text sval	45.2	books_bn_yuan.tsv:2024
+E66	text sval	profit 6.8	books_bn_yuan.tsv:2024
+E67	text sval	12,890	books_bn_yuan.tsv:2024
+E68	text sval	63.2	books_bn_yuan.tsv:2025
+E69	text sval	profit 14.2	books_bn_yuan.tsv:2025
+E70	text sval	15,321	books_bn_yuan.tsv:2025
+E71	text sval	47.0 (Jan–Mar)	books_bn_yuan.tsv:Jan–Mar 2026
+E72	text sval	profit 33.4	books_bn_yuan.tsv:Jan–Mar 2026
+E73	text sval	15,422	books_bn_yuan.tsv:Jan–Mar 2026
+E74	text 	FEB. 2023	F26
+E75	text 	State shareholders add	F26 F29
+E76	text 	equity and cash. Capital:	F26 F27 F28
+E77	text 	56.3 to 105 billion yuan.	F27 F28
+E78	text 	2025 VS. 2024	F37 F38
+E79	text 	Volume +65%; price per	F37
+E80	text 	unit of storage −14%.	F38
+E81	text 	Second line at full output.	F52
+E82	text 	SUPPLIER RESPONSE	F32 F41
+E83	text 	Filing: faster diversification.	F32
+E84	text 	Reuters: Wuhan plant plan	F40 F41
+E85	text 	up to 70% Chinese tools.	F41
+E86	text 	Early talks; imports continue.	F54
+E87	text 	NAND SALES, BILLION YUAN	F50
+E88	text 	2023: 14.1 2025: 56.7	F50
+E89	text 	NAND SALES OFF MAINLAND	F49
+E90	text 	2025: 57.28% Q1 ’26: 63.28%	F49
+E91	text 	Customer registration; mostly	F69
+E92	text 	Hong Kong, Macao and Taiwan.	F69
+E93	text num	3	
+E94	text 	Yangtze Memory gained global NAND revenue share	shares.tsv
+E95	text 	Gartner via KIET, full year	F42 F43
+E96	text 	Counterpoint Research, by quarter	F44 F45 F46 F47
+E97	text tick	5%	
+E98	text tick	10%	
+E99	text tick	15%	
+E100	text val	3.61%	shares.tsv:Gartner 2022
+E101	text val	8.9%	shares.tsv:Gartner 2024
+E102	text 	BLACKLISTED	F03 F04
+E103	text hero	13%	shares.tsv:Counterpoint Q3 2026
+E104	text 	16% of bits shipped in Q3 2026	F46 F48
+E105	text 	Q2	F44 F46
+E106	text 	Q3	F44 F46
+E107	text 	Q4	F44
+E108	text 	Q1	F44
+E109	text 	Q2	F44 F46
+E110	text 	Q3	F44 F46
+E111	text 	SHARE OF CHINA’S MARKET	F55 F56 F57
+E112	text 	2025 → Apr–Jun 2026 · Omdia	F55 F56 F57
+E113	text sval	28%	shares.tsv:Omdia Yangtze Memory
+E114	text 	38.5% Yangtze Memory	shares.tsv:Omdia Yangtze Memory
+E115	text sval	36%	shares.tsv:Omdia Samsung
+E116	text 	33.5% Samsung	shares.tsv:Omdia Samsung
+E117	text sval	20%	shares.tsv:Omdia SK hynix
+E118	text 	17% SK hynix	shares.tsv:Omdia SK hynix
+E119	text tick	2022	
+E120	text tick	2023	
+E121	text tick	2024	
+E122	text tick	2025	
+E123	text tick	2026	
+E124	pt	4 Dalian tools were a condition for Marcy	F59 F60
+E125	when	Oct. 14, 2026	F59
+E126	card	Reuters: More Dalian output to help pay for Marcy.	F59 F60
+E127	arrow	→	
+E128	when	Nov. 3, 2026	F20
+E129	card	U.S. holds up approval.	F21
+E130	arrow	→	
+E131	when	Dec. 4, 2026	F61
+E132	card	Solidigm drops proposed $45 billion Marcy, New York complex. Approval outstanding.	F61 F62 F63 F64 F65
+E133	foot	2023 loss: weak demand, construction, research. Staff includes Wuhan Xinxin. Nov. 27 filing: no decision. Marcy: thousands of jobs projected. NAND slowdown and tax deadline also mattered. Policy’s effect on sales is unmeasured. Sources Federal Register, SK hynix filings, TrendForce, Yangtze Memory prospectus, Gartner via KIET, Counterpoint, Reuters (including Omdia).	F31 F71 F25 F67 F70 F53 F66 F68
