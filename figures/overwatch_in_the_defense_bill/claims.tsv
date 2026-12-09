@@ -1,0 +1,50 @@
+claim_id	text_of	sentence	rests_on
+K01	card	Jim Banks's April bill ended licenses already granted.	T02 H-A R1-A C15
+K02	card	His July text did not.	T02 H-C H-C2 R1-C C18
+K03	card	The defense bill follows July.	T02 H-C H-D2 R1-D R2-C R2-D R3-C R3-D R5-C R5-D R7-C R7-D L2
+K04	card	Jim Banks on X, Dec. 8, 2026: "Includes my Overwatch bill and other export control legislation to stop our best chips from going to China. Strongest, most comprehensive export control legislation in American history."	T03 P-1 P-2
+K10	card-row	Row R1 (Ends licenses already granted): in S. 4456 and S.Amdt. 6451; not in S.Amdt. 6575 or section 10321.	R1-A R1-B R1-C R1-D T30 H-A H-B H-C H-D2
+K11	card-row	Row R2 (Bars new licenses for a time): in S. 4456 and S.Amdt. 6451; not in S.Amdt. 6575 or section 10321.	R2-A R2-B R2-C R2-D T32 H-A H-B H-C H-D2
+K12	card-row	Row R3 (Denies all licenses for restricted chips): in S. 4456, S.Amdt. 6451, S.Amdt. 6575 and section 10321.	R3-A R3-B R3-C R3-D T34 H-A H-B H-C H-D2
+K13	card-row	Row R4 (Denies every covered chip to firms abroad): in section 10321; not in S. 4456, S.Amdt. 6451 or S.Amdt. 6575.	R4-A R4-B R4-C R4-D T36 H-A H-B H-C H-D2
+K14	card-row	Row R5 (Days of notice to Congress before a license): 30 in S. 4456, 30 in S.Amdt. 6451, 15 in S.Amdt. 6575, 15 in section 10321.	R5-A R5-B R5-C R5-D T40 H-A H-B H-C H-D2
+K15	card-row	Row R5n (60 days if sent July 10 to Sept. 7): in S. 4456 and S.Amdt. 6451; not in S.Amdt. 6575 or section 10321.	R5n-A R5n-B R5n-C R5n-D T43 H-A H-B H-C H-D2
+K16	card-row	Row R6 (A testing lab reviews every shipment): in S.Amdt. 6575; not in S. 4456, S.Amdt. 6451 or section 10321.	R6-A R6-B R6-C R6-D T44 H-A H-B H-C H-D2
+K17	card-row	Row R7 (China shipments capped at half of shipments to U.S. customers): in S.Amdt. 6575 and section 10321; not in S. 4456 or S.Amdt. 6451.	R7-A R7-B R7-C R7-D T46 H-A H-B H-C H-D2
+K20	card	Section 10321 only; the bill has other chip sections.	T52 H-D2 F-other-D
+K21	card	The House text as posted Dec. 8, 2026: a bill as introduced.	T52 H-D N-bill-D
+K22	card	The licenses ended in April and June were those of firms in a country of concern, headquartered in one, or with a parent there.	T31 H-A H-B F-class-R1-A F-class-R1-B F-cut-R1-A F-cut-R1-B
+K23	card	The denial of restricted chips reaches firms in a country of concern, headquartered in one, or with a parent there.	T35 F-restricted-C F-restricted-D F-class-R3-A F-class-R3-B F-class-R3-C F-class-R3-D F-cut-R3-A F-cut-R3-B F-cut-R3-C F-cut-R3-D
+K24	card	Every covered chip is denied to firms outside a country of concern with headquarters or a parent in one.	T37 F-class-R4-D F-cut-R4-D C31
+K25	card	China shipments are capped at half of shipments of the same chip to U.S. customers, China and Macau together, certified with each application.	T46 T47 R7-C R7-D F-cap-US-C F-cap-US-D F-cert-C F-cert-app-D
+Q01	claim.txt	Jim Banks says the defense bill "Includes my Overwatch bill".	P-1
+Q02	claim.txt	It does, without the name, in his July 13 form, filed with Elizabeth Warren.	F-name-D H-C H-C2 F-1758A-C F-1758A-D L2
+Q03	claim.txt	His April bill ended every covered-chip license already granted to firms in China.	H-A R1-A C15
+Q04	claim.txt	His July text dropped that.	R1-C C18
+Q05	claim.txt	So does the defense bill.	R1-D C15
+M01	medium.txt	On Dec. 8, Jim Banks said the final defense bill "Includes my Overwatch bill".	P-1
+M02	medium.txt	So I opened the text posted in the House that day and read the chip sections.	H-D
+M03	medium.txt	The name Overwatch is not in it.	F-name-D C34
+M04	medium.txt	But section 10321 carries the bill's license section without the name, in the form of the amendment he filed on July 13 with Elizabeth Warren.	H-D2 F-1758A-C F-1758A-D F-name-D H-C H-C2 L2 C13 C14 C21 C25 C30 C35
+M05	medium.txt	Start with his April bill.	H-A
+M06	medium.txt	It ended every covered-chip license already granted to firms in China and the other countries of concern.	R1-A C15
+M07	medium.txt	It also barred new ones for a time.	R2-A C19
+M08	medium.txt	His June amendment kept both.	H-B R1-B R2-B C16
+M09	medium.txt	His July amendment dropped both.	H-C R1-C R2-C C18
+M10	medium.txt	The defense text follows July.	R1-D R2-D R3-D R5-D R7-D L2
+M11	medium.txt	Now the ban.	-
+M12	medium.txt	The text orders the Under Secretary to "deny all licenses" for the top tier of chips, the ones it calls restricted, to firms located or headquartered in a country of concern, or with a parent headquartered in one.	R3-D F-restricted-D F-class-R3-D F-cut-R3-D S34 S39
+M13	medium.txt	And it denies every covered chip to a firm abroad whose headquarters or parent is in one.	R4-D S35 C31
+M14	medium.txt	That half is new.	R4-A R4-B R4-C F-abroad-HR C31
+M15	medium.txt	It is in none of the earlier texts.	R4-A R4-B R4-C F-abroad-HR C31
+M16	medium.txt	Below the restricted line, a chip can still be licensed to a firm in China.	F-licreq-D R3-D S24 S34 S39
+M17	medium.txt	Each application has to certify that shipments of that chip to China and Macau stay at half or less of its shipments to U.S. customers.	R7-D S31
+M18	medium.txt	Then Congress.	-
+M19	medium.txt	Two committees get each proposed license "Not fewer than 15 days prior to approving any license".	R5-D F-committees-D F-copy-D S26
+M20	medium.txt	No vote.	F-jointres-D S26
+M21	medium.txt	No joint resolution.	F-jointres-D C22
+M22	medium.txt	That is his part of what he calls the "Strongest, most comprehensive export control legislation in American history."	P-1 P-2 F-other-D
+M23	medium.txt	You can read section 10321 yourself.	H-D2
+M24	medium.txt	Senator Banks, your April bill ended the licenses already granted.	H-A R1-A
+M25	medium.txt	Your July amendment did not.	H-C R1-C
+M26	medium.txt	Why?	-

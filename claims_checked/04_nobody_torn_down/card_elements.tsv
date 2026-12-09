@@ -1,0 +1,15 @@
+element_id	block	kind	text	rests_on	where_found	box
+E01	head_his	string	CHRIS McGUIRE, IN HIS OWN WORDS	form	form: the same on all seven	250,230,1233,295
+E02	his_quote	highlight	nobody has	mark of his_quote: nobody has torn down a Huawei Ascend AI chip		1734,428,2689,608
+E03	his_quote	highlight	torn down a Huawei Ascend AI	mark of his_quote: nobody has torn down a Huawei Ascend AI chip		239,631,2687,812
+E04	his_quote	highlight	chip	mark of his_quote: nobody has torn down a Huawei Ascend AI chip		239,835,606,1015
+E05	his_quote	string	"I specifically said nobody has torn down a Huawei Ascend AI chip, which is true."	claims.tsv claim 1 1 (its passage holds the quotation); source x-2080317511027868003	results[1].text of the saved page	250,418,2674,1022
+E06	his_attr	string	Chris McGuire on X, July 23, 2026	sources.tsv x-2080317511027868003	created_timestamp 1784821319 = 2026-07-23 10:41 CDT (results[1]); names found: ChrisRMcGuire	250,1078,1284,1152
+E07	head_rec	string	THE RECORD, IN ITS OWN WORDS	form	form: the same on all seven	250,1445,1148,1510
+E08	rec_quote	highlight	Huawei's	mark of rec_quote: Huawei's Ascend 910B		1390,1847,2151,2027
+E09	rec_quote	highlight	Ascend 910B	mark of rec_quote: Huawei's Ascend 910B		239,2050,1300,2231
+E10	rec_quote	highlight	took	mark of rec_quote: took apart		1934,2050,2310,2231
+E11	rec_quote	highlight	apart	mark of rec_quote: took apart		239,2254,683,2434
+E12	rec_quote	string	"TechInsights discovered the TSMC chip on Huawei's Ascend 910B when it took apart the multi-chip processor"	claims.tsv claim 2 1 (its passage holds the quotation); source reuters910b	lines 263-263 of the saved copy	250,1634,2747,2440
+E13	rec_attr	string	Reuters, updated October 27, 2024	sources.tsv reuters910b	line 253: UpdatedSun, October 27, 2024 at 3:28 PM UTC; names found: Reuters; Updated	250,2496,1306,2571
+E14	foot	string	Sources: Chris McGuire on X, July 23, 2026; Reuters, "TSMC suspended shipments to China firm after chip found on Huawei processor, sources say", updated October 27, 2024. Made by scripts and AI models; not checked by a person.	sources.tsv x-2080317511027868003;reuters910b	titles found in x-2080317511027868003: his post / reuters910b: TSMC suspended shipments to China firm after chip found on Huawei processor, sources say	150,2784,2841,2880

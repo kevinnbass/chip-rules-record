@@ -15,3 +15,4 @@ No figure in this repository has been posted yet. When one is, its row gains the
 | deepseek_on_huawei | `dda4384b549220d2e4d5b4113006222dd81a698eee913560ceec9e01a73afb38` | not yet |
 | ymtc_after_the_listing | `b007a7db89748d63842912b2a518129b45dc6f9c62f97801f2c5f2db5994dd0e` | not yet |
 | chip_designers_cut_off_from_huawei | `5b0c8a7ab27a517ea29e53525385cf3538943d3419b7182545d21adec68db3d2` | not yet |
+| overwatch_in_the_defense_bill | `90338f61828a6587d86840d28ced9d7338521796ef72536d6c809fa3374649d2` | not yet |

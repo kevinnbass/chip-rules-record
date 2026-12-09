@@ -134,6 +134,18 @@ Its last line:
 reproduce: PASS
 ```
 
+## Jim Banks's AI Overwatch Act, text by text
+
+```sh
+(cd figures/overwatch_in_the_defense_bill && python3 -I -B build/reproduce.py --out rebuilt --fonts /usr/share/fonts/opentype/inter)
+```
+
+Its last line:
+
+```text
+reproduce: PASS
+```
+
 ## Check the tree
 
 Every file of the tree is listed in `MANIFEST.sha256` as `<sha256>  <bytes>  <path>`; each figure folder has its own `MANIFEST.sha256` too.

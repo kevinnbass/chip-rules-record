@@ -1,0 +1,11 @@
+element_id	block	kind	text	rests_on	where_found	box
+E01	head_his	string	CHRIS McGUIRE, IN HIS OWN WORDS	form	form: the same on all seven	250,230,1233,295
+E02	his_quote	highlight	800,000 AI chips in 2025	mark of his_quote: 800,000 AI chips in 2025 (double the highest public estimates)		813,906,2474,1054
+E03	his_quote	highlight	(double the highest public estimates)	mark of his_quote: 800,000 AI chips in 2025 (double the highest public estimates)		241,1072,2663,1220
+E04	his_quote	string	"Even under very aggressive assumptions about Huawei's AI chip production capacity—that it will produce 800,000 AI chips in 2025 (double the highest public estimates)"	claims.tsv medium 2 1 (the quotation holds its passage); source cfr_dec	lines 17-17 of the saved copy	250,400,2721,1225
+E05	his_attr	string	Chris McGuire, report for the Council on Foreign Relations, December 15, 2025	sources.tsv cfr_dec	line 5: PUBLISHED: 2025-12-15T09:19:34-05:00; names found: Chris McGuire; Council on Foreign Relations	250,1281,2610,1355
+E06	head_rec	string	THE RECORD, IN ITS OWN WORDS	form	form: the same on all seven	250,1630,1148,1695
+E07	rec_quote	highlight	805k this year	mark of rec_quote: 805k this year		241,2306,1187,2454
+E08	rec_quote	string	"Our data shows Huawei's production is 507k Ascend units shipped in 2024, the majority of which are 910Bs, and 805k this year"	claims.tsv claim 2 1 (its passage holds the quotation); source semi	lines 28-28 of the saved copy	250,1800,2713,2459
+E09	rec_attr	string	SemiAnalysis (Dylan Patel, AJ and Myron Xie), September 8, 2025	sources.tsv semi	line 6: Sep 08, 2025; names found: SemiAnalysis; Dylan Patel, AJ, and Myron Xie	250,2515,2245,2589
+E10	foot	string	Sources: Chris McGuire on X, December 15, 2025, and his report for the Council on Foreign Relations of that day; SemiAnalysis, "Huawei Ascend Production Ramp", September 8, 2025. Made by scripts and AI models; not checked by a person.	sources.tsv x-2000597433093345632;cfr_dec;semi	titles found in x-2000597433093345632: cfr.org / cfr_dec: Council on Foreign Relations / semi: Huawei Ascend Production Ramp	150,2784,2743,2880

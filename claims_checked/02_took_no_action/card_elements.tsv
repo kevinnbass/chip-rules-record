@@ -1,0 +1,13 @@
+element_id	block	kind	text	rests_on	where_found	box
+E01	head_his	string	CHRIS McGUIRE, IN HIS OWN WORDS	form	form: the same on all seven	250,230,1233,295
+E02	his_quote	highlight	took	mark of his_quote: took no action to counter Megaspeed's smuggling until November 2026		2320,580,2659,742
+E03	his_quote	highlight	no action to counter Megaspeed's	mark of his_quote: took no action to counter Megaspeed's smuggling until November 2026		240,763,2703,926
+E04	his_quote	highlight	smuggling until November 2026	mark of his_quote: took no action to counter Megaspeed's smuggling until November 2026		240,947,2557,1109
+E05	his_quote	string	"the Commerce Department said it would not enforce them, and took no action to counter Megaspeed's smuggling until November 2026"	claims.tsv medium 2 1 (its passage holds the quotation); source x-2130353826028769559	results[12].text of the saved page	250,387,2728,1115
+E06	his_attr	string	Chris McGuire on X, December 8, 2026	sources.tsv x-2130353826028769559	created_timestamp 1796750906 = 2026-12-08 11:28 CST (results[12]); names found: ChrisRMcGuire	250,1171,1429,1246
+E07	head_rec	string	THE RECORD, IN ITS OWN WORDS	form	form: the same on all seven	250,1508,1148,1573
+E08	rec_quote	highlight	end-use check at Megaspeed in	mark of rec_quote: end-use check at Megaspeed in June 2025		240,1858,2555,2020
+E09	rec_quote	highlight	June 2025	mark of rec_quote: end-use check at Megaspeed in June 2025		240,2041,1028,2204
+E10	rec_quote	string	"conducted an on-site, in-person, end-use check at Megaspeed in June 2025 and interviewed CEO Alice Huang."	claims.tsv claim 2 1 (its passage holds the quotation); source doj	lines 12-12 of the saved copy	250,1665,2677,2393
+E11	rec_attr	string	Department of Commerce and Department of Justice, joint statement on the Megaspeed investigation, November 17, 2026	sources.tsv doj	line 5: PUBLISHED: 2026-11-17T07:39:57-05:00; names found: Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation	250,2449,2547,2602
+E12	foot	string	Sources: Chris McGuire on X, December 8, 2026; "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation", justice.gov, November 17, 2026. Made by scripts and AI models; not checked by a person.	sources.tsv x-2130353826028769559;doj	titles found in x-2130353826028769559: his post / doj: Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation; justice.gov	150,2784,2681,2880

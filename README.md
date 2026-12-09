@@ -1,4 +1,4 @@
-# The chip rules and what they cost: the record behind eleven figures
+# The chip rules and what they cost: the record behind twelve figures
 
 Figures on the U.S. export controls on chips and chipmaking tools, China's controls on minerals, and what each side's rules did, built from public records (the Federal Register, Census Bureau and China Customs statistics, company filings, government reports, published articles), with the records, sources, build scripts and checks to rebuild each figure. `chip-rules-record` is a working name.
 
@@ -100,9 +100,19 @@ A figure of what followed Huawei's May 2019 addition to the Entity List, in the 
 
 Record: 29 facts from 15 sources; 55 drawn strings and 13 factual sentences, each tied to its rows. [REPRODUCE](figures/chip_designers_cut_off_from_huawei/REPRODUCE.md) · [AUDIT](figures/chip_designers_cut_off_from_huawei/AUDIT.md) · [LIMITS](figures/chip_designers_cut_off_from_huawei/LIMITS.md)
 
+### Jim Banks's AI Overwatch Act, text by text
+
+![Jim Banks's AI Overwatch Act, text by text](figures/overwatch_in_the_defense_bill/figure.png)
+
+A card of the license section of Sen. Jim Banks's AI OVERWATCH Act in four texts, provision by provision: S. 4456 as introduced (April 30, 2026), his amendments S.Amdt. 6451 (June 24, 2026) and S.Amdt. 6575 with Sen. Warren (July 13, 2026), and section 10321 of the defense bill text posted in the House on December 8, 2026. Section 10321 follows the July text: the April clause ending licenses already granted and the temporary bar on new licenses are in neither; the July testing lab is not in it; the denial of every covered chip to firms abroad headquartered in a country of concern, or whose parent company is, is new (the denial of restricted chips reached such firms in every text).
+
+Record: 32 cells and 70 facts from 6 sources, each cell's and fact's words found again in its text; 73 drawn strings and marks and 49 statements, each tied to its cells or facts. [REPRODUCE](figures/overwatch_in_the_defense_bill/REPRODUCE.md) · [AUDIT](figures/overwatch_in_the_defense_bill/AUDIT.md) · [LIMITS](figures/overwatch_in_the_defense_bill/LIMITS.md)
+
 ## Claims checked
 
-Seven sentences Chris McGuire published, each beside the public record: his words, the record's words, every source with address, date saved and sha256. [INDEX](claims_checked/INDEX.md)
+Eight sentences Chris McGuire published, each beside the public record: his words, the record's words, every source with address, date saved and sha256. [INDEX](claims_checked/INDEX.md)
+
+Each claim folder holds a card (`card.png`) that sets his words above the record's words, each with who wrote them and the date, and `card_elements.tsv`, every string drawn with what it rests on. Seven are drawn by one script from one table: [claims_checked/cards_build/REPRODUCE.md](claims_checked/cards_build/REPRODUCE.md); the eighth, `11_explicitly_states`, is drawn from the court document's own page by its own `build/`.
 
 ## What each figure does not show
 
@@ -111,8 +121,8 @@ Each figure's LIMITS.md says what its tables show, gives word for word the limit
 ## Layout
 
 - `figures/<slug>/`: one folder per figure, with its own REPRODUCE.md, AUDIT.md, LIMITS.md and MANIFEST.sha256; each REPRODUCE.md lists every file of its folder and what it is for.
-- `claims_checked/<nn_slug>/`: one folder per claim checked, with README.md, claims.tsv and sources.tsv; `claims_checked/INDEX.md` lists them.
-- `sources/sources.tsv`: every source of every figure and claim page here (196 rows), with the figure or claim page that uses it, its public address, the date saved and the sha256 of the copy read.
+- `claims_checked/<nn_slug>/`: one folder per claim checked, with README.md, claims.tsv, sources.tsv, card.png and card_elements.tsv; `claims_checked/INDEX.md` lists them; `claims_checked/cards_build/` draws and checks the cards.
+- `sources/sources.tsv`: every source of every figure and claim page here (205 rows), with the figure or claim page that uses it, its public address, the date saved and the sha256 of the copy read.
 - `MANIFEST.sha256`: sha256 and size of every file in this tree.
 
 Corrections are welcome as issues: name the figure, and the drawn string (`elements.tsv`) or the record row.

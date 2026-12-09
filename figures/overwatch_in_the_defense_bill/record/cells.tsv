@@ -1,0 +1,33 @@
+cell_id	row	column	mark	value	words	source_id	scope	place	control_words	control_place	comparison_row
+R1-A	R1	A	filled		Termination of Licenses.--Any license issued or approved prior to the date of the enactment of this section ... is terminated	s4456-is	whole	line 323			C15
+R1-B	R1	B	filled		Termination of Licenses.--Any license issued or approved prior to the date of the enactment of this section ... is terminated	crec-2026-06-24-sa6451	whole	line 259			C16
+R1-C	R1	C	hollow		Termination of Licenses | is terminated | issued or approved prior to	crec-2026-07-13-sa6575	whole		shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit	line 131	C18
+R1-D	R1	D	hollow		Termination of Licenses | is terminated | issued or approved prior to	house-ndaa27-20261208	sec10321		shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit	p3843:16	C15
+R2-A	R2	A	filled		Temporary Prohibition ... shall deny all licenses ... until the date that is 14 days after the submission to Congress of the American Artificial Intelligence Victory Strategy	s4456-is	whole	line 329			C19
+R2-B	R2	B	filled		Temporary Prohibition ... shall deny all licenses ... until the date that is 14 days after the submission to Congress of the American Artificial Intelligence Victory Strategy	crec-2026-06-24-sa6451	whole	line 265			
+R2-C	R2	C	hollow		Temporary Prohibition | within one business day	crec-2026-07-13-sa6575	whole		shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit	line 131	
+R2-D	R2	D	hollow		Temporary Prohibition | within one business day	house-ndaa27-20261208	sec10321		shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit	p3843:16	C19
+R3-A	R3	A	filled		shall deny all licenses for the export, reexport, or in-country transfer of a restricted integrated circuit to an entity that is located or headquartered in	s4456-is	whole	line 390			
+R3-B	R3	B	filled		shall deny all licenses for the export, reexport, or in-country transfer of a restricted integrated circuit to an entity that is located or headquartered in	crec-2026-06-24-sa6451	whole	line 330			
+R3-C	R3	C	filled		shall deny all licenses for the export, reexport, or in-country transfer of a restricted integrated circuit to an entity that is located or headquartered in	crec-2026-07-13-sa6575	whole	line 222			C30
+R3-D	R3	D	filled		shall deny all licenses for the export, reexport, or in-country transfer of ... a restricted integrated circuit to an entity that is located or headquartered in	house-ndaa27-20261208	sec10321	p3848:7			C30
+R4-A	R4	A	hollow		located outside of a country of concern	s4456-is	whole		shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit	line 231	
+R4-B	R4	B	hollow		located outside of a country of concern	crec-2026-06-24-sa6451	whole		shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit	line 176	
+R4-C	R4	C	hollow		located outside of a country of concern	crec-2026-07-13-sa6575	whole		shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit	line 131	C31
+R4-D	R4	D	filled		shall deny all licenses ... a covered integrated circuit to an entity located outside of a country of concern that is headquartered in	house-ndaa27-20261208	sec10321	p3848:7			C31
+R5-A	R5	A	number	30	Not fewer than 30 days prior to approving any license	s4456-is	whole	line 242			C20
+R5-B	R5	B	number	30	Not fewer than 30 days prior to approving any license	crec-2026-06-24-sa6451	whole	line 187			
+R5-C	R5	C	number	15	Not fewer than 15 days prior to approving any license	crec-2026-07-13-sa6575	whole	line 141			C21
+R5-D	R5	D	number	15	Not fewer than 15 days prior to approving any license	house-ndaa27-20261208	sec10321	p3844:1			C21
+R5n-A	R5n	A	filled		on or after July 10 and on or before September 7 in any year, paragraph (1) shall apply by substituting `60 days' for `30 days'	s4456-is	whole	line 316			C20
+R5n-B	R5n	B	filled		on or after July 10 and on or before September 7 in any year, paragraph (1) shall apply by substituting `60 days' for `30 days'	crec-2026-06-24-sa6451	whole	line 252			
+R5n-C	R5n	C	hollow		substituting	crec-2026-07-13-sa6575	whole		shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit	line 131	
+R5n-D	R5n	D	hollow		substituting	house-ndaa27-20261208	sec10321		shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit	p3843:16	C20
+R6-A	R6	A	hollow		testing lab	s4456-is	whole		shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit	line 231	
+R6-B	R6	B	hollow		testing lab	crec-2026-06-24-sa6451	whole		shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit	line 176	
+R6-C	R6	C	filled		every shipment of covered integrated circuits will be reviewed by a qualified third-party testing lab	crec-2026-07-13-sa6575	whole	line 189			C26
+R6-D	R6	D	hollow		testing lab	house-ndaa27-20261208	sec10321		shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit	p3843:16	C26
+R7-A	R7	A	hollow		50 percent	s4456-is	whole		shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit	line 231	
+R7-B	R7	B	hollow		50 percent	crec-2026-06-24-sa6451	whole		shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit	line 176	
+R7-C	R7	C	filled		aggregate shipments of the covered integrated circuit to the People's Republic of China and Macau will be not more than 50 percent	crec-2026-07-13-sa6575	whole	line 177			C25
+R7-D	R7	D	filled		aggregate shipments of the covered integrated circuit to the People's Republic of China and Macau will be not more than 50 percent	house-ndaa27-20261208	sec10321	p3845:23			C25

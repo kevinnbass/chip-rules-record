@@ -1,0 +1,40 @@
+string_id	kind	text	rests_on
+T01	kicker	JIM BANKS'S AI OVERWATCH ACT, TEXT BY TEXT	F-name-A H-A
+T02	headline	Jim Banks's April bill ended licenses already granted. His July text did not. The defense bill follows July.	H-A H-C H-C2 R1-A R1-C R1-D R2-C R2-D R3-C R3-D R5-C R5-D R7-C R7-D
+T03	subline	Jim Banks on X, Dec. 8, 2026: "Includes my Overwatch bill and other export control legislation to stop our best chips from going to China. Strongest, most comprehensive export control legislation in American history."	P-1 P-2
+T04	group	HIS TEXTS	H-A H-B H-C
+T05	group	POSTED IN THE HOUSE	H-D H-D2
+T10	head	S. 4456	H-A
+T11	head	S.Amdt. 6451	H-B
+T12	head	S.Amdt. 6575	H-C
+T13	head	Sec. 10321	H-D2
+T14	date	April 30, 2026	H-A
+T15	date	June 24, 2026	H-B
+T16	date	July 13, 2026	H-C
+T17	date	December 8, 2026	H-D
+T18	what	bill, as introduced	H-A
+T19	what	amendment, with Warren and five others	H-B H-B2 H-B3
+T20	what	amendment, with Warren	H-C2
+T21	what	defense bill text	H-D H-D2
+T30	label	Ends licenses already granted	R1-A R1-B R1-C R1-D
+T31	sub	to firms in a country of concern, headquartered in one, or with a parent there	R1-A R1-B F-class-R1-A F-class-R1-B F-cut-R1-A F-cut-R1-B
+T32	label	Bars new licenses for a time	R2-A R2-B R2-C R2-D
+T33	sub	until 14 days after a strategy goes to Congress	R2-A R2-B
+T34	label	Denies all licenses for restricted chips	R3-A R3-B R3-C R3-D
+T35	sub	the top tier; to firms in a country of concern, headquartered in one, or with a parent there	R3-A R3-B R3-C R3-D F-restricted-C F-restricted-D F-class-R3-A F-class-R3-B F-class-R3-C F-class-R3-D F-cut-R3-A F-cut-R3-B F-cut-R3-C F-cut-R3-D
+T36	label	Denies every covered chip to firms abroad	R4-A R4-B R4-C R4-D
+T37	sub	outside a country of concern, with headquarters or a parent in one	R4-D F-class-R4-D F-cut-R4-D
+T38	tag	NEW	R4-A R4-B R4-C R4-D F-abroad-HR
+T40	label	Days of notice to Congress before a license	R5-A R5-B R5-C R5-D
+T41	sub	two committees get each application	F-committees-D F-copy-D
+T42	unit	days	R5-A R5-B R5-C R5-D
+T43	note	60 days if sent July 10 to Sept. 7	R5n-A R5n-B R5n-C R5n-D
+T44	label	A testing lab reviews every shipment	R6-A R6-B R6-C R6-D
+T45	sub	a qualified third-party lab, before export	R6-C
+T46	label	China shipments capped at half of shipments to U.S. customers	R7-A R7-B R7-C R7-D F-cap-US-C F-cap-US-D
+T47	sub	of the same chip; China and Macau; certified with each application	R7-C R7-D F-cap-US-C F-cap-US-D F-cert-C F-cert-app-D
+T50	legend	in the text	R1-A
+T51	legend	not in the text	R1-D
+T52	foot	Section 10321 only; the bill has other chip sections. The House text as posted Dec. 8, 2026: a bill as introduced.	H-D H-D2 F-other-D N-bill-D
+T53	foot	Sources: S. 4456 and the Congressional Record of June 24 and July 13, 2026 (govinfo.gov); defense bill text posted Dec. 8, 2026 (docs.house.gov); Jim Banks on X.	H-A H-B H-C H-D P-1
+T54	foot	Made by scripts and AI models; not checked by a person.	

@@ -1,0 +1,13 @@
+element_id	block	kind	text	rests_on	where_found	box
+E01	head_his	string	CHRIS McGUIRE, IN HIS OWN WORDS	form	form: the same on all seven	250,230,1233,295
+E02	his_quote	highlight	three of Commerce,	mark of his_quote: three of Commerce, State, War, and Energy must agree.		1416,568,2728,715
+E03	his_quote	highlight	State, War, and Energy must agree.	mark of his_quote: three of Commerce, State, War, and Energy must agree.		241,734,2533,881
+E04	his_quote	string	"There is a very clear process to approve licenses: three of Commerce, State, War, and Energy must agree."	claims.tsv medium 2 1 (its passage holds the quotation); source x-2123265652245082219	results[20].text of the saved page	250,394,2716,887
+E05	his_attr	string	Chris McGuire on X, November 18, 2026	sources.tsv x-2123265652245082219	created_timestamp 1795060954 = 2026-11-18 22:02 CST (results[20]); names found: ChrisRMcGuire	250,943,1457,1017
+E06	head_rec	string	THE RECORD, IN ITS OWN WORDS	form	form: the same on all seven	250,1286,1148,1351
+E07	rec_quote	highlight	the Chair's decision will	mark of rec_quote: the Chair's decision will be final.		1130,1790,2690,1937
+E08	rec_quote	highlight	be final.	mark of rec_quote: the Chair's decision will be final.		241,1956,783,2103
+E09	rec_quote	string	"If such a request for escalation is not made within 5 days of the decision of the OC Chair, the Chair's decision will be final."	claims.tsv claim 2 1 (its passage holds the quotation); source ear750	lines 73-73 of the saved copy	250,1450,2704,2109
+E10	rec_attr	string	Export Administration Regulations, 15 CFR 750.4, as amended to September 30, 2025	sources.tsv ear750	line 76: ; 89 FR 34708 , Apr. 30, 2024; 90 FR 47194 , Sept. 30, 2025]; names found: 750.4 Procedures for processing license applications; Bureau of Industry and Security	250,2165,2187,2317
+E11	plain	string	A disagreement goes to the Operating Committee, and its Chair decides.	claims.tsv medium 4 2	claims.tsv medium 4 2: A disagreement goes to the Operating Committee, and its Chair decides.	250,2506,2648,2714
+E12	foot	string	Sources: Chris McGuire on X, November 18, 2026; Export Administration Regulations, 15 CFR 750.4 (bis.gov), as amended to September 30, 2025. Made by scripts and AI models; not checked by a person.	sources.tsv x-2123265652245082219;ear750	titles found in x-2123265652245082219: his post / ear750: 750.4 Procedures for processing license applications	150,2784,2772,2880

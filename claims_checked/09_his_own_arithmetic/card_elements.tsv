@@ -1,0 +1,15 @@
+element_id	block	kind	text	rests_on	where_found	box
+E01	head_his	string	CHRIS McGUIRE, IN HIS OWN WORDS	form	form: the same on all seven	250,230,1233,295
+E02	his_quote	highlight	1.3%	mark of his_quote: 1.3%		1456,601,1869,781
+E03	his_quote	string	"If these are all GB300s, that puts Huawei at 1.3% of Nvidia AI compute production."	claims.tsv medium 3 1 (its passage holds the quotation); source x-2037634090522804571	results[2].text of the saved page	250,387,2605,991
+E04	his_attr	string	Chris McGuire on X, March 27, 2026	sources.tsv x-2037634090522804571	created_timestamp 1774644799 = 2026-03-27 15:53 CDT (results[2]); names found: ChrisRMcGuire	250,1047,1337,1121
+E05	head_rec	string	EARLIER IN THE SAME POST	form	this card only: both blocks are one post; the lower quotation is characters 254-358 of its text (whitespace collapsed), the upper starts at character 359	250,1384,995,1449
+E06	rec_quote	highlight	150,000	mark of rec_quote: 150,000 GB300s.		2092,1551,2764,1732
+E07	rec_quote	highlight	GB300s.	mark of rec_quote: 150,000 GB300s.		239,1755,959,1935
+E08	rec_quote	highlight	7.5 million AI	mark of rec_quote: 7.5 million AI chips		1562,1958,2580,2138
+E09	rec_quote	highlight	chips	mark of rec_quote: 7.5 million AI chips		239,2161,696,2342
+E10	rec_quote	string	"So 750,000 950PRs = 150,000 GB300s. JP Morgan estimated Nvidia will make 7.5 million AI chips next year."	claims.tsv claim 1 1 (its passage holds the quotation); source x-2037634090522804571	results[2].text of the saved page	250,1541,2749,2348
+E11	rec_attr	string	Chris McGuire, the same post, March 27, 2026	sources.tsv x-2037634090522804571	created_timestamp 1774644799 = 2026-03-27 15:53 CDT (results[2]); names found: ChrisRMcGuire	250,2404,1645,2479
+E12	plain	highlight	2.0%	mark of plain: 2.0%		1976,2666,2215,2761
+E13	plain	string	His own numbers: 150,000 / 7,500,000 = 2.0%.	claims.tsv claim 2 1	claims.tsv claim 2 1: His own numbers: 150,000 / 7,500,000 = 2.0%.; recomputed 150000 / 7500000 = 2.0%	250,2661,2236,2764
+E14	foot	string	Sources: Chris McGuire on X, March 27, 2026. Made by scripts and AI models; not checked by a person.	sources.tsv x-2037634090522804571	titles found in x-2037634090522804571: his post	150,2834,2021,2880

@@ -1,0 +1,14 @@
+element_id	block	kind	text	rests_on	where_found	box
+E01	head_his	string	CHRIS McGUIRE, IN HIS OWN WORDS	form	form: the same on all seven	250,230,1233,295
+E02	his_quote	highlight	no	mark of his_quote: no publicly available report showing the results of physical testing		2346,377,2573,558
+E03	his_quote	highlight	publicly available report	mark of his_quote: no publicly available report showing the results of physical testing		239,581,2164,761
+E04	his_quote	highlight	showing the results of physical	mark of his_quote: no publicly available report showing the results of physical testing		239,784,2725,964
+E05	his_quote	highlight	testing	mark of his_quote: no publicly available report showing the results of physical testing		239,987,812,1168
+E06	his_quote	string	"to my knowledge there is no publicly available report showing the results of physical testing of these chips"	claims.tsv claim 1 1 (its passage holds the quotation); source x-2128715022826078522	results[3].text of the saved page	250,367,2711,1174
+E07	his_attr	string	Chris McGuire on X, December 3, 2026	sources.tsv x-2128715022826078522	created_timestamp 1796360185 = 2026-12-03 22:56 CST (results[3]); names found: ChrisRMcGuire	250,1230,1428,1305
+E08	head_rec	string	THE RECORD, IN ITS OWN WORDS	form	form: the same on all seven	250,1547,1148,1612
+E09	rec_quote	highlight	We benchmark the	mark of rec_quote: We benchmark the performance		324,1694,1843,1875
+E10	rec_quote	highlight	performance	mark of rec_quote: We benchmark the performance		239,1898,1293,2078
+E11	rec_quote	string	"We benchmark the performance of INT8 GEMM kernels provided by CANN on a single Ascend 910 die"	claims.tsv claim 2 1 (its passage holds the quotation); source cloudmatrix	lines 2644-2645 of the saved copy	250,1684,2717,2491
+E12	rec_attr	string	Huawei and SiliconFlow engineers, CloudMatrix384 paper, June 19, 2025	sources.tsv cloudmatrix	line 13: arXiv:2506.12708v3 [cs.DC] 19 Jun 2025; names found: Huawei; SiliconFlow; CloudMatrix384; arXiv:2506.12708	250,2547,2458,2622
+E13	foot	string	Sources: Chris McGuire on X, December 3, 2026; Huawei and SiliconFlow, "Serving Large Language Models on Huawei CloudMatrix384", arXiv, June 19, 2025. Made by scripts and AI models; not checked by a person.	sources.tsv x-2128715022826078522;cloudmatrix	titles found in x-2128715022826078522: his post / cloudmatrix: Serving Large Language Models on Huawei CloudMatrix384	150,2784,2730,2880

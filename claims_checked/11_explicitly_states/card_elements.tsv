@@ -1,0 +1,12 @@
+element_id	block	kind	text	rests_on	box
+E01	head_his	string	CHRIS McGUIRE ON THE MEGASPEED INDICTMENT	his post, December 8, 2026	130,110,1481,175
+E02	his_quote	string	"explicitly states that the Commerce Department's decision not to enforce the anti-smuggling controls imposed by the Biden administration is why Megaspeed's smuggling operation was not disrupted in May 2025"	his post, word for word	130,220,2798,885
+E03	his_attr	string	Chris McGuire on X, December 8, 2026	his post; the date in US Central time from the post's timestamp	130,919,1271,991
+E04	head_rec	string	WHAT THE INDICTMENT SAYS	indictment, page 7 (read by eye)	190,1097,998,1162
+E05	page_crop	image	printed page 7 (PDF page 8), paragraph 12(a) whole	indictment	190,1196,2810,2533
+E06	page_crop	highlight	the sentence from "As justification" to "particular country."	indictment, page 7, paragraph 12(a)	597,2138,2772,2218
+E07	page_crop	highlight	the sentence from "As justification" to "particular country."	indictment, page 7, paragraph 12(a)	242,2288,2772,2368
+E08	page_crop	highlight	the sentence from "As justification" to "particular country."	indictment, page 7, paragraph 12(a)	243,2438,2562,2518
+E09	rec_attr	string	The indictment's only passage on the May 2025 restrictions	indictment, all pages read twice by eye	190,2569,2180,2651
+E10	rec_place	string	United States District Court, Southern District of New York, S2 26 Cr. 100 (ER), page 7, paragraph 12(a)	indictment, page 1 (court and case number) and page 7	190,2669,2414,2724
+E11	foot	string	Sources: Chris McGuire on X, December 8, 2026; superseding indictment, United States v. Liaw, et al., unsealed December 8, 2026 (Department of Justice). Highlight added. Made by scripts and AI models; not checked by a person.	sources.tsv	130,2813,2785,2905

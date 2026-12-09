@@ -8,8 +8,9 @@ Each `figures/<slug>/` holds `figure.png`, `elements.tsv` (every string drawn, w
 
 - `chipmaking_tools_what_left_america`, `what_the_chip_rules_bought`, `military_ai_which_program`, `chips_for_minerals`, `rare_earths_pentagon_waivers`, `american_mineral_plants_by_place`: the record is `record/rows.tsv` (one row per fact, with the source's own words); `build/check.py` checks the drawn strings and the claims against it; `build/requote.py` finds the words again in downloaded sources.
 - `toolmakers_what_they_told_investors`, `tarbell_and_the_time100`, `deepseek_on_huawei`, `ymtc_after_the_listing`, `chip_designers_cut_off_from_huawei`: the record is `record/facts.tsv` and the tables draw.py reads; `build/check_record.py`, `build/check_claims.py` and `build/selftest.py` check them.
+- `overwatch_in_the_defense_bill`: the record is `record/cells.tsv` (one line per cell of the card, with the words, the text and the place) and `record/facts.tsv`; `build/check_card.py` and `build/check_claims.py` check them; `build/requote.py` finds every cell's words again in the downloaded texts; `build/selftest.py` plants faults; `build/check_card.py` also checks that a string naming a parent company rests on the clause's own words in every text its row is filled for.
 
-`claims_checked/<nn_slug>/` holds README.md (the claim, verdict, record's words and sources), claims.tsv (every sentence and what it rests on) and sources.tsv. No build: each quotation is found again in the saved source named in sources.tsv.
+`claims_checked/<nn_slug>/` holds README.md (the claim, verdict, record's words and sources), claims.tsv (every sentence and what it rests on), sources.tsv, card.png and card_elements.tsv (every string drawn on the card, with the claims.tsv row or source it rests on). `claims_checked/cards_build/` draws the seven cards from one table and checks them (`cards_build/REPRODUCE.md`). Each quotation is found again in the saved source named in sources.tsv. 11_explicitly_states also holds its card, card_elements.tsv and build/, which draws the card from the court document's own page.
 
 ## The commands
 

@@ -1,0 +1,10 @@
+element_id	block	kind	text	rests_on	where_found	box
+E01	head_his	string	CHRIS McGUIRE, IN HIS OWN WORDS	form	form: the same on all seven	250,230,1233,295
+E02	his_quote	highlight	or	mark of his_quote: or		815,1108,990,1273
+E03	his_quote	string	"allowing shipments of AI chips that are currently available and have a total processing performance (TPP) of less than 21,000, or a total DRAM bandwidth less than 6,500 GB/s."	claims.tsv medium 2 1 (the quotation holds its passage); source cfr_jan	lines 17-17 of the saved copy	250,355,2680,1465
+E04	his_attr	string	Chris McGuire, review for the Council on Foreign Relations, January 14, 2026	sources.tsv cfr_jan	line 5: PUBLISHED: 2026-01-14T09:22:58-05:00; names found: Chris McGuire; Council on Foreign Relations	250,1521,2566,1596
+E05	head_rec	string	THE RECORD, IN ITS OWN WORDS	form	form: the same on all seven	250,1826,1148,1891
+E06	rec_quote	highlight	and	mark of rec_quote: and		1176,2146,1472,2311
+E07	rec_quote	string	"commodities with a TPP less than 21,000, and a 'total DRAM bandwidth' less than 6,500 GB/s"	claims.tsv medium 4 1 (its passage holds the quotation); source fr_h200	lines 127-128 of the saved copy	250,1951,2692,2503
+E08	rec_attr	string	Commerce Department final rule, Federal Register, January 15, 2026	sources.tsv fr_h200	line 7: PUBLISHED: 2026-01-15; names found: Bureau of Industry and Security, Department of Commerce; Final rule; Federal Register Volume 91, Number 10	250,2559,2313,2634
+E09	foot	string	Sources: Chris McGuire on X, January 14, 2026, and his review for the Council on Foreign Relations of that day; Federal Register, Vol. 91, No. 10, January 15, 2026. Made by scripts and AI models; not checked by a person.	sources.tsv x-2011456086679712097;cfr_jan;fr_h200	titles found in x-2011456086679712097: his post / cfr_jan: Council on Foreign Relations / fr_h200: Federal Register, Volume 91 Issue 10	150,2784,2726,2880

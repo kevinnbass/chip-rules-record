@@ -1,0 +1,8 @@
+block	text	rests_on
+head_his	CHRIS McGUIRE ON THE MEGASPEED INDICTMENT	his post, December 8, 2026
+his_quote	explicitly states that the Commerce Department's decision not to enforce the anti-smuggling controls imposed by the Biden administration is why Megaspeed's smuggling operation was not disrupted in May 2025	his post, word for word
+his_attr	Chris McGuire on X, December 8, 2026	his post; the date in US Central time from the post's timestamp
+head_rec	WHAT THE INDICTMENT SAYS	indictment, page 7 (read by eye)
+rec_attr	The indictment's only passage on the May 2025 restrictions	indictment, all pages read twice by eye
+rec_place	United States District Court, Southern District of New York, S2 26 Cr. 100 (ER), page 7, paragraph 12(a)	indictment, page 1 (court and case number) and page 7
+foot	Sources: Chris McGuire on X, December 8, 2026; superseding indictment, United States v. Liaw, et al., unsealed December 8, 2026 (Department of Justice). Highlight added. Made by scripts and AI models; not checked by a person.	sources.tsv
