@@ -16,3 +16,6 @@ No figure in this repository has been posted yet. When one is, its row gains the
 | ymtc_after_the_listing | `b007a7db89748d63842912b2a518129b45dc6f9c62f97801f2c5f2db5994dd0e` | not yet |
 | chip_designers_cut_off_from_huawei | `5b0c8a7ab27a517ea29e53525385cf3538943d3419b7182545d21adec68db3d2` | not yet |
 | overwatch_in_the_defense_bill | `90338f61828a6587d86840d28ced9d7338521796ef72536d6c809fa3374649d2` | not yet |
+| chip_security_act_in_the_defense_bill | `c2bc3029321f58b599806cfcd20f62e8a65f59990467250380a37d04f5e8ef46` | not yet |
+| match_act_in_the_defense_bill | `5b50fea5f1fc5aa53dcddaf0899912a28e6a1c797f102b8d8dc23f7830868e78` | not yet |
+| three_chip_acts_in_the_defense_bill | `ba75eaffea5d3a24a4281b3ac115b31cab7f89fc527edb65c42e0431da4bd7ab` | not yet |

@@ -1,0 +1,61 @@
+fact_id	kind	words	value	source_id	scope	place	control_words	control_place	note
+H-A	found	H. R. 8170 ... April 2, 2026 Mr. Baumgartner (for himself		hr8170-ih	whole	line 4			head of column A: H.R. 8170 as introduced, dated April 2, 2026, his bill
+H-B	found	S. 4281 ... April 13, 2026 Mr. Ricketts (for himself, Mr. Kim, Mr. Risch, and Mr. Schumer)		s4281-is	whole	line 4			head of column B: S. 4281 as introduced, dated April 13, 2026, the Senate bill of Mr. Ricketts
+H-C	found	April 20, 2026 (8:58 a.m.)		hr8170-ans-20260420	raw	line 36			head of column C: the stamp on the pages of the substitute
+H-C2	found	AMENDMENT IN THE NATURE OF A SUBSTITUTE TO H.R. 8170 OFFERED BY MR. BAUMGARTNER OF WASHINGTON		hr8170-ans-20260420	whole	line 6			head of column C: his substitute for H.R. 8170
+H-D	found	December 8, 2026 (5:30 p.m.)		house-ndaa27-20261208	raw	line 47			head of column D: the stamp on the pages of the House file
+H-D2	found	SEC. 10323. MULTILATERAL ALIGNMENT OF CONTROLS ON SEMICONDUCTOR MANUFACTURING EQUIPMENT		house-ndaa27-20261208	sec10323	p3870:1			head of column D: the section
+F-name-A	found	may be cited as the Multilateral Alignment of Technology Controls on Hardware Act or the MATCH Act		hr8170-ih	whole	line 49			the short title of H.R. 8170
+F-name-B	found	Multilateral Alignment of Technology Controls on Hardware (MATCH) Act		s4281-is	whole	line 48			the short title of S. 4281
+F-name-C	found	may be cited as the Multilateral Alignment of Technology Controls on Hardware Act or the MATCH Act		hr8170-ans-20260420	whole	line 17			the short title in his substitute
+F-name-D	absent	MATCH Act | Multilateral Alignment of Technology Controls on Hardware		house-ndaa27-20261208	whole		shall cease to have effect beginning on the date that is five years after the date of the enactment of this Act	p3882:22	the name is not in the folded bill text of the House file
+F-other-D	found	Chip Security Act		house-ndaa27-20261208	whole	p3796:3			the bill holds other chip sections: the Chip Security Act among them
+F-regardless-A	found	regardless of overlay or other performance characteristics		hr8170-ih	whole	line 390			his bill as introduced: immersion machines and three other tools regardless of overlay
+F-regardless-D	absent	regardless of overlay | performance characteristics		house-ndaa27-20261208	sec10323		no country of concern produces in sufficient volumes with capabilities comparable to those of the product sold by the United States or allied supplier countries	p3870:24	not in section 10323
+F-dry-D	found	is not dry deep ultraviolet photolithography machines		house-ndaa27-20261208	sec10323	p3872:1			section 10323 leaves out dry machines
+F-3b993-C	found	Export Control Classification Number 3B001, 3B002, or equipment meeting the parameters of Export Control Classification Number 3B993.f.1		hr8170-ans-20260420	whole	line 686			his substitute sets its minimum list by export control numbers
+F-tsv-D	found	advanced through silicon via deposition and etch tools, advanced hybrid bonding and thermocompression bonding equipment		house-ndaa27-20261208	sec10323	p3871:22			what the minimum list of section 10323 names besides machines by number
+F-highvol-A	found	no country of concern produces in high volume and with capabilities comparable		hr8170-ih	whole	line 375			the test in his bill as introduced: in high volume
+F-highvol-C	found	no country of concern produces in high volume and with capabilities comparable		hr8170-ans-20260420	whole	line 661			the test in his substitute: in high volume
+F-suff-D	found	no country of concern produces in sufficient volumes with capabilities comparable to those of the product sold by the United States or allied supplier countries		house-ndaa27-20261208	sec10323	p3870:24			the test of section 10323
+F-joint-D	found	the Under Secretary of Commerce for Industry and Security and the Secretary of State jointly determine that		house-ndaa27-20261208	sec10323	p3870:21			section 10323: who determines what key chokepoint equipment is
+F-warrants-D	found	warrants export controls to safeguard the national security of the United States and its allies and partners		house-ndaa27-20261208	sec10323	p3871:7			section 10323: the equipment must also warrant export controls
+F-adv-D	found	and enables the manufacturing of advanced-node integrated circuits		house-ndaa27-20261208	sec10323	p3871:2			section 10323: the equipment must also enable advanced-node manufacturing
+F-waiver-C	found	extend the 240-day deadline under subsection (f)(2) by not more than 60 days		hr8170-ans-20260420	whole	line 327			his substitute: a waiver of up to 60 days
+F-waiver-D	found	extend the 150-day deadline for the issuing of controls pursuant to paragraph (1) or paragraph (2) by not more than 90 days		house-ndaa27-20261208	sec10323	p3877:6			section 10323: a waiver of up to 90 days
+F-euv-all	absent	extreme ultraviolet		house-ndaa27-20261208	sec10323		no country of concern produces in sufficient volumes with capabilities comparable to those of the product sold by the United States or allied supplier countries	p3870:24	extreme ultraviolet machines are not named in section 10323
+F-review-D	found	Not later than 90 days after the date of the enactment of this Act, and annually thereafter for five years		house-ndaa27-20261208	sec10323	p3870:5			the review of section 10323: within 90 days, then yearly for five years
+F-excl-C	found	equipment meeting the parameters of Export Control Classification Number 3B993.f.1 (excluding the parameters described in 3B993.f.1.b.2)		hr8170-ans-20260420	whole	line 688			his substitute: the 3B993.f.1 class, less 3B993.f.1.b.2
+F-excl-D	found	equipment meeting the parameters of Export Control Classification Number 3B993.f.1 (excluding the parameters described in 3B993.F.1.b2)		house-ndaa27-20261208	sec10323	p3871:12			section 10323: immersion machines defined as the same class
+F-mostadv-A	absent	most advanced		hr8170-ih	whole		advanced-node integrated circuits	line 63	his words "most advanced" are not in H.R. 8170
+F-mostadv-B	absent	most advanced		s4281-is	whole		advanced-node integrated circuits	line 62	not in S. 4281
+F-mostadv-C	absent	most advanced		hr8170-ans-20260420	whole		advanced-node integrated circuits	line 28	not in his substitute
+F-mostadv-D	absent	most advanced		house-ndaa27-20261208	sec10323		no country of concern produces in sufficient volumes with capabilities comparable to those of the product sold by the United States or allied supplier countries	p3870:24	not in section 10323
+F-introduced-D	found	IN THE HOUSE OF REPRESENTATIVES Mr. ROGERS of Alabama introduced the following bill		house-ndaa27-20261208	raw	line 24			the first page of the House file: a bill as introduced
+F-dm-A	found	a foreign-produced item with more than zero percent de minimis controlled United States-origin content		hr8170-ih	whole	line 295			H.R. 8170 reaches foreign-made items with "controlled" U.S. content
+F-dm-B	found	a foreign-produced item with more than zero percent de minimis United States-origin content		s4281-is	whole	line 294			S. 4281
+F-dm-C	found	a foreign-produced item with more than zero percent de minimis controlled United States-origin content		hr8170-ans-20260420	whole	line 536			his substitute
+F-dm-D	found	a foreign-produced item with more than zero percent de minimis United States-origin content		house-ndaa27-20261208	sec10323	p3884:3			section 10323
+F-noname-C	absent	immersion | photolithography		hr8170-ans-20260420	whole		equipment meeting the parameters of Export Control Classification Number 3B993.f.1	line 688	his substitute does not name the machines: the words immersion and photolithography are not in it
+F-def-D	found	(defined as equipment meeting the parameters of Export Control Classification Number 3B993.f.1 (excluding the parameters described in 3B993.F.1.b2), as in effect on January 1, 2026)		house-ndaa27-20261208	sec10323	p3871:12			section 10323 defines its immersion machines by the number of his substitute (the House text spells the last number 3B993.F.1.b2)
+H-C3	found	2026-04-22 ... Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 36 - 8.		hr8170-billstatus	whole	line 24			the committee markup of April 22, 2026: the bill status line of H.R. 8170
+H-C4	found	2026-04-22 ... Committee Consideration and Mark-up Session Held		hr8170-billstatus	whole	line 24			the committee markup of April 22, 2026 (the House's own words in the bill status)
+F-mustbe-D	found	key chokepoint semiconductor manufacturing equipment must be an applicable item or semiconductor manufacturing equipment that		house-ndaa27-20261208	sec10323	p3870:18			section 10323: what its equipment "must be"
+F-determine-D	found	jointly determine that ... no country of concern produces in sufficient volumes with capabilities comparable		house-ndaa27-20261208	sec10323	p3870:23			section 10323: the test is what Commerce and State determine
+F-andlist-D	found	warrants export controls to safeguard the national security of the United States and its allies and partners; and (ii) includes		house-ndaa27-20261208	sec10323	p3871:7			section 10323 joins the test to the list with "and"
+F-atmin-A	found	includes, at a minimum		hr8170-ih	whole	line 380			H.R. 8170: the list includes, at a minimum
+F-atmin-B	found	includes, at a minimum		s4281-is	whole	line 376			S. 4281: the list includes, at a minimum
+F-atmin-C	found	includes, at a minimum		hr8170-ans-20260420	whole	line 665			his substitute: the list includes, at a minimum
+F-atmin-D	absent	at a minimum		house-ndaa27-20261208	sec10323		(ii) includes (I) all deep ultraviolet immersion photolithography machines	p3871:10	section 10323 says "includes", without "at a minimum"
+F-3b001-D	found	semiconductor manufacturing equipment or components specified in Export Control Classification Number 3B001 or 3B002		house-ndaa27-20261208	sec10323_list	p3871:18			the same list of section 10323 includes equipment specified in 3B001 or 3B002 (what those numbers specify was not read)
+F-extreme-A	absent	extreme		hr8170-ih	whole		all deep ultraviolet immersion photolithography machines	line 386	the word extreme is not in H.R. 8170
+F-extreme-B	absent	extreme		s4281-is	whole		all deep ultraviolet immersion photolithography machines	line 383	not in S. 4281
+F-extreme-C	absent	extreme		hr8170-ans-20260420	whole		equipment meeting the parameters of Export Control Classification Number 3B993.f.1	line 688	not in his substitute
+F-extreme-D	absent	extreme		house-ndaa27-20261208	sec10323		(ii) includes (I) all deep ultraviolet immersion photolithography machines	p3871:10	not in section 10323
+F-cocdef-D	found	the term country of concern has the meaning given the term covered nation in section 4872(f) of title 10, United States Code		house-ndaa27-20261208	sec10323	p3885:17			section 10323: country of concern is defined by covered nation in 10 U.S.C. 4872(f)
+F-advdef-D	found	the term advanced-node integrated circuits has the meaning given that term in section 772.1 of the Export Administration Regulations		house-ndaa27-20261208	sec10323	p3883:7			section 10323 defines advanced-node integrated circuits (and no other term with advanced: counts.py)
+F-bonding-D	found	advanced hybrid bonding and thermocompression bonding equipment		house-ndaa27-20261208	sec10323_list	p3871:23			the list of section 10323: advanced hybrid bonding and thermocompression bonding equipment
+P-1	post	Very pleased that my MATCH act bill	2130465216060371266@1796777464	baumgartner-x-20261208	whole				Congressman Michael Baumgartner on X, 2026-12-09 00:51:04 UTC (Dec. 8, 2026, 6:51 PM Central)
+P-2	post	to keep the world's most advanced microchip manufacturing equipment from being sold to China	2130465216060371266@1796777464	baumgartner-x-20261208	whole				the same post
+P-3	post	is in the draft National Defense Authorization Act bill that has been released.	2130465216060371266@1796777464	baumgartner-x-20261208	whole				the same post
+P-name	author	Congressman Michael Baumgartner	2130465216060371266@1796777464	baumgartner-x-20261208	whole				the name on his account, as saved with the post

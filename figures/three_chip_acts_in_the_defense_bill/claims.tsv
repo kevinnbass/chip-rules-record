@@ -1,0 +1,64 @@
+claim_id	text_of	sentence	rests_on
+K01	card	Anthropic's CEO urged Congress to pass three chip bills in the defense bill. A version of each is in the text posted Dec. 8.	F-urge F-ceo R5-A R5-B R5-C H-stamp
+K02	card	Dario Amodei, November 2026: "I urge Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security acts as part of the National Defense Authorization Act, which would strengthen chip and semiconductor equipment controls."	F-author F-essay-date F-urge F-strengthen F-whole
+K03	card-row	Row R1 (Amodei urged Congress to pass it): filled for the AI OVERWATCH Act, the Chip Security Act and the MATCH Act.	R1-A R1-B R1-C R1
+K04	card-row	Row R2 (Axios: Anthropic supports it): filled for the AI OVERWATCH Act, the Chip Security Act and the MATCH Act.	R2-A R2-B R2-C R2
+K05	card-row	Row R3 (Anthropic's own lobbying reports name it): the AI OVERWATCH Act, H.R. 6875; the Chip Security Act, S. 1705; the MATCH Act, H.R. 8170: Q2 and Q3; S. 4281: Q3.	R3-A R3-B R3-C R3
+K06	card-row	Row R4 (Outside firms' reports for Anthropic name it): the AI OVERWATCH Act, H.R. 6875: Q1 to Q3; S. 4456: Q2 and Q3; the Chip Security Act, H.R. 3447, S. 1705; the MATCH Act, H.R. 8170, S. 4281.	R4-A R4-B R4-C R4
+K07	card-row	Row R5 (In the defense bill text): the AI OVERWATCH Act, Sec. 10321; the Chip Security Act, Secs. 10301-10306; the MATCH Act, Sec. 10323.	R5-A R5-B R5-C R5
+K08	card-row	Row R6 (Its sponsor says it is in): the AI OVERWATCH Act, "Includes my Overwatch bill"; the Chip Security Act, "included in the export control package in the NDAA"; the MATCH Act, "is in the draft National Defense Authorization Act bill".	R6-A R6-B R6-C R6
+K09	card	The House text as posted Dec. 8, 2026: a bill as introduced.	H-stamp H-introduced
+K10	card	his essay links the House bills: H.R. 6875, H.R. 3447, H.R. 8170	F-link-A F-link-B F-link-C
+C01	claim.txt	Anthropic CEO Dario Amodei: "I urge Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security acts as part of the National Defense Authorization Act, which would strengthen chip and semiconductor equipment controls."	F-author F-ceo F-whole
+C02	claim.txt	A version of each is in the House's text.	R5-A R5-B R5-C
+L01	long_post.txt	On Tuesday evening, December 8, the House posted the text of this year's defense bill.	H-stamp H-year H-introduced
+L02	long_post.txt	All 4,110 pages of it.	H-pages
+L03	long_post.txt	That same evening Senator Jim Banks told X what was inside: "Includes my Overwatch bill."	R6-A P-banks-name S-4456
+L04	long_post.txt	Overwatch is the bill on who gets to buy America's best chips.	P-banks-best H-chips B-same-A
+L05	long_post.txt	And it isn't alone in there.	R5-B R5-C
+L06	long_post.txt	Two more chip bills are in the same text.	R5-B R5-C
+L07	long_post.txt	So I went looking for who had asked for all three.	-
+L08	long_post.txt	It didn't take long.	-
+L09	long_post.txt	In November Dario Amodei, the CEO of Anthropic, published an essay on slowing down AI. Deep in it is one sentence for Congress: "I urge Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security acts as part of the National Defense Authorization Act, which would strengthen chip and semiconductor equipment controls."	F-author F-ceo F-essay-date F-slow F-whole
+L10	long_post.txt	Read that again.	-
+L11	long_post.txt	The CEO of an AI company named three bills.	F-ceo R1-A R1-B R1-C
+L12	long_post.txt	Then the bigger bill to put them in.	F-urge
+L13	long_post.txt	Each name in his essay links a House bill: H.R. 6875, H.R. 3447, H.R. 8170.	F-link-A F-link-B F-link-C
+L14	long_post.txt	And a version of each is in the House's text.	R5-A R5-B R5-C
+L15	long_post.txt	You can check.	-
+L16	long_post.txt	The Chip Security Act gets its own subtitle, name and all.	R5-B H-name-B
+L17	long_post.txt	The other two are there without their names.	H-noname-A H-noname-C
+L18	long_post.txt	They're sections 10321 and 10323.	R5-A R5-C
+L19	long_post.txt	You'd have to know where to look.	-
+L20	long_post.txt	None is word for word what its sponsor first filed.	V-10321 V-4456 V-6875 W-3447 W-1705 W-subA H-tools W-8170 W-4281
+L21	long_post.txt	The Overwatch section is the Senate's version: the House bill's joint resolution, by which Congress could block a license, is not in it.	V-10321 V-6575 V-6875 V-sub J-6875-words J-sub-words J-10321 J-CIII
+L22	long_post.txt	But the essay isn't where this starts.	Y-date F-essay-date
+L23	long_post.txt	Go back to September 8.	Y-date
+L24	long_post.txt	Axios reported that Anthropic was leaving a big tech trade group in Washington, the one Google, OpenAI and Nvidia sit in.	AX-group AX-members Y-date
+L25	long_post.txt	The group had written to Congress to get those same three bills out of the defense bill.	AX-letter AX-names
+L26	long_post.txt	By then, Axios reported, all three were already in the Senate managers' package for the defense bill.	AX-package AX-names Y-date
+L27	long_post.txt	Anthropic, Axios reported, supported them.	R2-A R2-B R2-C
+L28	long_post.txt	It quit, and the group itself gave that fight as the reason.	Y-group AX-group
+L29	long_post.txt	A tech company walked out on the tech lobby.	AX-group
+L30	long_post.txt	Over these three bills.	AX-group AX-names
+L31	long_post.txt	Then I pulled the lobbying reports.	L3-who L2-who FG-who
+L32	long_post.txt	In one, filed by an outside firm for July through September, the client is Anthropic.	FG-who FG-quarter
+L33	long_post.txt	The line of issues names the National Defense Authorization Act.	FG-line
+L34	long_post.txt	Further along the same line: AI OVERWATCH Act.	FG-line
+L35	long_post.txt	The MATCH Act.	FG-line
+L36	long_post.txt	Chip Security Act.	FG-line
+L37	long_post.txt	The essay.	R1-A
+L38	long_post.txt	The walkout.	AX-group
+L39	long_post.txt	The lobbying reports.	R3-A R3-B R3-C
+L40	long_post.txt	The same three bills every time.	R1-A R1-B R1-C R2-A R2-B R2-C R3-A R3-B R3-C R4-A R4-B R4-C
+L41	long_post.txt	Now look at who's cheering.	-
+L42	long_post.txt	Congressman Bill Huizenga is "proud to see the Chip Security Act" in the text.	R6-B P-huiz-name
+L43	long_post.txt	Congressman Michael Baumgartner is "Very pleased" about MATCH.	R6-C P-baum-pleased P-baum-name
+L44	long_post.txt	Not one of the three sponsors' posts mentions Anthropic.	P-none-A P-none-B P-none-C
+L45	long_post.txt	These bills set what American companies can sell abroad, from the chips to the machines that make them.	H-chips H-tools H-10306
+L46	long_post.txt	You can vote for a congressman.	-
+L47	long_post.txt	Nobody gets to vote for Dario Amodei.	-
+L48	long_post.txt	Anthropic's CEO named the bills.	F-ceo R1-A R1-B R1-C
+L49	long_post.txt	The House's text has a version of every one.	R5-A R5-B R5-C
+L50	long_post.txt	Who do you want setting America's chip rules: the people you elect, or an AI company?	-
+L51	long_post.txt	Repo to reproduce this analysis https://github.com/kevinnbass/chip-rules-record/tree/main/figures/three_chip_acts_in_the_defense_bill	-

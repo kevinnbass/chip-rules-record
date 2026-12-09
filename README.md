@@ -1,4 +1,4 @@
-# The chip rules and what they cost: the record behind twelve figures
+# The chip rules and what they cost: the record behind fifteen figures
 
 Figures on the U.S. export controls on chips and chipmaking tools, China's controls on minerals, and what each side's rules did, built from public records (the Federal Register, Census Bureau and China Customs statistics, company filings, government reports, published articles), with the records, sources, build scripts and checks to rebuild each figure. `chip-rules-record` is a working name.
 
@@ -108,6 +108,30 @@ A card of the license section of Sen. Jim Banks's AI OVERWATCH Act in four texts
 
 Record: 32 cells and 70 facts from 6 sources, each cell's and fact's words found again in its text; 73 drawn strings and marks and 49 statements, each tied to its cells or facts. [REPRODUCE](figures/overwatch_in_the_defense_bill/REPRODUCE.md) · [AUDIT](figures/overwatch_in_the_defense_bill/AUDIT.md) · [LIMITS](figures/overwatch_in_the_defense_bill/LIMITS.md)
 
+### The Chip Security Act, text by text
+
+![The Chip Security Act, text by text](figures/chip_security_act_in_the_defense_bill/figure.png)
+
+A card of the Chip Security Act in four texts, provision by provision: S. 1705 (Sen. Cotton, May 8, 2025) and H.R. 3447 (Rep. Huizenga, May 15, 2025) as introduced, the substitute for H.R. 3447 of the House Foreign Affairs markup of March 26, 2026, and Subtitle A of Title CIII of the defense bill text posted in the House on December 8, 2026. The 2025 bills required location verification; the substitute and the posted text list it as one of four kinds of chip security mechanism and in its place require a mechanism that enables reliable verification of whether a product has been illegally diverted, give one year instead of 180 days, and add a waiver. All four allow a record of each product's location.
+
+Record: 28 cells and 83 facts from 7 sources, each cell's and fact's words found again in its text; 70 drawn strings and marks and 134 statements, each tied to its cells or facts. [REPRODUCE](figures/chip_security_act_in_the_defense_bill/REPRODUCE.md) · [AUDIT](figures/chip_security_act_in_the_defense_bill/AUDIT.md) · [LIMITS](figures/chip_security_act_in_the_defense_bill/LIMITS.md)
+
+### The MATCH Act, text by text
+
+![The MATCH Act, text by text](figures/match_act_in_the_defense_bill/figure.png)
+
+A card of the MATCH Act in four texts, provision by provision: H.R. 8170 as introduced by Mr. Baumgartner (April 2, 2026), S. 4281 as introduced by Mr. Ricketts (April 13, 2026), the substitute Mr. Baumgartner offered to H.R. 8170 for the committee's markup of April 22, 2026 (its pages stamped April 20, 2026), and section 10323 of the defense bill text as posted in the House on December 8, 2026, a bill as introduced. Section 10323 lists all deep ultraviolet immersion photolithography machines by name, as H.R. 8170 and S. 4281 did, and defines them by an export control number, 3B993.f.1, the number by which the substitute listed them without the name; it counts a tool in sufficient volumes at 75 percent of current and reasonably foreseeable demand, where S. 4281 had 75 percent of current demand and the two House texts no percent; it names cryogenic etch and cobalt deposition equipment only for its review to consider, and lists advanced hybrid bonding and thermocompression bonding equipment, which none of the three earlier texts names; it gives 150 days for the rules on U.S. equipment, where the substitute gave 240; and it ends after five years.
+
+Record: 32 cells and 60 facts from 6 sources, each cell's words found again in its text; 83 drawn strings and marks and 65 statements, each tied to its cells or facts. [REPRODUCE](figures/match_act_in_the_defense_bill/REPRODUCE.md) · [AUDIT](figures/match_act_in_the_defense_bill/AUDIT.md) · [LIMITS](figures/match_act_in_the_defense_bill/LIMITS.md)
+
+### Three chip bills, one defense bill
+
+![Three chip bills, one defense bill](figures/three_chip_acts_in_the_defense_bill/figure.png)
+
+A card of three chip bills, the AI OVERWATCH Act, the Chip Security Act and the MATCH Act, side by side. Dario Amodei, the chief executive of Anthropic, urged Congress in November 2026 to pass the three as part of the National Defense Authorization Act; Axios reported on September 8, 2026 that Anthropic supports them; lobbying reports filed for Anthropic name them and state no position; and the defense bill text posted in the House on December 8, 2026, a bill as introduced, holds a version of each: the first at section 10321, the second at sections 10301 to 10306 under its own name, the third at section 10323. Each sponsor says in a post that the bill is in.
+
+Record: 18 cells and 86 facts from 20 sources, each found again in its source, and 43 rows of lobbying reports; 58 drawn strings and marks and 63 statements, each tied to its cells or facts. [REPRODUCE](figures/three_chip_acts_in_the_defense_bill/REPRODUCE.md) · [AUDIT](figures/three_chip_acts_in_the_defense_bill/AUDIT.md) · [LIMITS](figures/three_chip_acts_in_the_defense_bill/LIMITS.md)
+
 ## Claims checked
 
 Eight sentences Chris McGuire published, each beside the public record: his words, the record's words, every source with address, date saved and sha256. [INDEX](claims_checked/INDEX.md)
@@ -122,7 +146,7 @@ Each figure's LIMITS.md says what its tables show, gives word for word the limit
 
 - `figures/<slug>/`: one folder per figure, with its own REPRODUCE.md, AUDIT.md, LIMITS.md and MANIFEST.sha256; each REPRODUCE.md lists every file of its folder and what it is for.
 - `claims_checked/<nn_slug>/`: one folder per claim checked, with README.md, claims.tsv, sources.tsv, card.png and card_elements.tsv; `claims_checked/INDEX.md` lists them; `claims_checked/cards_build/` draws and checks the cards.
-- `sources/sources.tsv`: every source of every figure and claim page here (205 rows), with the figure or claim page that uses it, its public address, the date saved and the sha256 of the copy read.
+- `sources/sources.tsv`: every source of every figure and claim page here (238 rows), with the figure or claim page that uses it, its public address, the date saved and the sha256 of the copy read.
 - `MANIFEST.sha256`: sha256 and size of every file in this tree.
 
 Corrections are welcome as issues: name the figure, and the drawn string (`elements.tsv`) or the record row.

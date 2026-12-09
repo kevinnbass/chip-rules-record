@@ -1,0 +1,84 @@
+fact_id	kind	words	value	source_id	scope	place	control_words	control_place	note
+H-A	found	S. 1705 Introduced in Senate ... May 8, 2025 Mr. Cotton introduced the following bill		s1705-is	whole	line 4			head of column A
+H-B	found	H.R. 3447 Introduced in House ... May 15, 2025 Mr. Huizenga (for himself, Mr. Foster, Mr. Moolenaar, Mr. Krishnamoorthi, Mr. Crawford, Mr. Lieu, Mr. LaHood, and Mr. Gottheimer)		hr3447-ih	whole	line 4			head of column B; Rep. Foster is the second member named
+H-C	found	AMENDMENT IN THE NATURE OF A SUBSTITUTE TO H.R. 3447 OFFERED BY MR. HUIZENGA OF MICHIGAN		hr3447-ans-20260326	whole	line 6			head of column C: the first page of the substitute
+H-C2	found	2026-03-26 ... Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 42 - 0.		hr3447-billstatus	whole	line 24			head of column C: the date of the committee markup
+H-D	found	December 8, 2026 (5:30 p.m.)		house-ndaa27-20261208	raw	line 47			head of column D: the stamp on the pages of the House file
+H-D2	found	Subtitle A-Chip Security Act SEC. 10301. SHORT TITLE		house-ndaa27-20261208	whole	p3796:3			head of column D: the subtitle
+H-C3	found	Foreign Affairs Committee ... Committee Consideration and Mark-up Session Held		hr3447-billstatus	whole	line 18			the committee of the markup
+F-assess-B	found	conduct an assessment to identify what additional mechanisms, if any, should be added		hr3447-ih	whole	line 151			the second stage of the 2025 bill
+H-D3	found	SEC. 10306. REQUIREMENTS FOR CHIP SECURITY MECHANISMS FOR EXPORT, RE-EXPORT, OR IN-COUNTRY TRANSFER		house-ndaa27-20261208	subA	p3806:1			the section with the requirement, the last of the subtitle
+H-D4	found	SEC. 10303. DEFINITIONS. ... CHIP SECURITY MECHANISM		house-ndaa27-20261208	subA	p3797:22			the section with the list of kinds
+F-name-A	found	may be cited as the "Chip Security Act"		s1705-is	whole	line 47			the short title
+F-name-B	found	may be cited as the "Chip Security Act"		hr3447-ih	whole	line 49			the short title
+F-name-C	found	may be cited as the "Chip Security Act"		hr3447-ans-20260326	whole	line 16			the short title
+F-name-D	found	may be cited as the "Chip Security Act"		house-ndaa27-20261208	subA	p3796:5			the short title
+F-class-A	found	a computer or other product classified under Export Control Classification Number 4A090 or 4A003.z		s1705-is	whole	line 95			the covered products: an integrated circuit, a computer or another product
+F-before-A	found	before it is exported, reexported, or in-country transferred to or in a foreign country		s1705-is	whole	line 124			when location verification must be in place
+F-class-B	found	a computer or other product classified under Export Control Classification Number 4A090 or 4A003.z		hr3447-ih	whole	line 97			the covered products: an integrated circuit, a computer or another product
+F-before-B	found	before it is exported, reexported, or in-country transferred to or in a foreign country		hr3447-ih	whole	line 126			when location verification must be in place
+F-kind-a-C	found	periodic on-site audits or inventories		hr3447-ans-20260326	whole	line 88			kind (A) of chip security mechanism
+F-kind-b-C	found	periodic attestations by a U.S.-headquartered entity		hr3447-ans-20260326	whole	line 91			kind (B)
+F-kind-c-C	found	ping-based location verification through a trusted landmark server utilizing secure software- or firmware-enabled mechanisms; or		hr3447-ans-20260326	whole	line 109			kind (C)
+F-kind-a-D	found	periodic on-site audits or inventories		house-ndaa27-20261208	subA	p3798:17			kind (A) of chip security mechanism
+F-kind-b-D	found	periodic attestations by a U.S.-headquartered entity		house-ndaa27-20261208	subA	p3798:20			kind (B)
+F-kind-c-D	found	ping-based location verification through a trusted landmark server utilizing secure software- or firmware-enabled mechanisms; or		house-ndaa27-20261208	subA	p3799:7			kind (C)
+F-kind-d-C	found	various other mechanisms, or combinations of mechanisms, that the Secretary determines		hr3447-ans-20260326	whole	line 113			kind (D)
+F-kind-d-D	found	various other mechanism, or combinations of mechanisms.		house-ndaa27-20261208	subA	p3799:11			kind (D), the last
+F-incl-C	found	or a physical security mechanism, including ... periodic on-site audits		hr3447-ans-20260326	whole	line 87			the list is of kinds included
+F-incl-D	found	has not been illegally diverted to a destination of concern, including ... periodic on-site audits		house-ndaa27-20261208	subA	p3798:15			the list is of kinds included; each must show the product was not diverted
+F-def-A	found	chip security mechanism means a software-, firmware-, or hardware-enabled security mechanism or a physical security mechanism. ... Covered integrated circuit product		s1705-is	whole	line 88			the 2025 definition lists no kinds by name
+F-def-B	found	chip security mechanism means a software-, firmware-, or hardware-enabled security mechanism or a physical security mechanism. ... Covered integrated circuit product		hr3447-ih	whole	line 90			the 2025 definition lists no kinds by name
+F-req-C	found	to be secured by a chip security mechanism that enables reliable verification of whether the product has been illegally diverted to destinations of concern		hr3447-ans-20260326	whole	line 345			what the substitute requires
+F-req-D	found	to be secured by a chip security mechanism that enables reliable verification of whether the product has been illegally diverted to destinations of concern		house-ndaa27-20261208	subA	p3806:13			what the posted text requires
+F-rule-C	found	Nothing in this Act may be construed to direct the Secretary to		hr3447-ans-20260326	whole	line 185			the rules of construction
+F-rule-D	found	Nothing in this subtitle may be construed to direct the Under Secretary		house-ndaa27-20261208	subA	p3801:16			the rules of construction
+F-kill-D	found	such as a kill switch or geofencing mechanism		house-ndaa27-20261208	subA	p3801:22			another rule of construction
+F-recs-D	found	to the extent consistent with the recommendations transmitted pursuant to section 10305		house-ndaa27-20261208	subA	p3806:17			the requirement is tied to the report of section 10305
+F-geo-D	found	may select various chip security mechanisms tailored for different geographical regions and parties		house-ndaa27-20261208	subA	p3806:24			the mechanisms may differ by place
+F-recs-C	found	to the maximum extent practicable		hr3447-ans-20260326	whole	line 348			the substitute's qualifier in the same place
+F-find-C	found	undue burden on United States competitiveness, is inconsistent with the national security interests of the United States, and that		hr3447-ans-20260326	whole	line 689			the three findings for a waiver
+F-find-D	found	undue burden on United States competitiveness, is inconsistent with the national security interests of the United States, and that		house-ndaa27-20261208	subA	p3818:9			the three findings for a waiver
+F-notice-C	found	At least 30 days prior to exercising the waiver		hr3447-ans-20260326	whole	line 705			the notice of a waiver
+F-notice-D	found	Not later than 30 days before the date on which a waiver is issued		house-ndaa27-20261208	subA	p3818:19			the notice of a waiver
+F-committees-C	found	the Committee on Banking, Housing, and Urban Affairs of the Senate; and (B) the Committee on Foreign Affairs of the House of Representatives		hr3447-ans-20260326	whole	line 80			the two committees
+F-committees-D	found	the Committee on Banking, Housing, and Urban Affairs of the Senate; and (B) the Committee on Foreign Affairs of the House of Representatives		house-ndaa27-20261208	subA	p3798:4			the two committees
+F-verify-A	found	verify, in a manner the ... Secretary determines appropriate, the ownership and location of a covered integrated circuit product		s1705-is	whole	line 257			the power to verify location
+F-verify-B	found	verify, in a manner the ... Secretary determines appropriate, the ownership and location of a covered integrated circuit product		hr3447-ih	whole	line 258			the power to verify location
+F-verify-C	found	verify, in a manner the ... Secretary determines appropriate, the ownership and location of a covered integrated circuit product		hr3447-ans-20260326	whole	line 652			the power to verify location
+F-verify-D	found	verify, in a manner the ... Secretary determines appropriate, the ownership and location of a covered integrated circuit product		house-ndaa27-20261208	subA	p3817:4			the power to verify location
+F-viol-A	absent	deemed a violation		s1705-is	whole		shall require any covered integrated circuit product	line 120	no clause making a breach a violation of the Export Control Reform Act
+F-report-A	found	if the person obtains credible information that the product		s1705-is	whole	line 132			what sets off a report in 2025
+F-dc-A	absent	datacenter | data center		s1705-is	whole		shall require any covered integrated circuit product	line 120	no limit to data center products
+F-workload-A	found	workload verification methods		s1705-is	whole	line 178			a method the 2025 assessment had to examine
+F-viol-B	absent	deemed a violation		hr3447-ih	whole		shall require any covered integrated circuit product	line 122	no clause making a breach a violation of the Export Control Reform Act
+F-report-B	found	if the person obtains credible information that the product		hr3447-ih	whole	line 134			what sets off a report in 2025
+F-dc-B	absent	datacenter | data center		hr3447-ih	whole		shall require any covered integrated circuit product	line 122	no limit to data center products
+F-workload-B	found	workload verification methods		hr3447-ih	whole	line 180			a method the 2025 assessment had to examine
+F-viol-C	found	A violation of any provision of this Act ... deemed a violation of the Export Control Reform Act of 2018		hr3447-ans-20260326	whole	line 717			a breach is a violation of the Export Control Reform Act
+F-workload-C	absent	workload verification		hr3447-ans-20260326	whole		shall require any covered integrated circuit product	line 343	the method is not in this text
+F-dc-C	found	designed or marketed for datacenter use are subject to the requirements		hr3447-ans-20260326	whole	line 143			the products are limited to those for data centers
+F-viol-D	found	A violation of any provision of this subtitle ... deemed a violation of the Export Control Reform Act of 2018		house-ndaa27-20261208	subA	p3819:7			a breach is a violation of the Export Control Reform Act
+F-workload-D	absent	workload verification		house-ndaa27-20261208	subA		shall require any covered integrated circuit product	p3806:10	the method is not in this text
+F-dc-D	found	designed or marketed for datacenter use are subject to the requirements		house-ndaa27-20261208	subA	p3800:3			the products are limited to those for data centers
+F-report-C	found	fail to confirm that any covered integrated circuit product has not been illegally diverted		hr3447-ans-20260326	whole	line 390			what sets off a report in the substitute
+F-report-D	found	fails to confirm that a covered integrated circuit product has not been illegally diverted		house-ndaa27-20261208	subA	p3808:18			what sets off a report in the posted text
+F-covered-D	found	3A090, 4A090, 5A002.z		house-ndaa27-20261208	subA	p3799:19			the classes of product in the posted text
+F-geoword-A	absent	geolocation		s1705-is	whole		shall require any covered integrated circuit product	line 120	the post's word is in none of the four texts; their words are location verification
+F-geoword-B	absent	geolocation		hr3447-ih	whole		shall require any covered integrated circuit product	line 122	the post's word is in none of the four texts; their words are location verification
+F-geoword-C	absent	geolocation		hr3447-ans-20260326	whole		shall require any covered integrated circuit product	line 343	the post's word is in none of the four texts; their words are location verification
+F-geoword-D	absent	geolocation		house-ndaa27-20261208	subA		shall require any covered integrated circuit product	p3806:10	the post's word is in none of the four texts; their words are location verification
+F-lvall-D	absent	implement location verification		house-ndaa27-20261208	whole		shall require any covered integrated circuit product	p3806:10	not in the numbered lines of the whole House text either
+F-other-D	found	SEC. 10321. LICENSE REQUIREMENT FOR EXPORTS OF COVERED INTEGRATED CIRCUITS TO COUNTRIES OF CONCERN		house-ndaa27-20261208	whole	p3843:3			the bill holds other chip sections
+P-1	post	I am proud to see the Chip Security Act, my legislation to require geolocation of advanced AI chips,	2130771095678792080@1796850391	huizenga-x-20261209	whole				Rep. Bill Huizenga on X, 2026-12-09 21:06:31 UTC
+P-2	post	included in the export control package in the NDAA.	2130771095678792080@1796850391	huizenga-x-20261209	whole				the same post
+P-3	post	Export controls being included in the NDAA, including my Chip Security Act, is just the beginning.	2130478842783350962@1796780713	foster-x-20261208	whole				Rep. Bill Foster on X, 2026-12-09 01:45:13 UTC
+F-req-A	absent	to be secured by a chip security mechanism		s1705-is	whole		shall require any covered integrated circuit product	line 120	the 2025 text's requirement has no such words; in their place it reads: outfitted with chip security mechanisms that implement location verification
+F-req-B	absent	to be secured by a chip security mechanism		hr3447-ih	whole		shall require any covered integrated circuit product	line 122	the 2025 text's requirement has no such words; in their place it reads: outfitted with chip security mechanisms that implement location verification
+F-outfit-C	absent	outfitted with chip security mechanisms		hr3447-ans-20260326	whole		shall require any covered integrated circuit product	line 343	the 2025 words are not in this text; in their place it reads: to be secured by a chip security mechanism that enables reliable verification
+F-outfit-D	absent	outfitted with chip security mechanisms		house-ndaa27-20261208	subA		shall require any covered integrated circuit product	p3806:10	the 2025 words are not in this text; in their place it reads: to be secured by a chip security mechanism that enables reliable verification
+N-bill-D	found	IN THE HOUSE OF REPRESENTATIVES ... introduced the following bill ... A BILL		house-ndaa27-20261208	raw	line 24			the first page of the House file: the text of a bill, as introduced
+N-geo-D	found	Motor vehicles incorporate advanced information and communications technologies ... including geolocation, operational, and personal information		house-ndaa27-20261208	whole	p3943:14			the one "geolocation" of the whole House text: section 10502, findings, on motor vehicles
+N-cvsa-D	found	TITLE CV-CONNECTED VEHICLE SECURITY ACT OF 2026 SEC. 10501. SHORT TITLE. ... SEC. 10502. FINDINGS.		house-ndaa27-20261208	whole	p3942:15			the title and section of that one "geolocation"
+F-relv-A	absent	reliable verification		s1705-is	whole		shall require any covered integrated circuit product	line 120	the 2025 text has the words "reliable verification" nowhere
+F-relv-B	absent	reliable verification		hr3447-ih	whole		shall require any covered integrated circuit product	line 122	the 2025 text has the words "reliable verification" nowhere

@@ -1,0 +1,59 @@
+element_id	kind	text	rests_on	box
+kicker	string	THREE CHIP BILLS, ONE DEFENSE BILL	kicker R5-A R5-B R5-C	110,90,1081,152
+headline	string	Anthropic's CEO urged Congress to pass three chip bills in the defense bill. A version of each is in the text posted Dec. 8.	headline F-urge F-ceo R5-A R5-B R5-C H-stamp	110,166,2879,581
+subline	string	Dario Amodei, November 2026: "I urge Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security acts as part of the National Defense Authorization Act, which would strengthen chip and semiconductor equipment controls."	subline F-author F-essay-date F-urge F-strengthen F-whole	110,611,2840,797
+head-A	string	AI OVERWATCH Act	head-A F-urge B-name-A	977,860,1603,937
+bill-A	string	S. 4456: Jim Banks	bill-A S-4456 P-banks-name	1107,954,1473,1001
+other-A	string	H.R. 6875: Mast	other-A S-6875	1143,1014,1437,1061
+head-B	string	Chip Security Act	head-B F-urge H-name-B	1652,860,2208,937
+bill-B	string	H.R. 3447: Bill Huizenga	bill-B S-3447 P-huiz-name	1701,954,2159,1001
+other-B	string	S. 1705: Cotton	other-B S-1705	1791,1014,2069,1061
+head-C	string	MATCH Act	head-C F-urge B-name-C	2388,860,2752,937
+bill-C	string	H.R. 8170: Michael Baumgartner	bill-C S-8170 P-baum-name	2264,954,2876,1001
+other-C	string	S. 4281: Ricketts	other-C S-4281	2418,1014,2722,1061
+R1	string	Amodei urged Congress to pass it	R1 F-urge F-author	110,1111,839,1240
+R1-sub	string	Anthropic's CEO, essay of November 2026	R1-sub F-ceo F-essay-date	110,1248,879,1294
+R1-A	mark	filled	R1-A	1220,1175,1360,1315
+R1-B	mark	filled	R1-B	1860,1175,2000,1315
+R1-C	mark	filled	R1-C	2500,1175,2640,1315
+R2	string	Axios: Anthropic supports it	R2 R2-A R2-B R2-C AX-names	110,1442,877,1509
+R2-sub	string	quitting a trade group over it; Sept. 8, 2026	R2-sub AX-group Y-date	110,1517,884,1563
+R2-A	mark	filled	R2-A	1220,1432,1360,1572
+R2-B	mark	filled	R2-B	1860,1432,2000,1572
+R2-C	mark	filled	R2-C	2500,1432,2640,1572
+R3	string	Anthropic's own lobbying reports name it	R3 R3-A R3-B R3-C L3-who	110,1644,811,1773
+R3-sub	string	names it; states no position	R3-sub L2-noposition L3-noposition	110,1781,601,1826
+R3-A	numbers	H.R. 6875	R3-A	1161,1672,1419,1736
+R3-A-note	string	2026, Q1 to Q3	R3-A-note R3-A	1149,1750,1431,1798
+R3-B	numbers	S. 1705	R3-B	1836,1672,2024,1736
+R3-B-note	string	2026, Q2 and Q3	R3-B-note R3-B	1768,1750,2092,1798
+R3-C	numbers	H.R. 8170: Q2 and Q3; S. 4281: Q3	R3-C	2304,1646,2836,1762
+R3-C-note	string	2026	R3-C-note R3-C	2521,1776,2619,1824
+R4	string	Outside firms' reports for Anthropic name it	R4 R4-A R4-B R4-C FG-who	110,1884,803,2013
+R4-sub	string	names it; states no position	R4-sub FG-noposition AQ-noposition	110,2021,601,2066
+R4-A	numbers	H.R. 6875: Q1 to Q3; S. 4456: Q2 and Q3	R4-A	1046,1886,1534,2002
+R4-A-note	string	2026	R4-A-note R4-A	1241,2016,1339,2064
+R4-B	numbers	H.R. 3447, S. 1705	R4-B	1693,1912,2167,1976
+R4-B-note	string	2026, Q2 and Q3	R4-B-note R4-B	1768,1990,2092,2038
+R4-C	numbers	H.R. 8170, S. 4281	R4-C	2335,1912,2805,1976
+R4-C-note	string	2026, Q2 and Q3	R4-C-note R4-C	2408,1990,2732,2038
+R5	string	In the defense bill text	R5 R5-A R5-B R5-C	134,2170,736,2237
+R5-sub	string	posted in the House, Dec. 8, 2026	R5-sub H-stamp H-introduced	134,2245,747,2290
+R5-A	section	Sec. 10321	R5-A	1117,2159,1463,2239
+R5-A-note	string	not by name	R5-A-note H-noname-A H-same-A B-same-A	1173,2253,1407,2301
+R5-B	section	Secs. 10301-10306	R5-B	1714,2122,2146,2276
+R5-B-note	string	by name	R5-B-note H-name-B	1849,2290,2011,2338
+R5-C	section	Sec. 10323	R5-C	2390,2159,2750,2239
+R5-C-note	string	not by name	R5-C-note H-noname-C H-same-C B-same-C	2453,2253,2687,2301
+R6	string	Its sponsor says it is in	R6 R6-A R6-B R6-C	110,2465,729,2532
+R6-sub	string	each in a post on X	R6-sub R6-A R6-B R6-C	110,2540,454,2585
+R6-A	quote	"Includes my Overwatch bill"	R6-A	1100,2436,1480,2552
+R6-A-note	string	Banks, Dec. 8	R6-A-note R6-A P-banks-name	1160,2566,1420,2614
+R6-B	quote	"included in the export control package in the NDAA"	R6-B	1651,2407,2209,2581
+R6-B-note	string	Huizenga, Dec. 9	R6-B-note R6-B P-huiz-name	1768,2595,2092,2643
+R6-C	quote	"is in the draft National Defense Authorization Act bill"	R6-C	2290,2407,2850,2581
+R6-C-note	string	Baumgartner, Dec. 8	R6-C-note R6-C P-baum-name	2376,2595,2764,2643
+foot-1	string	The House text as posted Dec. 8, 2026: a bill as introduced.	foot-1 H-stamp H-introduced	110,2711,1325,2761
+foot-2	string	Sources: Amodei, "We Must Pace the Frontier, Part 2" (darioamodei.com); Axios, Sept. 8, 2026; lobbying reports through Q3 2026 (lda.gov); the six bills as introduced (govinfo.gov); the defense bill text (docs.house.gov); the sponsors' posts on X.	foot-2 F-essay-date Y-date L3-quarter H-stamp	110,2767,2840,2846
+foot-3	string	Made by scripts and AI models; not checked by a person.	foot-3	110,2850,978,2888
+R1-links	string	his essay links the House bills: H.R. 6875, H.R. 3447, H.R. 8170	R1-links F-link-A F-link-B F-link-C	110,1298,775,1379

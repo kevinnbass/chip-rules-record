@@ -1,0 +1,41 @@
+string_id	kind	text	rests_on
+kicker	kicker	THREE CHIP BILLS, ONE DEFENSE BILL	R5-A R5-B R5-C
+headline	headline	Anthropic's CEO urged Congress to pass three chip bills in the defense bill. A version of each is in the text posted Dec. 8.	F-urge F-ceo R5-A R5-B R5-C H-stamp
+subline	subline	Dario Amodei, November 2026: "I urge Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security acts as part of the National Defense Authorization Act, which would strengthen chip and semiconductor equipment controls."	F-author F-essay-date F-urge F-strengthen F-whole
+head-A	head	AI OVERWATCH Act	F-urge B-name-A
+head-B	head	Chip Security Act	F-urge H-name-B
+head-C	head	MATCH Act	F-urge B-name-C
+bill-A	sponsor	S. 4456: Jim Banks	S-4456 P-banks-name
+bill-B	sponsor	H.R. 3447: Bill Huizenga	S-3447 P-huiz-name
+bill-C	sponsor	H.R. 8170: Michael Baumgartner	S-8170 P-baum-name
+other-A	sponsor	H.R. 6875: Mast	S-6875
+other-B	sponsor	S. 1705: Cotton	S-1705
+other-C	sponsor	S. 4281: Ricketts	S-4281
+R1	row	Amodei urged Congress to pass it	F-urge F-author
+R1-sub	row-sub	Anthropic's CEO, essay of November 2026	F-ceo F-essay-date
+R2	row	Axios: Anthropic supports it	R2-A R2-B R2-C AX-names
+R2-sub	row-sub	quitting a trade group over it; Sept. 8, 2026	AX-group Y-date
+R3	row	Anthropic's own lobbying reports name it	R3-A R3-B R3-C L3-who
+R3-sub	row-sub	names it; states no position	L2-noposition L3-noposition
+R4	row	Outside firms' reports for Anthropic name it	R4-A R4-B R4-C FG-who
+R4-sub	row-sub	names it; states no position	FG-noposition AQ-noposition
+R5	row	In the defense bill text	R5-A R5-B R5-C
+R5-sub	row-sub	posted in the House, Dec. 8, 2026	H-stamp H-introduced
+R6	row	Its sponsor says it is in	R6-A R6-B R6-C
+R6-sub	row-sub	each in a post on X	R6-A R6-B R6-C
+R3-A-note	note	2026, Q1 to Q3	R3-A
+R3-B-note	note	2026, Q2 and Q3	R3-B
+R3-C-note	note	2026	R3-C
+R4-A-note	note	2026	R4-A
+R4-B-note	note	2026, Q2 and Q3	R4-B
+R4-C-note	note	2026, Q2 and Q3	R4-C
+R5-A-note	note	not by name	H-noname-A H-same-A B-same-A
+R5-B-note	note	by name	H-name-B
+R5-C-note	note	not by name	H-noname-C H-same-C B-same-C
+R6-A-note	note	Banks, Dec. 8	R6-A P-banks-name
+R6-B-note	note	Huizenga, Dec. 9	R6-B P-huiz-name
+R6-C-note	note	Baumgartner, Dec. 8	R6-C P-baum-name
+foot-1	foot	The House text as posted Dec. 8, 2026: a bill as introduced.	H-stamp H-introduced
+foot-2	foot	Sources: Amodei, "We Must Pace the Frontier, Part 2" (darioamodei.com); Axios, Sept. 8, 2026; lobbying reports through Q3 2026 (lda.gov); the six bills as introduced (govinfo.gov); the defense bill text (docs.house.gov); the sponsors' posts on X.	F-essay-date Y-date L3-quarter H-stamp
+foot-3	foot	Made by scripts and AI models; not checked by a person.	
+R1-links	row-sub	his essay links the House bills: H.R. 6875, H.R. 3447, H.R. 8170	F-link-A F-link-B F-link-C

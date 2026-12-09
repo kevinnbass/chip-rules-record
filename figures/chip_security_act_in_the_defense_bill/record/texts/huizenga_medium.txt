@@ -1,0 +1,21 @@
+[YOUR FIRST LINE]
+
+On Dec. 9, Rep. Bill Huizenga said the defense bill includes the Chip Security Act, "my legislation to require geolocation of advanced AI chips". So I opened the text posted in the House and read it.
+
+The name is there. Subtitle A, Chip Security Act. Now look for the requirement.
+
+Start with his own bill, from May 2025. It called for covered products to carry "chip security mechanisms that implement location verification". That's a requirement.
+
+Now the defense bill. It calls for a chip security mechanism, and then it gives you the kinds. Audits or inventories. Attestations. Location verification. Or other mechanisms.
+
+His requirement became one item on a list of four.
+
+But that isn't all. The deadline went from 180 days to a year. A second round of mechanisms, if found appropriate, went from required to optional. And a waiver came in.
+
+So who changed it? Look at the substitute that went to the Foreign Affairs Committee in March 2026. The location requirement is out. The list is in. It was offered by Bill Huizenga.
+
+The defense bill follows that text. The name made it in. The location requirement did not.
+
+You can read section 10303 yourself.
+
+Congressman Huizenga, your 2025 bill required location verification. Your 2026 substitute made it one item on a list. Which one are you proud to see?

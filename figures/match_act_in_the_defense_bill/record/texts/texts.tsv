@@ -1,0 +1,4 @@
+file	sha256	bytes	what
+claim.txt	a4c41402a461b88bf04189bc9cd36f353fd9efb28c05557b0ad1daa713945d89	276	the short claim, word for word as checked by the scripts here
+medium.txt	952db88e9a572bfe8d68f10fa91da1bec4d88ed6f397b2b4c29948d65fcb0734	1805	the medium text, word for word as checked by the scripts here (its first line is left to the writer: [YOUR FIRST LINE]); its closing question is put to the member
+medium__closing_question_to_readers.txt	f9a20f080143b4e50c7dfb91d1d9d24569ca772b7a48aaaae80368d4b351d636	1780	the same medium text with its closing question put to the readers

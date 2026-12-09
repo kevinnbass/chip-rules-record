@@ -1,0 +1,66 @@
+claim_id	text_of	sentence	rests_on
+K01	card	The defense bill lists all deep ultraviolet immersion machines.	T02 R1-D H-D2
+K02	card	On the 75 percent test it follows the Senate bill.	T02 R2-A R2-B R2-C R2-D C45 H-B
+K03	card	Congressman Michael Baumgartner on X, Dec. 8, 2026: "Very pleased that my MATCH act bill - to keep the world's most advanced microchip manufacturing equipment from being sold to China - is in the draft National Defense Authorization Act bill that has been released."	T03 P-name P-1 P-2 P-3
+K10	card-row	Row R1 (Lists all deep ultraviolet immersion machines): in H.R. 8170 as introduced, S. 4281 and section 10323; by number in his substitute.	R1-A R1-B R1-C R1-D T30 H-A H-B H-C H-C2 H-D2
+K11	card-row	Row R2 (Volume test, as a share of demand): none in H.R. 8170 as introduced, 75 percent in S. 4281, none in his substitute, 75 percent in section 10323.	R2-A R2-B R2-C R2-D T32 H-A H-B H-C H-C2 H-D2
+K12	card-row	Row R3 (Lists cryogenic etch and cobalt deposition tools): in H.R. 8170 as introduced and S. 4281; not in his substitute or section 10323.	R3-A R3-B R3-C R3-D T34 H-A H-B H-C H-C2 H-D2
+K13	card-row	Row R4 (Names them only for the review to consider): in section 10323; not in H.R. 8170 as introduced, S. 4281 or his substitute.	R4-A R4-B R4-C R4-D T36 H-A H-B H-C H-C2 H-D2
+K14	card-row	Row R5 (Lists advanced hybrid and thermocompression bonding tools): in section 10323; not in H.R. 8170 as introduced, S. 4281 or his substitute.	R5-A R5-B R5-C R5-D T38 H-A H-B H-C H-C2 H-D2
+K15	card-row	Row R6 (Days until the rules on U.S. equipment): 150 days in H.R. 8170 as introduced, 150 days in S. 4281, 240 days in his substitute, 150 days in section 10323.	R6-A R6-B R6-C R6-D T40 H-A H-B H-C H-C2 H-D2
+K16	card-row	Row R7 (An ally that does not match: U.S. controls on its equipment): in H.R. 8170 as introduced, S. 4281, his substitute and section 10323.	R7-A R7-B R7-C R7-D T42 H-A H-B H-C H-C2 H-D2
+K17	card-row	Row R8 (Ends after five years): in H.R. 8170 as introduced, his substitute and section 10323; not in S. 4281.	R8-A R8-B R8-C R8-D T44 H-A H-B H-C H-C2 H-D2
+K20	card	Section 10323 only; the bill has other chip sections.	T52 H-D2 F-other-D
+K21	card	The House text as posted Dec. 8, 2026: a bill as introduced.	T52 H-D F-introduced-D
+Q01	claim.txt	Michael Baumgartner wrote that his MATCH Act is "to keep the world's most advanced microchip manufacturing equipment from being sold to China".	P-name P-1 P-2
+Q02	claim.txt	The defense text lists "all deep ultraviolet immersion photolithography machines" and sets a 75 percent test his House bill lacked.	R1-D R2-D R2-A H-A H-D2
+M01	medium.txt	On Dec. 8, Congressman Michael Baumgartner wrote that his MATCH Act, "to keep the world's most advanced microchip manufacturing equipment from being sold to China", is in the draft defense bill.	P-name P-1 P-2 P-3
+M02	medium.txt	So I read section 10323 of the House text beside his two texts and the Senate bill.	H-D2 H-D H-A F-name-A F-name-B
+M03	medium.txt	The mechanism is there.	R7-A R7-D S51 S53
+M04	medium.txt	Allies are asked to match U.S. controls, and U.S. controls reach the equipment of an ally that does not.	S51 R7-D
+M05	medium.txt	The name MATCH Act is not in the text.	F-name-D C55
+M06	medium.txt	Start with the machines.	-
+M07	medium.txt	The section lists "all deep ultraviolet immersion photolithography machines".	R1-D C44
+M09	medium.txt	His first bill named those machines too.	R1-A H-A
+M10	medium.txt	His committee substitute listed them only by number.	R1-C F-excl-C F-excl-D R1-D H-C2
+M11	medium.txt	Now the test.	-
+M12	medium.txt	The section says its equipment "must be" equipment for which Commerce and State determine three things: no country of concern makes it in sufficient volumes with comparable capabilities, it enables advanced-node chips, and it warrants controls.	F-mustbe-D F-determine-D F-joint-D F-suff-D F-adv-D F-warrants-D F-andlist-D H-D2
+M13	medium.txt	And sufficient volumes has a number.	R2-D S58
+M14	medium.txt	Enough "to meet 75 percent of current and reasonably foreseeable demand from countries of concern."	R2-D S58
+M15	medium.txt	So the line is not only how advanced a tool is, but how much of it a country of concern makes.	F-adv-D F-suff-D R2-D F-cocdef-D
+M17	medium.txt	His House texts said high volume, with no percent.	F-highvol-A F-highvol-C R2-A R2-C
+M18	medium.txt	The 75 percent is in the Senate bill, and the defense text follows it.	R2-B R2-D C45
+M20	medium.txt	Tools moved.	R3-A R3-D R4-D R5-D
+M21	medium.txt	His first bill covered cryogenic etch and cobalt deposition equipment at a minimum.	R3-A H-A
+M22	medium.txt	The section names them only for a review to consider.	R4-D R3-D S50 H-D2
+M22b	medium.txt	It lists advanced hybrid bonding and thermocompression bonding equipment, new to the list.	R5-A R5-B R5-C R5-D F-bonding-D
+M23	medium.txt	Then the clock.	-
+M24	medium.txt	His substitute gave 240 days for the rules on U.S. equipment.	R6-C H-C2
+M25	medium.txt	The section gives 150, as his first bill did.	R6-D R6-A
+M26	medium.txt	You can read section 10323 yourself.	H-D2
+M27	medium.txt	Congressman Baumgartner, should the line be how advanced a tool is, or how much of it a country of concern makes?	P-name F-cocdef-D
+N01	medium__closing_question_to_readers.txt	On Dec. 8, Congressman Michael Baumgartner wrote that his MATCH Act, "to keep the world's most advanced microchip manufacturing equipment from being sold to China", is in the draft defense bill.	P-name P-1 P-2 P-3
+N02	medium__closing_question_to_readers.txt	So I read section 10323 of the House text beside his two texts and the Senate bill.	H-D2 H-D H-A F-name-A F-name-B
+N03	medium__closing_question_to_readers.txt	The mechanism is there.	R7-A R7-D S51 S53
+N04	medium__closing_question_to_readers.txt	Allies are asked to match U.S. controls, and U.S. controls reach the equipment of an ally that does not.	S51 R7-D
+N05	medium__closing_question_to_readers.txt	The name MATCH Act is not in the text.	F-name-D C55
+N06	medium__closing_question_to_readers.txt	Start with the machines.	-
+N07	medium__closing_question_to_readers.txt	The section lists "all deep ultraviolet immersion photolithography machines".	R1-D C44
+N09	medium__closing_question_to_readers.txt	His first bill named those machines too.	R1-A H-A
+N10	medium__closing_question_to_readers.txt	His committee substitute listed them only by number.	R1-C F-excl-C F-excl-D R1-D H-C2
+N11	medium__closing_question_to_readers.txt	Now the test.	-
+N12	medium__closing_question_to_readers.txt	The section says its equipment "must be" equipment for which Commerce and State determine three things: no country of concern makes it in sufficient volumes with comparable capabilities, it enables advanced-node chips, and it warrants controls.	F-mustbe-D F-determine-D F-joint-D F-suff-D F-adv-D F-warrants-D F-andlist-D H-D2
+N13	medium__closing_question_to_readers.txt	And sufficient volumes has a number.	R2-D S58
+N14	medium__closing_question_to_readers.txt	Enough "to meet 75 percent of current and reasonably foreseeable demand from countries of concern."	R2-D S58
+N15	medium__closing_question_to_readers.txt	So the line is not only how advanced a tool is, but how much of it a country of concern makes.	F-adv-D F-suff-D R2-D F-cocdef-D
+N17	medium__closing_question_to_readers.txt	His House texts said high volume, with no percent.	F-highvol-A F-highvol-C R2-A R2-C
+N18	medium__closing_question_to_readers.txt	The 75 percent is in the Senate bill, and the defense text follows it.	R2-B R2-D C45
+N20	medium__closing_question_to_readers.txt	Tools moved.	R3-A R3-D R4-D R5-D
+N21	medium__closing_question_to_readers.txt	His first bill covered cryogenic etch and cobalt deposition equipment at a minimum.	R3-A H-A
+N22	medium__closing_question_to_readers.txt	The section names them only for a review to consider.	R4-D R3-D S50 H-D2
+N22b	medium__closing_question_to_readers.txt	It lists advanced hybrid bonding and thermocompression bonding equipment, new to the list.	R5-A R5-B R5-C R5-D F-bonding-D
+N23	medium__closing_question_to_readers.txt	Then the clock.	-
+N24	medium__closing_question_to_readers.txt	His substitute gave 240 days for the rules on U.S. equipment.	R6-C H-C2
+N25	medium__closing_question_to_readers.txt	The section gives 150, as his first bill did.	R6-D R6-A
+N26	medium__closing_question_to_readers.txt	You can read section 10323 yourself.	H-D2
+N27	medium__closing_question_to_readers.txt	Should the line be how advanced a tool is, or how much of it a country of concern makes?	-

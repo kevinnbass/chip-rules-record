@@ -146,6 +146,42 @@ Its last line:
 reproduce: PASS
 ```
 
+## The Chip Security Act, text by text
+
+```sh
+(cd figures/chip_security_act_in_the_defense_bill && python3 -I -B build/reproduce.py --out rebuilt --fonts /usr/share/fonts/opentype/inter)
+```
+
+Its last line:
+
+```text
+reproduce: PASS
+```
+
+## The MATCH Act, text by text
+
+```sh
+(cd figures/match_act_in_the_defense_bill && python3 -I -B build/reproduce.py --out rebuilt --fonts /usr/share/fonts/opentype/inter)
+```
+
+Its last line:
+
+```text
+reproduce: PASS
+```
+
+## Three chip bills, one defense bill
+
+```sh
+(cd figures/three_chip_acts_in_the_defense_bill && python3 -I -B build/reproduce.py --out rebuilt --fonts /usr/share/fonts/opentype/inter)
+```
+
+Its last line:
+
+```text
+reproduce: PASS
+```
+
 ## Check the tree
 
 Every file of the tree is listed in `MANIFEST.sha256` as `<sha256>  <bytes>  <path>`; each figure folder has its own `MANIFEST.sha256` too.

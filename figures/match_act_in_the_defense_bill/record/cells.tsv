@@ -1,0 +1,33 @@
+cell_id	row	column	mark	value	words	source_id	scope	place	control_words	control_place	comparison_row
+R1-A	R1	A	filled		includes, at a minimum ... all deep ultraviolet immersion photolithography machines	hr8170-ih	whole	line 380			
+R1-B	R1	B	filled		includes, at a minimum ... all deep ultraviolet immersion photolithography machines	s4281-is	whole	line 376			C44
+R1-C	R1	C	word	by number	equipment meeting the parameters of Export Control Classification Number 3B993.f.1 (excluding the parameters described in 3B993.f.1.b.2), as in effect on January 1, 2026	hr8170-ans-20260420	whole	line 688			
+R1-D	R1	D	filled		includes ... all deep ultraviolet immersion photolithography machines (defined as equipment meeting the parameters of Export Control Classification Number 3B993.f.1	house-ndaa27-20261208	sec10323	p3871:10			C44
+R2-A	R2	A	hollow		75 percent | current demand	hr8170-ih	whole		no country of concern produces in high volume and with capabilities comparable	line 375	
+R2-B	R2	B	number	75	in volumes sufficient to meet 75 percent of current demand from all countries of concern	s4281-is	whole	line 400			C45
+R2-C	R2	C	hollow		75 percent | current demand	hr8170-ans-20260420	whole		no country of concern produces in high volume and with capabilities comparable	line 661	
+R2-D	R2	D	number	75	demonstrated through actual, sustained production volumes to be sufficient both to meet 75 percent of current and reasonably foreseeable demand from countries of concern	house-ndaa27-20261208	sec10323	p3888:4			C45
+R3-A	R3	A	filled		includes, at a minimum ... cryogenic etch equipment, and cobalt deposition equipment, regardless of overlay or other performance characteristics	hr8170-ih	whole	line 380			
+R3-B	R3	B	filled		includes, at a minimum ... cryogenic etch equipment, and cobalt deposition equipment	s4281-is	whole	line 376			C47
+R3-C	R3	C	hollow		cryogenic | cobalt	hr8170-ans-20260420	whole		includes, at a minimum	line 665	
+R3-D	R3	D	hollow		cryogenic | cobalt	house-ndaa27-20261208	sec10323_list		advanced through silicon via deposition and etch tools	p3871:22	
+R4-A	R4	A	hollow		consideration	hr8170-ih	whole		jointly conduct a review	line 108	
+R4-B	R4	B	hollow		consideration	s4281-is	whole		jointly conduct a review	line 101	
+R4-C	R4	C	hollow		consideration	hr8170-ans-20260420	whole		shall jointly conduct a review	line 82	
+R4-D	R4	D	filled		shall include consideration of through silicon via deposition and etch tools, cryogenic etch equipment, cobalt deposition equipment	house-ndaa27-20261208	sec10323	p3872:4			C47
+R5-A	R5	A	hollow		bonding	hr8170-ih	whole		includes, at a minimum	line 380	
+R5-B	R5	B	hollow		bonding	s4281-is	whole		includes, at a minimum	line 376	
+R5-C	R5	C	hollow		bonding	hr8170-ans-20260420	whole		includes, at a minimum	line 665	
+R5-D	R5	D	filled		includes ... advanced hybrid bonding and thermocompression bonding equipment	house-ndaa27-20261208	sec10323_list	p3871:10			
+R6-A	R6	A	number	150	Not later than 150 days after the enactment of this Act, and annually thereafter, the covered agency heads shall publish regulations	hr8170-ih	whole	line 147			
+R6-B	R6	B	number	150	Not later than 150 days after the date of the enactment of this Act, and annually thereafter, the Secretary of Commerce	s4281-is	whole	line 143			C51
+R6-C	R6	C	number	240	Not later than 240 days after the date of the enactment of this Act, and annually thereafter, the Secretary shall publish regulations	hr8170-ans-20260420	whole	line 222			
+R6-D	R6	D	number	150	Not later than 150 days after the date of the enactment of this Act, and annually thereafter for five years	house-ndaa27-20261208	sec10323	p3875:2			C51
+R7-A	R7	A	filled		Unless the covered agency heads provide the certification ... shall issue regulations that ... establish U.S. jurisdiction over	hr8170-ih	whole	line 174			
+R7-B	R7	B	filled		For each allied supplier country for which the covered agency heads submitted a certification ... shall issue regulations that ... establish jurisdiction over	s4281-is	whole	line 180			
+R7-C	R7	C	filled		Unless the covered agency heads provide the certification ... the Secretary shall impose United States controls on or establish United States jurisdiction over	hr8170-ans-20260420	whole	line 266			
+R7-D	R7	D	filled		for any allied supplier country for which a certification is submitted ... shall issue regulations ... establish United States jurisdiction over key chokepoint semiconductor manufacturing equipment	house-ndaa27-20261208	sec10323	p3875:24			
+R8-A	R8	A	filled		This Act shall cease to have effect on the date that is 5 years after the date of the enactment	hr8170-ih	whole	line 270			
+R8-B	R8	B	hollow		cease to have effect | sunset	s4281-is	whole		SEC. 3. REPORT AND APPLICATION OF CONTROLS	line 96	C53
+R8-C	R8	C	filled		This Act shall cease to have effect beginning on the date that is five years after the date of the enactment	hr8170-ans-20260420	whole	line 498			
+R8-D	R8	D	filled		This section shall cease to have effect beginning on the date that is five years after the date of the enactment	house-ndaa27-20261208	sec10323	p3882:22			C53

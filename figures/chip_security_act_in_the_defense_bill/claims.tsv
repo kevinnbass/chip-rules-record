@@ -1,0 +1,135 @@
+claim_id	text_of	sentence	rests_on
+K01	card	Huizenga's 2025 bill required location verification.	T02 H-B R1-B
+K02	card	His 2026 substitute did not.	T02b H-C H-C2 R1-C
+K02c	card	The defense bill follows the substitute.	T02c R1-C R1-D R2-C R2-D R3-C R3-D R4-C R4-D R5-C R5-D R6-C R6-D R7-C R7-D
+K03	card	Rep. Bill Huizenga on X, Dec. 9, 2026: "I am proud to see the Chip Security Act, my legislation to require geolocation of advanced AI chips, included in the export control package in the NDAA."	T03 P-1 P-2
+K10	card-row	Row R1 (Requires location verification): in S. 1705 and H.R. 3447; not in the substitute or Subtitle A of the defense bill text.	R1-A R1-B R1-C R1-D T30 H-A H-B H-C H-D
+K11	card-row	Row R2 (Lists location verification as one of four kinds of mechanism): in the substitute and Subtitle A of the defense bill text; not in S. 1705 or H.R. 3447.	R2-A R2-B R2-C R2-D T32 H-A H-B H-C H-D
+K12	card-row	Row R3 (No mandate for hardware changes to verify location): in the substitute and Subtitle A of the defense bill text; not in S. 1705 or H.R. 3447.	R3-A R3-B R3-C R3-D T34 H-A H-B H-C H-D
+K13	card-row	Row R4 (Deadline for the primary requirement): 180 days in S. 1705, 180 days in H.R. 3447, 1 year in the substitute, 1 year in Subtitle A of the defense bill text.	R4-A R4-B R4-C R4-D T36 H-A H-B H-C H-D
+K14	card-row	Row R5 (More mechanisms, if found appropriate): shall in S. 1705, shall in H.R. 3447, may in the substitute, may in Subtitle A of the defense bill text.	R5-A R5-B R5-C R5-D T38 H-A H-B H-C H-D
+K15	card-row	Row R6 (Requirements can be waived): in the substitute and Subtitle A of the defense bill text; not in S. 1705 or H.R. 3447.	R6-A R6-B R6-C R6-D T40 H-A H-B H-C H-D
+K16	card-row	Row R7 (Allows a record of each covered product's location): in S. 1705, H.R. 3447, the substitute and Subtitle A of the defense bill text.	R7-A R7-B R7-C R7-D T42 H-A H-B H-C H-D
+K20	card	Sections 10301 to 10306 only; the bill has other chip sections.	T52 H-D2 H-D3 F-other-D
+K21	card	The House text as posted Dec. 8, 2026: a bill as introduced.	T52 H-D N-bill-D
+K22	card	instead: a mechanism to verify it was not diverted	T44 R1-C R1-D F-req-C F-req-D F-outfit-C F-outfit-D
+A01	huizenga_claim.txt	Rep. Bill Huizenga says the defense bill includes his "legislation to require geolocation of advanced AI chips".	P-1 P-2
+A02	huizenga_claim.txt	His 2025 bill required location verification, within 180 days.	H-B R1-B R4-B
+A03	huizenga_claim.txt	The posted text lists it as one of four kinds of mechanism, and gives a year.	H-D R1-D R4-D R2-D F-kind-a-D F-kind-b-D F-kind-c-D F-kind-d-D
+B01	huizenga_medium.txt	On Dec. 9, Rep. Bill Huizenga said the defense bill includes the Chip Security Act, "my legislation to require geolocation of advanced AI chips".	P-1 P-2
+B02	huizenga_medium.txt	So I opened the text posted in the House and read it.	H-D
+B03	huizenga_medium.txt	The name is there.	F-name-D H-D2
+B04	huizenga_medium.txt	Subtitle A, Chip Security Act.	H-D2
+B05	huizenga_medium.txt	Now look for the requirement.	-
+B06	huizenga_medium.txt	Start with his own bill, from May 2025.	H-B
+B07	huizenga_medium.txt	It called for covered products to carry "chip security mechanisms that implement location verification".	R1-B
+B08	huizenga_medium.txt	That's a requirement.	R1-B
+B09	huizenga_medium.txt	Now the defense bill.	-
+B10	huizenga_medium.txt	It calls for a chip security mechanism, and then it gives you the kinds.	F-req-D F-incl-D
+B11	huizenga_medium.txt	Audits or inventories.	F-kind-a-D
+B12	huizenga_medium.txt	Attestations.	F-kind-b-D
+B13	huizenga_medium.txt	Location verification.	F-kind-c-D
+B14	huizenga_medium.txt	Or other mechanisms.	F-kind-d-D
+B15	huizenga_medium.txt	His requirement became one item on a list of four.	R1-B R1-D R2-D F-kind-a-D F-kind-b-D F-kind-c-D F-kind-d-D
+B16	huizenga_medium.txt	But that isn't all.	-
+B17	huizenga_medium.txt	The deadline went from 180 days to a year.	R4-B R4-D
+B18	huizenga_medium.txt	A second round of mechanisms, if found appropriate, went from required to optional.	R5-B R5-D
+B19	huizenga_medium.txt	And a waiver came in.	R6-B R6-D
+B20	huizenga_medium.txt	So who changed it?	-
+B21	huizenga_medium.txt	Look at the substitute that went to the Foreign Affairs Committee in March 2026.	H-C H-C2 H-C3
+B22	huizenga_medium.txt	The location requirement is out.	R1-C
+B23	huizenga_medium.txt	The list is in.	R2-C
+B24	huizenga_medium.txt	It was offered by Bill Huizenga.	H-C
+B25	huizenga_medium.txt	The defense bill follows that text.	R1-C R1-D R2-C R2-D R3-C R3-D R4-C R4-D R5-C R5-D R6-C R6-D R7-C R7-D
+B26	huizenga_medium.txt	The name made it in.	F-name-D
+B27	huizenga_medium.txt	The location requirement did not.	R1-D
+B28	huizenga_medium.txt	You can read section 10303 yourself.	H-D4
+B29	huizenga_medium.txt	Congressman Huizenga, your 2025 bill required location verification.	H-B R1-B
+B30	huizenga_medium.txt	Your 2026 substitute made it one item on a list.	H-C H-C2 R1-C R2-C
+B31	huizenga_medium.txt	Which one are you proud to see?	P-1
+C01	huizenga_medium__closing_question_to_readers.txt	On Dec. 9, Rep. Bill Huizenga said the defense bill includes the Chip Security Act, "my legislation to require geolocation of advanced AI chips".	P-1 P-2
+C02	huizenga_medium__closing_question_to_readers.txt	So I opened the text posted in the House and read it.	H-D
+C03	huizenga_medium__closing_question_to_readers.txt	The name is there.	F-name-D H-D2
+C04	huizenga_medium__closing_question_to_readers.txt	Subtitle A, Chip Security Act.	H-D2
+C05	huizenga_medium__closing_question_to_readers.txt	Now look for the requirement.	-
+C06	huizenga_medium__closing_question_to_readers.txt	Start with his own bill, from May 2025.	H-B
+C07	huizenga_medium__closing_question_to_readers.txt	It called for covered products to carry "chip security mechanisms that implement location verification".	R1-B
+C08	huizenga_medium__closing_question_to_readers.txt	That's a requirement.	R1-B
+C09	huizenga_medium__closing_question_to_readers.txt	Now the defense bill.	-
+C10	huizenga_medium__closing_question_to_readers.txt	It calls for a chip security mechanism, and then it gives you the kinds.	F-req-D F-incl-D
+C11	huizenga_medium__closing_question_to_readers.txt	Audits or inventories.	F-kind-a-D
+C12	huizenga_medium__closing_question_to_readers.txt	Attestations.	F-kind-b-D
+C13	huizenga_medium__closing_question_to_readers.txt	Location verification.	F-kind-c-D
+C14	huizenga_medium__closing_question_to_readers.txt	Or other mechanisms.	F-kind-d-D
+C15	huizenga_medium__closing_question_to_readers.txt	His requirement became one item on a list of four.	R1-B R1-D R2-D F-kind-a-D F-kind-b-D F-kind-c-D F-kind-d-D
+C16	huizenga_medium__closing_question_to_readers.txt	But that isn't all.	-
+C17	huizenga_medium__closing_question_to_readers.txt	The deadline went from 180 days to a year.	R4-B R4-D
+C18	huizenga_medium__closing_question_to_readers.txt	A second round of mechanisms, if found appropriate, went from required to optional.	R5-B R5-D
+C19	huizenga_medium__closing_question_to_readers.txt	And a waiver came in.	R6-B R6-D
+C20	huizenga_medium__closing_question_to_readers.txt	So who changed it?	-
+C21	huizenga_medium__closing_question_to_readers.txt	Look at the substitute that went to the Foreign Affairs Committee in March 2026.	H-C H-C2 H-C3
+C22	huizenga_medium__closing_question_to_readers.txt	The location requirement is out.	R1-C
+C23	huizenga_medium__closing_question_to_readers.txt	The list is in.	R2-C
+C24	huizenga_medium__closing_question_to_readers.txt	It was offered by Bill Huizenga.	H-C
+C25	huizenga_medium__closing_question_to_readers.txt	The defense bill follows that text.	R1-C R1-D R2-C R2-D R3-C R3-D R4-C R4-D R5-C R5-D R6-C R6-D R7-C R7-D
+C26	huizenga_medium__closing_question_to_readers.txt	The name made it in.	F-name-D
+C27	huizenga_medium__closing_question_to_readers.txt	The location requirement did not.	R1-D
+C28	huizenga_medium__closing_question_to_readers.txt	You can read section 10303 yourself.	H-D4
+C29	huizenga_medium__closing_question_to_readers.txt	His 2025 bill required location verification.	H-B R1-B
+C30	huizenga_medium__closing_question_to_readers.txt	The defense bill lists it as one of four kinds of mechanism.	R1-D R2-D F-kind-a-D F-kind-b-D F-kind-c-D F-kind-d-D
+C31	huizenga_medium__closing_question_to_readers.txt	Which one requires geolocation?	P-1
+D01	foster_claim.txt	Bill Foster says export controls in the defense bill, "including my Chip Security Act", are "just the beginning".	P-3
+D02	foster_claim.txt	The 2025 bill with his name on it required location verification.	H-B R1-B
+D03	foster_claim.txt	The posted text lists it as one of four kinds of mechanism, and makes its second stage optional.	H-D R1-D R5-B R5-D R2-D F-kind-a-D F-kind-b-D F-kind-c-D F-kind-d-D
+E01	foster_medium.txt	On Dec. 8, Rep. Bill Foster said the export controls in the defense bill include "my Chip Security Act", and that it is "just the beginning".	P-3
+E02	foster_medium.txt	So I went to see what is beginning.	-
+E03	foster_medium.txt	Start with the bill that carries his name.	H-B
+E04	foster_medium.txt	It's from May 2025.	H-B
+E05	foster_medium.txt	Bill Huizenga introduced it, and Foster's is the next name on it.	H-B
+E06	foster_medium.txt	That bill required location verification on the products it covered.	R1-B F-class-B
+E07	foster_medium.txt	And it planned a second stage.	R5-B
+E08	foster_medium.txt	An assessment would look for more mechanisms.	F-assess-B
+E09	foster_medium.txt	If any were found appropriate, they had to be required.	R5-B
+E10	foster_medium.txt	Now the text posted in the House that day.	H-D
+E11	foster_medium.txt	The name is there.	F-name-D
+E12	foster_medium.txt	The location requirement is not.	R1-D
+E13	foster_medium.txt	Location verification is one item on a list of four.	R2-D F-kind-a-D F-kind-b-D F-kind-c-D F-kind-d-D
+E14	foster_medium.txt	The others are audits or inventories, attestations, and other mechanisms.	F-kind-a-D F-kind-b-D F-kind-d-D
+E15	foster_medium.txt	And the second stage?	-
+E16	foster_medium.txt	The posted text leaves it optional.	R5-D
+E17	foster_medium.txt	So read his sentence again.	P-3
+E18	foster_medium.txt	He calls the package the beginning.	P-3
+E19	foster_medium.txt	The Act's own next stage, in this text, is a maybe.	R5-D H-D2
+E20	foster_medium.txt	Even the first step takes longer.	R4-B R4-D
+E21	foster_medium.txt	The 2025 bill gave it 180 days.	H-B R4-B
+E22	foster_medium.txt	The posted text gives it a year.	R4-D
+E23	foster_medium.txt	You can read section 10306 yourself.	H-D3
+E24	foster_medium.txt	Congressman Foster, the 2025 bill required location verification.	H-B R1-B
+E25	foster_medium.txt	This text lists it as one of four kinds of mechanism.	R1-D R2-D F-kind-a-D F-kind-b-D F-kind-c-D F-kind-d-D
+E26	foster_medium.txt	Is it still your Chip Security Act?	P-3
+F01	foster_medium__closing_question_to_readers.txt	On Dec. 8, Rep. Bill Foster said the export controls in the defense bill include "my Chip Security Act", and that it is "just the beginning".	P-3
+F02	foster_medium__closing_question_to_readers.txt	So I went to see what is beginning.	-
+F03	foster_medium__closing_question_to_readers.txt	Start with the bill that carries his name.	H-B
+F04	foster_medium__closing_question_to_readers.txt	It's from May 2025.	H-B
+F05	foster_medium__closing_question_to_readers.txt	Bill Huizenga introduced it, and Foster's is the next name on it.	H-B
+F06	foster_medium__closing_question_to_readers.txt	That bill required location verification on the products it covered.	R1-B F-class-B
+F07	foster_medium__closing_question_to_readers.txt	And it planned a second stage.	R5-B
+F08	foster_medium__closing_question_to_readers.txt	An assessment would look for more mechanisms.	F-assess-B
+F09	foster_medium__closing_question_to_readers.txt	If any were found appropriate, they had to be required.	R5-B
+F10	foster_medium__closing_question_to_readers.txt	Now the text posted in the House that day.	H-D
+F11	foster_medium__closing_question_to_readers.txt	The name is there.	F-name-D
+F12	foster_medium__closing_question_to_readers.txt	The location requirement is not.	R1-D
+F13	foster_medium__closing_question_to_readers.txt	Location verification is one item on a list of four.	R2-D F-kind-a-D F-kind-b-D F-kind-c-D F-kind-d-D
+F14	foster_medium__closing_question_to_readers.txt	The others are audits or inventories, attestations, and other mechanisms.	F-kind-a-D F-kind-b-D F-kind-d-D
+F15	foster_medium__closing_question_to_readers.txt	And the second stage?	-
+F16	foster_medium__closing_question_to_readers.txt	The posted text leaves it optional.	R5-D
+F17	foster_medium__closing_question_to_readers.txt	So read his sentence again.	P-3
+F18	foster_medium__closing_question_to_readers.txt	He calls the package the beginning.	P-3
+F19	foster_medium__closing_question_to_readers.txt	The Act's own next stage, in this text, is a maybe.	R5-D H-D2
+F20	foster_medium__closing_question_to_readers.txt	Even the first step takes longer.	R4-B R4-D
+F21	foster_medium__closing_question_to_readers.txt	The 2025 bill gave it 180 days.	H-B R4-B
+F22	foster_medium__closing_question_to_readers.txt	The posted text gives it a year.	R4-D
+F23	foster_medium__closing_question_to_readers.txt	You can read section 10306 yourself.	H-D3
+F24	foster_medium__closing_question_to_readers.txt	The 2025 bill required location verification.	H-B R1-B
+F25	foster_medium__closing_question_to_readers.txt	The text posted in the House lists it as one of four kinds of mechanism.	H-D R1-D R2-D F-kind-a-D F-kind-b-D F-kind-c-D F-kind-d-D
+F26	foster_medium__closing_question_to_readers.txt	Is it still the same Chip Security Act?	P-3

@@ -1,0 +1,41 @@
+string_id	kind	text	rests_on
+T01	kicker	THE CHIP SECURITY ACT, TEXT BY TEXT	F-name-A F-name-B F-name-C F-name-D
+T02	headline	Huizenga's 2025 bill required location verification.	H-B R1-B
+T02b	headline	His 2026 substitute did not.	H-C H-C2 R1-C
+T02c	headline	The defense bill follows the substitute.	R1-C R1-D R2-C R2-D R3-C R3-D R4-C R4-D R5-C R5-D R6-C R6-D R7-C R7-D
+T03	subline	Rep. Bill Huizenga on X, Dec. 9, 2026: "I am proud to see the Chip Security Act, my legislation to require geolocation of advanced AI chips, included in the export control package in the NDAA."	P-1 P-2
+T04	group	COTTON'S BILL	H-A
+T04b	group	HUIZENGA'S TEXTS	H-B H-C
+T05	group	POSTED IN THE HOUSE	H-D H-D2
+T10	head	S. 1705	H-A
+T11	head	H.R. 3447	H-B
+T12	head	Substitute	H-C
+T13	head	Subtitle A	H-D2
+T14	date	May 8, 2025	H-A
+T15	date	May 15, 2025	H-B
+T16	date	March 26, 2026	H-C2
+T17	date	December 8, 2026	H-D
+T18	what	as introduced	H-A
+T19	what	as introduced, with Foster and six others	H-B
+T20	what	for H.R. 3447, in committee	H-C H-C2
+T21	what	in the defense bill, Secs. 10301-10306	H-D2 H-D3
+T30	label	Requires location verification	R1-A R1-B R1-C R1-D
+T31	sub	on covered chips, computers or other products, before export, reexport or in-country transfer	R1-A R1-B F-class-A F-class-B F-before-A F-before-B
+T32	label	Lists location verification as one of four kinds of mechanism	R2-A R2-B R2-C R2-D
+T33	sub	with audits or inventories, attestations, and other mechanisms or combinations of them	F-kind-a-C F-kind-b-C F-kind-d-C F-kind-a-D F-kind-b-D F-kind-d-D
+T34	label	No mandate for hardware changes to verify location	R3-A R3-B R3-C R3-D
+T35	sub	a rule of construction: not to be read to direct one	F-rule-C F-rule-D R3-C R3-D
+T36	label	Deadline for the primary requirement	R4-A R4-B R4-C R4-D
+T37	sub	counted from enactment	R4-A R4-B R4-C R4-D
+T38	label	More mechanisms, if found appropriate	R5-A R5-B R5-C R5-D
+T39	sub	after an assessment: shall be required, or may be	R5-A R5-B R5-C R5-D
+T40	label	Requirements can be waived	R6-A R6-B R6-C R6-D
+T41	sub	on three findings; 30 days' notice to Congress	F-find-C F-find-D F-notice-C F-notice-D F-committees-C F-committees-D
+T44	note	instead: a mechanism to verify it was not diverted	R1-C R1-D F-req-C F-req-D F-outfit-C F-outfit-D
+T42	label	Allows a record of each covered product's location	R7-A R7-B R7-C R7-D
+T43	sub	and of its current end-user	R7-A R7-B R7-C R7-D
+T50	legend	in the text	R1-A
+T51	legend	not in the text	R1-D
+T52	foot	Sections 10301 to 10306 only; the bill has other chip sections. The House text as posted Dec. 8, 2026: a bill as introduced.	H-D H-D2 H-D3 F-other-D N-bill-D
+T53	foot	Sources: S. 1705, H.R. 3447 and its bill status (govinfo.gov); the substitute and the defense bill text posted Dec. 8, 2026 (docs.house.gov); Bill Huizenga on X.	H-A H-B H-C H-C2 H-D P-1
+T54	foot	Made by scripts and AI models; not checked by a person.	

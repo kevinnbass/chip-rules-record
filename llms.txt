@@ -20,6 +20,9 @@
 - [figures/ymtc_after_the_listing/REPRODUCE.md](figures/ymtc_after_the_listing/REPRODUCE.md): Yangtze Memory after the listing
 - [figures/chip_designers_cut_off_from_huawei/REPRODUCE.md](figures/chip_designers_cut_off_from_huawei/REPRODUCE.md): Chip designers cut off from Huawei
 - [figures/overwatch_in_the_defense_bill/REPRODUCE.md](figures/overwatch_in_the_defense_bill/REPRODUCE.md): Jim Banks's AI Overwatch Act, text by text
+- [figures/chip_security_act_in_the_defense_bill/REPRODUCE.md](figures/chip_security_act_in_the_defense_bill/REPRODUCE.md): The Chip Security Act, text by text
+- [figures/match_act_in_the_defense_bill/REPRODUCE.md](figures/match_act_in_the_defense_bill/REPRODUCE.md): The MATCH Act, text by text
+- [figures/three_chip_acts_in_the_defense_bill/REPRODUCE.md](figures/three_chip_acts_in_the_defense_bill/REPRODUCE.md): Three chip bills, one defense bill
 
 ## Claims checked
 - [claims_checked/INDEX.md](claims_checked/INDEX.md): the eight claims and their verdicts

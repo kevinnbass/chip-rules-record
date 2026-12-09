@@ -1,0 +1,84 @@
+element_id	kind	text	rests_on	box
+E01	string	THE MATCH ACT, TEXT BY TEXT	T01 F-name-A F-name-B	110,110,909,170
+E02	string	The defense bill lists all deep ultraviolet immersion machines. On the 75 percent test it follows the Senate bill.	T02 R1-D R2-B R2-D C44 C45 H-B	110,186,2849,393
+E03	string	Congressman Michael Baumgartner on X, Dec. 8, 2026: "Very pleased that my MATCH act bill - to keep the world's most advanced microchip manufacturing equipment from being sold to China - is in the draft National Defense Authorization Act bill that has been released."	T03 P-name P-1 P-2 P-3	110,417,2849,590
+E04	string	THE MATCH ACT	T04 F-name-A F-name-B F-name-C	1574,740,1906,788
+E05	string	POSTED IN THE HOUSE	T05 H-D H-D2	2433,740,2887,788
+E06	string	H.R. 8170	T10 H-A	1136,818,1424,892
+E07	string	April 2, 2026	T14 H-A	1141,902,1419,955
+E08	string	his bill, as introduced	T18 H-A	1100,966,1460,1009
+E09	string	S. 4281	T11 H-B	1628,818,1852,892
+E10	string	April 13, 2026	T15 H-B	1592,902,1888,955
+E11	string	Senate bill (Ricketts)	T19 H-B	1566,966,1914,1009
+E12	string	Substitute	T12 H-C2	2040,818,2360,892
+E13	string	April 22, 2026	T16 H-C3 H-C4 H-C2	2047,902,2353,955
+E14	string	offered by him	T20 H-C2	2077,966,2323,1009
+E15	string	Sec. 10323	T13 H-D2	2490,818,2830,892
+E16	string	December 8, 2026	T17 H-D	2461,902,2859,955
+E17	string	defense bill text	T21 H-D H-D2	2525,966,2795,1009
+E18	string	Lists all deep ultraviolet immersion machines	T30 R1-A R1-B R1-C R1-D	110,1094,958,1209
+E19	string	his substitute: the number Sec. 10323 defines them by	T31 R1-C F-excl-C F-def-D H-D2	110,1213,1009,1255
+E20	mark	filled	R1-A	1228,1117,1332,1221
+E21	mark	filled	R1-B	1688,1117,1792,1221
+E23	mark	filled	R1-D	2608,1117,2712,1221
+E24	string	Volume test, as a share of demand	T32 R2-A R2-B R2-C R2-D	110,1292,947,1352
+E25	string	his House texts: "in high volume", no percent	T33 R2-A R2-C F-highvol-A F-highvol-C	110,1356,852,1398
+E26	mark	hollow	R2-A	1228,1315,1332,1419
+E27	number	75	R2-B	1606,1282,1718,1386
+E28	string	percent	T47 R2-B R2-D	1730,1330,1874,1376
+E29	string	of current demand	T49 R2-B	1608,1388,1872,1424
+E30	mark	hollow	R2-C	2148,1315,2252,1419
+E31	number	75	R2-D	2526,1282,2638,1386
+E32	string	percent	T47 R2-B R2-D	2650,1330,2794,1376
+E33	string	of current and reasonably foreseeable demand	T56 R2-D	2477,1388,2843,1457
+E34	string	Lists cryogenic etch and cobalt deposition tools	T34 R3-A R3-B R3-C R3-D	110,1490,873,1605
+E35	string	by name, in the list of equipment to be controlled	T35 R3-A R3-B	110,1609,918,1651
+E36	mark	filled	R3-A	1228,1513,1332,1617
+E37	mark	filled	R3-B	1688,1513,1792,1617
+E38	mark	hollow	R3-C	2148,1513,2252,1617
+E39	mark	hollow	R3-D	2608,1513,2712,1617
+E40	string	Names them only for the review to consider	T36 R4-A R4-B R4-C R4-D	110,1688,943,1803
+E41	string	"shall include consideration of"	T37 R4-D	110,1807,627,1849
+E42	mark	hollow	R4-A	1228,1711,1332,1815
+E43	mark	hollow	R4-B	1688,1711,1792,1815
+E44	mark	hollow	R4-C	2148,1711,2252,1815
+E45	mark	filled	R4-D	2608,1711,2712,1815
+E46	string	NEW	T46 R4-A R4-B R4-C R4-D	2730,1743,2812,1784
+E47	string	Lists advanced hybrid and thermocompression bonding tools	T38 R5-A R5-B R5-C R5-D F-bonding-D	110,1886,949,2001
+E48	string	by name, in the list of equipment to be controlled	T39 R5-D	110,2005,918,2047
+E49	mark	hollow	R5-A	1228,1909,1332,2013
+E50	mark	hollow	R5-B	1688,1909,1792,2013
+E51	mark	hollow	R5-C	2148,1909,2252,2013
+E52	mark	filled	R5-D	2608,1909,2712,2013
+E53	string	NEW	T57 R5-A R5-B R5-C R5-D	2730,1941,2812,1982
+E54	string	Days until the rules on U.S. equipment	T40 R6-A R6-B R6-C R6-D	110,2084,764,2199
+E55	string	then each year; Sec. 10323: for five years	T41 R6-A R6-B R6-C R6-D H-D2	110,2203,798,2245
+E56	number	150	R6-A	1148,2101,1311,2205
+E57	string	days	T48 R6-A R6-B R6-C R6-D	1323,2149,1412,2195
+E58	number	150	R6-B	1608,2101,1771,2205
+E59	string	days	T48 R6-A R6-B R6-C R6-D	1783,2149,1872,2195
+E60	number	240	R6-C	2057,2101,2241,2205
+E61	string	days	T48 R6-A R6-B R6-C R6-D	2253,2149,2343,2195
+E62	number	150	R6-D	2528,2101,2691,2205
+E63	string	days	T48 R6-A R6-B R6-C R6-D	2703,2149,2792,2195
+E64	string	An ally that does not match: U.S. controls on its equipment	T42 R7-A R7-B R7-C R7-D	110,2282,904,2397
+E65	string	countrywide controls, by regulation	T43 R7-A R7-B R7-C R7-D	110,2401,695,2443
+E66	mark	filled	R7-A	1228,2305,1332,2409
+E67	mark	filled	R7-B	1688,2305,1792,2409
+E68	mark	filled	R7-C	2148,2305,2252,2409
+E69	mark	filled	R7-D	2608,2305,2712,2409
+E70	string	Ends after five years	T44 R8-A R8-B R8-C R8-D	110,2480,611,2540
+E71	string	"shall cease to have effect"	T45 R8-A R8-C R8-D	110,2544,564,2586
+E72	mark	filled	R8-A	1228,2503,1332,2607
+E73	mark	hollow	R8-B	1688,2503,1792,2607
+E74	mark	filled	R8-C	2148,2503,2252,2607
+E75	mark	filled	R8-D	2608,2503,2712,2607
+E76	mark	filled	legend	110,2696,154,2740
+E77	string	in the text	T50 R1-A	170,2694,364,2742
+E78	mark	hollow	legend	434,2696,478,2740
+E79	string	not in the text	T51 R3-C	494,2694,761,2742
+E80	string	Section 10323 only; the bill has other chip sections. The House text as posted Dec. 8, 2026: a bill as introduced.	T52 H-D H-D2 F-other-D F-introduced-D	110,2764,1958,2806
+E81	string	Sources: H.R. 8170 and S. 4281 as introduced (govinfo.gov); his substitute for the committee's markup of April 22, 2026, and the defense bill text posted Dec. 8, 2026 (docs.house.gov); his post on X.	T53 H-A H-B H-C2 H-C3 H-D P-1	110,2810,2860,2886
+E82	string	Made by scripts and AI models; not checked by a person.	T54	110,2890,951,2927
+E83	word	by number	R1-C	2046,1113,2354,1179
+E84	string	3B993.f.1, no name	T58 R1-C F-excl-C F-noname-C	2056,1191,2344,1229

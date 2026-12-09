@@ -1,0 +1,87 @@
+fact_id	kind	words	value	source_id	scope	place	control_words	control_place	note
+F-urge	found	I urge Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security acts as part of the National Defense Authorization Act		amodei-essay	whole	line 30			the sentence; it goes on ", which would strengthen chip and semiconductor equipment controls."
+F-whole	names	I urge Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security acts as part of the National Defense Authorization Act, which would strengthen chip and semiconductor equipment controls.		amodei-essay	whole	line 30			the sentence whole, 30 words, as the card prints it
+F-author	found	Dario Amodei		amodei-essay	whole	line 1			the author, as the page prints it
+F-essay-date	found	We Must Pace the Frontier, Part 2 ... November 2026		amodei-essay	whole	line 1			the title and the date, as the page prints them
+F-ceo	found	as Anthropic's CEO		amodei-essay	whole	line 32			the author's own words, later in the essay
+F-slow	found	building more slowly and carefully		amodei-essay	whole	line 30			what the essay is about, in its words
+F-link-A	found	href="https://www.congress.gov/bill/119th-congress/house-bill/6875" target="_blank" rel="noopener noreferrer">AI OVERWATCH</a>		amodei-essay	markup	line 1 of the page source			the link the words AI OVERWATCH carry: H.R. 6875
+F-link-B	found	href="https://www.congress.gov/bill/119th-congress/house-bill/3447" target="_blank" rel="noopener noreferrer">Chip Security</a>		amodei-essay	markup	line 1 of the page source			the link the words Chip Security carry: H.R. 3447
+F-link-C	found	href="https://www.congress.gov/bill/119th-congress/house-bill/8170" target="_blank" rel="noopener noreferrer">MATCH</a>		amodei-essay	markup	line 1 of the page source			the link the word MATCH carries: H.R. 8170
+F-strengthen	found	as part of the National Defense Authorization Act, which would strengthen chip and semiconductor equipment controls.		amodei-essay	whole	line 30			the end of the same sentence
+AX-names	names	AI OVERWATCH Act | Chip Security Act | MATCH Act		axios-iti	whole	line 62			the three bills the story is about; it says Anthropic supports them, naming no source for that
+AX-group	names	Information Technology Industry Council		axios-iti	whole	line 57			the trade group; Axios reported that Anthropic is leaving it in a dispute over the three bills
+AX-letter	names	Armed Services		axios-iti	whole	line 61			the committees the group wrote to; Axios reported that it asked them to take the three bills out of the defense bill
+AX-members	names	Google | OpenAI | Nvidia		axios-iti	whole	line 46			companies Axios names as members of the group
+AX-package	names	White House | Senate		axios-iti	whole	line 63			Axios reported on Sept. 8, 2026 that the three were by then in the Senate managers' package for the defense bill, after technical help from the White House
+AX-backers	names	Heritage Action | American Compass		axios-iti	whole	line 74			conservative groups Axios names as supporters of the three bills
+Y-date	names	September 8, 2026		yahoo-axios-iti	whole	line 680			the story's date, as Yahoo's copy prints it
+Y-group	names	ITI spokesperson		yahoo-axios-iti	whole	line 727			the group's spokesperson, in the later copy of the story, gave its members' position on the three bills as Anthropic's reason for leaving
+L3-who	found	Registrant Name BOX CHECKED Organization/Lobbying Firm ... Anthropic		ld2-anthropic-2026q3	whole	line 52			the report is filed by Anthropic itself
+L3-quarter	found	8. Year 2026 ... Q3 (7/1 - 9/30) BOX CHECKED		ld2-anthropic-2026q3	whole	line 234			July to September 2026
+L3-noposition	absent	support | oppos | in favor | against		ld2-anthropic-2026q3	whole		Specific lobbying issues	line 429	the report states no position on any bill
+L3-4281	found	S.4281 - Multilateral Alignment of Technology Controls on Hardware (MATCH) Act; provisions related to export controls		ld2-anthropic-2026q3	whole	line 442			
+L3-A	found	H.R.6875 - AI OVERWATCH Act; provisions related to export controls and distillation		ld2-anthropic-2026q3	whole	line 432			
+L3-B	found	S.1705 - Chip Security Act; provisions related to Artificial Intelligence		ld2-anthropic-2026q3	whole	line 438			
+L3-C	found	H.R.8170 - MATCH Act; provisions related to export controls		ld2-anthropic-2026q3	whole	line 434			
+L2-who	found	Registrant Name BOX CHECKED Organization/Lobbying Firm ... Anthropic		ld2-anthropic-2026q2	whole	line 52			the report is filed by Anthropic itself
+L2-quarter	found	8. Year 2026 ... Q2 (4/1 - 6/30) BOX CHECKED		ld2-anthropic-2026q2	whole	line 234			April to June 2026
+L2-noposition	absent	support | oppos | in favor | against		ld2-anthropic-2026q2	whole		Specific lobbying issues	line 429	the report states no position on any bill
+L2-A	found	H.R.6875 - AI OVERWATCH Act; matters related to export controls and distillation		ld2-anthropic-2026q2	whole	line 442			
+L2-B	found	S.1705 - Chip Security Act; provisions related to Artificial Intelligence		ld2-anthropic-2026q2	whole	line 450			
+L2-C	found	H.R.8170 - MATCH Act; matters related to export controls		ld2-anthropic-2026q2	whole	line 441			
+FG-who	found	Fierce Government Relations ... 7. Client Name ... Anthropic		ld2-fierce-2026q3	whole	line 52			a firm that files reports for Anthropic
+FG-quarter	found	8. Year 2026 ... Q3 (7/1 - 9/30) BOX CHECKED		ld2-fierce-2026q3	whole	line 234			July to September 2026
+FG-line	found	H.R.8800 - National Defense Authorization Act for Fiscal Year 2027 ... AI OVERWATCH Act ... The MATCH Act ... Chip Security Act		ld2-fierce-2026q3	whole	line 431			one line of issues names the defense bill and the three acts, in this order
+FG-noposition	absent	support | oppos | in favor | against		ld2-fierce-2026q3	whole		Specific lobbying issues	line 429	the report states no position on any bill
+AQ-who	found	AQUIA GROUP, LLC ... 7. Client Name ... Anthropic, PBC		ld2-aquia-2026q3	whole	line 52			the other firm that files reports for Anthropic
+AQ-noposition	absent	support | oppos | in favor | against		ld2-aquia-2026q3	whole		Specific lobbying issues	line 430	the report states no position on any bill
+H-stamp	found	December 8, 2026 (5:30 p.m.)		house-ndaa27-20261208	raw	line 47			the stamp at the foot of its pages
+H-introduced	found	Mr. ROGERS of Alabama introduced the following bill		house-ndaa27-20261208	raw	line 26			its first page
+H-year	found	To authorize appropriations for fiscal year 2027 for military activities of the Department of Defense		house-ndaa27-20261208	raw	line 16			its first page
+H-pages	pages	4,110 pages	4110	house-ndaa27-20261208	raw	4110 pages			the file's page count
+H-name-B	found	This subtitle may be cited as the "Chip Security Act"		house-ndaa27-20261208	subtitleA	p3796:5			the name of the Chip Security Act stands in the text
+H-10306	found	SEC. 10306. REQUIREMENTS FOR CHIP SECURITY MECHANISMS		house-ndaa27-20261208	subtitleA	p3806:1			the last section of Subtitle A
+H-noname-A	absent	overwatch		house-ndaa27-20261208	whole		LICENSE REQUIREMENT FOR EXPORTS OF COVERED INTEGRATED CIRCUITS TO COUNTRIES OF CONCERN	p3843:3	the name of the AI OVERWATCH Act is nowhere in the text
+H-noname-C	absent	MATCH Act | Multilateral Alignment of Technology Controls		house-ndaa27-20261208	whole		LICENSE REQUIREMENT FOR EXPORTS OF COVERED INTEGRATED CIRCUITS TO COUNTRIES OF CONCERN	p3843:3	the name of the MATCH Act is nowhere in the text
+H-same-A	found	shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit		house-ndaa27-20261208	sec10321	p3843:16			words section 10321 shares with S. 4456 (fact B-same-A)
+B-same-A	found	shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit		s4456-is	whole	line 231			the same words in S. 4456, the AI OVERWATCH Act
+H-same-C	found	all deep ultraviolet immersion photolithography machines		house-ndaa27-20261208	sec10323	p3871:11			words section 10323 shares with H.R. 8170 (fact B-same-C)
+B-same-C	found	all deep ultraviolet immersion photolithography machines		hr8170-ih	whole	line 386			the same words in H.R. 8170, the MATCH Act
+H-chips	found	the export, reexport, or in-country transfer of a covered integrated circuit		house-ndaa27-20261208	sec10321	p3843:17			
+H-tools	found	apply United States countrywide controls to all key chokepoint semiconductor manufacturing equipment produced by United States companies		house-ndaa27-20261208	sec10323	p3875:7			
+B-name-A	found	AI OVERWATCH Act		s4456-is	whole	line 51			
+B-name-C	found	MATCH		hr8170-ih	whole	line 50			
+S-4456	found	S. 4456 ... IN THE SENATE OF THE UNITED STATES ... Mr. Banks (for himself		s4456-is	whole	line 4			sponsor of S. 4456
+S-6875	found	H. R. 6875 ... IN THE HOUSE OF REPRESENTATIVES ... Mr. Mast (for himself		hr6875-ih	whole	line 6			sponsor of H.R. 6875
+S-3447	found	H. R. 3447 ... IN THE HOUSE OF REPRESENTATIVES ... Mr. Huizenga (for himself		hr3447-ih	whole	line 4			sponsor of H.R. 3447
+S-1705	found	S. 1705 ... IN THE SENATE OF THE UNITED STATES ... Mr. Cotton introduced the following bill		s1705-is	whole	line 4			sponsor of S. 1705
+S-8170	found	H. R. 8170 ... IN THE HOUSE OF REPRESENTATIVES ... Mr. Baumgartner (for himself		hr8170-ih	whole	line 4			sponsor of H.R. 8170
+S-4281	found	S. 4281 ... IN THE SENATE OF THE UNITED STATES ... Mr. Ricketts (for himself		s4281-is	whole	line 4			sponsor of S. 4281
+P-banks-name	author	Jim Banks	2130461099447173433@1796776482	banks-x-20261208		post 2130461099447173433			
+P-huiz-name	author	Rep. Bill Huizenga	2130771095678792080@1796850391	huizenga-x-20261209		post 2130771095678792080			
+P-baum-name	author	Congressman Michael Baumgartner	2130465216060371266@1796777464	baumgartner-x-20261208		post 2130465216060371266			
+P-baum-pleased	post	Very pleased that my MATCH act bill	2130465216060371266@1796777464	baumgartner-x-20261208		post 2130465216060371266			
+P-banks-best	post	to stop our best chips from going to China	2130461099447173433@1796776482	banks-x-20261208		post 2130461099447173433			
+P-none-A	post_absent	Anthropic | Amodei	2130461099447173433@1796776482	banks-x-20261208			Includes my Overwatch bill	post 2130461099447173433	
+P-none-B	post_absent	Anthropic | Amodei	2130771095678792080@1796850391	huizenga-x-20261209			proud to see the Chip Security Act	post 2130771095678792080	
+P-none-C	post_absent	Anthropic | Amodei	2130465216060371266@1796777464	baumgartner-x-20261208			Very pleased that my MATCH act bill	post 2130465216060371266	
+J-6875	count	joint resolution	5	hr6875-ih	whole	line 233			the words in H.R. 6875 as introduced
+J-6875-words	found	the license described in subsection (b) may not be issued ... enacts a joint resolution prohibiting the proposed export, reexport, or in-country transfer		hr6875-ih	whole	line 226			how Congress could block a license under H.R. 6875 as introduced
+J-sub	count	joint resolution	7	hr6875-ans-20260121	whole	line 424			the words in the substitute Mr. Mast offered for H.R. 6875
+J-sub-words	found	the license described in subsection (b) may not be issued ... enacts a joint resolution prohibiting the proposed export, reexport, or in-country transfer		hr6875-ans-20260121	whole	line 416			the same power in that substitute
+J-10321	absent	joint resolution		house-ndaa27-20261208	sec10321		shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit	p3843:16	no joint resolution in section 10321
+J-CIII	absent	joint resolution		house-ndaa27-20261208	titleCIII		shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit	p3843:16	none in the whole of title CIII
+J-whole	count	joint resolution	5	house-ndaa27-20261208	whole	p1640:3			the words stand in other titles of the same file: a control that the search finds them there
+J-4456	absent	joint resolution		s4456-is	whole		shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit	line 231	none in S. 4456 as introduced
+J-6575	absent	joint resolution		crec-2026-07-13-sa6575	whole		shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit	line 131	none in Senator Banks's amendment of July 13, 2026
+V-10321	found	not fewer than 15 days prior to approving any license		house-ndaa27-20261208	sec10321	p3844:1			words section 10321 shares with Senator Banks's amendment of July 13, 2026 (fact V-6575) and with no earlier text read here
+V-6575	found	not fewer than 15 days prior to approving any license		crec-2026-07-13-sa6575	whole	line 141			the same words in that amendment
+V-6875	absent	not fewer than 15 days prior to approving any license		hr6875-ih	whole		deny all licenses	line 325	not in H.R. 6875 as introduced
+V-sub	absent	not fewer than 15 days prior to approving any license		hr6875-ans-20260121	whole		deny all licenses	line 482	not in the substitute Mr. Mast offered for it
+V-4456	absent	not fewer than 15 days prior to approving any license		s4456-is	whole		deny all licenses	line 331	not in S. 4456 as introduced
+W-3447	found	to be outfitted with chip security mechanisms that implement location verification		hr3447-ih	whole	line 123			the first requirement of H.R. 3447 as introduced
+W-1705	found	to be outfitted with chip security mechanisms that implement location verification		s1705-is	whole	line 121			the same words in S. 1705 as introduced
+W-subA	absent	to be outfitted with chip security mechanisms that implement location verification		house-ndaa27-20261208	subtitleA		technology developed in the United States should serve as the foundation	p3796:9	those words are not in Subtitle A
+W-8170	absent	apply United States countrywide controls to all key chokepoint semiconductor manufacturing equipment produced by United States companies		hr8170-ih	whole		all deep ultraviolet immersion photolithography machines	line 386	words of section 10323 (fact H-tools) that are not in H.R. 8170 as introduced
+W-4281	absent	apply United States countrywide controls to all key chokepoint semiconductor manufacturing equipment produced by United States companies		s4281-is	whole		all deep ultraviolet immersion photolithography machines	line 383	nor in S. 4281 as introduced

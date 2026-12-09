@@ -1,0 +1,46 @@
+string_id	kind	text	rests_on
+T01	kicker	THE MATCH ACT, TEXT BY TEXT	F-name-A F-name-B
+T02	headline	The defense bill lists all deep ultraviolet immersion machines. On the 75 percent test it follows the Senate bill.	R1-D R2-B R2-D C44 C45 H-B
+T03	subline	Congressman Michael Baumgartner on X, Dec. 8, 2026: "Very pleased that my MATCH act bill - to keep the world's most advanced microchip manufacturing equipment from being sold to China - is in the draft National Defense Authorization Act bill that has been released."	P-name P-1 P-2 P-3
+T04	group	THE MATCH ACT	F-name-A F-name-B F-name-C
+T05	group	POSTED IN THE HOUSE	H-D H-D2
+T10	head	H.R. 8170	H-A
+T11	head	S. 4281	H-B
+T12	head	Substitute	H-C2
+T13	head	Sec. 10323	H-D2
+T14	date	April 2, 2026	H-A
+T15	date	April 13, 2026	H-B
+T16	date	April 22, 2026	H-C3 H-C4 H-C2
+T17	date	December 8, 2026	H-D
+T18	what	his bill, as introduced	H-A
+T19	what	Senate bill (Ricketts)	H-B
+T20	what	offered by him	H-C2
+T21	what	defense bill text	H-D H-D2
+T30	label	Lists all deep ultraviolet immersion machines	R1-A R1-B R1-C R1-D
+T31	sub	his substitute: the number Sec. 10323 defines them by	R1-C F-excl-C F-def-D H-D2
+T58	cellnote	3B993.f.1, no name	R1-C F-excl-C F-noname-C
+T32	label	Volume test, as a share of demand	R2-A R2-B R2-C R2-D
+T33	sub	his House texts: "in high volume", no percent	R2-A R2-C F-highvol-A F-highvol-C
+T34	label	Lists cryogenic etch and cobalt deposition tools	R3-A R3-B R3-C R3-D
+T35	sub	by name, in the list of equipment to be controlled	R3-A R3-B
+T36	label	Names them only for the review to consider	R4-A R4-B R4-C R4-D
+T37	sub	"shall include consideration of"	R4-D
+T38	label	Lists advanced hybrid and thermocompression bonding tools	R5-A R5-B R5-C R5-D F-bonding-D
+T39	sub	by name, in the list of equipment to be controlled	R5-D
+T40	label	Days until the rules on U.S. equipment	R6-A R6-B R6-C R6-D
+T41	sub	then each year; Sec. 10323: for five years	R6-A R6-B R6-C R6-D H-D2
+T42	label	An ally that does not match: U.S. controls on its equipment	R7-A R7-B R7-C R7-D
+T43	sub	countrywide controls, by regulation	R7-A R7-B R7-C R7-D
+T44	label	Ends after five years	R8-A R8-B R8-C R8-D
+T45	sub	"shall cease to have effect"	R8-A R8-C R8-D
+T46	tag	NEW	R4-A R4-B R4-C R4-D
+T57	tag	NEW	R5-A R5-B R5-C R5-D
+T47	unit	percent	R2-B R2-D
+T48	unit	days	R6-A R6-B R6-C R6-D
+T49	note	of current demand	R2-B
+T56	note	of current and reasonably foreseeable demand	R2-D
+T50	legend	in the text	R1-A
+T51	legend	not in the text	R3-C
+T52	foot	Section 10323 only; the bill has other chip sections. The House text as posted Dec. 8, 2026: a bill as introduced.	H-D H-D2 F-other-D F-introduced-D
+T53	foot	Sources: H.R. 8170 and S. 4281 as introduced (govinfo.gov); his substitute for the committee's markup of April 22, 2026, and the defense bill text posted Dec. 8, 2026 (docs.house.gov); his post on X.	H-A H-B H-C2 H-C3 H-D P-1
+T54	foot	Made by scripts and AI models; not checked by a person.	

@@ -1,0 +1,29 @@
+cell_id	row	column	mark	value	words	source_id	scope	place	control_words	control_place	comparison_row
+R1-A	R1	A	filled		shall require any covered integrated circuit product to be outfitted with chip security mechanisms that implement location verification	s1705-is	whole	line 120			C02
+R1-B	R1	B	filled		shall require any covered integrated circuit product to be outfitted with chip security mechanisms that implement location verification	hr3447-ih	whole	line 122			
+R1-C	R1	C	hollow		implement location verification	hr3447-ans-20260326	whole		shall require any covered integrated circuit product	line 343	
+R1-D	R1	D	hollow		implement location verification	house-ndaa27-20261208	subA		shall require any covered integrated circuit product	p3806:10	C02
+R2-A	R2	A	hollow		ping-based | on-site audits | periodic attestations	s1705-is	whole		shall require any covered integrated circuit product	line 120	
+R2-B	R2	B	hollow		ping-based | on-site audits | periodic attestations	hr3447-ih	whole		shall require any covered integrated circuit product	line 122	
+R2-C	R2	C	filled		ping-based location verification through a trusted landmark server utilizing secure software- or firmware-enabled mechanisms; or	hr3447-ans-20260326	whole	line 109			
+R2-D	R2	D	filled		ping-based location verification through a trusted landmark server utilizing secure software- or firmware-enabled mechanisms; or	house-ndaa27-20261208	subA	p3799:7			C03
+R3-A	R3	A	hollow		physical changes to hardware	s1705-is	whole		shall require any covered integrated circuit product	line 120	C04
+R3-B	R3	B	hollow		physical changes to hardware	hr3447-ih	whole		shall require any covered integrated circuit product	line 122	
+R3-C	R3	C	filled		mandate the incorporation of a location verification mechanism on a covered integrated circuit product that requires physical changes to hardware	hr3447-ans-20260326	whole	line 193			
+R3-D	R3	D	filled		mandate the incorporation of a location verification mechanism on a covered integrated circuit product that requires physical changes to hardware	house-ndaa27-20261208	subA	p3802:1			C04
+R4-A	R4	A	number	180 days	Not later than 180 days after the date of the enactment of this Act, the Secretary shall require any	s1705-is	whole	line 119			C01
+R4-B	R4	B	number	180 days	Not later than 180 days after the date of the enactment of this Act, the Secretary shall require any	hr3447-ih	whole	line 121			
+R4-C	R4	C	number	1 year	Not later than one year after the date of the enactment of this Act, the Secretary, in consultation with the Secretary of State	hr3447-ans-20260326	whole	line 332			C12
+R4-D	R4	D	number	1 year	Not later than one year after the date of the enactment of this Act, the Under Secretary, in consultation with the Secretary of State	house-ndaa27-20261208	subA	p3806:6			C01
+R5-A	R5	A	number	shall	determined by the Secretary to be appropriate, the Secretary shall, not later than 2 years after the date	s1705-is	whole	line 243			C06
+R5-B	R5	B	number	shall	determined by the Secretary to be appropriate, the Secretary shall, not later than 2 years after the date	hr3447-ih	whole	line 244			
+R5-C	R5	C	number	may	determined by the Secretary to be appropriate, the Secretary may, not later than two years after the date	hr3447-ans-20260326	whole	line 624			
+R5-D	R5	D	number	may	determined by the Under Secretary to be appropriate, the Under Secretary may, not later than two years after the date	house-ndaa27-20261208	subA	p3816:7			C06
+R6-A	R6	A	hollow		waive	s1705-is	whole		shall require any covered integrated circuit product	line 120	C10
+R6-B	R6	B	hollow		waive	hr3447-ih	whole		shall require any covered integrated circuit product	line 122	
+R6-C	R6	C	filled		is authorized to waive any requirements of this Act	hr3447-ans-20260326	whole	line 685			
+R6-D	R6	D	filled		may waive any requirements of this subtitle	house-ndaa27-20261208	subA	p3818:5			C10
+R7-A	R7	A	filled		maintain a record of covered integrated circuit products and include in the record the location and current end-user of each such product	s1705-is	whole	line 261			C08
+R7-B	R7	B	filled		maintain a record of covered integrated circuit products and include in the record the location and current end-user of each such product	hr3447-ih	whole	line 262			
+R7-C	R7	C	filled		maintain a record of covered integrated circuit products and include in the record the location and current end-user of each such product	hr3447-ans-20260326	whole	line 657			
+R7-D	R7	D	filled		maintain a record of covered integrated circuit products and include in the record the location and current end-user of each such product	house-ndaa27-20261208	subA	p3817:9			C08

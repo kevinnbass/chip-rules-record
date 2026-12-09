@@ -1,0 +1,71 @@
+element_id	kind	text	rests_on	box
+E01	string	THE CHIP SECURITY ACT, TEXT BY TEXT	T01 F-name-A F-name-B F-name-C F-name-D	110,110,1110,170
+E02	string	Huizenga's 2025 bill required location verification.	T02 H-B R1-B	110,186,2413,296
+E03	string	His 2026 substitute did not.	T02b H-C H-C2 R1-C	110,298,1373,409
+E04	string	The defense bill follows the substitute.	T02c R1-C R1-D R2-C R2-D R3-C R3-D R4-C R4-D R5-C R5-D R6-C R6-D R7-C R7-D	110,411,1877,521
+E05	string	Rep. Bill Huizenga on X, Dec. 9, 2026: "I am proud to see the Chip Security Act, my legislation to require geolocation of advanced AI chips, included in the export control package in the NDAA."	T03 P-1 P-2	110,543,2853,668
+E06	string	COTTON'S BILL	T04 H-A	1058,700,1362,748
+E07	string	HUIZENGA'S TEXTS	T04b H-B H-C	1736,700,2124,748
+E08	string	POSTED IN THE HOUSE	T05 H-D H-D2	2423,700,2877,748
+E09	string	S. 1705	T10 H-A	1094,782,1326,861
+E10	string	May 8, 2025	T14 H-A	1065,872,1355,930
+E11	string	as introduced	T18 H-A	1087,940,1333,986
+E12	string	H.R. 3447	T11 H-B	1528,782,1852,861
+E13	string	May 15, 2025	T15 H-B	1535,872,1845,930
+E14	string	as introduced, with Foster and six others	T19 H-B	1502,940,1878,1032
+E15	string	Substitute	T12 H-C	2000,782,2340,861
+E16	string	March 26, 2026	T16 H-C2	1985,872,2355,930
+E17	string	for H.R. 3447, in committee	T20 H-C H-C2	2047,940,2293,1032
+E18	string	Subtitle A	T13 H-D2	2490,782,2810,861
+E19	string	December 8, 2026	T17 H-D	2433,872,2867,930
+E20	string	in the defense bill, Secs. 10301-10306	T21 H-D2 H-D3	2480,940,2820,1032
+E21	string	Requires location verification	T30 R1-A R1-B R1-C R1-D	110,1090,854,1152
+E22	string	on covered chips, computers or other products, before export, reexport or in-country transfer	T31 R1-A R1-B F-class-A F-class-B F-before-A F-before-B	110,1157,876,1236
+E23	mark	filled	R1-A	1154,1107,1266,1219
+E24	mark	filled	R1-B	1634,1107,1746,1219
+E25	mark	hollow	R1-C	2114,1107,2226,1219
+E26	mark	hollow	R1-D	2594,1107,2706,1219
+E27	string	instead: a mechanism to verify it was not diverted	T44 R1-C R1-D F-req-C F-req-D F-outfit-C F-outfit-D	2011,1225,2809,1266
+E28	string	Lists location verification as one of four kinds of mechanism	T32 R2-A R2-B R2-C R2-D	110,1288,910,1407
+E29	string	with audits or inventories, attestations, and other mechanisms or combinations of them	T33 F-kind-a-C F-kind-b-C F-kind-d-C F-kind-a-D F-kind-b-D F-kind-d-D	110,1412,807,1490
+E30	mark	hollow	R2-A	1154,1333,1266,1445
+E31	mark	hollow	R2-B	1634,1333,1746,1445
+E32	mark	filled	R2-C	2114,1333,2226,1445
+E33	mark	filled	R2-D	2594,1333,2706,1445
+E34	string	No mandate for hardware changes to verify location	T34 R3-A R3-B R3-C R3-D	110,1533,769,1651
+E35	string	a rule of construction: not to be read to direct one	T35 F-rule-C F-rule-D R3-C R3-D	110,1656,908,1697
+E36	mark	hollow	R3-A	1154,1559,1266,1671
+E37	mark	hollow	R3-B	1634,1559,1746,1671
+E38	mark	filled	R3-C	2114,1559,2226,1671
+E39	mark	filled	R3-D	2594,1559,2706,1671
+E40	string	Deadline for the primary requirement	T36 R4-A R4-B R4-C R4-D	110,1759,632,1877
+E41	string	counted from enactment	T37 R4-A R4-B R4-C R4-D	110,1882,506,1923
+E42	number	180 days	R4-A	1058,1791,1362,1903
+E43	number	180 days	R4-B	1538,1791,1842,1903
+E44	number	1 year	R4-C	2092,1791,2248,1903
+E45	number	1 year	R4-D	2572,1791,2728,1903
+E46	string	More mechanisms, if found appropriate	T38 R5-A R5-B R5-C R5-D	110,1985,614,2103
+E47	string	after an assessment: shall be required, or may be	T39 R5-A R5-B R5-C R5-D	110,2108,900,2149
+E48	number	shall	R5-A	1111,2005,1309,2117
+E49	number	shall	R5-B	1591,2005,1789,2117
+E50	number	may	R5-C	2081,2005,2259,2117
+E51	number	may	R5-D	2561,2005,2739,2117
+E52	string	Requirements can be waived	T40 R6-A R6-B R6-C R6-D	110,2239,840,2301
+E53	string	on three findings; 30 days' notice to Congress	T41 F-find-C F-find-D F-notice-C F-notice-D F-committees-C F-committees-D	110,2306,853,2347
+E54	mark	hollow	R6-A	1154,2237,1266,2349
+E55	mark	hollow	R6-B	1634,2237,1746,2349
+E56	mark	filled	R6-C	2114,2237,2226,2349
+E57	mark	filled	R6-D	2594,2237,2706,2349
+E58	string	Allows a record of each covered product's location	T42 R7-A R7-B R7-C R7-D	110,2437,791,2555
+E59	string	and of its current end-user	T43 R7-A R7-B R7-C R7-D	110,2560,541,2601
+E60	mark	filled	R7-A	1154,2463,1266,2575
+E61	mark	filled	R7-B	1634,2463,1746,2575
+E62	mark	filled	R7-C	2114,2463,2226,2575
+E63	mark	filled	R7-D	2594,2463,2706,2575
+E64	mark	filled	legend	110,2678,154,2722
+E65	string	in the text	T50 R1-A	170,2676,364,2724
+E66	mark	hollow	legend	434,2678,478,2722
+E67	string	not in the text	T51 R1-D	494,2676,761,2724
+E68	string	Sections 10301 to 10306 only; the bill has other chip sections. The House text as posted Dec. 8, 2026: a bill as introduced.	T52 H-D H-D2 H-D3 F-other-D N-bill-D	110,2750,2181,2793
+E69	string	Sources: S. 1705, H.R. 3447 and its bill status (govinfo.gov); the substitute and the defense bill text posted Dec. 8, 2026 (docs.house.gov); Bill Huizenga on X.	T53 H-A H-B H-C H-C2 H-D P-1	110,2799,2489,2838
+E70	string	Made by scripts and AI models; not checked by a person.	T54	110,2844,978,2882
