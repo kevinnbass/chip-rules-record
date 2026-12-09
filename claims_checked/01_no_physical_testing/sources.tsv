@@ -1,0 +1,4 @@
+post	source_id	what	address	date_saved	sha256_of_saved_copy	bytes	note
+01_no_physical_testing	x-2128715022826078522	Chris McGuire, post on X, 2026-12-03 22:56 CST	https://x.com/ChrisRMcGuire/status/2128715022826078522	2026-12-09 20:11:37 UTC	86a486615bf17ada3bfb31095393bdc802e8a6b658b69627fe0f5acbe42b0b84	122821	saved page of his timeline (JSON) holding the post
+01_no_physical_testing	cloudmatrix	Huawei and SiliconFlow, "Serving Large Language Models on Huawei CloudMatrix384", arXiv 2506.12708v3, June 19, 2025	https://arxiv.org/pdf/2506.12708	2026-12-06 00:19:38 UTC	bd470455391f76f370ebeb409811e1dc8f1b31b948f68496564c031a79ca3b7e	253157	
+01_no_physical_testing	horinger	Epoch AI, "What Huawei's Horinger data center reveals about China's compute gap", November 6, 2026	https://epoch.ai/publications/huawei-horinger-china-compute-gap	2026-11-17 23:11:51 UTC	e821ccc25b86d8fd96aba78db8de9a30e101fbd74b864fd9a17aba2f543ec4db	22971	

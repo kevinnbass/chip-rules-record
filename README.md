@@ -100,6 +100,10 @@ A figure of what followed Huawei's May 2019 addition to the Entity List, in the 
 
 Record: 29 facts from 15 sources; 55 drawn strings and 13 factual sentences, each tied to its rows. [REPRODUCE](figures/chip_designers_cut_off_from_huawei/REPRODUCE.md) · [AUDIT](figures/chip_designers_cut_off_from_huawei/AUDIT.md) · [LIMITS](figures/chip_designers_cut_off_from_huawei/LIMITS.md)
 
+## Claims checked
+
+Seven sentences Chris McGuire published, each beside the public record: his words, the record's words, every source with address, date saved and sha256. [INDEX](claims_checked/INDEX.md)
+
 ## What each figure does not show
 
 Each figure's LIMITS.md says what its tables show, gives word for word the limits printed on it, and lists what it does not show.
@@ -107,7 +111,8 @@ Each figure's LIMITS.md says what its tables show, gives word for word the limit
 ## Layout
 
 - `figures/<slug>/`: one folder per figure, with its own REPRODUCE.md, AUDIT.md, LIMITS.md and MANIFEST.sha256; each REPRODUCE.md lists every file of its folder and what it is for.
-- `sources/sources.tsv`: every source of every figure here (178 rows), with the figure that uses it, its public address, the date saved and the sha256 of the copy read.
+- `claims_checked/<nn_slug>/`: one folder per claim checked, with README.md, claims.tsv and sources.tsv; `claims_checked/INDEX.md` lists them.
+- `sources/sources.tsv`: every source of every figure and claim page here (196 rows), with the figure or claim page that uses it, its public address, the date saved and the sha256 of the copy read.
 - `MANIFEST.sha256`: sha256 and size of every file in this tree.
 
 Corrections are welcome as issues: name the figure, and the drawn string (`elements.tsv`) or the record row.

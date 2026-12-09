@@ -20,6 +20,16 @@
 - [figures/ymtc_after_the_listing/REPRODUCE.md](figures/ymtc_after_the_listing/REPRODUCE.md): Yangtze Memory after the listing
 - [figures/chip_designers_cut_off_from_huawei/REPRODUCE.md](figures/chip_designers_cut_off_from_huawei/REPRODUCE.md): Chip designers cut off from Huawei
 
+## Claims checked
+- [claims_checked/INDEX.md](claims_checked/INDEX.md): the seven claims and their verdicts
+- [claims_checked/01_no_physical_testing/README.md](claims_checked/01_no_physical_testing/README.md): "No publicly available report" of physical tests of Huawei's chips
+- [claims_checked/02_took_no_action/README.md](claims_checked/02_took_no_action/README.md): "Took no action to counter Megaspeed's smuggling until November 2026"
+- [claims_checked/05_double_the_highest_estimates/README.md](claims_checked/05_double_the_highest_estimates/README.md): 800,000 Ascend chips, "double the highest public estimates"
+- [claims_checked/06_three_of_four_agencies/README.md](claims_checked/06_three_of_four_agencies/README.md): "Three of Commerce, State, War, and Energy must agree"
+- [claims_checked/08_or_not_and/README.md](claims_checked/08_or_not_and/README.md): The H200 rule's thresholds: "or" in his review, "and" in the rule
+- [claims_checked/09_his_own_arithmetic/README.md](claims_checked/09_his_own_arithmetic/README.md): Huawei at "1.3%" and "0.83%" of Nvidia, on his own numbers
+- [claims_checked/04_nobody_torn_down/README.md](claims_checked/04_nobody_torn_down/README.md): "Nobody has torn down a Huawei Ascend AI chip"
+
 ## Data
-- [sources/sources.tsv](sources/sources.tsv): every source of every figure
+- [sources/sources.tsv](sources/sources.tsv): every source of every figure and claim page
 - [MANIFEST.sha256](MANIFEST.sha256): sha256 of every file
