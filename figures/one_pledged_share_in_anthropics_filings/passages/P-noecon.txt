@@ -1,0 +1,13 @@
+row: P-noecon
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 56 of the page with its tags removed, as build/fold.py reads it
+words: will be entitled to vote only on certain limited matters and will not have any economic rights
+
+[line before]
+than the Class T directors. Our Class F common stock will not have any economic rights. Immediately prior to the completion of this offering, we will also authorize a
+
+[line 56]
+special class of our common stock, Class E common stock, which will be issued to our employees, excluding our co-founders. Our Class E common stock will be entitled to vote only on certain limited matters and will not have any economic rights. In addition, we have authorized Class A common stock and Class N common stock. The
+
+[line after]
+rights of the holders of Class A common stock and Class N common stock are identical, except with respect to voting and conversion. Each share of Class A common

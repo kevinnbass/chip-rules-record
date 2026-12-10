@@ -1,0 +1,13 @@
+row: L-9match
+source: plan-ex107 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit107-sx1.htm)
+place: line 189 of the page with its tags removed, as build/fold.py reads it
+words: Donated Shares and/or Matching Donations, and/or the proceeds of any Donated Shares and/or Matching Donations, contributed to and/or held by a Donor-Advised Fund
+
+[line before]
+(d)Limitation of Liability. Notwithstanding any Matching Donation Promise, Matching Donation and/or the terms of the Plan, the Company shall have no liability to any Employee, Participant, Family Member, Eligible Non-Profit Organization, Non-Profit Organization, Donor-Advised Fund or any other party ... Member, Eligible Non-Profit Organization, Non-Profit Organization, Donor-Advised Fund or any other party and the Company’s obligations with respect to the Plan shall be fulfilled with respect to any Participant when Matching Donations equal to the applicable Matching Donation Promise have been made.
+
+[line 189]
+9.Donor-Advised Fund Distributions. Donated Shares and/or Matching Donations, and/or the proceeds of any Donated Shares and/or Matching Donations, contributed to and/or held by a Donor-Advised Fund will generally be distributed by the Donor-Advised Fund to another Donor-Advised Fund or Non-Profit Organization directed by the applicable Participant, subject to the terms and conditions of any applicable agreement between the Participant and the Donor-Advised Fund, as applicable; provided further, if deemed advisable by the Company, in its sole and absolute discretion, the Company may request Participant to select an Eligible Non-Profit Organization to receive a distribution of Donated Shares and/or Matching Donations in Shares.
+
+[line after]
+10.Adjustments Upon Changes in Capitalization, Merger or Certain Other Transactions.

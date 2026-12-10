@@ -1,0 +1,13 @@
+row: Y2-c3
+source: drsa-20260710 (https://www.sec.gov/Archives/edgar/data/2130357/000162827926000861/filename1.htm)
+place: line 16673 of the page with its tags removed, as build/fold.py reads it
+words: can pledge to donate to 501(c)(3) tax exempt organizations
+
+[line before]
+Donation Matching Plan
+
+[line 16673]
+In November 2021, the Company adopted its donation matching plan (“Donation Matching Plan”) whereby eligible employees of the Company can pledge to donate to 501(c)(3) tax exempt organizations and have the Company match such donation on the terms set forth in the Donation Matching Plan. The Company may elect, at its sole discretion and per the terms of the Donation Matching Plan, to match the donation in shares or in cash in an equivalent value. As of December 31, 2024 and 2025, 96,434,127 shares of common stock were reserved for issuance under the Donation Matching Plan, and no shares are issued or outstanding. As of December 31, 2024 and 2025, the Company accrued zero and $541 million, respectively, within accounts payable, accrued expenses, and other current liabilities on the consolidated balance sheets, representing the estimated fair value of the current obligations to match employee donations under the donation matching program based on observable and unobservable inputs, specifically considering the price of the Company’s common stock. Donation matching expense is included within other operating and administrative expenses in the consolidated statements of operations.
+
+[line after]
+F-40

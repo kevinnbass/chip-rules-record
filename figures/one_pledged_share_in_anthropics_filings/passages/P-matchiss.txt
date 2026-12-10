@@ -1,0 +1,13 @@
+row: P-matchiss
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 2535 of the page with its tags removed, as build/fold.py reads it
+words: 27,991,850 shares of our Class N common stock that were issued after September 30, 2026 to match employee donations
+
+[line before]
+Issuance (as defined below) (such total, the “Vested Matching Obligation”); and
+
+[line 2535]
+•27,991,850 shares of our Class N common stock that were issued after September 30, 2026 to match employee donations made under our Donation Matching Plan (the “Matching Issuance”).
+
+[line after]
+Our 2026 Plan and ESPP each provide for an annual automatic increase in the number of shares of our Class A

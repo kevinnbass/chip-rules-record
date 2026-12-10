@@ -1,0 +1,13 @@
+row: S2
+source: plan-ex107 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit107-sx1.htm)
+place: line 54 of the page with its tags removed, as build/fold.py reads it
+words: approved by the Administrator
+
+[line before]
+(r)“Effective Date” means February 27, 2025.
+
+[line 54]
+(s)“Eligible Non-Profit Organization” means any Donor-Advised Fund or Non-Profit Organization approved by the Administrator (which approval may be limited to a specific use or purpose).
+
+[line after]
+(t)“Eligible Award” means, except as otherwise provided by the Administrator (i) for each Legacy Employee, any Award granted to such Employee on or before May 17, 2024 and any Award granted to such Employee after May 17, 2024 pursuant to an offer letter or equity side letter provided by the Company or a Parent or Subsidiary prior to May 17, 2024, and (ii) for each Employee who is not a Legacy Employee, any New Hire Award received by such Employee.

@@ -1,0 +1,89 @@
+claim_id	text_of	sentence	rests_on
+K-kicker	card	ONE PLEDGED SHARE, STATION BY STATION, IN ANTHROPIC'S OWN FILINGS	S1 S2 S3A S3B S4 S5 S6A S6B
+K-headline	card	One pledged Anthropic share: the plan's Administrator approves which fund or nonprofit may receive it. At two funds, the CEO holds its vote. No filing names where it ends up.	S1 S2 L-2a L-7ai S4 D-proxyholder H-proxyholder P-proxy-dafs S6B
+K-subline	card	Anthropic's matching plan and proxy agreements (S-1, Oct. 26, 2026) and its prospectus (Nov. 18, 2026): who holds each decision.	X-date X-ex P-date
+K-key	card	Filled mark: a filing says it. Hollow mark: not public.	S6B
+K-S1-who	card	THE EMPLOYEE pledges	S1
+K-S1-what	card	and is to be issued 1 Class E share per pledged share: a vote only on a disputed Trust board seat and on certain Trust changes	S1 P-issue P-onevote P-only P-ngc P-trust
+K-S1-detail	card	When Class E is issued: its timing "will be determined after the completion of this offering".	P-timing P-noissue
+K-S2-who	card	THE ADMINISTRATOR approves	S2 L-2a
+K-S2-what	card	which funds and nonprofits may receive a donated share	S2 L-7ai L-4ciii
+K-S2-detail	card	The Administrator "means the Board or Committee", a committee the Board appoints (sec. 2(a), 2(h)).	L-2a L-2h
+K-S3A-who	card	THE EMPLOYEE directs	S3A
+K-S3A-what	card	a donor-advised fund's grant onward, of shares and match alike, generally	S3A L-9match L-9req
+K-S3B-who	card	THE ADMINISTRATOR selects	S3B
+K-S3B-what	card	which fund or nonprofit first receives the company's match: 1 or 3 non-voting shares per donated share	S3B L-2dd L-1x L-3x L-2hh
+K-S3B-detail	card	3 for offer letters before May 17, 2024; 1 for later ones (sec. 2(aa), 2(dd)).	L-1x L-3x L-legacy
+K-S4-who	card	THE CEO holds the vote	S4 D-proxyholder H-proxyholder
+K-S4-what	card	4,621,120 Class A shares at two funds on Sept. 30, 2026: "less than 1%"	S4 P-proxyrow P-note2 P-asof P-lt1 P-proxy-dafs
+K-S5-who	card	A RECIPIENT may be a 501(c)(4)	S5
+K-S5-what	card	not only a 501(c)(3) charity	S5
+K-S5-detail	card	The four drafts (submitted June 1 to Sept. 3, 2026) said "501(c)(3) tax exempt organizations"; none, nor the prospectus, says 501(c)(4).	Y1-date Y2-date Y3-date Y4-date Y1-c3 Y2-c3 Y3-c3 Y4-c3 Y1-noc4 Y2-noc4 Y3-noc4 Y4-noc4 P-eligible P-noc4
+K-S5-mark-c3	card	(c)(3)	S5
+K-S5-mark-c4	card	(c)(4)	S5
+K-S6A-who	card	THE COMPANY is told	S6A L-notice-co
+K-S6A-what	card	each recipient's name and EIN, or its sponsor's	S6A L-sponsor L-7cii
+K-S6B-who	card	THE PUBLIC is not	S6B
+K-S6B-what	card	No filing names a recipient of donated or matching shares beyond two funds that may receive shares	S6B P-receive Z-prospectus Z-plan Z-daffy Z-dechomai
+K-N1-label	card	donation-matching expense, nine months to Sept. 30, 2026: about 6% of all operating expenses	N1
+K-N2-label	card	maximum matching shares still issuable on pledges of vested awards held Sept. 30, 2026, after those issued in October	N2 P-vmo P-matchiss P-settle-oct
+K-N3-label	card	of those shares come from pledges of staff who joined before May 31, 2024 (the prospectus's date), about 20% of pledgers	N3 P-attributed
+K-foot-1	card	Sources (sec.gov): Anthropic, PBC, Form S-1 filed Oct. 26, 2026, Exhibits 10.7, 10.12 and 10.13; prospectus dated Nov. 18, 2026; four draft statements, June 1 to Sept. 3, 2026.	X-date X-ex P-date Y1-date Y2-date Y3-date Y4-date
+K-foot-2	card	The plan: "The Board may at any time amend or terminate the Plan" (sec. 11). The card shows rules, not where any share or dollar went.	L-11
+K-foot-3	card	Made by scripts and AI models; not checked by a person.	-
+C01	claim.txt	Anthropic's filings follow a pledged employee share: the plan's Administrator approves who may receive it and selects which fund or nonprofit first receives the match.	S2 S3B L-2a L-7ai L-2dd
+C02	claim.txt	At two funds, the CEO has the sole right to vote it: 4,621,120 shares, less than 1%.	S4 P-proxy-dafs D-proxyholder H-proxyholder P-proxyrow P-note2 P-lt1
+C03	claim.txt	No filing names a recipient beyond those two funds.	S6B P-proxy-dafs P-receive Z-prospectus Z-plan Z-daffy Z-dechomai
+L01	long_post.txt	[YOUR FIRST LINE]	-
+L02	long_post.txt	Anthropic's employees can pledge their stock "to a donor-advised fund or other nonprofit organization".	S1 P-dafnp
+L03	long_post.txt	The company matches it, up to 3 shares for 1.	L-3x L-1x
+L04	long_post.txt	So where does a pledged share go?	-
+L05	long_post.txt	And who decides?	-
+L06	long_post.txt	I read Anthropic's own filings and followed one share, step by step.	X-ex P-date
+L07	long_post.txt	It starts with a vote.	S1
+L08	long_post.txt	The prospectus says employees are to get "one share of Class E common stock for each share of Class A common stock that such employee has pledged to donate".	S1
+L09	long_post.txt	The more you pledge, the more you vote.	S1 P-onevote
+L10	long_post.txt	The vote is narrow: a disputed Trust board seat and certain changes to the Trust.	P-only P-ngc P-trust
+L11	long_post.txt	Then the gift needs a recipient.	L-7ai
+L12	long_post.txt	Under the Donation Matching Plan, a share may go only to a fund or nonprofit "approved by the Administrator".	S2 L-7ai
+L13	long_post.txt	The Administrator is the board or its committee.	L-2a L-2h
+L14	long_post.txt	Now the match.	-
+L15	long_post.txt	The company's shares go "to any Donor-Advised Fund or Non-Profit Organization selected by the Administrator".	S3B L-2dd
+L16	long_post.txt	Read that again.	-
+L17	long_post.txt	The employee gives.	L-7ci
+L18	long_post.txt	The Administrator picks the fund or nonprofit that first receives the company's match.	S3B L-2dd
+L19	long_post.txt	From a donor-advised fund, shares and match alike "will generally be distributed" to a fund or nonprofit "directed by the applicable Participant".	S3A L-9dist L-9match
+L20	long_post.txt	If this were the end of it, it would be a giving program with a gate.	S2
+L21	long_post.txt	But that isn't all.	-
+L22	long_post.txt	Who votes a donated share?	-
+L23	long_post.txt	Anthropic is party to irrevocable proxy agreements with two donor-advised funds, Daffy Charitable Fund and Dechomai Asset Trust.	P-proxy-dafs P-receive
+L24	long_post.txt	At those funds, "the Proxyholder shall have the sole right to vote the Shares".	S4
+L25	long_post.txt	The Proxyholder is the CEO, unless the board names another officer or director.	D-proxyholder H-proxyholder D-officer
+L26	long_post.txt	The fund "shall abstain".	D-abstain H-abstain
+L27	long_post.txt	Shares given to those two funds leave the employees.	L-7ci P-receive P-proxy-dafs
+L28	long_post.txt	Their votes go to the CEO.	S4 D-proxyholder H-proxyholder
+L29	long_post.txt	How many?	-
+L30	long_post.txt	The prospectus's table counts 4,621,120 shares under those proxies.	P-proxyrow P-note2 P-asof
+L31	long_post.txt	Its mark for that: less than 1%.	P-lt1 P-proxyrow
+L32	long_post.txt	And what kind of body may receive the money?	-
+L33	long_post.txt	Not only charities.	S5
+L34	long_post.txt	The plan's word: "a Code Section 501(c)(3) or 501(c)(4) nonprofit organization".	S5
+L35	long_post.txt	The four drafts of the offering, submitted from June to September, said employees "can pledge to donate to 501(c)(3) tax exempt organizations".	Y1-date Y2-date Y3-date Y4-date Y1-c3 Y2-c3 Y3-c3 Y4-c3
+L36	long_post.txt	None of them says (c)(4).	Y1-noc4 Y2-noc4 Y3-noc4 Y4-noc4
+L37	long_post.txt	The plan, first filed in October, does.	S5 X-date X-ex
+L38	long_post.txt	The plan in force before that is not public.	L-head
+L39	long_post.txt	Who learns where it went?	-
+L40	long_post.txt	The plan's notice to the company "shall include the legal name, address, and employer identification number (EIN) of the intended recipient".	S6A L-7aii-notice L-notice-co
+L41	long_post.txt	The company is told.	S6A
+L42	long_post.txt	You are not.	S6B
+L43	long_post.txt	No filing names a recipient beyond those two funds.	S6B Z-prospectus Z-plan Z-daffy Z-dechomai
+L44	long_post.txt	Follow the share and the same two names keep coming back: the Administrator and the CEO.	S2 S3B S4
+L45	long_post.txt	And the scale.	-
+L46	long_post.txt	In the nine months to Sept. 30, 2026, Anthropic recognized $2.1 billion of expense for donation matching.	N1 P-recognized P-liability
+L47	long_post.txt	Up to 553,441,297 more matching shares may be issued on pledges of vested awards.	N2
+L48	long_post.txt	Some have already moved.	P-settle-feb P-settle-oct
+L49	long_post.txt	In October the company issued 28.0 million Class N shares to settle its donation matching obligation.	P-settle-oct
+L50	long_post.txt	No filing says who received them.	Z-prospectus Z-plan Z-daffy Z-dechomai P-settle-oct
+L51	long_post.txt	A giving program in which the Administrator approves who may receive shares and picks the fund that first receives the match, the employee directs a fund's grants onward, the CEO holds the vote of the donated shares at two funds, and no filing names a recipient beyond them.	S2 L-7ai S3B L-2dd S3A L-9match S4 P-proxy-dafs S6B
+L52	long_post.txt	Why is the company told who receives each gift, and the public is not?	L-7cii L-7ci S6B
+L53	long_post.txt	Repo to reproduce this analysis https://github.com/kevinnbass/chip-rules-record/tree/main/figures/one_pledged_share_in_anthropics_filings	-

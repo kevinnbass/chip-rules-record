@@ -182,6 +182,18 @@ Its last line:
 reproduce: PASS
 ```
 
+## One pledged share, in Anthropic's own filings
+
+```sh
+(cd figures/one_pledged_share_in_anthropics_filings && python3 -I -B build/reproduce.py --out rebuilt --fonts /usr/share/fonts/opentype/inter)
+```
+
+Its last line:
+
+```text
+reproduce: PASS
+```
+
 ## Check the tree
 
 Every file of the tree is listed in `MANIFEST.sha256` as `<sha256>  <bytes>  <path>`; each figure folder has its own `MANIFEST.sha256` too.

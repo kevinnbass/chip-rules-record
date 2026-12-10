@@ -23,6 +23,7 @@
 - [figures/chip_security_act_in_the_defense_bill/REPRODUCE.md](figures/chip_security_act_in_the_defense_bill/REPRODUCE.md): The Chip Security Act, text by text
 - [figures/match_act_in_the_defense_bill/REPRODUCE.md](figures/match_act_in_the_defense_bill/REPRODUCE.md): The MATCH Act, text by text
 - [figures/three_chip_acts_in_the_defense_bill/REPRODUCE.md](figures/three_chip_acts_in_the_defense_bill/REPRODUCE.md): Three chip bills, one defense bill
+- [figures/one_pledged_share_in_anthropics_filings/REPRODUCE.md](figures/one_pledged_share_in_anthropics_filings/REPRODUCE.md): One pledged share, in Anthropic's own filings
 
 ## Claims checked
 - [claims_checked/INDEX.md](claims_checked/INDEX.md): the eight claims and their verdicts

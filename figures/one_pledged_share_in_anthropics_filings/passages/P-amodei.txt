@@ -1,0 +1,13 @@
+row: P-amodei
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 27165 of the page with its tags removed, as build/fold.py reads it
+words: Dario Amodei, our Chief Executive Officer and a member of our board of directors, is party to the Voting Proxy Agreements as the proxyholder
+
+[line before]
+securities.
+
+[line 27165]
+Dario Amodei, our Chief Executive Officer and a member of our board of directors, is party to the Voting Proxy Agreements as the proxyholder thereunder, pursuant to which he has the right to vote shares of our voting
+
+[line after]
+securities currently owned or subsequently acquired by the DAFs (any such votable securities, “Voting Shares”)

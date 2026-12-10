@@ -1,0 +1,13 @@
+row: P-only
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 23312 of the page with its tags removed, as build/fold.py reads it
+words: Our Class E common stock will not have any right to vote except on certain specified matters (or as otherwise required by law): the nomination or proposed removal of the Specified Class T Director
+
+[line before]
+Class E Common Stock
+
+[line 23312]
+Our Class E common stock will not have any right to vote except on certain specified matters (or as otherwise required by law): the nomination or proposed removal of the Specified Class T Director or a change in the
+
+[line after]
+director designated as the Specified Class T Director (in circumstances where our NGC does not concur with the

@@ -1,0 +1,13 @@
+row: P-note2
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 29083 of the page with its tags removed, as build/fold.py reads it
+words: to direct the vote and vote certain shares of Class A common stock held by the DAFs
+
+[line before]
+(2)Dr. Amodei has entered into the Voting Proxy Agreements with the DAFs (as further described elsewhere in this prospectus), pursuant to which Dr. Amodei has the authority (and
+
+[line 29083]
+irrevocable proxy) to direct the vote and vote certain shares of Class A common stock held by the DAFs, at his discretion on all matters to be voted upon by stockholders.
+
+[line after]
+(3)Consists of (i) 238,319,540 shares of Class A common stock held of record by Ms. Amodei or by trusts over which Ms. Amodei exercises investment or voting control, (ii) 2,185,400

@@ -1,0 +1,13 @@
+row: P-tender-total
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 27142 of the page with its tags removed, as build/fold.py reads it
+words: An aggregate of 179,883,540 shares of our Class A common stock were tendered in total pursuant to the tender offer for an aggregate purchase price of $4,661,437,298
+
+[line before]
+directors, Krishna Rao, one of our executive officers, and Holden Karnofsky, the spouse of Daniela Amodei, sold
+
+[line 27142]
+shares of our Class A common stock in the tender offer. An aggregate of 179,883,540 shares of our Class A common stock were tendered in total pursuant to the tender offer for an aggregate purchase price of $4,661,437,298.
+
+[line after]
+In June 2025, we commenced a tender offer to purchase shares of our Class A common stock from certain of

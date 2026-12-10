@@ -1,0 +1,109 @@
+fact_id	kind	words	value	source_id	scope	place	control_words	control_place	note
+P-date	found	Prospectus dated November 18, 2026		prospectus	whole	line 348			the prospectus date its cover prints
+P-issue	found	will authorize Class E common stock, which will be issued to our employees as follows: (i) one share of Class E common stock for each six months of employment completed with us		prospectus	whole	line 23340			Class E is to be issued; one share per six months of employment and one per pledged Class A share
+P-onevote	found	Shares of our Class E common stock will be entitled to one vote per share with respect to certain limited matters		prospectus	whole	line 2346			one vote per Class E share
+P-noecon	found	will be entitled to vote only on certain limited matters and will not have any economic rights		prospectus	whole	line 56			Class E has no economic rights
+P-only	found	Our Class E common stock will not have any right to vote except on certain specified matters (or as otherwise required by law): the nomination or proposed removal of the Specified Class T Director		prospectus	whole	line 23312			what Class E votes on: first matter
+P-ngc	found	in circumstances where our NGC does not concur with the LTBT’s proposed action		prospectus	whole	line 23314			the board seat vote arises only in a dispute between the nominating committee and the Trust
+P-trust	found	certain proposals to amend the terms of the LTBT and the rights of our Class T common stock or to redeem our Class T common stock		prospectus	whole	line 23315			what Class E votes on: second matter
+P-timing	found	The timing for issuing Class E common stock will be determined after the completion of this offering		prospectus	whole	line 23343			when Class E is issued
+P-noissue	found	no issuance of shares of Class E common stock prior to the completion of this offering		prospectus	whole	line 3198			none issued before the offering
+P-classA	found	Holders of our Class A common stock are entitled to one vote per share on all matters submitted to stockholders generally		prospectus	whole	line 29058			the vote a Class A share carries
+P-classF	found	Our Class F common stock is entitled to a fixed 50.1% of the voting power of our outstanding capital stock		prospectus	whole	line 29058			the founders' class; for the limits
+P-proxy-dafs	found	We are party to certain irrevocable proxy agreements with Daffy Charitable Fund and Dechomai Asset Trust		prospectus	whole	line 27151			the two funds
+P-receive	found	the DAFs may from time to time receive donations of shares directly from us or from one or more of our		prospectus	whole	line 27154			what the two funds may receive
+P-amodei	found	Dario Amodei, our Chief Executive Officer and a member of our board of directors, is party to the Voting Proxy Agreements as the proxyholder		prospectus	whole	line 27165			the proxyholder today, as the prospectus names him
+P-attributed	found	Of the current and former employees whose pledges are attributed to these		prospectus	whole	line 3180			what "these shares" of N3 are: the 553,441,297 shares
+P-may2024	found	In May 2024, our board of directors amended our Donation Matching Plan to change the match for new employees		prospectus	whole	line 3179			the change of May 2024
+P-cofounders	found	These commitments are voluntary, revocable expressions of each co-founder’s philanthropic intent and do not constitute legally binding obligations		prospectus	whole	line 9837			the co-founders' pledges
+P-cofounders-out	found	separate from and not eligible for our donation matching program		prospectus	whole	line 11614			the co-founders are outside the program
+P-pbf	found	to the Anthropic Public Benefit Fund, our wholly owned subsidiary dedicated to the Company Purpose		prospectus	whole	line 11583			a separate line: the company's own Class N issuance to its subsidiary, not the matching program
+L-2a	found	(a) “ Administrator ” means the Board or Committee.		plan-ex107	whole	line 18			who the Administrator is, sec. 2(a)
+L-2h	found	“ Committee ” means a committee appointed by the Board to administer the Plan		plan-ex107	whole	line 25			sec. 2(h)
+L-4ciii	found	to approve an entity as an Eligible Non-Profit Organization and to specify the effect of any such approval		plan-ex107	whole	line 128			sec. 4(c)(iii)
+L-7ai	found	Any donations of Common Shares may only be made to an Eligible Non-Profit Organization.		plan-ex107	whole	line 160			sec. 7(a)(i): approval is needed for gifts of shares
+L-7aii-cash	found	Any Cash Donations or Property Donations may be made to any Donor-Advised Fund or Non-Profit Organization.		plan-ex107	whole	line 161			sec. 7(a)(ii): cash and property gifts need no approved recipient
+L-common	found	“ Common Shares ” means shares of the Company’s Voting Common Stock		plan-ex107	whole	line 26			sec. 2(i): what an employee donates
+L-9match	found	Donated Shares and/or Matching Donations, and/or the proceeds of any Donated Shares and/or Matching Donations, contributed to and/or held by a Donor-Advised Fund		plan-ex107	whole	line 189			sec. 9 reaches matching donations held by a donor-advised fund too
+L-9req	found	the Company may request Participant to select an Eligible Non-Profit Organization to receive a distribution of Donated Shares and/or Matching Donations in		plan-ex107	whole	line 189			sec. 9, proviso
+L-3x	found	the Company will donate three (3) Non-Voting Shares for each Donated Share Equivalent that the Participant donates		plan-ex107	whole	line 79			sec. 2(dd)(ii), Legacy Employees
+L-1x	found	the Company will donate one (1) Non-Voting Share for each Donated Share Equivalent that the Participant donates		plan-ex107	whole	line 79			sec. 2(dd)(i), other Participants
+L-legacy	found	means each Employee who received an offer letter from the Company or a Parent or Subsidiary prior to May 17, 2024		plan-ex107	whole	line 69			sec. 2(aa), Legacy Employee
+L-2hh	found	“ Non-Voting Shares ” means shares of the Company’s N-Class Common Stock		plan-ex107	whole	line 83			sec. 2(hh): the match is non-voting
+L-2s	found	“ Eligible Non-Profit Organization ” means any Donor-Advised Fund or Non-Profit Organization approved by the Administrator		plan-ex107	whole	line 54			sec. 2(s)
+L-2dd	found	the Company’s promise to make the following Matching Donations during the Company Match Period to any Donor-Advised Fund or Non-Profit Organization selected by the Administrator		plan-ex107	whole	line 79			sec. 2(dd)
+L-notice-co	found	the Participant must provide the Company with at least thirty (30) days advance written notice of the proposed Participant Donation		plan-ex107	whole	line 161			sec. 7(a)(ii): the notice goes to the Company
+L-sponsor	found	of the intended recipient of the donation, or the sponsoring organization, as applicable		plan-ex107	whole	line 161			sec. 7(a)(ii): or the sponsoring organization
+L-7cii	found	Evidence of a completed Cash Donation or Property Donation shall include the legal name, address, and employer identification number (EIN) of the recipient of the donation, or the sponsoring organization		plan-ex107	whole	line 175			sec. 7(c)(ii)
+L-7ci	found	A donation of Common Shares shall be complete on the effective date of the Stock Transfer Agreement entered into with the Company and an Eligible Non-Profit Organization		plan-ex107	whole	line 174			sec. 7(c)(i): a gift of shares is an agreement with the Company and the recipient
+L-11	found	The Board may at any time amend or terminate the Plan		plan-ex107	whole	line 203			sec. 11
+L-11b	found	provided no amendment or termination of the Plan shall be made that would materially and adversely affect the rights of any Participant under any outstanding Matching Donation Promise, without Participant’s consent except as set forth in Section 10(c)		plan-ex107	whole	line 203			sec. 11, proviso
+L-10c	found	In the event of a Corporate Transaction, each outstanding Pledge Agreement and Matching Donation Promise will be treated as the Administrator determines, which determination may be made without the consent of any Participant		plan-ex107	whole	line 193			sec. 10(c)
+L-10c-cancel	found	(C) the cancellation of any outstanding Pledge Agreement and/or Matching Donation Promise for no consideration		plan-ex107	whole	line 201			sec. 10(c), one example
+L-2m	found	of more than 50% of the Company’s then outstanding capital stock, or (iv) a Public Listing		plan-ex107	whole	line 40			sec. 2(m): a Public Listing is a Corporate Transaction
+L-cofounders	found	except for the seven (7) Employees who co-founded the Company		plan-ex107	whole	line 85			sec. 2(jj)
+L-head	found	Amended and Restated effective as of [__________]		plan-ex107	whole	line 15			the filed form leaves its date blank
+L-noproxy	absent	proxy | proxyholder | irrevocable		plan-ex107	whole	none	Donor-Advised Fund Distributions	line 189	the plan sets no proxy condition for a recipient
+D-date	found	is made and entered into as of October 6, 2025		proxy-daffy	whole	line 14			date of the Daffy agreement
+D-proxyholder	found	the Chief Executive Officer of the Corporation unless otherwise designated by the Board of Directors		proxy-daffy	whole	line 14			who the Proxyholder is (Daffy)
+D-abstain	found	Stockholder shall abstain from voting any of the Shares		proxy-daffy	whole	line 31			sec. 1.1.2 (Daffy)
+D-ipo	found	will continue in force beyond any other events, including but not limited to the Corporation’s initial public offering		proxy-daffy	whole	line 33			sec. 1.1.4 (Daffy)
+D-master	found	Master Donation Agreement dated as of September 10, 2025		proxy-daffy	whole	line 17			recitals (Daffy)
+D-excluded	found	received by Stockholder as a result of a stock transfer or donation by the Corporation ’s Chief Executive Officer or any of his family members or affiliates		proxy-daffy	whole	line 16			Excluded Shares (Daffy)
+D-term	found	this Proxy Agreement shall terminate upon earlier of (i) the termination of the Master Agreement; and (ii) any sale, transfer, assignment or disposition of Stockholder’s Shares		proxy-daffy	whole	line 61			sec. 3.1 (Daffy)
+D-signer	found	By: /s/ Adam Nash Name: Adam Nash		proxy-daffy	whole	line 143			who signed for Daffy
+H-date	found	is made and entered into as of 12/20/2024		proxy-dechomai	whole	line 14			date of the Dechomai agreement
+H-proxyholder	found	the Chief Executive Officer of the Corporation, or such other officer as may be designated by the Board of Directors of the Corporation from time to time		proxy-dechomai	whole	line 14			who the Proxyholder is (Dechomai)
+H-111	found	the Proxyholder shall have the sole right to vote the Shares, as the Proxyholder determines in his or her sole and absolute discretion		proxy-dechomai	whole	line 23			sec. 1.1.1 (Dechomai), the same words
+H-abstain	found	Stockholder shall abstain from voting any of the Shares		proxy-dechomai	whole	line 31			sec. 1.1.2 (Dechomai)
+H-ipo	found	will continue in force beyond any other events, including but not limited to, the Corporation’s initial public offering		proxy-dechomai	whole	line 33			sec. 1.1.4 (Dechomai)
+H-master	found	Master Donation Agreement dated as of 12/20/2024		proxy-dechomai	whole	line 17			recitals (Dechomai)
+H-term	found	this Proxy Agreement shall terminate upon the termination of the Master Agreement		proxy-dechomai	whole	line 61			sec. 3.1 (Dechomai)
+H-c3	found	a public charitable organization as described in sections 501(c)(3) and 509(a)(3) of the Internal Revenue Code		proxy-dechomai	whole	line 14			what the Dechomai Asset Trust is
+H-signer	found	By: /s/ Ryan Raffin Name: Ryan Raffin		proxy-dechomai	whole	line 148			who signed for Dechomai
+X-date	found	Filing Date 2026-10-26		s1-index	whole	line 89			the S-1 filing date
+X-ex	found	EX-10.7 exhibit107-sx1.htm ... EX-10.12 exhibit1012-sx1.htm ... EX-10.13 exhibit1013-sx1.htm		s1-index	whole	line 391			the three exhibits are part of that filing
+Z-prospectus	nameset		AI. Philanthropy | Agentic AI Foundation | American Institute | Anthropic Institute | Anthropic Public Benefit Fund | Clinton Health Access Initiative | Company Purpose. Long-Term Benefit Trust | Computershare Trust | Daffy Charitable Fund | Data Center | Dechomai Asset Trust | Dubai International Financial Centre | Garvan Institute | IQVIA Institute | Linux Foundation | Long-Term Benefit Trust | Massachusetts Institute | Our Data Center | Qatar Financial Center | Restated Trust | Spark Capital Growth Fund | The National Institute | The Trust | Trust Amendment Threshold. The Trust | U.K. AI Security Institute | U.S. Center	prospectus	whole	26 names	Daffy Charitable Fund	in the set	every name ending in Fund, Foundation, Trust, Charitable, Charity, Institute, Center, Centre, Philanthropy, Giving, Society or Initiative in the prospectus. Of these only Daffy Charitable Fund and Dechomai Asset Trust are named as funds that may receive donations of shares; the Anthropic Public Benefit Fund is the company's own subsidiary that received its own Class N issuance (P-pbf), a separate line; the others are investors, the Trust, institutes, partners and data centers
+Z-plan	nameset		Donor-Advised Fund	plan-ex107	whole	1 names	Donor-Advised Fund	in the set	the same search in the plan: no fund or charity is named
+Z-daffy	nameset		Daffy Charitable Fund	proxy-daffy	whole	1 names	Daffy Charitable Fund	in the set	the same search in the Daffy agreement
+Z-dechomai	nameset		Dechomai Asset Trust	proxy-dechomai	whole	1 names	Dechomai Asset Trust	in the set	the same search in the Dechomai agreement
+P-proxyrow	found	Shares subject to voting proxies ... 4,621,120		prospectus	whole	line 27696			the ownership table, under Dario Amodei: shares subject to the voting proxies, as of Sept. 30, 2026
+P-note2	found	to direct the vote and vote certain shares of Class A common stock held by the DAFs		prospectus	whole	line 29083			note (2) of the ownership table: whose shares those are
+P-lt1	found	Represents beneficial ownership of less than 1%		prospectus	whole	line 29052			the mark the table prints beside the 4,621,120 shares
+P-asof	found	certain information with respect to the beneficial ownership of our capital stock as of September 30, 2026		prospectus	whole	line 27351			the date of the ownership table
+P-eligible	found	can pledge to donate to eligible nonprofit organizations, including 501(c)(3) tax exempt organizations		prospectus	whole	line 50317			the wording of the prospectus on who may receive
+P-noc4	absent	501(c)(4)		prospectus	whole	none	eligible nonprofit organizations, including 501(c)(3) tax exempt organizations	line 50317	the prospectus text does not say 501(c)(4); only the plan filed as Exhibit 10.7 does
+P-adopted	found	In November 2021, the Company adopted its donation matching plan		prospectus	whole	line 50316			when the plan was adopted
+P-settle-feb	found	In February 2026, the Company settled its obligation accrued as of December 31, 2025 under the Donation Matching Plan through the issuance of 30.6 million shares of Class N common stock		prospectus	whole	line 52541			matching shares issued before the offering (1)
+P-settle-oct	found	In October 2026, the Company issued 28.0 million shares of Class N common stock upon settlement of its donation matching obligation accrued as of September 30, 2026		prospectus	whole	line 52663			matching shares issued before the offering (2)
+P-accrued	found	accrued zero, $541 million, and $2.0 billion		prospectus	whole	line 50328			the matching obligation accrued as of Dec. 31, 2024, Dec. 31, 2025 and Sept. 30, 2026
+P-tender	found	at a price of $25.9136 per share from sellers that included current and former employees, non-employee service providers, and donor advised funds		prospectus	whole	line 50309			the tender offer of 2026: donor advised funds among the sellers
+P-tender-total	found	An aggregate of 179,883,540 shares of our Class A common stock were tendered in total pursuant to the tender offer for an aggregate purchase price of $4,661,437,298		prospectus	whole	line 27142			the tender offer of April 2026 in all; the funds' part is not printed
+L-effective	found	Effective Date" means February 27, 2025		plan-ex107	whole	line 53			the plan's Effective Date
+L-9dist	found	will generally be distributed by the Donor-Advised Fund to another Donor-Advised Fund or Non-Profit Organization directed by the applicable Participant		plan-ex107	whole	line 189			sec. 9, the sentence whole
+L-7aii-notice	found	which notice shall include the legal name, address, and employer identification number (EIN) of the intended recipient of the donation		plan-ex107	whole	line 161			sec. 7(a)(ii): the notice asked for when an employee wants confirmation in advance
+L-2pp	found	provided non-Legacy Employees may only make Property Donations in the form of publicly traded securities to an Eligible Non-Profit Organization		plan-ex107	whole	line 98			sec. 2(pp): property gifts of non-Legacy Employees go only to an approved recipient
+P-dafnp	found	can pledge a meaningful portion of their equity awards or equivalent cash proceeds to a donor-advised fund or other nonprofit organization		prospectus	whole	line 11607			what employees can pledge to, in the prospectus
+P-recognized	found	the Company recognized $2.1 billion within other operating and administrative expense		prospectus	whole	line 50324			the $2.1 billion is recognized as an expense: the initial recognition and change in fair value of the matching liability
+P-liability	found	for the initial recognition and change in fair value of the donation matching program liability		prospectus	whole	line 50325			what the $2.1 billion of expense is for
+P-vmo	found	employee pledges on vested equity awards outstanding as of September 30, 2026, less the Matching Issuance		prospectus	whole	line 2533			the 553,441,297 shares are net of the Matching Issuance
+P-matchiss	found	27,991,850 shares of our Class N common stock that were issued after September 30, 2026 to match employee donations		prospectus	whole	line 2535			the Matching Issuance
+P-e-six	found	one share of Class E common stock for each six months of employment completed with us		prospectus	whole	line 23341			Class E also comes with service
+P-e-redeem	found	one-half of such employee's then-outstanding shares of Class E common stock will be automatically redeemed by us annually		prospectus	whole	line 23348			after separation half is redeemed each year
+P-e-noconsid	found	Any redemption of Class E common stock will be made for no consideration		prospectus	whole	line 23352			redemption is for nothing
+D-officer	found	any such individual designated by the Board is an officer or director of the Corporation		proxy-daffy	whole	line 14			the Board may designate another officer or director (Daffy)
+D-115	found	to the extent that any provision of this Section 1 or any other section of this Proxy Agreement conflicts with the Voting Agreement, the Voting Agreement (including without limitation Section 2.5 thereof and any proxies given with respect thereto) shall govern any such matter		proxy-daffy	whole	line 40			sec. 1.1.5 (Daffy): the Voting Agreement governs
+H-115	found	to the extent that any provision of this Section 1 or any other section of this Proxy Agreement conflicts with the Voting Agreement, the Voting Agreement (including without limitation Section 2.5 thereof and any proxies given with respect thereto) shall govern any such matter		proxy-dechomai	whole	line 40			sec. 1.1.5 (Dechomai): the Voting Agreement governs
+D-280g	found	this Proxy shall not apply in the event that the Corporation solicits a vote of its stockholders under Section 280G of the Internal Revenue Code of 1986, as amended, and the regulations promulgated thereunder, and the Proxyholder is a disqualified individual with respect to such transaction		proxy-daffy	whole	line 42			sec. 1.1.7 (Daffy): the Section 280G carve-out
+Y1-date	found	As confidentially submitted to the Securities and Exchange Commission on June 1, 2026		drs-20260601	whole	line 15			the date on the cover of the draft
+Y1-c3	found	can pledge to donate to 501(c)(3) tax exempt organizations		drs-20260601	whole	line 15959			the draft's wording on who may receive
+Y1-noc4	absent	501(c)(4)		drs-20260601	whole	none	can pledge to donate to 501(c)(3) tax exempt organizations	line 15959	the draft does not say 501(c)(4)
+Y2-date	found	As confidentially submitted to the Securities and Exchange Commission on July 10, 2026		drsa-20260710	whole	line 15			the date on the cover of the draft
+Y2-c3	found	can pledge to donate to 501(c)(3) tax exempt organizations		drsa-20260710	whole	line 16673			the draft's wording on who may receive
+Y2-noc4	absent	501(c)(4)		drsa-20260710	whole	none	can pledge to donate to 501(c)(3) tax exempt organizations	line 16673	the draft does not say 501(c)(4)
+Y3-date	found	As confidentially submitted to the Securities and Exchange Commission on August 10, 2026		drsa-20260810	whole	line 13			the date on the cover of the draft
+Y3-c3	found	can pledge to donate to 501(c)(3) tax exempt organizations		drsa-20260810	whole	line 32384			the draft's wording on who may receive
+Y3-noc4	absent	501(c)(4)		drsa-20260810	whole	none	can pledge to donate to 501(c)(3) tax exempt organizations	line 32384	the draft does not say 501(c)(4)
+Y4-date	found	As confidentially submitted to the Securities and Exchange Commission on September 3, 2026		drsa-20260903	whole	line 13			the date on the cover of the draft
+Y4-c3	found	can pledge to donate to 501(c)(3) tax exempt organizations		drsa-20260903	whole	line 43630			the draft's wording on who may receive
+Y4-noc4	absent	501(c)(4)		drsa-20260903	whole	none	can pledge to donate to 501(c)(3) tax exempt organizations	line 43630	the draft does not say 501(c)(4)

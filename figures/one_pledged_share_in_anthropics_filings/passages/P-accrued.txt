@@ -1,0 +1,13 @@
+row: P-accrued
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 50328 of the page with its tags removed, as build/fold.py reads it
+words: accrued zero, $541 million, and $2.0 billion
+
+[line before]
+upon settlement of its donation matching obligation in the first quarter of 2026 (unaudited). As of
+
+[line 50328]
+December 31, 2024 and 2025 and September 30, 2026 (unaudited), the Company accrued zero, $541 million, and $2.0 billion, respectively, within accounts payable, accrued expenses, and other current liabilities on the
+
+[line after]
+consolidated balance sheets, representing the estimated fair value of the current obligations to match employee

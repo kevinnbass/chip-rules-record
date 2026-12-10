@@ -1,0 +1,13 @@
+row: H-master
+source: proxy-dechomai (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit1013-sx1.htm)
+place: line 17 of the page with its tags removed, as build/fold.py reads it
+words: Master Donation Agreement dated as of 12/20/2024
+
+[line before]
+WHEREAS, as used herein, “Shares” means any securities of the Corporation, including, without limitation, all shares of Common Stock, Class T Common Stock and Preferred Stock of the Corporation, by whatever name called, now owned or subsequently acquired by Stockholder, however acquired, whether thr ... that any securities of the Corporation received by Stockholder as a result of a stock transfer or donation by the Company’s Chief Executive Officer or any of his family members or affiliates (such securities, “Excluded Shares”) will not be considered Shares for the purposes of this Proxy Agreement;
+
+[line 17]
+WHEREAS, the Corporation and Stockholder have entered into a Master Donation Agreement dated as of 12/20/2024 pursuant to which Stockholder may from time to time receive donations of shares from one or more stockholders of the Corporation and or direct issuances of shares from the Corporation (as amended and/or restated from time to time, the “Master Agreement”);
+
+[line after]
+WHEREAS, Stockholder has entered into that certain Amended and Restated Voting Agreement, dated as of November 22, 2024, by and among the Corporation, Stockholder and the other parties thereto (as amended and/or restated from time to time, the “Voting Agreement”); and

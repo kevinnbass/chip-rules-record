@@ -1,0 +1,13 @@
+row: P-settle-feb
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 52541 of the page with its tags removed, as build/fold.py reads it
+words: In February 2026, the Company settled its obligation accrued as of December 31, 2025 under the Donation Matching Plan through the issuance of 30.6 million shares of Class N common stock
+
+[line before]
+was no stock-based compensation expense related to this transaction.
+
+[line 52541]
+•In February 2026, the Company settled its obligation accrued as of December 31, 2025 under the Donation Matching Plan through the issuance of 30.6 million shares of Class N common stock. The
+
+[line after]
+liability was remeasured to fair value through the settlement date, resulting in additional other

@@ -1,0 +1,13 @@
+row: X-date
+source: s1-index (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/0001628280-26-067168-index.htm)
+place: line 89 of the page with its tags removed, as build/fold.py reads it
+words: Filing Date 2026-10-26
+
+[line before]
+SEC Accession No. 0001628280-26-067168
+
+[line 89]
+Filing Date 2026-10-26
+
+[line after]
+Accepted

@@ -1,0 +1,13 @@
+row: P-trust
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 23315 of the page with its tags removed, as build/fold.py reads it
+words: certain proposals to amend the terms of the LTBT and the rights of our Class T common stock or to redeem our Class T common stock
+
+[line before]
+director designated as the Specified Class T Director (in circumstances where our NGC does not concur with the
+
+[line 23315]
+LTBT’s proposed action) and certain proposals to amend the terms of the LTBT and the rights of our Class T common stock or to redeem our Class T common stock.
+
+[line after]
+When voting upon a proposal to nominate or remove the Specified Class T Director or a change in the director

@@ -1,0 +1,13 @@
+row: P-tender
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 50309 of the page with its tags removed, as build/fold.py reads it
+words: at a price of $25.9136 per share from sellers that included current and former employees, non-employee service providers, and donor advised funds
+
+[line before]
+In February 2026 (unaudited), the Company’s Board of Directors approved an offer by a group of third-party
+
+[line 50309]
+buyers to purchase shares of the Company’s Class A common stock at a price of $25.9136 per share from sellers that included current and former employees, non-employee service providers, and donor advised funds. The
+
+[line after]
+tender offer closed in April 2026, and an aggregate of 179.9 million shares were sold. Shares sold in the tender

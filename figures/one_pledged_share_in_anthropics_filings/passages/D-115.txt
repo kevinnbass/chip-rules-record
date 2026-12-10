@@ -1,0 +1,13 @@
+row: D-115
+source: proxy-daffy (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit1012-sx1.htm)
+place: line 40 of the page with its tags removed, as build/fold.py reads it
+words: to the extent that any provision of this Section 1 or any other section of this Proxy Agreement conflicts with the Voting Agreement, the Voting Agreement (including without limitation Section 2.5 thereof and any proxies given with respect thereto) shall govern any such matter
+
+[line before]
+2
+
+[line 40]
+1.1.5Notwithstanding the foregoing or anything to the contrary contained herein, each of Proxyholder and Stockholder agrees and acknowledges that it is bound by the Voting Agreement and, to the extent that any provision of this Section 1 or any other section of this Proxy Agreement conflicts with the Voting Agreement, the Voting Agreement (including without limitation Section 2.5 thereof and any proxies given with respect thereto) shall govern any such matter. The Proxyholder and Designees shall be bound by the Voting Agreement and, with respect to any matter to which the Voting Agreement applies, shall vote and otherwise act with respect to the Shares as required under the Voting Agreement. Notwithstanding anything herein to the contrary, the proxyholder(s) (and their substitutes) designated pursuant to the Voting Agreement shall continue to hold all authority and powers delegated to them under the Voting Agreement (including without limitation the power to vote and execute written consents with respect to the Shares) and such proxyholder(s) (and their substitutes) may exercise any and all such authority and powers without any notification and/or prior action by the Proxyholder or Stockholder other than as may be required by the Voting Agreement.
+
+[line after]
+1.1.6Stockholder hereby revokes any and all previous proxies or powers of attorney with respect to the Shares (except with respect to any proxy granted pursuant to the Voting Agreement, including without limitation Section 2.5 thereof) and shall not hereafter, unless and until this Proxy Agreement t ... hares into a voting trust or enter into any agreement (other than this Proxy Agreement, the Master Agreement and the Voting Agreement), arrangement or understanding with any person, directly or indirectly, to vote, grant any proxy or give instructions with respect to the voting of any of the Shares.

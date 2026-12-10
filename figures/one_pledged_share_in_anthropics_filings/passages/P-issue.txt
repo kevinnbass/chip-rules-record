@@ -1,0 +1,13 @@
+row: P-issue
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 23340 of the page with its tags removed, as build/fold.py reads it
+words: will authorize Class E common stock, which will be issued to our employees as follows: (i) one share of Class E common stock for each six months of employment completed with us
+
+[line before]
+Our amended and restated certificate of incorporation, which will become effective immediately prior to the
+
+[line 23340]
+completion of this offering, will authorize Class E common stock, which will be issued to our employees as follows: (i) one share of Class E common stock for each six months of employment completed with us and (ii)
+
+[line after]
+one share of Class E common stock for each share of Class A common stock that such employee has pledged to

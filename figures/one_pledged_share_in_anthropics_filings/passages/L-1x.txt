@@ -1,0 +1,13 @@
+row: L-1x
+source: plan-ex107 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit107-sx1.htm)
+place: line 79 of the page with its tags removed, as build/fold.py reads it
+words: the Company will donate one (1) Non-Voting Share for each Donated Share Equivalent that the Participant donates
+
+[line before]
+(cc)“Matching Donation” means the Company’s donation of Non-Voting Shares or cash pursuant to its Matching Donation Promise as it relates to a Participant Donation.
+
+[line 79]
+(dd)“Matching Donation Promise” means, except as otherwise provided by the Administrator, the Company’s promise to make the following Matching Donations during the Company Match Period to any Donor-Advised Fund or Non-Profit Organization selected by the Administrator: (i) with respect to any Participant that is not a Legacy Employee, the Company will donate one (1) Non-Voting Share for each Donated Share Equivalent that the Participant donates (or the cash equal to the Fair Market Value of one (1) Non-Voting Share for each Donated Share Equivalent as determined as of the date of the Matching Donation), and (ii) with respect to any Participant that is a Legacy Employee, the Company will donate three (3) Non-Voting Shares for each Donated Share Equivalent that the Participant donates (or the cash equal to the Fair Market Value of three (3) Non-Voting Share for each Donated Share Equivalent as determined as of the date of the Matching Donation).
+
+[line after]
+(ee)“Maximum Pledge Percentage” means, except as otherwise provided by the Administrator (i) with respect to any Participant that is not a Legacy Employee, 25% of the aggregate Common Shares subject to Eligible Awards, to the extent such Common Shares become Vested Shares, and (ii) with respect to any Participant that is a Legacy Employee, 50% of the aggregate Common Shares subject to Eligible Awards, to the extent such Common Shares become Vested Shares.

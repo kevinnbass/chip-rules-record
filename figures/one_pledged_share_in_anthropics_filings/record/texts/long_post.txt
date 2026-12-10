@@ -1,0 +1,42 @@
+[YOUR FIRST LINE]
+
+Anthropic's employees can pledge their stock "to a donor-advised fund or other nonprofit organization". The company matches it, up to 3 shares for 1.
+
+So where does a pledged share go? And who decides? I read Anthropic's own filings and followed one share, step by step.
+
+It starts with a vote. The prospectus says employees are to get "one share of Class E common stock for each share of Class A common stock that such employee has pledged to donate".
+
+The more you pledge, the more you vote. The vote is narrow: a disputed Trust board seat and certain changes to the Trust.
+
+Then the gift needs a recipient. Under the Donation Matching Plan, a share may go only to a fund or nonprofit "approved by the Administrator". The Administrator is the board or its committee.
+
+Now the match. The company's shares go "to any Donor-Advised Fund or Non-Profit Organization selected by the Administrator".
+
+Read that again. The employee gives. The Administrator picks the fund or nonprofit that first receives the company's match. From a donor-advised fund, shares and match alike "will generally be distributed" to a fund or nonprofit "directed by the applicable Participant".
+
+If this were the end of it, it would be a giving program with a gate. But that isn't all.
+
+Who votes a donated share? Anthropic is party to irrevocable proxy agreements with two donor-advised funds, Daffy Charitable Fund and Dechomai Asset Trust. At those funds, "the Proxyholder shall have the sole right to vote the Shares". The Proxyholder is the CEO, unless the board names another officer or director. The fund "shall abstain".
+
+Shares given to those two funds leave the employees. Their votes go to the CEO.
+How many? The prospectus's table counts 4,621,120 shares under those proxies. Its mark for that: less than 1%.
+
+And what kind of body may receive the money? Not only charities. The plan's word: "a Code Section 501(c)(3) or 501(c)(4) nonprofit organization".
+The four drafts of the offering, submitted from June to September, said employees "can pledge to donate to 501(c)(3) tax exempt organizations". None of them says (c)(4). The plan, first filed in October, does. The plan in force before that is not public.
+
+Who learns where it went? The plan's notice to the company "shall include the legal name, address, and employer identification number (EIN) of the intended recipient".
+
+The company is told. You are not. No filing names a recipient beyond those two funds.
+
+Follow the share and the same two names keep coming back: the Administrator and the CEO.
+
+And the scale. In the nine months to Sept. 30, 2026, Anthropic recognized $2.1 billion of expense for donation matching.
+
+Up to 553,441,297 more matching shares may be issued on pledges of vested awards.
+Some have already moved. In October the company issued 28.0 million Class N shares to settle its donation matching obligation. No filing says who received them.
+
+A giving program in which the Administrator approves who may receive shares and picks the fund that first receives the match, the employee directs a fund's grants onward, the CEO holds the vote of the donated shares at two funds, and no filing names a recipient beyond them.
+
+Why is the company told who receives each gift, and the public is not?
+
+Repo to reproduce this analysis https://github.com/kevinnbass/chip-rules-record/tree/main/figures/one_pledged_share_in_anthropics_filings

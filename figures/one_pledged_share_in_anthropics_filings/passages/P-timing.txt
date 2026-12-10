@@ -1,0 +1,13 @@
+row: P-timing
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 23343 of the page with its tags removed, as build/fold.py reads it
+words: The timing for issuing Class E common stock will be determined after the completion of this offering
+
+[line before]
+one share of Class E common stock for each share of Class A common stock that such employee has pledged to
+
+[line 23343]
+donate through our donation matching program, or any similar program we may establish in the future. The timing for issuing Class E common stock will be determined after the completion of this offering. Our co-
+
+[line after]
+founders will not receive any shares of Class E common stock, and to the extent that a holder of Class E

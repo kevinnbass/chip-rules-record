@@ -1,0 +1,13 @@
+row: P-asof
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 27351 of the page with its tags removed, as build/fold.py reads it
+words: certain information with respect to the beneficial ownership of our capital stock as of September 30, 2026
+
+[line before]
+Principal and Selling Stockholders
+
+[line 27351]
+The following table sets forth certain information with respect to the beneficial ownership of our capital stock as of September 30, 2026 and as adjusted to reflect the sale of our Class A common stock offered by us and the
+
+[line after]
+selling stockholders in this offering and the sale of our Class N common stock in the concurrent private

@@ -1,0 +1,13 @@
+row: P-e-redeem
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 23348 of the page with its tags removed, as build/fold.py reads it
+words: one-half of such employee's then-outstanding shares of Class E common stock will be automatically redeemed by us annually
+
+[line before]
+be able to vote any Class E common stock they hold during the period of such service.
+
+[line 23348]
+Following an employee’s separation from employment with us other than for cause, one-half of such employee’s then-outstanding shares of Class E common stock will be automatically redeemed by us annually, and all of
+
+[line after]
+such employee’s shares will be automatically redeemed upon such employee’s death, incapacity, termination for

@@ -1,0 +1,13 @@
+row: P-ngc
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 23314 of the page with its tags removed, as build/fold.py reads it
+words: in circumstances where our NGC does not concur with the LTBT’s proposed action
+
+[line before]
+required by law): the nomination or proposed removal of the Specified Class T Director or a change in the
+
+[line 23314]
+director designated as the Specified Class T Director (in circumstances where our NGC does not concur with the LTBT’s proposed action) and certain proposals to amend the terms of the LTBT and the rights of our Class T
+
+[line after]
+common stock or to redeem our Class T common stock.

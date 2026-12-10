@@ -1,0 +1,13 @@
+row: L-10c-cancel
+source: plan-ex107 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit107-sx1.htm)
+place: line 201 of the page with its tags removed, as build/fold.py reads it
+words: (C) the cancellation of any outstanding Pledge Agreement and/or Matching Donation Promise for no consideration
+
+[line before]
+(c)Corporate Transactions. In the event of a Corporate Transaction, each outstanding Pledge Agreement and Matching Donation Promise will be treated as the Administrator determines, which determination may be made without the consent of any Participant and need not treat all outstanding Pledge Agree ... ching Donation Promises (or portion thereof) in an identical manner. By way of example, such determination may provide, without limitation and without the consent of any Participant, for one or more of the following in the event of a Corporate Transaction: (A) the continuation and/or assumption of
+
+[line 201]
+such outstanding Pledge Agreement and/or Matching Donation Promise by the Company (if the Company is the surviving corporation), by any successor thereto, or by any Affiliate of the Company or any successor thereto; (B) the shortening of the Participant Donation Period and/or the Company Match Period; or (C) the cancellation of any outstanding Pledge Agreement and/or Matching Donation Promise for no consideration.
+
+[line after]
+(d)No Employment Rights. Neither the Plan nor any Matching Donation Promise or any agreement entered into in relation to the Plan shall confer upon any Employee any right with respect to continuation of an employment or service relationship with the Company (or any Parent or Subsidiary), nor shall it interfere in any way with such Employee’s right or the Company’s (or Parent’s or Subsidiary’s) right to terminate their employment or service relationship at any time, with or without cause.

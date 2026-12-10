@@ -1,0 +1,13 @@
+row: S5
+source: plan-ex107 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit107-sx1.htm)
+place: line 82 of the page with its tags removed, as build/fold.py reads it
+words: a Code Section 501(c)(3) or 501(c)(4) nonprofit organization
+
+[line before]
+(ff)“New Hire Award” means any restricted stock award, restricted stock purchase right, stock option and/or restricted stock unit award, in each case, granted pursuant to the Stock Plan to an Employee in connection with the initial commencement of their service as an Employee.
+
+[line 82]
+(gg)“Non-Profit Organization” means a Code Section 501(c)(3) or 501(c)(4) nonprofit organization, a non-U.S. nonprofit substantially the same as a Code Section 501(c)(3) or 501(c)(4) nonprofit organization, or any wholly-owned subsidiary of either of these types of entities.
+
+[line after]
+(hh)“Non-Voting Shares” means shares of the Company’s N-Class Common Stock, as adjusted in accordance with Section 10 below as applicable.

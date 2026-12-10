@@ -1,0 +1,13 @@
+row: P-vmo
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 2533 of the page with its tags removed, as build/fold.py reads it
+words: employee pledges on vested equity awards outstanding as of September 30, 2026, less the Matching Issuance
+
+[line before]
+of shares issuable as matching contributions on employee donations that may be made based on
+
+[line 2533]
+employee pledges on vested equity awards outstanding as of September 30, 2026, less the Matching Issuance (as defined below) (such total, the “Vested Matching Obligation”); and
+
+[line after]
+•27,991,850 shares of our Class N common stock that were issued after September 30, 2026 to match

@@ -1,0 +1,13 @@
+row: P-cofounders
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 9837 of the page with its tags removed, as build/fold.py reads it
+words: These commitments are voluntary, revocable expressions of each co-founder’s philanthropic intent and do not constitute legally binding obligations
+
+[line before]
+In addition, our co-founders have each pledged to dedicate 80% of their personal equity in Anthropic to
+
+[line 9837]
+philanthropic causes. These commitments are voluntary, revocable expressions of each co-founder’s philanthropic intent and do not constitute legally binding obligations. The timing, amount, recipients,
+
+[line after]
+structure, and manner of any donations in furtherance of this pledge are uncertain and will depend on a variety

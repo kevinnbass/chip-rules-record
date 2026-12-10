@@ -1,0 +1,13 @@
+row: L-cofounders
+source: plan-ex107 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit107-sx1.htm)
+place: line 85 of the page with its tags removed, as build/fold.py reads it
+words: except for the seven (7) Employees who co-founded the Company
+
+[line before]
+(ii)“Parent” means any corporation (other than the Company) in an unbroken chain of corporations ending with the Company if each of the corporations other than the Company owns stock possessing 50% or more of the total combined voting power of all classes of stock in one of the other corporations in such chain.
+
+[line 85]
+(jj)“Participant” means any Employee who has timely submitted an executed Pledge Agreement to the Company pursuant to Section 6(a) below except for the seven (7) Employees who co-founded the Company. The defined term “Participant” shall also include any Family Member to whom a Participant transfers all or any portion of an Eligible Award and/or Eligible Shares, which Family Member shall be treated together with the applicable Participant as one party for all purposes of this Plan and any applicable Pledge Agreement.
+
+[line after]
+(kk)“Participant Donation” means a Participant’s (i) Donated Shares, (ii) Cash Donation, or (iii) Property Donation, in each case, that a Participant donates pursuant to a Pledge Agreement to an Eligible Non-Profit Organization, Donor-Advised Fund or Non-Profit Organization, as applicable.

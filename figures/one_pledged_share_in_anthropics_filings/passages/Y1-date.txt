@@ -1,0 +1,13 @@
+row: Y1-date
+source: drs-20260601 (https://www.sec.gov/Archives/edgar/data/2130357/000213035726000005/filename1.htm)
+place: line 15 of the page with its tags removed, as build/fold.py reads it
+words: As confidentially submitted to the Securities and Exchange Commission on June 1, 2026
+
+[line before]
+PURSUANT TO 17 C.F.R. SECTION 200.83
+
+[line 15]
+As confidentially submitted to the Securities and Exchange Commission on June 1, 2026.
+
+[line after]
+This draft registration statement has not been publicly filed with the

@@ -1,0 +1,13 @@
+row: D-term
+source: proxy-daffy (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit1012-sx1.htm)
+place: line 61 of the page with its tags removed, as build/fold.py reads it
+words: this Proxy Agreement shall terminate upon earlier of (i) the termination of the Master Agreement; and (ii) any sale, transfer, assignment or disposition of Stockholder’s Shares
+
+[line before]
+ARTICLE 3 MISCELLANEOUS
+
+[line 61]
+3.1Termination. Notwithstanding any provision of this Proxy Agreement to the contrary, this Proxy Agreement shall terminate upon earlier of (i) the termination of the Master Agreement; and (ii) any sale, transfer, assignment or disposition of Stockholder’s Shares in compliance with any and all restrictions on transfer that may apply from time to time pursuant to other agreements to which Stockholder is a party (including without limitation any “market stand-off” or similar restrictions) and applicable restrictions under the Company’s Bylaws. Prior to such termination, this Proxy Agreement, and the Proxy granted herein, shall remain in effect and may be exercised by the Proxyholder and/or the Designees.
+
+[line after]
+3.2Notice to Corporation. In the event that this Proxy Agreement is amended, terminated or purported to be revoked by any person, Proxyholder and Stockholder agree to notify the Corporation of such amendment, termination or purported revocation promptly, and not less than three business days

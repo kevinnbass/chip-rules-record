@@ -1,0 +1,3 @@
+file	sha256	bytes	what
+claim.txt	99bfd76ba9b891ff5e5d7810a167a917fb5e2f495dae4dab1631c62bbdc00fa4	305	the short claim, word for word as checked by the scripts here
+long_post.txt	751035e6a630de839a26a3591a08b240ec67e0bf7ca25b54bf9a59bf06f28e65	3413	the long text, word for word as checked by the scripts here (its first line is left to the writer: [YOUR FIRST LINE])

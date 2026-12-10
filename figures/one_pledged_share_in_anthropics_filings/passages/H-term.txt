@@ -1,0 +1,13 @@
+row: H-term
+source: proxy-dechomai (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit1013-sx1.htm)
+place: line 61 of the page with its tags removed, as build/fold.py reads it
+words: this Proxy Agreement shall terminate upon the termination of the Master Agreement
+
+[line before]
+ARTICLE 3 MISCELLANEOUS
+
+[line 61]
+3.1 Termination. Notwithstanding any provision of this Proxy Agreement to the contrary, this Proxy Agreement shall terminate upon the termination of the Master Agreement. Prior to such
+
+[line after]
+4

@@ -1,0 +1,13 @@
+row: P-attributed
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 3180 of the page with its tags removed, as build/fold.py reads it
+words: Of the current and former employees whose pledges are attributed to these
+
+[line before]
+Issuance. In May 2024, our board of directors amended our Donation Matching Plan to change the match for new employees, generally from a 3-for-1 basis for up to 50% of an
+
+[line 3180]
+employee’s equity awards to a 1-for-1 basis for up to 25% of an employee’s initial equity award. Of the current and former employees whose pledges are attributed to these
+
+[line after]
+26

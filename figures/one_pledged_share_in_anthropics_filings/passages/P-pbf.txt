@@ -1,0 +1,13 @@
+row: P-pbf
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 11583 of the page with its tags removed, as build/fold.py reads it
+words: to the Anthropic Public Benefit Fund, our wholly owned subsidiary dedicated to the Company Purpose
+
+[line before]
+As part of these initiatives, we contributed 846,840,960 shares of our Class N common stock, representing 5%
+
+[line 11583]
+of our fully diluted shares as of June 30, 2026 (assuming full conversion of the Amazon Notes), to the Anthropic Public Benefit Fund, our wholly owned subsidiary dedicated to the Company Purpose, which we refer
+
+[line after]
+to as the Initial Public Benefit Issuance. As the value we create grows, we intend for the public benefit to share

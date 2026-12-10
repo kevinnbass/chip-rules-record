@@ -1,0 +1,13 @@
+row: P-adopted
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 50316 of the page with its tags removed, as build/fold.py reads it
+words: In November 2021, the Company adopted its donation matching plan
+
+[line before]
+Donation Matching Plan
+
+[line 50316]
+In November 2021, the Company adopted its donation matching plan (“Donation Matching Plan”) whereby
+
+[line after]
+eligible employees of the Company can pledge to donate to eligible nonprofit organizations, including 501(c)(3)

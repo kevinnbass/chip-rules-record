@@ -1,0 +1,13 @@
+row: P-dafnp
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 11607 of the page with its tags removed, as build/fold.py reads it
+words: can pledge a meaningful portion of their equity awards or equivalent cash proceeds to a donor-advised fund or other nonprofit organization
+
+[line before]
+Purpose outside of, and in addition to, these equity contributions.
+
+[line 11607]
+In addition, we maintain a donation matching program through which employees can pledge a meaningful portion of their equity awards or equivalent cash proceeds to a donor-advised fund or other nonprofit organization, and we match those donations with shares of our Class N common stock. In the same way the
+
+[line after]
+Company Purpose defines how we direct our work as an organization, our donation matching program reflects

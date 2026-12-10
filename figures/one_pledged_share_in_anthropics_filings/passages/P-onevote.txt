@@ -1,0 +1,13 @@
+row: P-onevote
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 2346 of the page with its tags removed, as build/fold.py reads it
+words: Shares of our Class E common stock will be entitled to one vote per share with respect to certain limited matters
+
+[line before]
+election of our directors other than the Class T directors.
+
+[line 2346]
+Shares of our Class E common stock will be entitled to one vote per share with respect to certain limited matters.
+
+[line after]
+Controlled company

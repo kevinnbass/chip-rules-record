@@ -1,0 +1,13 @@
+row: P-eligible
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 50317 of the page with its tags removed, as build/fold.py reads it
+words: can pledge to donate to eligible nonprofit organizations, including 501(c)(3) tax exempt organizations
+
+[line before]
+In November 2021, the Company adopted its donation matching plan (“Donation Matching Plan”) whereby
+
+[line 50317]
+eligible employees of the Company can pledge to donate to eligible nonprofit organizations, including 501(c)(3) tax exempt organizations, and have the Company match such donation on the terms set forth in the Donation
+
+[line after]
+Matching Plan. The Company may elect, at its sole discretion and per the terms of the Donation Matching Plan,

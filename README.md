@@ -1,4 +1,4 @@
-# The chip rules and what they cost: the record behind fifteen figures
+# The chip rules and what they cost: the record behind sixteen figures
 
 Figures on the U.S. export controls on chips and chipmaking tools, China's controls on minerals, and what each side's rules did, built from public records (the Federal Register, Census Bureau and China Customs statistics, company filings, government reports, published articles), with the records, sources, build scripts and checks to rebuild each figure. `chip-rules-record` is a working name.
 
@@ -132,6 +132,14 @@ A card of three chip bills, the AI OVERWATCH Act, the Chip Security Act and the 
 
 Record: 18 cells and 86 facts from 20 sources, each found again in its source, and 43 rows of lobbying reports; 58 drawn strings and marks and 63 statements, each tied to its cells or facts. [REPRODUCE](figures/three_chip_acts_in_the_defense_bill/REPRODUCE.md) · [AUDIT](figures/three_chip_acts_in_the_defense_bill/AUDIT.md) · [LIMITS](figures/three_chip_acts_in_the_defense_bill/LIMITS.md)
 
+### One pledged share, in Anthropic's own filings
+
+![One pledged share, in Anthropic's own filings](figures/one_pledged_share_in_anthropics_filings/figure.png)
+
+A card that follows one share an Anthropic employee pledges to charity through six stations, each in the words of the company's own filings (the Donation Matching Plan and two irrevocable proxy agreements filed with the Form S-1 on October 26, 2026, and the prospectus dated November 18, 2026): the employee pledges and is to be issued one Class E share per pledged share, whose vote is narrow; the plan's Administrator, the Board or its committee, approves which funds and nonprofits may receive donated shares; from a donor-advised fund the employee directs the grant onward, of shares and match alike, while the company's match goes first to a fund or nonprofit the Administrator selects; at two funds, Daffy Charitable Fund and Dechomai Asset Trust, the Proxyholder, the Chief Executive Officer unless the Board designates another, has the sole right to vote the shares and the fund shall abstain; a recipient may be a 501(c)(3) or a 501(c)(4) organization; the company is told each recipient's name and EIN, and no filing names a recipient of donated or matching shares beyond the two funds. A strip gives the prospectus's three numbers of the program. The card shows rules, not where any share or dollar went.
+
+Record: 11 cells and 108 facts from 9 sources, each found again in its source; 67 drawn strings and marks and 88 statements, each tied to its cells, facts or strings. [REPRODUCE](figures/one_pledged_share_in_anthropics_filings/REPRODUCE.md) · [AUDIT](figures/one_pledged_share_in_anthropics_filings/AUDIT.md) · [LIMITS](figures/one_pledged_share_in_anthropics_filings/LIMITS.md)
+
 ## Claims checked
 
 Eight sentences Chris McGuire published, each beside the public record: his words, the record's words, every source with address, date saved and sha256. [INDEX](claims_checked/INDEX.md)
@@ -146,7 +154,7 @@ Each figure's LIMITS.md says what its tables show, gives word for word the limit
 
 - `figures/<slug>/`: one folder per figure, with its own REPRODUCE.md, AUDIT.md, LIMITS.md and MANIFEST.sha256; each REPRODUCE.md lists every file of its folder and what it is for.
 - `claims_checked/<nn_slug>/`: one folder per claim checked, with README.md, claims.tsv, sources.tsv, card.png and card_elements.tsv; `claims_checked/INDEX.md` lists them; `claims_checked/cards_build/` draws and checks the cards.
-- `sources/sources.tsv`: every source of every figure and claim page here (238 rows), with the figure or claim page that uses it, its public address, the date saved and the sha256 of the copy read.
+- `sources/sources.tsv`: every source of every figure and claim page here (247 rows), with the figure or claim page that uses it, its public address, the date saved and the sha256 of the copy read.
 - `MANIFEST.sha256`: sha256 and size of every file in this tree.
 
 Corrections are welcome as issues: name the figure, and the drawn string (`elements.tsv`) or the record row.

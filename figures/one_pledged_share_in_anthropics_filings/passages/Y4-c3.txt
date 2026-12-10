@@ -1,0 +1,13 @@
+row: Y4-c3
+source: drsa-20260903 (https://www.sec.gov/Archives/edgar/data/2130357/000162827926001111/filename1.htm)
+place: line 43630 of the page with its tags removed, as build/fold.py reads it
+words: can pledge to donate to 501(c)(3) tax exempt organizations
+
+[line before]
+In November 2021, the Company adopted its donation matching plan (“Donation Matching Plan”) whereby
+
+[line 43630]
+eligible employees of the Company can pledge to donate to 501(c)(3) tax exempt organizations and have the
+
+[line after]
+Company match such donation on the terms set forth in the Donation Matching Plan. The Company may elect,

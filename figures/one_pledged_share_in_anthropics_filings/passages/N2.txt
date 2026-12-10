@@ -1,0 +1,13 @@
+row: N2
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 2531 of the page with its tags removed, as build/fold.py reads it
+words: 553,441,297 shares represent the maximum number of shares issuable as matching contributions on employee donations that may be made based on employee pledges on vested equity awards outstanding as of September 30, 2026
+
+[line before]
+Class N common stock available for issuance pursuant to our Donation Matching Plan immediately
+
+[line 2531]
+prior to the completion of this offering; of which 553,441,297 shares represent the maximum number of shares issuable as matching contributions on employee donations that may be made based on employee pledges on vested equity awards outstanding as of September 30, 2026, less the Matching
+
+[line after]
+Issuance (as defined below) (such total, the “Vested Matching Obligation”); and

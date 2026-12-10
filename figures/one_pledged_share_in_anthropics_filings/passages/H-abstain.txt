@@ -1,0 +1,13 @@
+row: H-abstain
+source: proxy-dechomai (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit1013-sx1.htm)
+place: line 31 of the page with its tags removed, as build/fold.py reads it
+words: Stockholder shall abstain from voting any of the Shares
+
+[line before]
+Proxyholder provides (or abstains from providing) any vote or consent with respect to any shares of capital stock in the Corporation that are held by one or more affiliates of the Proxyholder (the “Proxyholder Affiliate Shares”), Proxyholder (or any Designee (as defined below)) shall treat the Shares as it treats the Proxyholder Affiliate Shares of the same class and/or series of capital stock.
+
+[line 31]
+1.1.2 Stockholder further agrees that, unless the Proxyholder provides explicit written instruction to vote the Shares under this Proxy Agreement or the Proxyholder provides explicit written notice that Stockholder shall be permitted by the Proxyholder to vote in a manner other than as the Proxyholder instructs, Stockholder shall abstain from voting any of the Shares (in person, by proxy or by action by written consent, as applicable) on any matter submitted to a vote of stockholders of the Corporation (whether of any individual class or series of stock, of multiple classes or series of stock voting together and whether sought on contractual matters or on consents or votes of the stockholders).
+
+[line after]
+1.1.3 To secure the Proxyholder’s rights to vote the Shares and to otherwise comply with the terms hereof, Stockholder irrevocably appoints the Proxyholder and each of his or her designees (the Proxyholder and each such officer or other designee, a “Designee”) as such Stockholder’s true and lawfu ... l be binding and conclusive and (ii) the Corporation may rely to its detriment on the enforceability of documents executed by the Proxyholder or any other Designee pursuant to this Proxy Agreement in proceeding with transactions and in making representations to third parties in connection therewith.

@@ -1,0 +1,13 @@
+row: P-classA
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 29058 of the page with its tags removed, as build/fold.py reads it
+words: Holders of our Class A common stock are entitled to one vote per share on all matters submitted to stockholders generally
+
+[line before]
+to vote for the election of directors.
+
+[line 29058]
+Holders of our Class A common stock are entitled to one vote per share on all matters submitted to stockholders generally. Our Class F common stock is entitled to a fixed 50.1% of
+
+[line after]
+the voting power of our outstanding capital stock as of the applicable record date on matters submitted to stockholders generally. As a result, the voting power of the holders of

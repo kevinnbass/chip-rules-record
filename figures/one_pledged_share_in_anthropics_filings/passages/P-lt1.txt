@@ -1,0 +1,13 @@
+row: P-lt1
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 29052 of the page with its tags removed, as build/fold.py reads it
+words: Represents beneficial ownership of less than 1%
+
+[line before]
+______________
+
+[line 29052]
+*Represents beneficial ownership of less than 1%.
+
+[line after]
+†Represents the percentage of the total votes attributable to all outstanding shares of our Class A common stock and Class F common stock. Does not include (i) our Class T

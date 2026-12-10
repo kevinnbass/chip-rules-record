@@ -1,0 +1,13 @@
+row: N3
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 3190 of the page with its tags removed, as build/fold.py reads it
+words: the approximately 20% who joined Anthropic before May 31, 2024 account for 84% of these shares
+
+[line before]
+Table of Contents
+
+[line 3190]
+553,441,297 shares, the approximately 20% who joined Anthropic before May 31, 2024 account for 84% of these shares, and the approximately 80% who joined after that date
+
+[line after]
+account for 16% of these shares.

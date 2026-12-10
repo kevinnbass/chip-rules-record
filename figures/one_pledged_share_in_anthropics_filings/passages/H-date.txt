@@ -1,0 +1,13 @@
+row: H-date
+source: proxy-dechomai (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit1013-sx1.htm)
+place: line 14 of the page with its tags removed, as build/fold.py reads it
+words: is made and entered into as of 12/20/2024
+
+[line before]
+IRREVOCABLE PROXY AGREEMENT
+
+[line 14]
+This Irrevocable Proxy Agreement (this “Proxy Agreement”) is made and entered into as of 12/20/2024 , by and among Anthropic, PBC, a Delaware public benefit corporation (the “Corporation”), Dechomai Asset Trust, a public charitable organization as described in sections 501(c)(3) and 509(a)(3) of the Internal Revenue Code (“Stockholder”) and the Chief Executive Officer of the Corporation, or such other officer as may be designated by the Board of Directors of the Corporation from time to time (“Proxyholder”). The Proxyholder and the Stockholder are sometimes referred to herein collectively as the “Parties” and individually as a “Party”. The recitals and any attachments hereto are incorporated herein by this reference.
+
+[line after]
+RECITALS

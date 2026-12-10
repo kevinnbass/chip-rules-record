@@ -1,0 +1,13 @@
+row: P-date
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 348 of the page with its tags removed, as build/fold.py reads it
+words: Prospectus dated November 18, 2026
+
+[line before]
+Societe Generale
+
+[line 348]
+Prospectus dated November 18, 2026
+
+[line after]
+i

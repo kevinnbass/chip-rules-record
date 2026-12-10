@@ -1,0 +1,13 @@
+row: N1
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 11620 of the page with its tags removed, as build/fold.py reads it
+words: For the nine months ended September 30, 2026, expenses related to our donation matching program were $2.1 billion, representing approximately 6% of our total operating expenses
+
+[line before]
+expenses, which currently consist primarily of charitable donations under our donation matching program,
+
+[line 11620]
+were not significant before the three months ended September 30, 2026. For the nine months ended September 30, 2026, expenses related to our donation matching program were $2.1 billion, representing approximately 6% of our total operating expenses for that period. However, we expect the cadence and magnitude of resources
+
+[line after]
+150

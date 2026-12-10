@@ -1,0 +1,13 @@
+row: L-effective
+source: plan-ex107 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit107-sx1.htm)
+place: line 53 of the page with its tags removed, as build/fold.py reads it
+words: Effective Date" means February 27, 2025
+
+[line before]
+(q)“Donor-Advised Fund” means any separately identifiable fund or account established, maintained and operated by a Non-Profit Organization, with gift contributions made by Participants to any such fund or account.
+
+[line 53]
+(r)“Effective Date” means February 27, 2025.
+
+[line after]
+(s)“Eligible Non-Profit Organization” means any Donor-Advised Fund or Non-Profit Organization approved by the Administrator (which approval may be limited to a specific use or purpose).

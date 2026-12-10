@@ -1,0 +1,13 @@
+row: P-liability
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 50325 of the page with its tags removed, as build/fold.py reads it
+words: for the initial recognition and change in fair value of the donation matching program liability
+
+[line before]
+September 30, 2026 (unaudited), the Company recognized $2.1 billion within other operating and
+
+[line 50325]
+administrative expense in the consolidated statements of operations for the initial recognition and change in fair value of the donation matching program liability and issued 30.6 million shares of Class N common stock
+
+[line after]
+upon settlement of its donation matching obligation in the first quarter of 2026 (unaudited). As of

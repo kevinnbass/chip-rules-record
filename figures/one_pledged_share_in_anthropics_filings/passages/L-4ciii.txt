@@ -1,0 +1,13 @@
+row: L-4ciii
+source: plan-ex107 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit107-sx1.htm)
+place: line 128 of the page with its tags removed, as build/fold.py reads it
+words: to approve an entity as an Eligible Non-Profit Organization and to specify the effect of any such approval
+
+[line before]
+(ii)to approve the form(s) of agreement(s) and other related documents to be used under the Plan;
+
+[line 128]
+(iii)to approve an entity as an Eligible Non-Profit Organization and to specify the effect of any such approval;
+
+[line after]
+(iv)to authorize Participant donations to an Eligible Non-Profit Organization, as applicable;

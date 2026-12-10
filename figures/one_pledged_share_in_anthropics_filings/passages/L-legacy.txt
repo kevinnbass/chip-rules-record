@@ -1,0 +1,13 @@
+row: L-legacy
+source: plan-ex107 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit107-sx1.htm)
+place: line 69 of the page with its tags removed, as build/fold.py reads it
+words: means each Employee who received an offer letter from the Company or a Parent or Subsidiary prior to May 17, 2024
+
+[line before]
+(z)“Fiscal Year” means the fiscal year of the Company.
+
+[line 69]
+(aa)“Legacy Employee” means each Employee who received an offer letter from the Company or a Parent or Subsidiary prior to May 17, 2024. The defined term “Legacy Employee” shall also include any Family Member to whom a Participant transfers all or any portion of an Eligible Award and/or Eligible Shares, which Family Member shall be treated together with the applicable Participant as one party for all purposes of this Plan and any applicable Pledge Agreement.
+
+[line after]
+(bb)“Liquidity Event” means any tender offer that occurred prior to the Company’s Public Listing whereby the Company or one or more investors purchased Common Shares (including Common Shares subject to any Award) and a Participant received cash in respect of their Common Shares and/or their Awards.

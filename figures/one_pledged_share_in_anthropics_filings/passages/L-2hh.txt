@@ -1,0 +1,13 @@
+row: L-2hh
+source: plan-ex107 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit107-sx1.htm)
+place: line 83 of the page with its tags removed, as build/fold.py reads it
+words: “ Non-Voting Shares ” means shares of the Company’s N-Class Common Stock
+
+[line before]
+(gg)“Non-Profit Organization” means a Code Section 501(c)(3) or 501(c)(4) nonprofit organization, a non-U.S. nonprofit substantially the same as a Code Section 501(c)(3) or 501(c)(4) nonprofit organization, or any wholly-owned subsidiary of either of these types of entities.
+
+[line 83]
+(hh)“Non-Voting Shares” means shares of the Company’s N-Class Common Stock, as adjusted in accordance with Section 10 below as applicable.
+
+[line after]
+(ii)“Parent” means any corporation (other than the Company) in an unbroken chain of corporations ending with the Company if each of the corporations other than the Company owns stock possessing 50% or more of the total combined voting power of all classes of stock in one of the other corporations in such chain.

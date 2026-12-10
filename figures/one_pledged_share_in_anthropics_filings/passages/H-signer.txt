@@ -1,0 +1,13 @@
+row: H-signer
+source: proxy-dechomai (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit1013-sx1.htm)
+place: line 148 of the page with its tags removed, as build/fold.py reads it
+words: By: /s/ Ryan Raffin Name: Ryan Raffin
+
+[line before]
+/s/ Dario Amodei
+
+[line 148]
+By: /s/ Ryan Raffin Name: Ryan Raffin
+
+[line after]
+Address: 548 Market St, PMB 90375

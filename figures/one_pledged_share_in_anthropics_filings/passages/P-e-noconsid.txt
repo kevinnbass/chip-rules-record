@@ -1,0 +1,13 @@
+row: P-e-noconsid
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 23352 of the page with its tags removed, as build/fold.py reads it
+words: Any redemption of Class E common stock will be made for no consideration
+
+[line before]
+cause, or commencement of service with a direct competitor. All shares of Class E common stock will also be
+
+[line 23352]
+automatically redeemed at such time as no Class F common stock remains outstanding. Any redemption of Class E common stock will be made for no consideration.
+
+[line after]
+Board Governance

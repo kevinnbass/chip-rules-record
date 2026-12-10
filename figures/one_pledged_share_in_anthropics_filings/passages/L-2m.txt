@@ -1,0 +1,13 @@
+row: L-2m
+source: plan-ex107 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit107-sx1.htm)
+place: line 40 of the page with its tags removed, as build/fold.py reads it
+words: of more than 50% of the Company’s then outstanding capital stock, or (iv) a Public Listing
+
+[line before]
+Further, for all purposes of this Plan and any applicable Pledge Agreement, as applicable, unless otherwise specified by a Participant, a Cash Donation or a Property Donation shall “relate to” the first Liquidity Event the Participant sells Common Shares in until the Participant makes Cash Donations and/or Property Donations, as applicable, in an aggregate amount equal to the net cash the Participant received in the Liquidity Event, and then the Cash Donation or Property Donation shall “relate to” the next Liquidity Event following the same rules, and so on.
+
+[line 40]
+(m)“Corporate Transaction” means (i) a transfer of all or substantially all of the Company’s assets, (ii) a merger, consolidation or other capital reorganization or business combination transaction of the Company with or into another corporation, entity or person, (iii) the consummation of a transaction, or series of related transactions, in which any “person” (as such term is used in Sections 13(d) and 14(d) of the Exchange Act) becomes the “beneficial owner” (as defined in Rule 13d-3 of the Exchange Act), directly or indirectly, of more than 50% of the Company’s then outstanding capital stock, or (iv) a Public Listing.
+
+[line after]
+(n)“Donated Share” means each Common Share a Participant donates pursuant to a Pledge Agreement to an Eligible Non-Profit Organization.

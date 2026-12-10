@@ -1,0 +1,13 @@
+row: D-proxyholder
+source: proxy-daffy (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit1012-sx1.htm)
+place: line 14 of the page with its tags removed, as build/fold.py reads it
+words: the Chief Executive Officer of the Corporation unless otherwise designated by the Board of Directors
+
+[line before]
+IRREVOCABLE PROXY AGREEMENT
+
+[line 14]
+This Irrevocable Proxy Agreement (this “Proxy Agreement”) is made and entered into as of October 6, 2025, by and among Anthropic, PBC, a Delaware public benefit corporation (the “Corporation”), Daffy Charitable Fund, a Delaware nonstock corporation (“Stockholder”) and the Chief Executive Officer of the Corporation unless otherwise designated by the Board of Directors (the “Board”), provided, for the avoidance of doubt, that any such individual designated by the Board is an officer or director of the Corporation who is then providing services (“Proxyholder”). The Proxyholder and the Stockholder are sometimes referred to herein collectively as the “Parties” and individually as a “Party”. The recitals and any attachments hereto are incorporated herein by this reference.
+
+[line after]
+RECITALS

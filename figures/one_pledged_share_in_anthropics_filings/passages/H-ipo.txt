@@ -1,0 +1,13 @@
+row: H-ipo
+source: proxy-dechomai (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit1013-sx1.htm)
+place: line 33 of the page with its tags removed, as build/fold.py reads it
+words: will continue in force beyond any other events, including but not limited to, the Corporation’s initial public offering
+
+[line before]
+1.1.3 To secure the Proxyholder’s rights to vote the Shares and to otherwise comply with the terms hereof, Stockholder irrevocably appoints the Proxyholder and each of his or her designees (the Proxyholder and each such officer or other designee, a “Designee”) as such Stockholder’s true and lawfu ... l be binding and conclusive and (ii) the Corporation may rely to its detriment on the enforceability of documents executed by the Proxyholder or any other Designee pursuant to this Proxy Agreement in proceeding with transactions and in making representations to third parties in connection therewith.
+
+[line 33]
+1.1.4 The proxy and power granted by Stockholder pursuant to this Section 1.1 are coupled with an interest and are given to secure the performance of each Party’s duties under this Proxy Agreement. The proxy and power will be irrevocable for the term hereof. Except for termination in connection with any event described in Section 3.1 below, the proxy and power will survive indefinitely and not be subject to any limitation of time (and, for the avoidance of doubt, shall remain effective following three years from the date of this Proxy Agreement) and will continue in force beyond any other events, including but not limited to, the Corporation’s initial public offering, any merger, consolidation, conversion, division, domestication, reorganization or other similar transaction of or with respect to Stockholder or any other entity holding the Shares, or any Transfer (as defined below) of the Shares. This Proxy Agreement and the proxy and power granted hereby shall not terminate by operation of law, bankruptcy, insolvency, dissolution, death or incapacity of Stockholder and shall be binding on all heirs, successors and assigns of Stockholder and shall be binding on any subsequent holder of the Shares (regardless of whether such holder acquires the Shares through a Transfer, by operation or law or other means). The power of attorney granted herein is a durable power of attorney and shall survive the bankruptcy, insolvency, dissolution, death or incapacity of Stockholder.
+
+[line after]
+2

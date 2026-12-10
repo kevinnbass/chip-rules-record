@@ -1,0 +1,13 @@
+row: P-proxyrow
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 27696 of the page with its tags removed, as build/fold.py reads it
+words: Shares subject to voting proxies ... 4,621,120
+
+[line before]
+1.6%
+
+[line 27696]
+Shares subject to voting proxies(2)
+
+[line after]
+4,621,120

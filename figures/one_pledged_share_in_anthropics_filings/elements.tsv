@@ -1,0 +1,68 @@
+element_id	kind	text	rests_on	box	lines	size_px
+key	key	Filled mark: a filing says it. Hollow mark: not public.	key S6B	1947,96,2890,143	Filled mark: a filing says it. Hollow mark: not public.	39
+kicker	kicker	ONE PLEDGED SHARE, STATION BY STATION, IN ANTHROPIC'S OWN FILINGS	kicker S1 S2 S3A S3B S4 S5 S6A S6B	110,90,1836,145	ONE PLEDGED SHARE, STATION BY STATION, IN ANTHROPIC'S OWN FILINGS	46
+headline	headline	One pledged Anthropic share: the plan's Administrator approves which fund or nonprofit may receive it. At two funds, the CEO holds its vote. No filing names where it ends up.	headline S1 S2 L-2a L-7ai S4 D-proxyholder H-proxyholder P-proxy-dafs S6B	110,157,2888,438	One pledged Anthropic share: the plan's Administrator approves / which fund or nonprofit may receive it. At two funds, the CEO holds / its vote. No filing names where it ends up.	84
+subline	subline	Anthropic's matching plan and proxy agreements (S-1, Oct. 26, 2026) and its prospectus (Nov. 18, 2026): who holds each decision.	subline X-date X-ex P-date	110,452,2583,500	Anthropic's matching plan and proxy agreements (S-1, Oct. 26, 2026) and its prospectus (Nov. 18, 2026): who holds each decision.	40
+station-1	station number	1	S1	110,536,194,620		58
+S1-who	who	THE EMPLOYEE pledges	S1-who S1	410,532,1242,616	THE EMPLOYEE pledges	70
+S1-what	what	and is to be issued 1 Class E share per pledged share: a vote only on a disputed Trust board seat and on certain Trust changes	S1-what S1 P-issue P-onevote P-only P-ngc P-trust	410,620,2823,740	and is to be issued 1 Class E share per pledged share: a vote only on a disputed Trust board seat and / on certain Trust changes	50
+S1-detail	detail	When Class E is issued: its timing "will be determined after the completion of this offering".	S1-detail P-timing P-noissue	410,746,2080,793	When Class E is issued: its timing "will be determined after the completion of this offering".	39
+S1-quote	quote	"one share of Class E common stock for each share of Class A common stock that such employee has pledged to donate"	S1	410,799,2658,845	"one share of Class E common stock for each share of Class A common stock that such employee has pledged to donate"	39
+S1-section	section	Prospectus, Our Governance Structure and Its Goals: Class E Common Stock	S1	410,849,1354,881	Prospectus, Our Governance Structure and Its Goals: Class E Common Stock	26
+S1-mark	mark	filled share	S1	214,644,387,806		
+station-2	station number	2	S2	110,903,194,987		58
+S2-who	who	THE ADMINISTRATOR approves	S2-who S2 L-2a	410,899,1504,983	THE ADMINISTRATOR approves	70
+S2-what	what	which funds and nonprofits may receive a donated share	S2-what S2 L-7ai L-4ciii	410,987,1779,1047	which funds and nonprofits may receive a donated share	50
+S2-detail	detail	The Administrator "means the Board or Committee", a committee the Board appoints (sec. 2(a), 2(h)).	S2-detail L-2a L-2h	410,1053,2274,1099	The Administrator "means the Board or Committee", a committee the Board appoints (sec. 2(a), 2(h)).	39
+S2-quote	quote	"approved by the Administrator"	S2	410,1105,1004,1152	"approved by the Administrator"	39
+S2-section	section	Donation Matching Plan, sec. 2(s) and 7(a)(i)	S2	410,1156,958,1187	Donation Matching Plan, sec. 2(s) and 7(a)(i)	26
+S2-mark	mark	filled stamp	S2	214,981,387,1143		
+station-3	station number	3	S3A S3B	110,1209,194,1293		58
+S3A-mark	mark	filled fork-a	S3A	237,1207,344,1306		
+S3A-who	who	THE EMPLOYEE directs	S3A-who S3A	375,1205,1080,1280	THE EMPLOYEE directs	62
+S3A-what	what	a donor-advised fund's grant onward, of shares and match alike, generally	S3A-what S3A L-9match L-9req	375,1284,1479,1389	a donor-advised fund's grant onward, of shares and / match alike, generally	44
+S3A-quote	quote	"to another Donor-Advised Fund or Non-Profit Organization directed by the applicable Participant"	S3A	375,1395,1470,1489	"to another Donor-Advised Fund or Non-Profit Organization / directed by the applicable Participant"	39
+S3A-section	section	Donation Matching Plan, sec. 9	S3A	375,1493,756,1524	Donation Matching Plan, sec. 9	26
+S3B-mark	mark	filled fork-b	S3B	1597,1207,1704,1306		
+S3B-who	who	THE ADMINISTRATOR selects	S3B-who S3B	1735,1205,2640,1280	THE ADMINISTRATOR selects	62
+S3B-what	what	which fund or nonprofit first receives the company's match: 1 or 3 non-voting shares per donated share	S3B-what S3B L-2dd L-1x L-3x L-2hh	1735,1284,2850,1389	which fund or nonprofit first receives the company's / match: 1 or 3 non-voting shares per donated share	44
+S3B-detail	detail	3 for offer letters before May 17, 2024; 1 for later ones (sec. 2(aa), 2(dd)).	S3B-detail L-1x L-3x L-legacy	1735,1395,2723,1489	3 for offer letters before May 17, 2024; 1 for later ones / (sec. 2(aa), 2(dd)).	39
+S3B-quote	quote	"selected by the Administrator"	S3B	1735,1495,2312,1542	"selected by the Administrator"	39
+S3B-section	section	Donation Matching Plan, sec. 2(dd)	S3B	1735,1546,2166,1577	Donation Matching Plan, sec. 2(dd)	26
+station-4	station number	4	S4	110,1599,194,1683		58
+S4-who	who	THE CEO holds the vote	S4-who S4 D-proxyholder H-proxyholder	410,1595,1222,1679	THE CEO holds the vote	70
+S4-what	what	4,621,120 Class A shares at two funds on Sept. 30, 2026: "less than 1%"	S4-what S4 P-proxyrow P-note2 P-asof P-lt1 P-proxy-dafs	410,1683,2147,1743	4,621,120 Class A shares at two funds on Sept. 30, 2026: "less than 1%"	50
+S4-quote	quote	"the Proxyholder shall have the sole right to vote the Shares"	S4	410,1749,1530,1796	"the Proxyholder shall have the sole right to vote the Shares"	39
+S4-section	section	Irrevocable Proxy Agreements, Exhibits 10.12 and 10.13, sec. 1.1.1	S4	410,1800,1191,1831	Irrevocable Proxy Agreements, Exhibits 10.12 and 10.13, sec. 1.1.1	26
+S4-mark	mark	filled ballot	S4	214,1651,387,1813		
+station-5	station number	5	S5	110,1853,194,1937		58
+S5-who	who	A RECIPIENT may be a 501(c)(4)	S5-who S5	410,1849,1506,1933	A RECIPIENT may be a 501(c)(4)	70
+S5-what	what	not only a 501(c)(3) charity	S5-what S5	410,1937,1061,1997	not only a 501(c)(3) charity	50
+S5-detail	detail	The four drafts (submitted June 1 to Sept. 3, 2026) said "501(c)(3) tax exempt organizations"; none, nor the prospectus, says 501(c)(4).	S5-detail Y1-date Y2-date Y3-date Y4-date Y1-c3 Y2-c3 Y3-c3 Y4-c3 Y1-noc4 Y2-noc4 Y3-noc4 Y4-noc4 P-eligible P-noc4	410,2003,2707,2097	The four drafts (submitted June 1 to Sept. 3, 2026) said "501(c)(3) tax exempt organizations"; none, nor the prospectus, says / 501(c)(4).	39
+S5-quote	quote	"a Code Section 501(c)(3) or 501(c)(4) nonprofit organization"	S5	410,2103,1549,2149	"a Code Section 501(c)(3) or 501(c)(4) nonprofit organization"	39
+S5-section	section	Donation Matching Plan, sec. 2(gg)	S5	410,2153,841,2185	Donation Matching Plan, sec. 2(gg)	26
+S5-mark	mark	filled doors	S5	110,1939,402,2062		
+S5-mark-c3	mark label	(c)(3)	S5-mark-c3 S5	115,2068,221,2115	(c)(3)	39
+S5-mark-c4	mark label	(c)(4)	S5-mark-c4 S5	287,2068,394,2115	(c)(4)	39
+station-6	station number	6	S6A S6B	110,2207,194,2291		58
+S6A-mark	mark	filled envelope	S6A	237,2204,344,2304		
+S6A-who	who	THE COMPANY is told	S6A-who S6A L-notice-co	375,2203,1043,2277	THE COMPANY is told	62
+S6A-what	what	each recipient's name and EIN, or its sponsor's	S6A-what S6A L-sponsor L-7cii	375,2281,1372,2334	each recipient's name and EIN, or its sponsor's	44
+S6A-quote	quote	"employer identification number (EIN) of the recipient of the donation, or the sponsoring organization, as applicable"	S6A	375,2340,1477,2433	"employer identification number (EIN) of the recipient of the / donation, or the sponsoring organization, as applicable"	39
+S6A-section	section	Donation Matching Plan, sec. 7(c)(ii); also 7(a)(ii)	S6A	375,2437,972,2469	Donation Matching Plan, sec. 7(c)(ii); also 7(a)(ii)	26
+S6B-mark	mark	hollow hollow	S6B	1597,2204,1704,2304		
+S6B-who	who	THE PUBLIC is not	S6B-who S6B	1735,2203,2282,2277	THE PUBLIC is not	62
+S6B-what	what	No filing names a recipient of donated or matching shares beyond two funds that may receive shares	S6B-what S6B P-receive Z-prospectus Z-plan Z-daffy Z-dechomai	1735,2281,2806,2387	No filing names a recipient of donated or matching / shares beyond two funds that may receive shares	44
+S6B-section	section	Plan, both proxies and prospectus searched for named funds	S6B	1735,2393,2485,2424	Plan, both proxies and prospectus searched for named funds	26
+N1-value	number	$2.1 billion	N1	110,2491,655,2615	$2.1 billion	104
+N1-label	label	donation-matching expense, nine months to Sept. 30, 2026: about 6% of all operating expenses	N1-label N1	110,2617,941,2758	donation-matching expense, nine months to / Sept. 30, 2026: about 6% of all operating / expenses	39
+N1-section	section	Prospectus, Our Commitment to Public Benefit	N1	110,2762,681,2793	Prospectus, Our Commitment to Public Benefit	26
+N2-value	number	553,441,297	N2	1036,2491,1686,2615	553,441,297	104
+N2-label	label	maximum matching shares still issuable on pledges of vested awards held Sept. 30, 2026, after those issued in October	N2-label N2 P-vmo P-matchiss P-settle-oct	1036,2617,1879,2758	maximum matching shares still issuable on / pledges of vested awards held / Sept. 30, 2026, after those issued in October	39
+N2-section	section	Prospectus Summary, The Offering	N2	1036,2762,1468,2793	Prospectus Summary, The Offering	26
+N3-value	number	84%	N3	1962,2491,2210,2615	84%	104
+N3-label	label	of those shares come from pledges of staff who joined before May 31, 2024 (the prospectus's date), about 20% of pledgers	N3-label N3 P-attributed	1962,2617,2772,2758	of those shares come from pledges of staff / who joined before May 31, 2024 (the / prospectus's date), about 20% of pledgers	39
+N3-section	section	Prospectus Summary, The Offering, note (4)	N3	1962,2762,2506,2793	Prospectus Summary, The Offering, note (4)	26
+foot-1	foot	Sources (sec.gov): Anthropic, PBC, Form S-1 filed Oct. 26, 2026, Exhibits 10.7, 10.12 and 10.13; prospectus dated Nov. 18, 2026; four draft statements, June 1 to Sept. 3, 2026.	foot-1 X-date X-ex P-date Y1-date Y2-date Y3-date Y4-date	110,2813,2395,2847	Sources (sec.gov): Anthropic, PBC, Form S-1 filed Oct. 26, 2026, Exhibits 10.7, 10.12 and 10.13; prospectus dated Nov. 18, 2026; four draft statements, June 1 to Sept. 3, 2026.	28
+foot-2	foot	The plan: "The Board may at any time amend or terminate the Plan" (sec. 11). The card shows rules, not where any share or dollar went.	foot-2 L-11	110,2851,2601,2897	The plan: "The Board may at any time amend or terminate the Plan" (sec. 11). The card shows rules, not where any share or dollar went.	39
+foot-3	foot	Made by scripts and AI models; not checked by a person.	foot-3	110,2901,1186,2948	Made by scripts and AI models; not checked by a person.	39

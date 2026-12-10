@@ -1,0 +1,13 @@
+row: Y4-date
+source: drsa-20260903 (https://www.sec.gov/Archives/edgar/data/2130357/000162827926001111/filename1.htm)
+place: line 13 of the page with its tags removed, as build/fold.py reads it
+words: As confidentially submitted to the Securities and Exchange Commission on September 3, 2026
+
+[line before]
+PURSUANT TO 17 C.F.R. SECTION 200.83
+
+[line 13]
+As confidentially submitted to the Securities and Exchange Commission on September 3, 2026.
+
+[line after]
+This amended draft registration statement has not been publicly filed with the

@@ -1,0 +1,13 @@
+row: P-proxy-dafs
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 27151 of the page with its tags removed, as build/fold.py reads it
+words: We are party to certain irrevocable proxy agreements with Daffy Charitable Fund and Dechomai Asset Trust
+
+[line before]
+Irrevocable Proxy Agreements
+
+[line 27151]
+We are party to certain irrevocable proxy agreements with Daffy Charitable Fund and Dechomai Asset Trust
+
+[line after]
+(such entities, “DAFs”), dated as of October 6, 2025 and December 20, 2024, respectively (together, “Voting

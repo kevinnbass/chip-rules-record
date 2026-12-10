@@ -1,0 +1,13 @@
+row: L-11
+source: plan-ex107 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit107-sx1.htm)
+place: line 203 of the page with its tags removed, as build/fold.py reads it
+words: The Board may at any time amend or terminate the Plan
+
+[line before]
+(d)No Employment Rights. Neither the Plan nor any Matching Donation Promise or any agreement entered into in relation to the Plan shall confer upon any Employee any right with respect to continuation of an employment or service relationship with the Company (or any Parent or Subsidiary), nor shall it interfere in any way with such Employee’s right or the Company’s (or Parent’s or Subsidiary’s) right to terminate their employment or service relationship at any time, with or without cause.
+
+[line 203]
+11.Amendment and Termination of the Plan. The Board may at any time amend or terminate the Plan, provided no amendment or termination of the Plan shall be made that would materially and adversely affect the rights of any Participant under any outstanding Matching Donation Promise, without Participant’s consent except as set forth in Section 10(c).
+
+[line after]
+12.Conditions Upon Donation of Shares. Notwithstanding any other provision of the Plan or any agreement entered into by the Company pursuant to the Plan, the Company shall not be obligated, and shall have no liability for failure, to (i) permit the donation of Shares to an Eligible Non-Profit Organizations, as applicable, or (ii) fulfill any Matching Donation Promise, in each case, unless the transfer, issuance or delivery of Shares in each case would comply with Applicable Laws, with such compliance determined by the Company in consultation with its legal counsel.

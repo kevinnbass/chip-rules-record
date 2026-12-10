@@ -1,0 +1,13 @@
+row: L-head
+source: plan-ex107 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit107-sx1.htm)
+place: line 15 of the page with its tags removed, as build/fold.py reads it
+words: Amended and Restated effective as of [__________]
+
+[line before]
+DONATION MATCHING PLAN
+
+[line 15]
+Amended and Restated effective as of [__________]
+
+[line after]
+1.Purpose of the Plan. The Company acknowledges the importance of charitable giving. The purpose of this Donation Matching Plan is to fulfill the Company’s commitment to support charitable and non-profit initiatives that are supported by Employees by matching certain donations made by Employees to eligible Donor-Advised Funds and Non-Profit Organizations.

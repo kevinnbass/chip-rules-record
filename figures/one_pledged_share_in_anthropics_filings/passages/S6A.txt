@@ -1,0 +1,13 @@
+row: S6A
+source: plan-ex107 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit107-sx1.htm)
+place: line 175 of the page with its tags removed, as build/fold.py reads it
+words: employer identification number (EIN) of the recipient of the donation, or the sponsoring organization, as applicable
+
+[line before]
+(i)Donated Shares. Unless otherwise permitted by the Company, a Participant shall submit an executed Stock Transfer Agreement to the Company and, if required by the Company, to the intended recipient of the donation, or the sponsoring organization of such intended recipient, as applicable, along wit ... t enter into in connection with the donation in its sole and absolute discretion by the last day of the applicable Donation Event. A donation of Common Shares shall be complete on the effective date of the Stock Transfer Agreement entered into with the Company and an Eligible Non-Profit Organization
+
+[line 175]
+(ii)Cash Donations and Property Donations. Unless otherwise permitted by the Company, a Participant shall submit evidence of any completed Cash Donation or Property Donation to the Company within twelve (12) months following the applicable donation. Evidence of a completed Cash Donation or Property Donation shall include the legal name, address, and employer identification number (EIN) of the recipient of the donation, or the sponsoring organization, as applicable, the date the Participant Donation was complete, if a Property Donation, a description of the property the Participant donated, the value of the Participant Donation (which, for applicable Property Donations shall be supported by an independent third-party valuation or such other objectively determined valuation acceptable to the Company), and such other information as may be required by the Company in its sole and absolute discretion. A Cash Donation or Property Donation shall be complete when such donation is determined to be complete by the applicable Donor-Advised Fund or Non-Profit Organization.
+
+[line after]
+8.Company Matching Donation.

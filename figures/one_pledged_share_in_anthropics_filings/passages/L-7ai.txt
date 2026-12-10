@@ -1,0 +1,13 @@
+row: L-7ai
+source: plan-ex107 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit107-sx1.htm)
+place: line 160 of the page with its tags removed, as build/fold.py reads it
+words: Any donations of Common Shares may only be made to an Eligible Non-Profit Organization.
+
+[line before]
+(a)Timing of Donations.
+
+[line 160]
+(i)Donated Shares. Unless otherwise permitted by the Administrator, Participant donations of Common Shares pursuant to a Pledge Agreement for the applicable Eligible Award shall be made during a Donation Event that falls during the applicable Participant Donation Period. Any donations of Common Shares may only be made to an Eligible Non-Profit Organization.
+
+[line after]
+(ii)Cash Donations and Property Donations. Cash Donations and/or Property Donations made pursuant to a Pledge Agreement for the applicable Eligible Award may be at any time during the applicable Participant Donation Period. Any Cash Donations or Property Donations may be made to any Donor-Advised Fu ... lue the Participant intends to donate (which, for Property Donations shall be supported by an independent third-party valuation or such other objectively determined valuation acceptable to the Company), and such other information as may be required by the Company in its sole and absolute discretion.

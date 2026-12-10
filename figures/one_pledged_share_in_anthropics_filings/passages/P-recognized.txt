@@ -1,0 +1,13 @@
+row: P-recognized
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 50324 of the page with its tags removed, as build/fold.py reads it
+words: the Company recognized $2.1 billion within other operating and administrative expense
+
+[line before]
+common stock were reserved for issuance under the Donation Matching Plan. During the nine months ended
+
+[line 50324]
+September 30, 2026 (unaudited), the Company recognized $2.1 billion within other operating and administrative expense in the consolidated statements of operations for the initial recognition and change in
+
+[line after]
+fair value of the donation matching program liability and issued 30.6 million shares of Class N common stock

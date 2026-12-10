@@ -1,0 +1,13 @@
+row: L-2a
+source: plan-ex107 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit107-sx1.htm)
+place: line 18 of the page with its tags removed, as build/fold.py reads it
+words: (a) “ Administrator ” means the Board or Committee.
+
+[line before]
+2.Definitions. As used herein, the following definitions shall apply:
+
+[line 18]
+(a)“Administrator” means the Board or Committee.
+
+[line after]
+(b)“Affiliate” means, with respect to any person or entity, any other person or entity that, directly or indirectly, through one or more intermediaries, controls, or is controlled by, or is under common control with, such person or entity. For purposes of this definition, the term “control” (includ ... “under common control with”), as used with respect to any person or entity, means the possession, directly or indirectly, of the power to direct or cause the direction of the management policies of such person or entity, whether through the ownership of voting securities or by contract or otherwise.

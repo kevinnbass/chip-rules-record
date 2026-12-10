@@ -1,0 +1,13 @@
+row: P-settle-oct
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 52663 of the page with its tags removed, as build/fold.py reads it
+words: In October 2026, the Company issued 28.0 million shares of Class N common stock upon settlement of its donation matching obligation accrued as of September 30, 2026
+
+[line before]
+approximately 3.8 years, commencing in the period in which this offering is completed.
+
+[line 52663]
+•In October 2026, the Company issued 28.0 million shares of Class N common stock upon settlement of its donation matching obligation accrued as of September 30, 2026. The liability will be remeasured to
+
+[line after]
+fair value through the settlement date in the fourth quarter of 2026.

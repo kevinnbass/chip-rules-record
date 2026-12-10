@@ -1,0 +1,13 @@
+row: L-2pp
+source: plan-ex107 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit107-sx1.htm)
+place: line 98 of the page with its tags removed, as build/fold.py reads it
+words: provided non-Legacy Employees may only make Property Donations in the form of publicly traded securities to an Eligible Non-Profit Organization
+
+[line before]
+(oo)“Pledged Percentage” means the percentage of aggregate Common Shares subject to Eligible Awards that an eligible Employee includes in a pledge to donate pursuant to a Pledge Agreement.
+
+[line 98]
+(pp)“Property Donation” means a Participant’s donation of assets other than cash and Common Shares which is made pursuant to a Pledge Agreement to a Donor-Advised Fund or Non-Profit Organization, provided non-Legacy Employees may only make Property Donations in the form of publicly traded securities to an Eligible Non-Profit Organization. The appraised value of any Property Donation other than publicly traded securities shall be determined pursuant to an independent third-party valuation or such other objectively determined valuation acceptable to the Company. Unless otherwise determined by the Administrator, the value of any Property Donation in the form of publicly traded securities shall be the average of the highest and lowest quoted selling price of such shares as reported on the principal securities exchange where such shares are listed, measured on the date such Property Donation is made or, if such day is not a Trading Day, the immediately preceding Trading Day.
+
+[line after]
+(qq)“Public Listing” means when Company securities first become publicly traded on a recognized stock exchange in connection with an initial public offering pursuant to an effective registration statement filed under the Securities Act.

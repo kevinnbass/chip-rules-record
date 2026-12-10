@@ -1,0 +1,13 @@
+row: D-280g
+source: proxy-daffy (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit1012-sx1.htm)
+place: line 42 of the page with its tags removed, as build/fold.py reads it
+words: this Proxy shall not apply in the event that the Corporation solicits a vote of its stockholders under Section 280G of the Internal Revenue Code of 1986, as amended, and the regulations promulgated thereunder, and the Proxyholder is a disqualified individual with respect to such transaction
+
+[line before]
+1.1.6Stockholder hereby revokes any and all previous proxies or powers of attorney with respect to the Shares (except with respect to any proxy granted pursuant to the Voting Agreement, including without limitation Section 2.5 thereof) and shall not hereafter, unless and until this Proxy Agreement t ... hares into a voting trust or enter into any agreement (other than this Proxy Agreement, the Master Agreement and the Voting Agreement), arrangement or understanding with any person, directly or indirectly, to vote, grant any proxy or give instructions with respect to the voting of any of the Shares.
+
+[line 42]
+1.1.7Notwithstanding the foregoing, this Proxy shall not apply in the event that the Corporation solicits a vote of its stockholders under Section 280G of the Internal Revenue Code of 1986, as amended, and the regulations promulgated thereunder, and the Proxyholder is a disqualified individual with respect to such transaction.
+
+[line after]
+1.2Additional Shares. In the event of any issuance of shares of any type of capital stock or other securities of the Corporation hereafter to Stockholder (including, without limitation, pursuant to or in connection with any stock split or combination, stock dividend, reclassification, conversion, re ... of the Corporation (other than Excluded Shares) by Stockholder from any other person (“Additional Shares”), such Additional Shares shall (i) automatically be deemed to be included in the Shares and become subject to this Proxy Agreement and (ii) be endorsed with the legend set forth in Section 2.1.

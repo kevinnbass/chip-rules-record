@@ -1,0 +1,13 @@
+row: S4
+source: proxy-daffy (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit1012-sx1.htm)
+place: line 23 of the page with its tags removed, as build/fold.py reads it
+words: the Proxyholder shall have the sole right to vote the Shares
+
+[line before]
+1.1Scope of Proxy.
+
+[line 23]
+1.1.1Stockholder agrees that the Proxyholder shall have the sole right to vote the Shares, as the Proxyholder determines in his or her sole and absolute discretion (including for any reason or no reason), on all matters submitted to a vote of stockholders of the Corporation at a meeting of stockholders or through any action by consent of stockholders (whether of any particular stockholder(s), any individual class or series of stock, of multiple classes or series of stock voting together and whether sought on contractual matters or on consents or votes of the stockholders); provided that, as and when
+
+[line after]
+1

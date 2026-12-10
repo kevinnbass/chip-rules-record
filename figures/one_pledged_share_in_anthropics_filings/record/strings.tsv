@@ -1,0 +1,33 @@
+string_id	kind	text	rests_on
+kicker	kicker	ONE PLEDGED SHARE, STATION BY STATION, IN ANTHROPIC'S OWN FILINGS	S1 S2 S3A S3B S4 S5 S6A S6B
+headline	headline	One pledged Anthropic share: the plan's Administrator approves which fund or nonprofit may receive it. At two funds, the CEO holds its vote. No filing names where it ends up.	S1 S2 L-2a L-7ai S4 D-proxyholder H-proxyholder P-proxy-dafs S6B
+subline	subline	Anthropic's matching plan and proxy agreements (S-1, Oct. 26, 2026) and its prospectus (Nov. 18, 2026): who holds each decision.	X-date X-ex P-date
+key	key	Filled mark: a filing says it. Hollow mark: not public.	S6B
+S1-who	who	THE EMPLOYEE pledges	S1
+S1-what	what	and is to be issued 1 Class E share per pledged share: a vote only on a disputed Trust board seat and on certain Trust changes	S1 P-issue P-onevote P-only P-ngc P-trust
+S1-detail	detail	When Class E is issued: its timing "will be determined after the completion of this offering".	P-timing P-noissue
+S2-who	who	THE ADMINISTRATOR approves	S2 L-2a
+S2-what	what	which funds and nonprofits may receive a donated share	S2 L-7ai L-4ciii
+S2-detail	detail	The Administrator "means the Board or Committee", a committee the Board appoints (sec. 2(a), 2(h)).	L-2a L-2h
+S3A-who	who	THE EMPLOYEE directs	S3A
+S3A-what	what	a donor-advised fund's grant onward, of shares and match alike, generally	S3A L-9match L-9req
+S3B-who	who	THE ADMINISTRATOR selects	S3B
+S3B-what	what	which fund or nonprofit first receives the company's match: 1 or 3 non-voting shares per donated share	S3B L-2dd L-1x L-3x L-2hh
+S3B-detail	detail	3 for offer letters before May 17, 2024; 1 for later ones (sec. 2(aa), 2(dd)).	L-1x L-3x L-legacy
+S4-who	who	THE CEO holds the vote	S4 D-proxyholder H-proxyholder
+S4-what	what	4,621,120 Class A shares at two funds on Sept. 30, 2026: "less than 1%"	S4 P-proxyrow P-note2 P-asof P-lt1 P-proxy-dafs
+S5-who	who	A RECIPIENT may be a 501(c)(4)	S5
+S5-what	what	not only a 501(c)(3) charity	S5
+S5-detail	detail	The four drafts (submitted June 1 to Sept. 3, 2026) said "501(c)(3) tax exempt organizations"; none, nor the prospectus, says 501(c)(4).	Y1-date Y2-date Y3-date Y4-date Y1-c3 Y2-c3 Y3-c3 Y4-c3 Y1-noc4 Y2-noc4 Y3-noc4 Y4-noc4 P-eligible P-noc4
+S5-mark-c3	mark label	(c)(3)	S5
+S5-mark-c4	mark label	(c)(4)	S5
+S6A-who	who	THE COMPANY is told	S6A L-notice-co
+S6A-what	what	each recipient's name and EIN, or its sponsor's	S6A L-sponsor L-7cii
+S6B-who	who	THE PUBLIC is not	S6B
+S6B-what	what	No filing names a recipient of donated or matching shares beyond two funds that may receive shares	S6B P-receive Z-prospectus Z-plan Z-daffy Z-dechomai
+N1-label	label	donation-matching expense, nine months to Sept. 30, 2026: about 6% of all operating expenses	N1
+N2-label	label	maximum matching shares still issuable on pledges of vested awards held Sept. 30, 2026, after those issued in October	N2 P-vmo P-matchiss P-settle-oct
+N3-label	label	of those shares come from pledges of staff who joined before May 31, 2024 (the prospectus's date), about 20% of pledgers	N3 P-attributed
+foot-1	foot	Sources (sec.gov): Anthropic, PBC, Form S-1 filed Oct. 26, 2026, Exhibits 10.7, 10.12 and 10.13; prospectus dated Nov. 18, 2026; four draft statements, June 1 to Sept. 3, 2026.	X-date X-ex P-date Y1-date Y2-date Y3-date Y4-date
+foot-2	foot	The plan: "The Board may at any time amend or terminate the Plan" (sec. 11). The card shows rules, not where any share or dollar went.	L-11
+foot-3	foot	Made by scripts and AI models; not checked by a person.	

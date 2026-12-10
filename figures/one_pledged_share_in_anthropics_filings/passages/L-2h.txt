@@ -1,0 +1,13 @@
+row: L-2h
+source: plan-ex107 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit107-sx1.htm)
+place: line 25 of the page with its tags removed, as build/fold.py reads it
+words: “ Committee ” means a committee appointed by the Board to administer the Plan
+
+[line before]
+(g)“Code” means the U.S. Internal Revenue Code of 1986, as amended.
+
+[line 25]
+(h)“Committee” means a committee appointed by the Board to administer the Plan in accordance with Section 4.
+
+[line after]
+(i)“Common Shares” means shares of the Company’s Voting Common Stock (which, following the reclassification of shares that will occur in connection with the Company’s Public Listing, will mean shares of the Company’s Common Stock), as such shares may be adjusted in accordance with Section 10 below as applicable.

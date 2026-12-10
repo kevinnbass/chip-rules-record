@@ -1,0 +1,13 @@
+row: D-excluded
+source: proxy-daffy (https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit1012-sx1.htm)
+place: line 16 of the page with its tags removed, as build/fold.py reads it
+words: received by Stockholder as a result of a stock transfer or donation by the Corporation ’s Chief Executive Officer or any of his family members or affiliates
+
+[line before]
+RECITALS
+
+[line 16]
+WHEREAS, as used herein, “Shares” means any securities of the Corporation, including, without limitation, all shares of Common Stock, Class T Common Stock and Preferred Stock of the Corporation, by whatever name called, now owned or subsequently acquired by Stockholder, however acquired, whether through donations, issuances, stock splits, stock dividends, reclassifications, recapitalizations, similar events or otherwise; provided that any securities of the Corporation received by Stockholder as a result of a stock transfer or donation by the Corporation’s Chief Executive Officer or any of his family members or affiliates (such securities, “Excluded Shares”) will not be considered Shares for the purposes of this Proxy Agreement;
+
+[line after]
+WHEREAS, the Corporation and Stockholder have entered into a Master Donation Agreement dated as of September 10, 2025 pursuant to which Stockholder may from time to time receive donations of shares from one or more stockholders of the Corporation and or direct issuances of shares from the Corporation (as amended and/or restated from time to time, the “Master Agreement”);

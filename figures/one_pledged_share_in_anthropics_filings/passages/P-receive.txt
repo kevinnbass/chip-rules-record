@@ -1,0 +1,13 @@
+row: P-receive
+source: prospectus (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+place: line 27154 of the page with its tags removed, as build/fold.py reads it
+words: the DAFs may from time to time receive donations of shares directly from us or from one or more of our
+
+[line before]
+Proxy Agreements”). Each of the DAFs has entered into a master donation agreement with us pursuant to which
+
+[line 27154]
+the DAFs may from time to time receive donations of shares directly from us or from one or more of our
+
+[line after]
+293

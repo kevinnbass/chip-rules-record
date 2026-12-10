@@ -19,3 +19,4 @@ No figure in this repository has been posted yet. When one is, its row gains the
 | chip_security_act_in_the_defense_bill | `c2bc3029321f58b599806cfcd20f62e8a65f59990467250380a37d04f5e8ef46` | not yet |
 | match_act_in_the_defense_bill | `5b50fea5f1fc5aa53dcddaf0899912a28e6a1c797f102b8d8dc23f7830868e78` | not yet |
 | three_chip_acts_in_the_defense_bill | `ba75eaffea5d3a24a4281b3ac115b31cab7f89fc527edb65c42e0431da4bd7ab` | not yet |
+| one_pledged_share_in_anthropics_filings | `de877ced63ee7316c734e6edcf444d64ef61b2b32637cf884bee55021eff0ab0` | not yet |
