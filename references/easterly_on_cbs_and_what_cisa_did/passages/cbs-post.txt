@@ -1,0 +1,11 @@
+source: cbs-x-post
+address: https://x.com/CBSNews/status/2130805865338802526
+place: the post's three sentences
+read: the post's text as saved
+
+Former CISA Director Jen Easterly says “we cannot expect technology companies, AI companies, to protect the
+American people” from risks posed by the technology, urging the federal government to step in and regulate.
+“The job of the United States government is to protect its people,” she says. “I hope that when the next
+Congress comes together in January of next year, we will see serious discussions about meaningful regulation
+to ensure that these very powerful, very fast-moving capabilities serve humanity in very positive ways,
+instead of causing irreparable harm.”

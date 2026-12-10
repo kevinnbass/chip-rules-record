@@ -1,0 +1,11 @@
+source: dhs-oig-22-58
+address: https://www.oig.dhs.gov/sites/default/files/assets/2022-08/OIG-22-58-Aug22.pdf
+place: PDF page 9 (report p. 7)
+read: the PDF's text layer (pdftotext)
+
+[PDF page 9]
+More recently, in January 2021, CISA transitioned its Countering Foreign Influence Task Force to promote more
+flexibility to focus on general MDM. A CISA official stated that the component established an MDM team with a
+total of 15 dedicated part- and full-time staff. The MDM team focuses on disinformation activities targeting
+elections and critical infrastructure. According to a CISA official, the MDM team counters all types of
+disinformation, to be responsive to current events.

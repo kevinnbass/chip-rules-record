@@ -16,6 +16,8 @@ Each `figures/<slug>/` holds `figure.png`, `elements.tsv` (every string drawn, w
 
 `claims_checked/<nn_slug>/` holds README.md (the claim, verdict, record's words and sources), claims.tsv (every sentence and what it rests on), sources.tsv, card.png and card_elements.tsv (every string drawn on the card, with the claims.tsv row or source it rests on). `claims_checked/cards_build/` draws the seven cards from one table and checks them (`cards_build/REPRODUCE.md`). Each quotation is found again in the saved source named in sources.tsv. 11_explicitly_states also holds its card, card_elements.tsv and build/, which draws the card from the court document's own page.
 
+`references/<slug>/` holds a posted text that has no figure: POST.txt (the text) and POST.meta.tsv; references.tsv (one row per sentence: its kind, the page it rests on, the place and the page's words); sources.tsv; `passages/` (the words around each reference); `build/requote.py` finds every quotation again, in `passages/` or in downloaded sources; `build/selftest.py` plants faults; LIMITS.md says first what cuts against the text. Where a sentence rests on figures, `tables/` holds them and `build/requote.py` checks the sentence against them.
+
 ## The commands
 
 Each figure's REPRODUCE.md gives its commands in order, with what each prints; the top REPRODUCE.md gives the rebuild of every figure.

@@ -1,0 +1,15 @@
+source: fomc-minutes-20260916
+address: https://www.federalreserve.gov/monetarypolicy/fomcminutes20260916.htm
+place: the meeting's dates; the staff's review of the economy, three sentences of the paragraph on inflation
+read: text of the saved page, tags removed
+
+Minutes of the Federal Open Market Committee September 15–16, 2026
+[...]
+Based on data from the consumer and producer price indexes, the staff estimated that price inflation—as
+measured by the 12-month change in the price index for total personal consumption expenditures (PCE)—edged up
+to 3.8 percent in August, led by a pickup in consumer energy prices after they had declined during the
+previous two months. Core PCE price inflation, which excludes changes in consumer energy prices and many
+consumer food prices, was estimated to have remained at 3.4 percent in August. Both total and core inflation
+were higher than their levels from a year earlier, a development the staff attributed mostly to the effects of
+past tariff increases, higher energy and input costs stemming from geopolitical developments, and an increase
+in technology-related consumer goods prices associated with the AI buildout.

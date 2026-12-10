@@ -1,0 +1,9 @@
+source: chair-opening-20261209
+address: https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf
+place: PDF page 3
+read: the PDF's text layer (pdftotext)
+
+[PDF page 3]
+Now, again, these numbers aren’t perfect, and they’re backward-looking by definition, but they point to an
+economy that, while quite strong overall, has some supply and demand imbalances—a result, in part, of shocks
+and past monetary policy decisions. The imbalances, in turn, have affected trends in consumer prices.

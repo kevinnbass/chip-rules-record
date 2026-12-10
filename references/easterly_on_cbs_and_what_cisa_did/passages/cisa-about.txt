@@ -1,0 +1,8 @@
+source: cisa-about
+address: https://www.cisa.gov/news-events/news/cisa-jcdc-government-and-industry-partners-publish-ai-cybersecurity-collaboration-playbook
+place: the paragraph "About CISA"
+read: text of the saved page, tags removed
+
+As the nation’s cyber defense agency and national coordinator for critical infrastructure security, the
+Cybersecurity and Infrastructure Security Agency leads the national effort to understand, manage, and reduce
+risk to the digital and physical infrastructure Americans rely on every hour of every day.

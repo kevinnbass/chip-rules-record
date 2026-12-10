@@ -1,0 +1,18 @@
+source: fomc-minutes-20261028
+address: https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm
+place: the meeting's dates; the Participants' discussion, the paragraph on the outlook for inflation, whole
+read: text of the saved page, tags removed
+
+Minutes of the Federal Open Market Committee October 27–28, 2026
+[...]
+Most participants expected inflation to remain elevated in the near term but to decline over time toward 2
+percent, reflecting the waning of tariff-related price effects, a reduction in energy prices' contribution to
+inflation, and a moderation of the pressures associated with the AI buildout. The vast majority saw upside
+risks to this outlook, citing higher energy prices and continued supply constraints with regard to refined
+fuel products. Many participants viewed the AI buildout as a material source of inflation risk. Some judged
+that the current investment surge could raise aggregate demand relative to supply if capacity expansion proved
+slower than expected. A majority noted the possibility that higher costs could be passed through more broadly
+and persistently to consumer and business prices. A few, however, observed that price pressures could diminish
+as productive capacity and productivity increased. A number of participants remarked that greater scrutiny of
+the sector's returns and financing could lead to a slowing in AI-related spending, thereby tending to reduce
+inflation pressures.

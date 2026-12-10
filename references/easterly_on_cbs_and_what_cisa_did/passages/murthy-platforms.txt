@@ -1,0 +1,10 @@
+source: murthy-v-missouri
+address: https://www.supremecourt.gov/opinions/23pdf/23-411_3dq3.pdf
+place: PDF page 6 (slip opinion, p. 1), the first paragraph of the opinion of the Court
+read: the PDF's text layer (pdftotext)
+
+[PDF page 6]
+During the 2020 election season and the COVID–19 pandemic, social-media platforms frequently removed, demoted,
+or fact checked posts containing allegedly false or misleading information. At the same time, federal
+officials, concerned about the spread of “misinformation” on social media, communicated extensively with the
+platforms about their content-moderation efforts.

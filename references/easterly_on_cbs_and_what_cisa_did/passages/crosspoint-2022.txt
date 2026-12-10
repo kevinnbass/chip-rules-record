@@ -1,0 +1,11 @@
+source: crosspoint-release-20220315
+address: https://www.prnewswire.com/news-releases/crosspoint-capital-partners-leads-acquisition-of-rsa-conference-301502683.html
+place: the first paragraph
+read: text of the saved page, tags removed
+
+March 15, 2022 /PRNewswire/ -- Crosspoint Capital Partners ("Crosspoint Capital"), a private equity firm
+focused on the cybersecurity, privacy and infrastructure software markets, today announced the acquisition of
+a significant interest in RSA Conference Parent, Inc. ("RSAC" or "RSA Conference") from affiliates of RSA
+Security. RSAC will now become a standalone, independent business. Existing RSA Security sponsors Clearlake
+Capital Group, L.P. ("Clearlake") and Symphony Technology Group ("STG"), will also invest in this new company
+alongside Crosspoint Capital.

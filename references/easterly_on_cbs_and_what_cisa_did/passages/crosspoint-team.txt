@@ -1,0 +1,8 @@
+source: crosspoint-team-page
+address: https://crosspointcapital.com/team/jen-easterly/
+place: the page's first two sentences
+read: text of the saved page, tags removed
+
+Jen Easterly joined Crosspoint as an Operating Partner in 2025. A cybersecurity pioneer, national security
+expert, and combat veteran, Jen brings decades of leadership experience at the intersection of technology,
+security, and innovation and an obsession with building amazing teams to tackle hard problems.

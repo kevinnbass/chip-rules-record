@@ -1,0 +1,11 @@
+source: house-hearing-20230328
+address: https://www.govinfo.gov/content/pkg/CHRG-118hhrg53030/html/CHRG-118hhrg53030.htm
+place: her exchange with Mr. Cloud
+read: text of the saved page, tags removed
+
+Ms. Easterly. Yeah. Thank you for the question, Congressman. Just to be totally crystal-clear, as I think you
+would want me to be, we don't censor anything. And as someone who served, as a combat veteran that---- Mr.
+Cloud. No, but you recommend to Twitter and social media organizations or flag things for them that could be
+considered---- Ms. Easterly. We don't flag anything to social media organizations at all. We are focused on
+building resilience to foreign influence and disinformation. So we do not do any censorship. And I just want
+to make that incredibly clear.

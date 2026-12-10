@@ -1,0 +1,22 @@
+source: bowman-speech-20261110
+address: https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm
+place: the date and the speaker; the section "Inflation", its second and third paragraphs, whole
+read: text of the saved page, tags removed
+
+November 10, 2026 The U.S. Economy and Considerations for Monetary Policy Vice Chair for Supervision Michelle
+W. Bowman
+[...]
+Lack of progress on lowering inflation largely reflects a confluence of shocks unrelated to conditions in the
+labor market. Tariffs, energy, and AI-related price pressures each accounted for roughly one-fourth of
+above-target core PCE inflation over the 12 months ending in September. The remaining one-fourth likely
+reflects persistent effects from the inflationary shocks in recent years. Price pressures had been
+concentrated in a few categories, but the latest data suggest that these pressures may be broadening. It is
+important to ensure that those inflationary pressures do not intensify, further broaden, or become embedded in
+consumer and business expectations. But today's consumer price index data suggest that inflation pressures may
+persist for longer. Tariff effects should further wane going forward. Energy-related price pressures should
+unwind when the Middle East conflict resolves. And inflation pressures related to the AI buildout seem to
+persist despite some early signs of slowing. I mostly view these pressures as reflecting relative price shocks
+in specific sectors of the economy. For example, the AI buildout has quickly shifted investment demand toward
+specific types of high-tech capital, putting upward pressure on prices due to relatively inelastic supply in
+the near term. As these shocks wane or unwind and with no inflationary pressures emerging in the labor market,
+my forecast is for core PCE inflation to move closer to 2 percent next year.

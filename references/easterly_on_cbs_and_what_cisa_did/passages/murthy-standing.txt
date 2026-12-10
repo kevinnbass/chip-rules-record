@@ -1,0 +1,12 @@
+source: murthy-v-missouri
+address: https://www.supremecourt.gov/opinions/23pdf/23-411_3dq3.pdf
+place: PDF page 13 (slip opinion, p. 8); the date of decision, PDF page 1
+read: the PDF's text layer (pdftotext)
+
+[PDF page 1]
+MURTHY, SURGEON GENERAL, ET AL. v. MISSOURI ET AL. CERTIORARI TO THE UNITED STATES COURT OF APPEALS FOR THE
+FIFTH CIRCUIT No. 23–411. Argued March 18, 2024—Decided June 26, 2024
+[PDF page 13]
+We begin—and end—with standing. At this stage, neither the individual nor the state plaintiffs have
+established standing to seek an injunction against any defendant. We therefore lack jurisdiction to reach the
+merits of the dispute.

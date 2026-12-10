@@ -1,0 +1,9 @@
+source: bls-cpi-october-2026
+address: https://www.bls.gov/news.release/cpi.nr0.htm
+place: the release's head and its opening sentence
+read: text of the saved page, tags removed
+
+Transmission of material in this release is embargoed until 8:30 a.m. (ET) Tuesday, November 10, 2026
+[...]
+The Consumer Price Index for All Urban Consumers (CPI-U) increased 0.4 percent on a seasonally adjusted basis
+in October after rising 0.6 percent in September, the U.S. Bureau of Labor Statistics reported today.

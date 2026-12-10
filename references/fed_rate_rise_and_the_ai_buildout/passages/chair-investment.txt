@@ -1,0 +1,9 @@
+source: chair-opening-20261209
+address: https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf
+place: PDF page 2
+read: the PDF's text layer (pdftotext)
+
+[PDF page 2]
+While investment growth is relatively broad-based, the technology sector remains the largest driver. Advances
+in superintelligence are having a significant effect on our economy, and on the economies of our biggest
+trading partners.

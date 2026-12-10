@@ -1,0 +1,8 @@
+source: bea-pce
+address: https://www.bea.gov/data/personal-consumption-expenditures-price-index
+place: the figures at the head of the page, and the date of the release
+read: text of the saved page, tags removed
+
+October 2026 +3.8% September 2026 +3.7% August 2026 +3.5%
+[...]
+Current release: November 25, 2026

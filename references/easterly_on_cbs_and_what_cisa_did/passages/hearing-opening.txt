@@ -1,0 +1,11 @@
+source: house-hearing-20230328
+address: https://www.govinfo.gov/content/pkg/CHRG-118hhrg53030/html/CHRG-118hhrg53030.htm
+place: the hearing's head and her opening statement, second paragraph
+read: text of the saved page, tags removed
+
+Tuesday, March 28, 2023. CYBERSECURITY AND INFRASTRUCTURE SECURITY AGENCY WITNESS HON. JEN EASTERLY, DIRECTOR,
+CYBERSECURITY AND INFRASTRUCTURE SECURITY AGENCY
+[...]
+As the Nation's cyber defense agency and the national coordinator for critical infrastructure security and
+resilience, CISA leads the national effort to understand, manage, and reduce risk to the cyber and physical
+infrastructure that Americans rely on every hour of every day.

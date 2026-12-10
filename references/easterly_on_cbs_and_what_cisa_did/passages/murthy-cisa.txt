@@ -1,0 +1,16 @@
+source: murthy-v-missouri
+address: https://www.supremecourt.gov/opinions/23pdf/23-411_3dq3.pdf
+place: PDF page 10 (slip opinion, p. 5)
+read: the PDF's text layer (pdftotext)
+
+[PDF page 10]
+FBI and CISA. These agencies communicated with the platforms about election-related misinformation. They
+hosted meetings with several platforms in advance of the 2020 Presidential election and the 2022 midterms. The
+FBI alerted the platforms to posts containing false information about voting, as well as pernicious foreign
+influence campaigns that might spread on their sites. Shortly before the 2020 election, the FBI warned the
+platforms about the potential for a Russian hack-and-leak operation. Some companies then updated their
+moderation policies to prohibit users from posting hacked materials. Until mid-2022, CISA, through its
+“switchboarding” operations, forwarded third-party reports of election-related misinformation to the
+platforms. These communications typically stated that the agency “w[ould] not take any action, favorable or
+unfavorable, toward social media companies based on decisions about how or whether to use this information.”
+72 Record 23,223.

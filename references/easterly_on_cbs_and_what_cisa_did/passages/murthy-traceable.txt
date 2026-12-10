@@ -1,0 +1,11 @@
+source: murthy-v-missouri
+address: https://www.supremecourt.gov/opinions/23pdf/23-411_3dq3.pdf
+place: PDF page 22 (slip opinion, p. 17)
+read: the PDF's text layer (pdftotext)
+
+[PDF page 22]
+Hoft claims that his content appears on a CISA document tracking posts that various entities had flagged for
+the platforms as misinformation. The spreadsheet shows that a private entity, the Election Integrity
+Partnership—not CISA—alerted Twitter to an unidentified article from the Gateway Pundit. And the spreadsheet
+does not reveal whether Twitter removed or otherwise suppressed that post. This evidence does not support the
+conclusion that Hoft’s past injuries are likely traceable to the FBI or CISA.

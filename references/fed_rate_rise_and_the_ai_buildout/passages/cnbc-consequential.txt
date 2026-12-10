@@ -1,0 +1,11 @@
+source: cnbc-20261208
+address: https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html
+place: the Chairman's words on the e-mail he was asked about, and the article's sentences on what governors told him
+read: text of the saved page, tags removed
+
+"I'm not going to have a ton for you on that," Warsh initially said when asked about what Harp sent. "You
+might be disappointed to hear I did not receive one of those emails."
+[...]
+Warsh said Fed governors told him about the emails they received. "Most of what I heard from them is ... what
+the email said is what the president has said repeatedly publicly," Warsh said. "So none of them took it as
+that consequential of news."

@@ -1,0 +1,11 @@
+source: securityweek-20241121
+address: https://www.securityweek.com/rsa-conference-will-take-equity-in-innovation-sandbox-startup-finalists/amp/
+place: the date, and the first two sentences of the article
+read: text of the saved page, tags removed
+
+November 21, 2024
+[...]
+The owner of the RSA Conference wants to buy a slice of every cybersecurity startup that makes it to the final
+of its annual Innovation Sandbox event. The conference, which is owned by Crosspoint Capital Partners, on
+Thursday announced it will make a $5 million investment a prerequisite for each of the 10 finalists at next
+year’s sandbox.

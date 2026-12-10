@@ -1,0 +1,23 @@
+source: missouri-v-biden-ca5
+address: https://www.ca5.uscourts.gov/opinions/pub/23/23-30445-CV1.pdf
+place: PDF page 60 (opinion, p. 60; the passage begins on p. 59)
+read: the PDF's text layer (pdftotext)
+
+[PDF page 59]
+Next, we examine CISA. We find that, for many of the same reasons as the FBI and the CDC, CISA also likely
+violated the First Amendment. First, CISA was the “primary facilitator” of the FBI’s interactions with the
+social-media platforms and worked in close coordination with the FBI to push the platforms to change their
+moderation policies to cover “hack-and-leak” content. Second, CISA’s “switchboarding” operations, which, in
+theory, involved CISA merely relaying flagged social-media posts from state and local election officials to
+the platforms, was, in reality, “[s]omething more.” Roberts, 742 F.2d at 228. CISA used its frequent
+interactions with socialmedia platforms to push them to adopt more restrictive policies on censoring
+election-related speech. And CISA officials affirmatively told the platforms whether the content they had
+“switchboarded” was true or false. Thus, when the platforms acted to censor CISA-switchboarded content, they
+did
+[PDF page 60]
+Date Filed: 10/03/2023
+[...]
+not do so independently. Rather, the platforms’ censorship decisions were made under policies that CISA has
+pressured them into adopting and based on CISA’s determination of the veracity of the flagged information.
+Thus, CISA likely significantly encouraged the platforms’ content-moderation decisions and thereby violated
+the First Amendment. See Blum, 457 U.S. at 1008; Howard Gault, 848 F.2d at 555.

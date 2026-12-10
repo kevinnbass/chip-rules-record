@@ -1,0 +1,13 @@
+source: chair-opening-20261209
+address: https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf
+place: PDF page 1
+read: the PDF's text layer (pdftotext)
+
+[PDF page 1]
+As is my practice—you’ve heard this before—I did not submit a dot of my own, but I pledged to my colleagues
+six months ago that I will dutifully report on their dot plot until we’ve determined a different practice,
+something I anticipate in the new year. Now, this document collects the individual views of FOMC participants.
+In the Summary’s median projections, real GDP rises at 2.9 percent this year and 2.5 percent next year. Total
+PCE inflation runs at 3.7 percent this year, falling to 2.4 percent next year. The unemployment rate ends this
+year at 4.1 percent and next year, just a touch higher, at 4.2. The median participant projects the
+appropriate federal funds rate to rise to 4.6 percent at the end of next year.

@@ -1,0 +1,25 @@
+source: usaid-files-publication-038
+address: https://github.com/kevinnbass/usaid-files-data/blob/4ff51c3ec4a80bb3b843967123325e883c994ea4/text/publication-038.txt
+place: page 1 (text layer), the forwarded message of October 6, 2022, opening line of its body
+read: the text of the page in the public data release
+line breaks are the entry's; the page breaks its lines elsewhere (after "on their", after "negative social media", after "rewarded-private-")
+
+[Meral Karan's forward of October 7, 2022, 5:05 AM, its second sentence]
+The below was sent by our colleagues in the White House whom we are working with on their national research
+strategy related to MDM.
+[the forwarded message]
+---------- Forwarded message ---------
+From: Roberts, Jen M. EOP/OSTP < >
+[the address is blanked on the page]
+Date: Thu, Oct 6, 2022 at 8:49 PM
+Subject: you may be interested
+To: Diana Parzik <dparzik@usaid.gov>, Meral Karan <mkaran@usaid.gov>
+
+DHS, CISA, and NSF projects on misinformation correction are receiving negative social media attention. Link
+below to the original article (which NSF notes that it contains misinformation).
+https://justthenews.com/government/federal-agencies/biden-administration-rewarded-private-entities-got-2020-election
+
+Jen
+Jennifer Roberts, Ph.D.
+Assistant Director for Health Technologies
+White House Office of Science and Technology Policy

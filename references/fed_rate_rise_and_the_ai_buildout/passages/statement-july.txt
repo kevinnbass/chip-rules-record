@@ -1,0 +1,11 @@
+source: fomc-statement-20260729
+address: https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm
+place: the date, the vote, and the votes against
+read: text of the saved page, tags removed
+
+July 29, 2026 Federal Reserve issues FOMC statement
+[...]
+The Federal Open Market Committee approved the following statement for release by a 9 – 3 vote:
+[...]
+Voting against the monetary policy action were Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who
+preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting.

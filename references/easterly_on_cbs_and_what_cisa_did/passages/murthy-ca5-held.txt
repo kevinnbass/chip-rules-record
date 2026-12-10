@@ -1,0 +1,10 @@
+source: murthy-v-missouri
+address: https://www.supremecourt.gov/opinions/23pdf/23-411_3dq3.pdf
+place: PDF page 12 (slip opinion, p. 7)
+read: the PDF's text layer (pdftotext)
+
+[PDF page 12]
+Applying those tests, the Fifth Circuit determined that White House officials, in conjunction with the Surgeon
+General’s Office, likely both coerced and significantly encouraged the platforms to moderate content. Id., at
+388. The court concluded that the same was true for the FBI. Ibid. It held that the CDC and CISA significantly
+encouraged (but did not coerce) the platforms’ moderation decisions.

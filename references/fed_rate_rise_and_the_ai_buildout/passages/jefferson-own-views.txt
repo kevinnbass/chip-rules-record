@@ -1,0 +1,7 @@
+source: jefferson-speech-20261119
+address: https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm
+place: note 1
+read: text of the saved page, tags removed
+
+The views expressed here are my own and are not necessarily those of my colleagues on the Federal Open Market
+Committee or the Board of Governors of the Federal Reserve System.

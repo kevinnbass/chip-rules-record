@@ -1,0 +1,35 @@
+# How each reference was read: Jen Easterly on CBS, and what CISA did
+
+Scripts and AI models made this entry. No person checked it.
+
+## Which copy, which place
+
+Every source is a copy saved from the public address in sources.tsv, and the sha256 there was computed from the very file read. The words in `passages/` were cut from those copies by script, between a first and a last word that were chosen by reading the page; none was typed. Of a press page only the sentence quoted and at most the sentences next to it are given; of the broadcast captions, the 35 seconds quoted.
+
+- **cbs-x-post** (press page; saved 2026-12-10T02:09:04Z; 6,716 bytes): the post's text as saved. `cbs-post`: the post's three sentences. Read as the JSON a public mirror of X's posts (FxTwitter) returned. No save record lists the JSON: its date saved is the name of the folder it was saved in, and equals the file's own time to the second. To check, open the post in a browser and save its text as cbs-x-post.txt.
+- **cbs-captions** (broadcast captions; saved 2026-12-10T02:12:49Z; 19,026 bytes): the caption file. `cbs-captions`: caption times 00:02:35 to 00:03:10. The address is the list of the caption file's 65 pieces; the saved copy is the pieces joined in order. All capitals; each line printed twice as it rolls.
+- **cbs-video-page** (press page; saved 2026-12-10T02:12:18Z; 735,619 bytes): text of the saved page, tags removed. `cbs-page`: the page's description of the video (its sentence goes on).
+- **cisa-20210713** (government page; saved 2026-12-10T02:13:00Z; 55,127 bytes): text of the saved page, tags removed. `cisa-sworn-in`: the statement, whole.
+- **cisa-about** (government page; saved 2026-12-10T02:16:05Z; 60,617 bytes): text of the saved page, tags removed. `cisa-about`: the paragraph "About CISA". Used for the agency's description of itself only.
+- **house-hearing-20230328** (government page; saved 2026-12-10T02:14:30Z; 330,472 bytes): text of the saved page, tags removed. `hearing-flagging`: her exchange with Mr. Cloud; `hearing-opening`: the hearing's head and her opening statement, second paragraph.
+- **thehill-20211110** (press page; saved 2026-12-10T02:16:26Z; 324,802 bytes): text of the saved page, tags removed. `hill-cognitive`: the fourth paragraph, whole sentence; `hill-team`: the byline's date, and the second paragraph's sentence. The address is The Hill's own server of releases, the copy that could be read; the article's usual address is https://thehill.com/policy/cybersecurity/580990-cyber-agency-beefing-up-disinformation-misinformation-team/ .
+- **murthy-v-missouri** (court opinion; saved 2026-12-10T02:13:00Z; 354,722 bytes): the PDF's text layer (pdftotext). `murthy-ca5-held`: PDF page 12 (slip opinion, p. 7); `murthy-cisa`: PDF page 10 (slip opinion, p. 5); `murthy-merits`: PDF page 12 (slip opinion, p. 7, note 3); `murthy-platforms`: PDF page 6 (slip opinion, p. 1), the first paragraph of the opinion of the Court; `murthy-reversed`: PDF page 34 (slip opinion, p. 29); `murthy-standing`: PDF page 13 (slip opinion, p. 8); the date of decision, PDF page 1; `murthy-stopped`: PDF page 28 (slip opinion, p. 23); `murthy-traceable`: PDF page 22 (slip opinion, p. 17).
+- **missouri-v-biden-ca5** (court opinion; saved 2026-12-10T02:13:00Z; 493,494 bytes): the PDF's text layer (pdftotext). `ca5-cisa`: PDF page 60 (opinion, p. 60; the passage begins on p. 59). Reversed by the Supreme Court on June 26, 2024 (murthy-v-missouri).
+- **usaid-files-publication-038** (a document of the USAID files; saved pinned to a commit; 2,548 bytes): the text of the page in the public data release. `usaid-email`: page 1 (text layer), the forwarded message of October 6, 2022, opening line of its body. The file itself (PDF): https://github.com/kevinnbass/usaid-files-data/blob/4ff51c3ec4a80bb3b843967123325e883c994ea4/originals/batch1/re-you-may-be-interested-98add711d1bb.pdf . USAID's own address for it, as that listing prints it: https://www.usaid.gov/files/re-you-may-be-interested-98add711d1bb.pdf . The sentence as a checked element: https://github.com/kevinnbass/usaid-files-analysis/blob/1cd08a5e1ef10722fb540281d0dc996d3e48098c/posted/midterms_email_oct_7_2022/claims.tsv (claim Q:sn.a). To save the text, use the page's Raw view.
+- **usaid-files-batch-2-014** (a document of the USAID files; saved pinned to a commit; 14,752 bytes): the text of the page in the public data release. `usaid-batch-2-014`: page 6 (text layer), headed "Tab 2 - Reuters article" and dated on the page June 26, 2024; lines 233 and 234 of the text file: the end of the article's list of where the plaintiffs sued officials and agencies in 2022. The text of the page as the release gives it; the words the entry takes from it are a press article's, carried in the briefer. To save the text, use the page's Raw view.
+- **rsac-release-20260115** (company page; saved 2026-12-10T02:13:00Z; 186,494 bytes): text of the saved page, tags removed. `rsac-release`: the first paragraph, the sentence that quotes Greg Clark, and "About RSAC".
+- **crosspoint-team-page** (company page; saved 2026-12-10T02:13:27Z; 30,935 bytes): text of the saved page, tags removed. `crosspoint-team`: the page's first two sentences.
+- **crosspoint-release-20220315** (company page; saved 2026-12-10T02:16:03Z; 177,415 bytes): text of the saved page, tags removed. `crosspoint-2022`: the first paragraph. Used for what the firm calls itself, and for the interest it took in RSA Conference in 2022.
+- **securityweek-20241121** (press page; saved 2026-12-10T02:13:51Z; 97,972 bytes): text of the saved page, tags removed. `securityweek-owner`: the date, and the first two sentences of the article. The report that the conference is owned by Crosspoint, as of its date.
+- **dhs-oig-22-58** (government page; saved 2026-12-10T02:13:02Z; 1,966,184 bytes): the PDF's text layer (pdftotext). `oig-2018`: PDF page 7 (report p. 5, the paragraph ends on p. 6); `oig-2021`: PDF page 9 (report p. 7). Used in LIMITS.md only.
+- **nextgov-20260115** (press page; saved 2026-12-10T02:13:00Z; 144,137 bytes): text of the saved page, tags removed. `nextgov-independent`: the sentence that quotes her to WIRED. Used in LIMITS.md only.
+
+## How the rows were made
+
+- The split of the post into sentences is by rule (`build/requote.py`, `sentences`). Which page a sentence rests on, and which of its words are a page's and which are his, was decided by reading the sentence beside the page.
+- A sentence of kind `his statement` is a reading, a verdict, a question or a turn of the story. It rests on no source, and the row says which sentences it speaks of.
+- Nothing in the entry rests on a page's silence.
+
+## What a script here repeats
+
+`build/requote.py` finds every quotation and every run of page words again, in `passages/` and in your own copies of the sources; `build/selftest.py` shows that it can fail. What each prints is in REPRODUCE.md. Neither judges whether the page's words carry the sentence: that is for a reader, with README.md.

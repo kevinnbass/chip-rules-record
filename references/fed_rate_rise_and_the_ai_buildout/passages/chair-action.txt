@@ -1,0 +1,10 @@
+source: chair-opening-20261209
+address: https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf
+place: PDF page 5
+read: the PDF's text layer (pdftotext)
+
+[PDF page 5]
+My standard for policy action is the one I defined in the Jackson Hole framework: We have to be confident that
+underlying inflation is moving to our objective, clearly and at sufficient speed. The trends going into
+today’s meeting showed that further action was needed. So, by unanimous vote just earlier today, we removed a
+second dose of accommodation.

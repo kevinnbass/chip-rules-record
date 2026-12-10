@@ -1,0 +1,10 @@
+source: abc-20261209
+address: https://abcnews.com/Politics/trump-tells-federal-reserve-cut-interest-rates-email/story?id=138783258
+place: the date; the sentence on the post
+read: text of the saved page, tags removed
+
+December 9, 2026, 9:54 AM
+[...]
+Trump’s email also matched verbatim what the president posted on his social media outlet Tuesday night,
+sources said, including a graphic that ostensibly shows U.S. interest rates higher than those of other select
+nations, including China.

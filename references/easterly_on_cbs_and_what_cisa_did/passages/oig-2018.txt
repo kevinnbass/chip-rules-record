@@ -1,0 +1,18 @@
+source: dhs-oig-22-58
+address: https://www.oig.dhs.gov/sites/default/files/assets/2022-08/OIG-22-58-Aug22.pdf
+place: PDF page 7 (report p. 5, the paragraph ends on p. 6)
+read: the PDF's text layer (pdftotext)
+
+[PDF page 7]
+We conducted an overarching review of these disinformation campaigns, noting that CISA and I&A primarily led
+the Department’s efforts focused on election security leading up to the 2020 elections.
+[...]
+First, in 2018, former DHS Secretary Kirstjen Nielsen established the Countering Foreign Influence Task Force
+(Task Force) to focus on election infrastructure disinformation. The Task Force comprised CISA’s Election
+Security Initiative division and I&A staff. From 2018 to 2021, the Task Force developed threat intelligence
+and engaged with stakeholders related to elections. According to CISA’s website and an internal document, in
+2018, CISA also started notifying social media platforms or appropriate law enforcement officials when
+voting-related disinformation appeared in social media.21 Once CISA notified a social media platform of
+disinformation, the social media platform could independently decide whether to remove or
+[PDF page 8]
+modify the post.

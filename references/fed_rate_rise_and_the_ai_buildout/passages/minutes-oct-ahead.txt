@@ -1,0 +1,14 @@
+source: fomc-minutes-20261028
+address: https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm
+place: the Participants' discussion, the paragraph on policy in the months ahead, whole
+read: text of the saved page, tags removed
+
+With regard to the outlook for monetary policy in the months ahead, almost all participants judged that, under
+their baseline outlooks for inflation and the labor market, further action to raise the target range for the
+federal funds rate—broadly consistent with the September Summary of Economic Projections—would likely be
+appropriate, in order to ensure a timely return of inflation to the 2 percent objective. A couple of
+participants noted that an increase of more than 25 basis points could warrant consideration at the next
+meeting if incoming inflation data were unfavorable. A few participants observed that inflation could prove
+more persistent than anticipated, in which case a shift to a more restrictive policy stance could become
+necessary. Participants remarked that future policy decisions would depend on the incoming data, the evolving
+outlook, and the balance of risks.

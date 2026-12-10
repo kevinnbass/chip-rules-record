@@ -1,0 +1,37 @@
+# Limits: The Federal Reserve's rate rise of December 9, 2026, and the AI buildout
+
+## First: what this entry does not show, and what cuts against the post
+
+Each point names the passage it rests on (`passages/<name>.txt`).
+
+- **The rise had been signalled for months before the President's message.** On July 29, 2026, three voters "preferred to raise" the rate (`statement-july`). On September 16 the Committee raised it, 12 to 0 (`statement-sept`). On October 28 two voters "preferred to raise" it again (`statement-oct`), and at that meeting "almost all participants judged that" a further raise "would likely be appropriate" (`minutes-oct-ahead`). The median official's September projection for the end of 2026 was already 4.1 percent, about the middle of the range set on December 9 (`projections`, `projections-note`).
+- **The Committee's stated reason is inflation, and its statement does not name the AI buildout.** "Inflation remains elevated." (`statement-dec`). "The trends going into today's meeting showed that further action was needed." (`chair-action`). Nor does the Chairman's opening statement that day name the buildout as a source of inflation. It says that of the growth in business investment "the technology sector remains the largest driver" (`chair-investment`), and lays prices to "supply and demand imbalances", "a result, in part, of shocks and past monetary policy decisions" (`chair-imbalances`). The prices: the personal consumption expenditures index rose 3.8 percent over the year to October, 3.3 percent without food and energy, both released on November 25, 2026 (`pce`, `pce-core`); the Consumer Price Index rose 0.4 percent from September to October, one month's rise and not a yearly rate, released on November 10 (`cpi`). The Committee's goal is 2 percent.
+- **The buildout is one source that the Fed names among several.** The minutes of October put it third: the staff attributed the rise "largely to the effects of earlier tariff increases, higher energy price inflation, and upward pressure on consumer goods prices that was associated with the AI buildout" (`minutes-oct-staff`). The September minutes name the same three, and say "mostly" (`minutes-sept-staff`). Governor Bowman gives tariffs and energy a fourth each as well, and the last fourth to the shocks of recent years (`bowman-fourth`). "The vast majority noted that high energy prices continued to contribute to current inflation pressures", and "most remarked that inflation pressures in the economy were broad based" (`minutes-oct-now`).
+- **The sentence quoted from the minutes is about risk.** "Many participants" saw the buildout as a source "of inflation risk"; in the same paragraph most participants, of all of them, expected inflation to decline over time, in part through "a moderation of the pressures associated with the AI buildout" (`minutes-oct-risk`). In the staff's forecast, "the boost to inflation from tariff increases, geopolitical turmoil, and the AI buildout was expected to mostly fade over the next couple of years" (`minutes-oct-outlook`). On the inflation there already is, the minutes speak in `minutes-oct-staff` and `minutes-oct-now`.
+- **Governor Bowman also said that "Monetary policy also has limited influence on AI-related price pressures"**, though higher rates "appear to be holding back investment and purchasing decisions" in parts of the sector (`bowman-influence`).
+- **Governor Cook's sentence in its paragraph.** It is half of a sentence that goes on "and equity prices continue to support consumer spending", and it supports the first of her two reasons: "financial conditions are too accommodative at a time when inflation remains stubbornly above target". What she says follows from holding is "a positive and widening output gap and increasing inflationary pressure". Her second reason is "the urgency I feel to tackle inflation" (`cook-dissent`). She does not say that slowing the buildout is the aim.
+- **A speech is the speaker's own view.** Governors Bowman, Cook and Jefferson each say so: "The views expressed here are my own" (`bowman-own-views`, `cook-own-views`, `jefferson-own-views`). The minutes are the Committee's.
+- **CNBC's report rests on people it does not name**, and so does its line that the e-mail and the public post were identical (`cnbc-email`, `cnbc-post`); ABC News's report likewise (`abc-post`). The e-mail itself was not read, and the President's post was read in these reports, not on his own page. The Chairman said of the e-mails: "I did not receive one of those emails" (`cnbc-consequential`).
+- **No page of the Federal Reserve read here links the decision to the President's message.** The statement and the Chairman's opening statement do not mention it. Asked by reporters, the Chairman said of the governors who got it that "what the email said is what the president has said repeatedly publicly", and that "none of them took it as that consequential of news" (`cnbc-consequential`). That the Fed went "the opposite direction" is a description of the two, and "going against President Trump" is his.
+- **A market's price is a price**, what traders paid at that hour. It is no forecast by the Fed.
+- **A projection is no decision.** The 4.6 percent is the median of eighteen officials' views (`projections-note`), and the Chairman's is not among them: "I did not submit a dot of my own" (`chair-projection`); the same line has 4.1 percent for the end of 2028 (`projections`).
+
+## Where the post's wording is his and not a page's
+
+- Sentence 7: the statement prints the range as "4 to 4-1/4 percent" (`statement-dec`).
+- Sentence 13: the fourth is of "above-target core PCE inflation", the part above the goal, not of all core inflation, and it is for the 12 months to September (`bowman-fourth`).
+- Sentence 21, "a big part": Governor Cook's words are "a significant contributor to this acceleration" (`cook-growth`). No passage here gives a share of the economy's growth; Governor Bowman's "large majority of growth in business investment" (`bowman-growth`) is of investment, and so is the Chairman's "largest driver" (`chair-investment`).
+- Sentence 23, "because": Governor Cook gives two reasons, and the sentence on the buildout stands inside the first (`cook-dissent`).
+- Sentence 22, "The Fed": the minutes speak of the staff, and of "Many participants".
+
+## The market's days
+
+The prices in `tables/kalshi_daily.tsv` are for two contracts of one market: a raise of exactly a quarter point, and no change. The market has three more contracts, which are not in the table: a larger raise, and two sizes of cut. So the table cannot say when a raise of any size first led; the post's September 10 is the day the quarter-point raise took the lead it has kept. A day runs from midnight to midnight Eastern time, the day the exchange's daily prices keep; it ends at 04:00 or 05:00 UTC on the next date. So the post's September 10 is the price at 2026-09-11 04:00 UTC, and its last weekend is the prices at 2026-12-06 05:00 UTC and 2026-12-07 05:00 UTC. Within a day prices move, and that is not shown. The hike had also been ahead at the end of three days in August (28 to 30) before it fell behind again.
+
+## What the tables hold
+
+Counted by script from the files of this folder.
+
+- `references.tsv`: 30 sentences: 6 of kind quotation, 14 of kind fact, 10 of kind his statement, which rest on no source.
+- `POST.txt`: 4 quotations in quotation marks.
+- `sources.tsv`: 20 sources. `passages/`: 34 passages. `tables/kalshi_daily.tsv`: 103 days.

@@ -1,0 +1,6 @@
+source: usaid-files-batch-2-014
+address: https://github.com/kevinnbass/usaid-files-data/blob/4ff51c3ec4a80bb3b843967123325e883c994ea4/text/batch-2-014.txt
+place: page 6 (text layer), headed "Tab 2 - Reuters article" and dated on the page June 26, 2024; lines 233 and 234 of the text file: the end of the article's list of where the plaintiffs sued officials and agencies in 2022
+read: the text of the page in the public data release
+
+and the Cybersecurity and Infrastructure Security Agency

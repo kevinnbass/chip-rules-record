@@ -1,0 +1,7 @@
+source: cbs-video-page
+address: https://www.cbsnews.com/video/former-cisa-director-on-new-alarms-about-ai-raised-by-tech-executives/
+place: the page's description of the video (its sentence goes on)
+read: text of the saved page, tags removed
+
+Jen Easterly, CEO of the RSA Conference and former director of the U.S. Cybersecurity and Infrastructure
+Security Agency during the Biden administration, joins "The Takeout"

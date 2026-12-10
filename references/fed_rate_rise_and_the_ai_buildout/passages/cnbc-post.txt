@@ -1,0 +1,11 @@
+source: cnbc-20261208
+address: https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html
+place: the third sentence of the summary; the two sentences of the article on the post
+read: text of the saved page, tags removed
+
+Trump on Tuesday evening publicly shared the message, which was addressed “To Members of the Federal Reserve
+Board," in a Truth Social post.
+[...]
+The White House official confirmed the message was identical to a post Trump would later share on Truth Social
+late Tuesday, the eve of the Fed's rate decision. Addressing "Members of the Federal Reserve Board," Trump
+said in that post that the U.S. should have the lowest interest rate in the world.

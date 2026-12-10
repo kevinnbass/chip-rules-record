@@ -1,0 +1,15 @@
+source: fomc-minutes-20261028
+address: https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm
+place: the Participants' discussion, the paragraph on current inflation, whole
+read: text of the saved page, tags removed
+
+Participants acknowledged that inflation remained elevated. Several participants noted that the annual
+revision to the national accounts had led to a reduction in measured inflation for this year, though a couple
+emphasized that the revision did not indicate an improvement in the basic inflation outlook. Several
+participants observed that tariff-related effects on prices appeared to be waning; however, most remarked that
+inflation pressures in the economy were broad based. The vast majority noted that high energy prices continued
+to contribute to current inflation pressures. Many participants observed that demand for products associated
+with the AI buildout was continuing to strain supply and raise prices of technology-related consumer goods,
+and several judged that price pressures were increasingly extending beyond industries directly affected by
+data center construction. A number of participants also pointed to elevated inflation in the category of
+market-based core nonhousing services and to measures of underlying inflation that remained above 2 percent.

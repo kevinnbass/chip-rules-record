@@ -1,0 +1,9 @@
+source: fomc-minutes-20261028
+address: https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm
+place: the staff's economic outlook, its first two sentences
+read: text of the saved page, tags removed
+
+The staff's inflation forecast was similar to the one prepared for the September meeting. Total inflation was
+expected to step down sharply next year as energy prices decelerated, while the boost to inflation from tariff
+increases, geopolitical turmoil, and the AI buildout was expected to mostly fade over the next couple of
+years.

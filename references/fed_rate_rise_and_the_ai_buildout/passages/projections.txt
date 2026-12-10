@@ -1,0 +1,12 @@
+source: fomc-projections-20261209
+address: https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm
+place: Table 1: its head, and the line "Federal funds rate" with the September line under it
+read: text of the saved page, tags removed
+
+Table 1. Economic projections of Federal Reserve Board members and Federal Reserve Bank presidents, under
+their individual assumptions of projected appropriate monetary policy, December 2026 Percent
+[...]
+Variable Median1 Central Tendency2 Range3 2026 2027 2028 2029 Longer run
+[...]
+Federal funds rate 4.1 4.6 4.1 3.6 3.4 4.1 4.6–4.9 3.9–4.6 3.4–3.9 3.1–3.6 4.1 3.6–4.9 3.6–4.9 3.1–4.1 3.0–4.0
+September projection 4.1 4.1 3.9 3.6 3.2

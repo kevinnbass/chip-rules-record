@@ -1,0 +1,10 @@
+source: cook-speech-20261120
+address: https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm
+place: the section "Labor market and output", the paragraph on output, whole
+read: text of the saved page, tags removed
+
+Economic output in the U.S. has accelerated. GDP rose at a 3.4 percent annual pace in the third quarter, a
+pickup from already solid growth in the first half. The AI infrastructure buildout I previously discussed is a
+significant contributor to this acceleration. At the same time, American consumers have proven to be
+resilient, with real household spending rising an annualized 3.8 percent last quarter despite higher energy
+prices and broader inflationary pressure.

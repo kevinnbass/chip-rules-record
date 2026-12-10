@@ -1,0 +1,15 @@
+source: bowman-speech-20261110
+address: https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm
+place: the section "Economic and Financial Conditions", two sentences; the section "AI Buildout", two sentences
+read: text of the saved page, tags removed
+
+After rising a solid 2.4 percent during the first half of the year, real gross domestic product (GDP) likely
+increased at an even stronger pace of more than 3 percent in the third quarter, well above last year's 2
+percent pace.3 Economic growth has been supported by robust increases in AI-related capital expenditures and
+solid consumer spending.
+[...]
+Given the transformative promise of this technology, investment in data centers has boomed and has been a
+major influence on the U.S. economy.
+[...]
+High-tech equipment, software, and data center construction have accounted for the large majority of growth in
+business investment since 2025, with gains broadening to other categories this year.

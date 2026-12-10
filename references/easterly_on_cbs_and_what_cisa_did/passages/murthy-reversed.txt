@@ -1,0 +1,12 @@
+source: murthy-v-missouri
+address: https://www.supremecourt.gov/opinions/23pdf/23-411_3dq3.pdf
+place: PDF page 34 (slip opinion, p. 29)
+read: the PDF's text layer (pdftotext)
+
+[PDF page 34]
+The plaintiffs, without any concrete link between their injuries and the defendants’ conduct, ask us to
+conduct a review of the years-long communications between dozens of federal officials, across different
+agencies, with different social-media platforms, about different topics. This Court’s standing doctrine
+prevents us from “exercis[ing such] general legal oversight” of the other branches of Government. TransUnion,
+594 U. S., at 423–424. We therefore reverse the judgment of the Fifth Circuit and remand the case for further
+proceedings consistent with this opinion. It is so ordered.

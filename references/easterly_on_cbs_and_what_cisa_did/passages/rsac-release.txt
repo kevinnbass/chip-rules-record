@@ -1,0 +1,15 @@
+source: rsac-release-20260115
+address: https://www.prnewswire.com/news-releases/jen-easterly-named-ceo-of-rsac-the-worlds-leading-cybersecurity-community-platform-302661469.html
+place: the first paragraph, the sentence that quotes Greg Clark, and "About RSAC"
+read: text of the saved page, tags removed
+
+Jan. 15, 2026 /PRNewswire/ -- RSA Conference LLC ("RSAC"), the premier global platform for the cybersecurity
+community and host of the world's largest and most influential cybersecurity conference, today announced that
+Jen Easterly has been appointed as its Chief Executive Officer.
+[...]
+"Jen brings unmatched leadership experience across national security, cyber operations, the private sector,
+and global resilience," said Greg Clark, former CEO of Symantec, and Managing Partner at Crosspoint Capital,
+and RSAC board member.
+[...]
+The company's flagship event, RSAC™ Conference, is the largest and most influential global gathering in
+cybersecurity.

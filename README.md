@@ -146,6 +146,22 @@ Eight sentences Chris McGuire published, each beside the public record: his word
 
 Each claim folder holds a card (`card.png`) that sets his words above the record's words, each with who wrote them and the date, and `card_elements.tsv`, every string drawn with what it rests on. Seven are drawn by one script from one table: [claims_checked/cards_build/REPRODUCE.md](claims_checked/cards_build/REPRODUCE.md); the eighth, `11_explicitly_states`, is drawn from the court document's own page by its own `build/`.
 
+## Posted texts with references
+
+A posted text that has no figure, with the public page each of its sentences rests on. In `sources/sources.tsv` the rows of such a text carry its folder's name in the column `figure`.
+
+### Jen Easterly on CBS, and what CISA did
+
+The text of a post on X that quotes CBS News's post of December 9, 2026: what Jen Easterly said, what CISA did while she ran it and before, and what the courts said. [Read it sentence by sentence](references/easterly_on_cbs_and_what_cisa_did/README.md)
+
+Record: 29 sentences (7 of kind quotation, 10 of kind fact, 12 his own statements), 5 quotations and 17 sources. [REPRODUCE](references/easterly_on_cbs_and_what_cisa_did/REPRODUCE.md) · [AUDIT](references/easterly_on_cbs_and_what_cisa_did/AUDIT.md) · [LIMITS](references/easterly_on_cbs_and_what_cisa_did/LIMITS.md)
+
+### The Federal Reserve's rate rise of December 9, 2026, and the AI buildout
+
+The text of a post on X that quotes Kalshi's post of December 9, 2026: the rate rise and the vote, the President's message, what the Federal Reserve's own publications say of the AI buildout and inflation, and the market's price. [Read it sentence by sentence](references/fed_rate_rise_and_the_ai_buildout/README.md)
+
+Record: 30 sentences (6 of kind quotation, 14 of kind fact, 10 his own statements), 4 quotations, 20 sources and 103 days of market prices. [REPRODUCE](references/fed_rate_rise_and_the_ai_buildout/REPRODUCE.md) · [AUDIT](references/fed_rate_rise_and_the_ai_buildout/AUDIT.md) · [LIMITS](references/fed_rate_rise_and_the_ai_buildout/LIMITS.md)
+
 ## What each figure does not show
 
 Each figure's LIMITS.md says what its tables show, gives word for word the limits printed on it, and lists what it does not show.
@@ -154,7 +170,8 @@ Each figure's LIMITS.md says what its tables show, gives word for word the limit
 
 - `figures/<slug>/`: one folder per figure, with its own REPRODUCE.md, AUDIT.md, LIMITS.md and MANIFEST.sha256; each REPRODUCE.md lists every file of its folder and what it is for.
 - `claims_checked/<nn_slug>/`: one folder per claim checked, with README.md, claims.tsv, sources.tsv, card.png and card_elements.tsv; `claims_checked/INDEX.md` lists them; `claims_checked/cards_build/` draws and checks the cards.
-- `sources/sources.tsv`: every source of every figure and claim page here (247 rows), with the figure or claim page that uses it, its public address, the date saved and the sha256 of the copy read.
+- `references/<slug>/`: one folder per posted text, with its README.md (every sentence and the page it rests on), references.tsv, sources.tsv, passages/, tables/ (where a sentence rests on figures), REPRODUCE.md, AUDIT.md, LIMITS.md and MANIFEST.sha256.
+- `sources/sources.tsv`: every source of every figure and claim page here (284 rows), with the figure or claim page that uses it, its public address, the date saved and the sha256 of the copy read.
 - `MANIFEST.sha256`: sha256 and size of every file in this tree.
 
 Corrections are welcome as issues: name the figure, and the drawn string (`elements.tsv`) or the record row.

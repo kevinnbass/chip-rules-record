@@ -1,0 +1,14 @@
+source: cnbc-20261208
+address: https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html
+place: the date; the opening sentence of the summary and the one after it; the opening sentence of the article
+read: text of the saved page, tags removed
+
+Published Tue, Dec 8 20269:55 PM EST
+[...]
+President Donald Trump’s assistant, Natalie Harp, sent an email to members of the Federal Reserve’s board of
+governors conveying a message from the president urging the Fed to lower interest rates, sources told CNBC.
+The unusual email was sent days ahead of the Fed's Wednesday rate-setting meeting.
+[...]
+Natalie Harp, an aide to President Donald Trump, emailed members of the Federal Reserve's board of governors
+over the weekend to convey a message from Trump demanding that the Fed lower interest rates, two people
+familiar with the email said.

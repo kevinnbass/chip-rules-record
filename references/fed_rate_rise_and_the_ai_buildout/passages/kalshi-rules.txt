@@ -1,0 +1,15 @@
+source: kalshi-event
+address: https://api.elections.kalshi.com/trade-api/v2/events/KXFEDDECISION-26DEC?with_nested_markets=true
+place: the rules of the two contracts and the questions they ask
+read: the data as the exchange returned them (JSON)
+
+If the Federal Reserve does a Hike of 25bps on December 09, 2026, then the market resolves to Yes. The
+outcomes are mutually exclusive: at most one can resolve to Yes. For example, a 50-basis-point hike resolves
+“Hike more than 25 bps” to Yes and “Hike 25 bps” to No. If the scheduled FOMC meeting is canceled and does not
+occur on its scheduled date, “Fed maintains rate” resolves to Yes and all other outcomes resolve to No.
+[...]
+Will the Federal Reserve Hike rates by 25bps at their December 2026 meeting?
+[...]
+If the Federal Reserve does a Hike of 0bps on December 09, 2026, then the market resolves to Yes.
+[...]
+Will the Federal Reserve Hike rates by 0bps at their December 2026 meeting?

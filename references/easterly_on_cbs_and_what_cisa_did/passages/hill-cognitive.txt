@@ -1,0 +1,8 @@
+source: thehill-20211110
+address: https://digital-release.thehill.com/?p=580990
+place: the fourth paragraph, whole sentence
+read: text of the saved page, tags removed
+
+“One could argue we’re in the business of critical infrastructure, and the most critical infrastructure is our
+cognitive infrastructure, so building that resilience to misinformation and disinformation, I think, is
+incredibly important,” Easterly said.

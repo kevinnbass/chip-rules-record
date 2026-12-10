@@ -1,0 +1,11 @@
+source: bowman-speech-20261110
+address: https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm
+place: the section "The Path Forward for Monetary Policy", its first paragraph, whole
+read: text of the saved page, tags removed
+
+As we think about the path ahead, it is important to remember that over the past two years the U.S. economy
+has experienced successive inflationary shocks that have not been driven by labor market conditions. Monetary
+policy cannot offset the direct effects of tariffs and energy costs on inflation, but it plays a central role
+in containing the second-round effects. Monetary policy also has limited influence on AI-related price
+pressures. However, in certain segments of AI-intensive sectors, particularly among newer and medium-sized
+firms, higher interest rates appear to be holding back investment and purchasing decisions.

@@ -1,0 +1,12 @@
+source: fomc-minutes-20261028
+address: https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm
+place: the staff's review of the economy, the paragraph on inflation, whole
+read: text of the saved page, tags removed
+
+Based on data from the consumer price index (CPI) and the producer price index, the staff estimated that price
+inflation—as measured by the 12-month change in the price index for total personal consumption expenditures
+(PCE)—rose to 3.6 percent in September, boosted by a rapid increase in consumer energy prices. Core PCE price
+inflation, which excludes changes in consumer energy prices and many consumer food prices, was estimated to
+have edged up to 3.1 percent in September. Both total and core inflation were higher than their year-earlier
+levels, a development that the staff attributed largely to the effects of earlier tariff increases, higher
+energy price inflation, and upward pressure on consumer goods prices that was associated with the AI buildout.

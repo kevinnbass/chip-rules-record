@@ -37,6 +37,12 @@
 - [claims_checked/04_nobody_torn_down/README.md](claims_checked/04_nobody_torn_down/README.md): "Nobody has torn down a Huawei Ascend AI chip"
 - [claims_checked/11_explicitly_states/README.md](claims_checked/11_explicitly_states/README.md): The Megaspeed indictment "explicitly states" why the smuggling went on
 
+## Posted texts with references
+- [references/easterly_on_cbs_and_what_cisa_did/README.md](references/easterly_on_cbs_and_what_cisa_did/README.md): Jen Easterly on CBS, and what CISA did: each sentence of the post and the public page it rests on
+- [references/easterly_on_cbs_and_what_cisa_did/REPRODUCE.md](references/easterly_on_cbs_and_what_cisa_did/REPRODUCE.md): how to find every reference again
+- [references/fed_rate_rise_and_the_ai_buildout/README.md](references/fed_rate_rise_and_the_ai_buildout/README.md): The Federal Reserve's rate rise of December 9, 2026, and the AI buildout: each sentence of the post and the public page it rests on
+- [references/fed_rate_rise_and_the_ai_buildout/REPRODUCE.md](references/fed_rate_rise_and_the_ai_buildout/REPRODUCE.md): how to find every reference again
+
 ## Data
 - [sources/sources.tsv](sources/sources.tsv): every source of every figure and claim page
 - [MANIFEST.sha256](MANIFEST.sha256): sha256 of every file

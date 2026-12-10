@@ -1,0 +1,18 @@
+source: jefferson-speech-20261119
+address: https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm
+place: the date and the speaker; the paragraph on AI, whole
+read: text of the saved page, tags removed
+
+November 19, 2026 Monetary Policy amid Frequent and Complex Shocks Vice Chair Philip N. Jefferson
+[...]
+Shocks that affect both aggregate supply and aggregated demand but with differential timing are especially
+challenging for monetary policymakers. The rapid adoption of artificial intelligence (AI) represents such a
+shock. Business adoption of AI has risen considerably over the past two years.4 On the demand side, optimism
+about the technology has been boosting business investment in data centers, advanced computing equipment, and
+related products. On the supply side, AI is likely to automate some tasks and augment others, which could
+raise productivity and, in turn, the growth rate of potential output. Currently, the AI buildout is exerting
+upward pressure on demand and inflation. In the future, advancements in productivity could exert downward
+pressure on inflation while continuing to support growth. Labor market effects are relevant as well. AI could
+cause some job displacement, a meaningful challenge for affected households. Like many technological
+breakthroughs of the past, however, AI could lead to the creation of new jobs and new firms that we have not
+yet imagined.

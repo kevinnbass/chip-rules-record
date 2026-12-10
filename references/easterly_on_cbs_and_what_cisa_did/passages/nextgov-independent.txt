@@ -1,0 +1,8 @@
+source: nextgov-20260115
+address: https://www.nextgov.com/people/2026/01/trump-officials-consider-skipping-premier-cyber-conference-after-biden-era-cyber-leader-named-ceo/410744
+place: the sentence that quotes her to WIRED
+read: text of the saved page, tags removed
+
+In an interview with WIRED about her appointment as CEO, Easterly said that cybersecurity “is not a political
+endeavor, RSAC is certainly not a political organization, and I am not a political person. I am a lifelong
+independent.”

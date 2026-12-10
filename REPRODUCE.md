@@ -194,6 +194,34 @@ Its last line:
 reproduce: PASS
 ```
 
+## Jen Easterly on CBS, and what CISA did (a posted text with its references)
+
+Nothing is drawn; every quotation is found again.
+
+```sh
+(cd references/easterly_on_cbs_and_what_cisa_did && python3 -I -B build/requote.py)
+```
+
+Its last line:
+
+```text
+requote: PASS
+```
+
+## The Federal Reserve's rate rise of December 9, 2026, and the AI buildout (a posted text with its references)
+
+Nothing is drawn; every quotation is found again, and the market's prices are checked.
+
+```sh
+(cd references/fed_rate_rise_and_the_ai_buildout && python3 -I -B build/requote.py)
+```
+
+Its last line:
+
+```text
+requote: PASS
+```
+
 ## Check the tree
 
 Every file of the tree is listed in `MANIFEST.sha256` as `<sha256>  <bytes>  <path>`; each figure folder has its own `MANIFEST.sha256` too.
