@@ -1,0 +1,31 @@
+card	element	kind	rests_on	text	x_px	y_px	size_px
+card	L.year	year	B01d	2026	190	190	290
+card	L.title	title	C04	SAFE AI Act	190	515	80
+card	L.heading	label	C01	(d) RESIDENT EXAMINATION TEAMS	190	645	50
+card	L.status	issuer	B01	Discussion draft text	190	717	50
+card	L.date	date	B01d	Dec. 2, 2026	700	717	50
+card	L.sponsors	issuer	B03	Reps. Sara Jacobs (CA-51), Celeste Maloy (UT-02), and Don Beyer (VA-08)	190	790	50
+card	R.year	year	H09	1918	1605	190	290
+card	R.title	title	H00	On Military Commissars and Members of Military Councils	1605	515	80
+card	R.signer	issuer	H08c	L. Trotsky	1605	749	50
+card	R.office	issuer	H08	People's Commissar of Military Affairs	1862	749	50
+card	R.paper	issuer	H09	Izvestiia	1605	821	50
+card	R.date	date	H09	6 April 1918	1824	821	50
+card	L.label1	label	C02	(3) RESIDENCE	190	987	54
+card	L.quote1	quote	B05a	The Director shall station members of each team on the premises of the covered developer on a continuous basis	226	1071	90
+card	L.quote1_cut	cut	B05a	...	226	1071	90
+card	L.quote1_emph	emphasis	B05a	on the premises of the covered developer on a continuous basis	226	1071	90
+card	R.label1	section	H02	para. 3	1605	987	54
+card	R.quote1	quote	H02	All work must be carried out in the presence of the commissar	1641	1071	90
+card	R.quote1_cut	cut	H02	, ...	1641	1071	90
+card	R.quote1_emph	emphasis	H02	in the presence of the commissar	1641	1071	90
+card	L.label2	label	C03	(4) DEVELOPER DUTIES	190	1690	54
+card	L.quote2	quote	B06b	A covered developer shall provide team members stationed on its premises with dedicated workspace, notice of and access to meetings	226	1774	90
+card	L.quote2_cut	cut	B06b	...	226	1774	90
+card	L.quote2_emph	emphasis	B06b	notice of and access to meetings	226	1774	90
+card	R.label2	section	H03	para. 2	1605	1690	54
+card	R.quote2	quote	H03	The commissar participates in all the activities of the military commanders and along with them receives reports and dispatches and countersigns orders.	1641	1774	90
+card	R.quote2_emph	emphasis	H03	receives reports and dispatches	1641	1774	90
+card	L.source	source	bill_pdf	sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf	190	2780	40
+card	R.translation	translation	H03	English translation published by Seventeen Moments in Soviet History (Michigan State University); translator not named	1605	2502	44
+card	R.source	source	h_1918_order_msu	soviethistory.msu.edu	1605	2780	40

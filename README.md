@@ -162,6 +162,16 @@ The text of a post on X that quotes Kalshi's post of December 9, 2026: the rate 
 
 Record: 30 sentences (6 of kind quotation, 14 of kind fact, 10 his own statements), 4 quotations, 20 sources and 103 days of market prices. [REPRODUCE](references/fed_rate_rise_and_the_ai_buildout/REPRODUCE.md) · [AUDIT](references/fed_rate_rise_and_the_ai_buildout/AUDIT.md) · [LIMITS](references/fed_rate_rise_and_the_ai_buildout/LIMITS.md)
 
+## A bill's text beside another document
+
+### The SAFE AI Act's resident examination teams, beside the 1918 order on military commissars
+
+![The SAFE AI Act's resident examination teams, beside the 1918 order on military commissars](safe-ai-act/resident-examiners-and-the-1918-commissar-order/card.png)
+
+One card: Sec. 402(d)(3)-(4) of the discussion draft of the SAFE AI Act (Dec. 2, 2026) beside the order On Military Commissars and Members of Military Councils (Izvestiia, 6 April 1918), each in its own words, with date, issuer, section and source.
+
+Record: 143 record rows from 21 sources; 30 drawn strings and 20 claims, each tied to its rows. [REPRODUCE](safe-ai-act/resident-examiners-and-the-1918-commissar-order/REPRODUCE.md) · [AUDIT](safe-ai-act/resident-examiners-and-the-1918-commissar-order/AUDIT.md) · [LIMITS](safe-ai-act/resident-examiners-and-the-1918-commissar-order/LIMITS.md)
+
 ## What each figure does not show
 
 Each figure's LIMITS.md says what its tables show, gives word for word the limits printed on it, and lists what it does not show.
@@ -171,7 +181,8 @@ Each figure's LIMITS.md says what its tables show, gives word for word the limit
 - `figures/<slug>/`: one folder per figure, with its own REPRODUCE.md, AUDIT.md, LIMITS.md and MANIFEST.sha256; each REPRODUCE.md lists every file of its folder and what it is for.
 - `claims_checked/<nn_slug>/`: one folder per claim checked, with README.md, claims.tsv, sources.tsv, card.png and card_elements.tsv; `claims_checked/INDEX.md` lists them; `claims_checked/cards_build/` draws and checks the cards.
 - `references/<slug>/`: one folder per posted text, with its README.md (every sentence and the page it rests on), references.tsv, sources.tsv, passages/, tables/ (where a sentence rests on figures), REPRODUCE.md, AUDIT.md, LIMITS.md and MANIFEST.sha256.
-- `sources/sources.tsv`: every source of every figure and claim page here (284 rows), with the figure or claim page that uses it, its public address, the date saved and the sha256 of the copy read.
+- `safe-ai-act/<slug>/`: one folder per card that sets a bill's text beside another document, with card.png, record/quotations.tsv, elements.tsv, claims.tsv, sources.tsv, build/, REPRODUCE.md, AUDIT.md, LIMITS.md and MANIFEST.sha256.
+- `sources/sources.tsv`: every source of every figure and claim page here (305 rows), with the figure or claim page that uses it, its public address, the date saved and the sha256 of the copy read.
 - `MANIFEST.sha256`: sha256 and size of every file in this tree.
 
 Corrections are welcome as issues: name the figure, and the drawn string (`elements.tsv`) or the record row.

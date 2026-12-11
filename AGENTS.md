@@ -18,6 +18,8 @@ Each `figures/<slug>/` holds `figure.png`, `elements.tsv` (every string drawn, w
 
 `references/<slug>/` holds a posted text that has no figure: POST.txt (the text) and POST.meta.tsv; references.tsv (one row per sentence: its kind, the page it rests on, the place and the page's words); sources.tsv; `passages/` (the words around each reference); `build/requote.py` finds every quotation again, in `passages/` or in downloaded sources; `build/selftest.py` plants faults; LIMITS.md says first what cuts against the text. Where a sentence rests on figures, `tables/` holds them and `build/requote.py` checks the sentence against them.
 
+`safe-ai-act/<slug>/` holds a card that sets a bill's text beside another document: `card.png`, `record/quotations.tsv` (every quotation, date and name, one row each), `elements.tsv` (every string drawn, with its record row), `claims.tsv`, `sources.tsv`, `build/` (`check_card.py`, `check_claims.py`, `find_in_page.py`, `reproduce.py`, `manifest.py`), REPRODUCE.md, AUDIT.md, LIMITS.md and MANIFEST.sha256.
+
 ## The commands
 
 Each figure's REPRODUCE.md gives its commands in order, with what each prints; the top REPRODUCE.md gives the rebuild of every figure.

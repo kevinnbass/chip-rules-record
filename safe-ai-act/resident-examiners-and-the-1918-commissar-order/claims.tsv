@@ -1,0 +1,21 @@
+claim_id	sentence	rests_on
+C01	Reps. Sara Jacobs, Celeste Maloy and Don Beyer released the discussion draft text of the SAFE AI Act on December 02, 2026.	B01 B01d B03
+C02	The draft has not been introduced: its text keeps the blank [the date of introduction of this Act].	B02
+C03	Sec. 402(d)(3) of the draft says the Director shall station members of each examination team on the premises of the covered developer on a continuous basis.	B05 C01 C02
+C04	Sec. 402(d)(4) requires the developer to give team members dedicated workspace, notice of and access to meetings relevant to the implementation of its framework.	B06
+C05	A knowing or willful failure to provide access under section 403 carries a penalty of up to $10,000,000 for each day.	B31 B32
+C06	The penalty is decided de novo by a court, and any party may demand a trial by jury.	B33
+C07	Examiners have standing access to interviews with personnel in specified roles and to records of safety objections.	B09 B10
+C08	A developer must notify its examination team of an unresolved safety objection not later than 2 working days after it arises.	B11 B11b
+C09	Only CAISI, the Secretary of Commerce acting under the Act, or a court may impose a binding consequence on a covered developer.	B20 B24b
+C10	Sec. 903(i) bars any officer or employee of the United States from using the Act to influence the content of lawful expression by a frontier model or its users.	B34
+C11	Rep. Don Beyer said 'just trust us' is no longer an acceptable policy for leading AI companies.	R01 B03
+C12	Americans for Responsible Innovation, the Future of Life Institute and Encode are among the groups quoted in support in the sponsors' release.	R09 R07 R08
+C13	The order On Military Commissars and Members of Military Councils, signed by L. Trotsky as People's Commissar of Military Affairs, was published in Izvestiia on 6 April 1918.	H00 H08 H08c H09
+C14	In its English translation the order says all work must be carried out in the presence of the commissar, and that the commissar receives reports and dispatches and countersigns orders.	H02 H03
+C15	On Sep. 30, 1918 Trotsky ordered the measures necessary for arresting the families of deserters and traitors.	H10 H21
+C16	The decree of October 9, 1942 abolishing military commissars said the institution grew up on the soil of a certain distrust for the commanding cadres.	H18 H18d
+C17	Glavlit was founded on 6 June 1922 for the preliminary examination of all works intended for publication and circulation.	G02 G03
+C18	The Glavlit statute of June 6, 1931 effected preliminary control through representatives at publishing houses, the editorial offices of periodicals, printing works and radio stations.	G06 G10
+C19	The 1917 decree on the press described its regulations as of a temporary nature.	G01
+C20	The two documents on the card are 108 years apart (2026 minus 1918).	B01d H09

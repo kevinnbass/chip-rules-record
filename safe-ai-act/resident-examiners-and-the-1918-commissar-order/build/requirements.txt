@@ -1,0 +1,3 @@
+# The bytes in MANIFEST.sha256 were made with Python 3.14.4 and matplotlib 3.11.1 (Agg backend) on Linux,
+# drawing with the fonts in build/fonts/ (Inter 4.1, Liberation Serif 2.1.5).
+matplotlib==3.11.1

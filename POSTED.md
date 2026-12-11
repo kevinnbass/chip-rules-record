@@ -20,3 +20,4 @@ No figure in this repository has been posted yet. When one is, its row gains the
 | match_act_in_the_defense_bill | `5b50fea5f1fc5aa53dcddaf0899912a28e6a1c797f102b8d8dc23f7830868e78` | not yet |
 | three_chip_acts_in_the_defense_bill | `ba75eaffea5d3a24a4281b3ac115b31cab7f89fc527edb65c42e0431da4bd7ab` | not yet |
 | one_pledged_share_in_anthropics_filings | `de877ced63ee7316c734e6edcf444d64ef61b2b32637cf884bee55021eff0ab0` | not yet |
+| resident-examiners-and-the-1918-commissar-order (`card.png`) | `e7a0612a2cb44c5e0bd7f1473fbc6fdbf9d21f57bd022220e147411b5889a576` | not yet |

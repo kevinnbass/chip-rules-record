@@ -222,6 +222,20 @@ Its last line:
 requote: PASS
 ```
 
+## The SAFE AI Act's resident examination teams, beside the 1918 order on military commissars
+
+The card's strings and claims are checked against the record, and the folder against its manifest.
+
+```sh
+(cd safe-ai-act/resident-examiners-and-the-1918-commissar-order && python3 -I -B build/check_card.py && python3 -I -B build/check_claims.py && python3 -I -B build/manifest.py check)
+```
+
+Its last line:
+
+```text
+manifest check: 25 files listed, 0 mismatches
+```
+
 ## Check the tree
 
 Every file of the tree is listed in `MANIFEST.sha256` as `<sha256>  <bytes>  <path>`; each figure folder has its own `MANIFEST.sha256` too.

@@ -43,6 +43,9 @@
 - [references/fed_rate_rise_and_the_ai_buildout/README.md](references/fed_rate_rise_and_the_ai_buildout/README.md): The Federal Reserve's rate rise of December 9, 2026, and the AI buildout: each sentence of the post and the public page it rests on
 - [references/fed_rate_rise_and_the_ai_buildout/REPRODUCE.md](references/fed_rate_rise_and_the_ai_buildout/REPRODUCE.md): how to find every reference again
 
+## A bill's text beside another document
+- [safe-ai-act/resident-examiners-and-the-1918-commissar-order/REPRODUCE.md](safe-ai-act/resident-examiners-and-the-1918-commissar-order/REPRODUCE.md): SAFE AI Act Sec. 402(d) resident examination teams beside the 1918 order on military commissars: the two texts, sources, rebuild directions
+
 ## Data
 - [sources/sources.tsv](sources/sources.tsv): every source of every figure and claim page
 - [MANIFEST.sha256](MANIFEST.sha256): sha256 of every file
