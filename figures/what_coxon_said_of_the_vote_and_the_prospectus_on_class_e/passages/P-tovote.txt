@@ -1,0 +1,14 @@
+P-tovote: when the Class E vote on that seat happens
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 253
+Where: lines 23022 to 23024 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+With respect to one of the Class T director seats (the “Specified Class T Director”), the LTBT’s ability to
+nominate that director, to remove that director without cause, or to change the director designated as the
+Specified Class T Director is subject to the concurrence of our NGC. If our NGC does not concur with such
+nomination, removal, or change in designation within 15 days of receiving notice, the matter will be submitted
+to a vote of the holders of our Class E common stock unless the LTBT elects to withdraw the notice. If submitted
+to a vote of the holders of Class E common stock, approval of the LTBT’s proposal will require a majority of the
+votes cast by our Class E common stock (subject to a quorum of a majority of outstanding Class E common

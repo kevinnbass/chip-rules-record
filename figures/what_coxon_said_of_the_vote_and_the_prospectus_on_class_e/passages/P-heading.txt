@@ -1,0 +1,13 @@
+P-heading: the sub-heading "Class E Common Stock" and the words right after it
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 258
+Where: lines 23311 to 23312 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+stockholders, and we are party to certain irrevocable proxy agreements with such donor-advised funds, as
+described under “Certain Relationships and Related Person Transactions—Irrevocable Proxy Agreements.”
+Class E Common Stock
+Our Class E common stock will not have any right to vote except on certain specified matters (or as otherwise
+required by law): the nomination or proposed removal of the Specified Class T Director or a change in the
+director designated as the Specified Class T Director (in circumstances where our NGC does not concur with the

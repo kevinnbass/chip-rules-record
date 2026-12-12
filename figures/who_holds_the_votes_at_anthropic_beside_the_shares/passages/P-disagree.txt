@@ -1,0 +1,15 @@
+P-disagree: when the Continuing Founders cannot agree
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 113
+Where: lines 9224 to 9227 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+outcome of all matters submitted to a vote of our stockholders generally for the foreseeable future. Accordingly,
+holders of our Class A common stock generally will not be able to affect the outcome of any matter submitted to
+a vote of our stockholders or the election of our directors, regardless of how they vote, unless a majority of the
+Continuing Founders (as defined below) cannot agree on how our Class F common stock will be voted (in which
+case our Class F common stock will generally be voted proportionately with the votes of our Class A common
+stock cast on the matter).
+Our governance structure is likely to have the effect of limiting the likelihood of an unsolicited merger proposal,
+unsolicited tender offer, or proxy contest for the removal of directors. As a result, our governance structure may

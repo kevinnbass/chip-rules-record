@@ -1,0 +1,12 @@
+P-options-out: one of the counts the total leaves out
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 24
+Where: lines 2499 to 2499 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+The shares of our Class A common stock, Class N common stock, Class T common stock, and Class F common
+stock outstanding as of September 30, 2026 exclude the following:
+•1,774,342,693 shares of our Class A common stock issuable upon the exercise of options to purchase
+shares of our Class A common stock outstanding as of September 30, 2026, with a weighted-average
+exercise price of $2.91 per share;

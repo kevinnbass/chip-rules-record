@@ -1,0 +1,13 @@
+P-count-A: Class A shares after the offering (the summary of the offering)
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 20
+Where: lines 2077 to 2084 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+Class A common stock to be outstanding after
+this offering and the concurrent private
+placement
+7,583,103,996 shares (or 7,730,103,996 shares if the
+underwriters exercise their option to purchase additional
+shares of our Class A common stock in full)

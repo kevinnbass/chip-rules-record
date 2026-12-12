@@ -1,0 +1,12 @@
+P-A-one: the Class A vote, per share
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 299
+Where: lines 29058 to 29058 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+which is not entitled to vote on any matter that is submitted to a vote of stockholders, except as otherwise required by law, or (iii) our Class E common stock, which is not entitled
+to vote for the election of directors.
+Holders of our Class A common stock are entitled to one vote per share on all matters submitted to stockholders generally. Our Class F common stock is entitled to a fixed 50.1% of
+the voting power of our outstanding capital stock as of the applicable record date on matters submitted to stockholders generally. As a result, the voting power of the holders of
+Class A common stock is limited to an aggregate of 49.9% of the total outstanding voting power as of the applicable record date. Accordingly, the voting power of each holder of

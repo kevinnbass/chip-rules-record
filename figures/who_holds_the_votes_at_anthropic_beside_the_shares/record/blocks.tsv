@@ -1,0 +1,8 @@
+block_id	bar	class	value	unit	rests_on
+b-sF	shares	F	1	share	P-count-F
+b-sA	shares	A	7583103996	shares	P-count-A
+b-sN	shares	N	5636538278	shares	P-count-N
+b-vF	votes	F	50.1	percent	P-fifty-whole
+b-vA	votes	A	49.9	percent	P-A-cap
+b-vN	votes	N	0	percent	P-N-novote
+b-vCo	votes	co-founders	61.1	percent	P-cofounders

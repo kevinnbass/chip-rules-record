@@ -1,0 +1,14 @@
+P-redeem-noF: when Class E ends
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 259
+Where: lines 23351 to 23353 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+then-outstanding shares of Class E common stock will be automatically redeemed by us annually, and all of
+such employee’s shares will be automatically redeemed upon such employee’s death, incapacity, termination for
+cause, or commencement of service with a direct competitor. All shares of Class E common stock will also be
+automatically redeemed at such time as no Class F common stock remains outstanding. Any redemption of
+Class E common stock will be made for no consideration.
+Board Governance
+Decisions regarding our business and affairs are made by our board of directors. Immediately prior to the

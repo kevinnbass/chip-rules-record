@@ -1,0 +1,13 @@
+P-N-amzn: Amazon's and Google's Class N after the offering, in that order
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 122
+Where: lines 9714 to 9716 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+respectively, immediately prior to the completion of this offering and the concurrent private placement (after
+giving effect to the Preferred Stock Conversion and the Convertible Notes Conversion), and will hold
+1,936,452,353 and 1,774,959,745 shares of our Class N common stock, respectively, immediately following the
+offering and the concurrent private placement. An aggregate of an additional 1,547,676,309 shares of Class N
+common stock will be issuable after this offering upon conversion of remaining outstanding convertible
+promissory notes, all of which are held by Amazon, that cannot convert immediately prior to the completion of

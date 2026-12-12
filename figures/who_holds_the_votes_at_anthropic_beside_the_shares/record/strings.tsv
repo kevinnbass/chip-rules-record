@@ -1,0 +1,37 @@
+string_id	kind	text	rests_on	highlighted
+headline	headline	One share. 50.1% of the votes.	P-count-F P-fifty-whole	50.1%
+sub	sub-head	Anthropic after its offering: 13,219,642,276 shares outstanding. The votes are those on matters submitted to stockholders generally. Prospectus of Nov. 18, 2026, pages 21, 299	P-date P-count-all P-fifty-whole	
+headline-b	headline	13.2 billion shares outstanding. One holds 50.1% of the votes. One elects four of the board's seven seats.	P-count-all P-count-F P-fifty-whole P-count-T P-four P-seats	50.1%
+sub-b	sub-head	Anthropic after its offering: 13,219,642,276 shares. The 50.1% is of the votes on matters submitted to stockholders generally. Prospectus of Nov. 18, 2026, pages 21, 265, 299	P-date P-count-all P-fifty-whole P-seats	
+whose	sub-head	The 50.1% share is Class F, issued to the Founder LLC of the seven co-founders and voted as the Continuing Founders decide, "with each Continuing Founder entitled to one vote". Pages 113, 300	P-F-issue P-seven P-F-voted P-fifty-whole	
+head-shares	bar head	SHARES	P-count-all	
+head-shares-sub	bar sub-head	13,219,642,276 outstanding. Page 21	P-count-all	
+head-votes	bar head	VOTES	P-fifty-whole	
+head-votes-sub	bar sub-head	on matters submitted to stockholders generally. Page 299	P-fifty-whole	
+sF-name	label	Class F: 1 share	P-count-F	
+sF-gloss	label	held by the Founder LLC. Pages 21, 301	P-count-F P-F-holder	
+sA-name	label	Class A shares	P-count-A	
+sA-num	number	7,583,103,996	P-count-A	
+sA-gloss	label	1 vote a share. Pages 20, 299	P-count-A P-A-one	
+sN-name	label	Class N shares	P-count-N	
+sN-num	number	5,636,538,278	P-count-N	
+sN-gloss	label	approximately 42.6% of the capital stock; holders include Amazon and Google. Pages 20, 121	P-count-N P-N-share P-N-names	
+sN-inside	label	NO VOTE	P-N-novote	
+vF-num	number	50.1%	P-fifty-whole	
+vF-name	label	Class F: the Founder LLC	P-fifty-whole P-F-holder	
+vF-gloss	label	Fixed. Covers the election of the directors other than the Class T directors. Pages 15, 299	P-fifty-whole P-fifty-election	
+vCo	label	The co-founders, with the Founder LLC: approximately 61.1%, by beneficial ownership as of Sept. 30, 2026. Page 114	P-cofounders	
+vA-num	number	49.9%	P-A-cap	
+vA-name	label	All Class A: "limited to an aggregate of 49.9%". Page 299	P-A-cap	
+vN-name	label	Class N: no vote	P-N-novote	
+vN-gloss	label	while Class N, except as required by law. Page 17	P-N-novote P-N-convert	
+E-head	box head	Class E: 0 shares	P-count-E	
+E-sub	box sub-head	for employees, not the co-founders	P-issued P-E-nocof	
+E-text	box text	One share per six months worked and per Class A share pledged to donate. Votes only on one Class T seat, when a board committee does not agree with what the Trust proposes for that seat, and on certain proposals on the Trust's terms. Timing of issue: to be set after the offering. Pages 21, 253, 258, 259	P-count-E P-issued P-matters P-specified P-timing	
+T-head	box head	Class T: 1 share	P-count-T	
+T-sub	box sub-head	held by the Long-Term Benefit Trust	P-T-holder P-ltbt	
+T-text	box text	"Election of Class T directors, which constitute a majority of our board of directors": four of seven seats, one of the four vacant. Generally not entitled to vote on matters submitted to stockholders. Pages 17, 265, 299	P-count-T P-T-elect P-four P-seats P-vacant P-T-notgeneral	
+D-head	box head	Inside Class A: "Shares subject to voting proxies"	P-row	
+D-sub	box sub-head	4,621,120 Class A shares on Sept. 30, 2026: less than 1%	P-row P-note2 P-lt1 P-table-date	
+D-text	box text	Held by two donor-advised funds. Anthropic's chief executive "has the right to vote" shares "currently owned or subsequently acquired by the DAFs", not those given by the chief executive or family members or affiliates. The board may designate another proxyholder. Pages 293, 294, 298 to 300	P-note2 P-funds P-proxy P-excluded P-designate P-row P-lt1 P-table-date	
+foot	source line	Source: Anthropic, PBC, prospectus (Form 424(b)(4)), Nov. 18, 2026, pages 15 to 302. Counts of shares outstanding after the offering and the concurrent private placement, without the underwriters' option to buy more; the ownership table as of Sept. 30, 2026. Bar heights to scale; the one Class F share drawn as a line. Highlight added.	P-date P-count-all P-option P-table-date P-fifty-election P-none	

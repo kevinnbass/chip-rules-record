@@ -1,0 +1,7 @@
+I-who: who Coxon is: a researcher who resigned
+Source: International Business Times, "An AI Researcher Gave Up His Anthropic Equity To Quit. His Warning Is Dominating The Public Debate.", by Merin Rebecca Thomas; the page prints "Published 09/10/26 AT 6:25 PM EDT"
+https://www.ibtimes.com/ai-researcher-gave-his-anthropic-equity-quit-his-warning-dominating-public-debate-3807329
+Where: line 171 of the page as saved (build/fold.py)
+Whose words: IBTimes's (the article's narration, by Merin Rebecca Thomas)
+
+Artificial intelligence researcher Jacob Coxon walked away from his entire unvested equity stake at Anthropic when he resigned

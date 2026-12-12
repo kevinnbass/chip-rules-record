@@ -1,0 +1,13 @@
+P-notdirectors: a note under the ownership table
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 299
+Where: lines 29056 to 29057 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+common stock, which is held by the LTBT, and which generally has the authority to elect and remove the Class T directors, who together will constitute a majority of the
+authorized members of our board of directors, and is generally not entitled to vote with respect to matters submitted to a vote of stockholders, (ii) our Class N common stock,
+which is not entitled to vote on any matter that is submitted to a vote of stockholders, except as otherwise required by law, or (iii) our Class E common stock, which is not entitled
+to vote for the election of directors.
+Holders of our Class A common stock are entitled to one vote per share on all matters submitted to stockholders generally. Our Class F common stock is entitled to a fixed 50.1% of
+the voting power of our outstanding capital stock as of the applicable record date on matters submitted to stockholders generally. As a result, the voting power of the holders of

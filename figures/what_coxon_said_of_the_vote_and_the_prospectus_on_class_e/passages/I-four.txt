@@ -1,0 +1,7 @@
+I-four: who Coxon is: time at Anthropic
+Source: International Business Times, "An AI Researcher Gave Up His Anthropic Equity To Quit. His Warning Is Dominating The Public Debate.", by Merin Rebecca Thomas; the page prints "Published 09/10/26 AT 6:25 PM EDT"
+https://www.ibtimes.com/ai-researcher-gave-his-anthropic-equity-quit-his-warning-dominating-public-debate-3807329
+Where: line 172 of the page as saved (build/fold.py)
+Whose words: IBTimes's (the article's narration, by Merin Rebecca Thomas)
+
+Coxon had worked at Anthropic for four months.

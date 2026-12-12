@@ -1,0 +1,29 @@
+claim_id	where	statement	rests_on
+C01	claim	Anthropic's prospectus has a table of its principal and selling stockholders.	P-heading P-5pct P-leadin
+C02	claim	One share, held by the seven co-founders' company, carries 50.1% of the voting power on matters submitted to stockholders generally.	P-heading R-12 N-dagger-para P-elect N-ddagger N-11 P-issue
+C03	claim	Each co-founder's hundreds of millions of Class A shares: 1.6%.	P-heading R-01 R-04 R-13 R-14 R-15 R-16 R-17 N-dagger N-dagger-para
+C04	claim_b	The table's column of shares offered prints 3,378,378 on the row of each of the seven co-founders and a dash on every other holder's row (page 299).	P-heading N-ddagger P-5pct R-01 R-04 R-13 R-14 R-15 R-16 R-17 P-colhead P-cover-offer
+C05	claim_b	The cover says the selling stockholders are selling 23,648,646 shares.	P-heading R-01 R-04 R-13 R-14 R-15 R-16 R-17 P-colhead P-cover-offer
+C06	claim_b	Seven times 3,378,378 is 23,648,646 (our arithmetic).	P-heading R-01 R-04 R-13 R-14 R-15 R-16 R-17 P-colhead P-cover-offer
+C07	medium	I went to Anthropic's prospectus, to its table of principal and selling stockholders.	P-heading P-5pct P-leadin
+C08	medium	At the top is one share.	P-heading R-12 N-11 P-issue
+C09	medium	The Founder LLC holds a single share of Class F stock, fixed at 50.1% of the voting power on matters submitted to stockholders generally.	P-heading R-12 N-dagger-para P-elect N-11 P-issue N-ddagger
+C10	medium	Its members, by page 256: "Our seven co-founders will initially be the sole members."	P-heading N-ddagger P-members
+C11	medium	Then come the seven co-founders.	P-heading N-ddagger
+C12	medium	Each row counts hundreds of millions of Class A shares.	P-heading R-01 R-04 R-13 R-14 R-15 R-16 R-17 N-dagger-para
+C13	medium	Each row prints 1.6% of the voting power.	P-heading R-01 R-04 R-13 R-14 R-15 R-16 R-17 N-dagger
+C14	medium	The note under the table says why.	P-heading P-5pct
+C15	medium	All Class A votes together are limited to 49.9%.	P-heading N-dagger-para
+C16	medium	So on those matters, one share outvotes every Class A share combined.	P-heading N-dagger-para R-12 N-11 P-issue
+C17	medium	Pages 113 and 312: holders of Class A stock "generally will not be able to affect the outcome of any matter submitted to a vote of our stockholders or the election of our directors, regardless of how they vote," unless a majority of the Continuing Founders (the seven co-founders and any successors in the Founder LLC) cannot agree.	P-heading P-noaffect P-cf-gloss N-ddagger P-noaffect-312 N-dagger-para R-12 N-11
+C18	medium	Then the Long-Term Benefit Trust.	P-heading R-11 N-dagger N-10
+C19	medium	One share of Class T, left out of the voting column.	P-heading R-11 N-dagger N-10 R-12 N-11 P-issue
+C20	medium	The Trust "generally has the authority to elect and remove the Class T directors, who together will constitute a majority of the authorized members of our board of directors."	P-heading R-11 N-dagger N-10
+C21	medium	The stockholder vote sits in one share.	P-heading R-12 N-11 P-issue
+C22	medium	The authority to elect a majority of the board's seats sits with the holder of another.	P-heading R-11 N-dagger N-10
+C23	medium	Two shares.	P-heading
+C24	medium	What do you think a Class A vote is worth?	P-heading N-dagger-para
+C25	first line	Anthropic issued one share that carries 50.1% of the stockholder vote.	P-heading R-12 N-dagger-para P-elect N-11 P-issue
+C26	first line	One share outvotes every Class A share of Anthropic combined.	P-heading N-dagger-para R-12 N-11 P-issue
+C27	first line	Anthropic's table of principal and selling stockholders: one share at 50.1%, each co-founder at 1.6%.	P-heading R-12 N-dagger-para P-elect R-01 R-04 R-13 R-14 R-15 R-16 R-17 N-dagger N-11 P-issue P-5pct P-leadin
+C28	card headline	One share carries 50.1% of the votes. Each co-founder's Class A shares: 1.6%.	P-heading R-12 N-dagger-para P-elect R-01 R-04 R-13 R-14 R-15 R-16 R-17 N-dagger N-11 P-issue

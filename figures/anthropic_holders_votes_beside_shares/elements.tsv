@@ -1,0 +1,78 @@
+element_id	kind	text	rests_on	box	lines	size_px
+headline	headline	One share carries 50.1% of the votes. Each co-founder's Class A shares: 1.6%.	R-12 R-01 R-04 R-13 R-14 R-15 R-16 R-17 N-11 N-dagger	110,84,2799,376	One share carries 50.1% of the votes. Each / co-founder's Class A shares: 1.6%.	128
+sub	sub-head	Anthropic's prospectus. Votes "on matters submitted to stockholders generally". The share is the Founder LLC's; its members, by page 256: "Our seven co-founders will initially be the sole members."	N-dagger-para N-11 P-heading P-members	110,400,2873,630	Anthropic's prospectus. Votes "on matters submitted to stockholders generally". The share / is the Founder LLC's; its members, by page 256: "Our seven co-founders will initially be the / sole members."	64
+head-name	column head	Holder	P-heading	110,670,319,747	Holder	64
+head-offered	column head	Offered	P-colhead	933,670,1170,747	Offered	64
+head-shares	column head	Shares after	R-12 P-basis	1330,670,1710,747	Shares after	64
+head-votes	column head	% of total voting power after the offering	N-dagger	1770,670,2745,814	% of total voting power after the / offering	64
+h01-name	holder	Founder LLC	R-12	110,888,604,984	Founder LLC	80
+h01-offered	offered	—	R-12	1102,896,1170,978	—	68
+h01-shares	shares	1 share, Class F	R-12	1204,896,1710,978	1 share, Class F	68
+h01-bar	bar	50.1%	R-12	1770,858,2872,1008		
+h01-votes	votes	50.1%	R-12	2443,860,2842,1019	50.1%	132
+fl-quote	quotation	"a fixed 50.1% of the voting power of our outstanding capital stock as of the applicable record date on matters submitted to stockholders generally"	N-dagger-para	110,1024,2448,1178	"a fixed 50.1% of the voting power of our outstanding capital stock as of the / applicable record date on matters submitted to stockholders generally"	64
+fl-page	page	Page 299	N-dagger-para	2594,1101,2889,1178	Page 299	64
+cof-head	bracket	The seven co-founders, members of the Founder LLC. Each row "does not include the voting power of our Class F common stock held by the Founder LLC".	N-ddagger N-1 N-3 N-12 N-13 N-14 N-15 N-16	110,1230,2557,1383	The seven co-founders, members of the Founder LLC. Each row "does not / include the voting power of our Class F common stock held by the Founder LLC".	64
+cof-page	page	Page 300	N-ddagger	2590,1306,2889,1383	Page 300	64
+h02-name	holder	Tom Brown	R-13	110,1391,479,1473	Tom Brown	68
+h02-offered	offered	3,378,378	R-13	852,1391,1170,1473	3,378,378	68
+h02-shares	shares	240,794,662	R-13	1301,1391,1710,1473	240,794,662	68
+h02-bar	bar	1.6%	R-13	1770,1395,1805,1456		
+h02-votes	votes	1.6%	R-13	1829,1391,1992,1473	1.6%	68
+h03-name	holder	Sam McCandlish	R-16	110,1476,662,1558	Sam McCandlish	68
+h03-offered	offered	3,378,378	R-16	852,1476,1170,1558	3,378,378	68
+h03-shares	shares	240,005,472	R-16	1299,1476,1710,1558	240,005,472	68
+h03-bar	bar	1.6%	R-16	1770,1480,1805,1541		
+h03-votes	votes	1.6%	R-16	1829,1476,1992,1558	1.6%	68
+h04-name	holder	Christopher Olah	R-17	110,1561,668,1643	Christopher Olah	68
+h04-offered	offered	3,378,378	R-17	852,1561,1170,1643	3,378,378	68
+h04-shares	shares	239,504,042	R-17	1296,1561,1710,1643	239,504,042	68
+h04-bar	bar	1.6%	R-17	1770,1565,1805,1626		
+h04-votes	votes	1.6%	R-17	1829,1561,1992,1643	1.6%	68
+h05-name	holder	Jared Kaplan	R-15	110,1646,541,1728	Jared Kaplan	68
+h05-offered	offered	3,378,378	R-15	852,1646,1170,1728	3,378,378	68
+h05-shares	shares	238,972,792	R-15	1306,1646,1710,1728	238,972,792	68
+h05-bar	bar	1.6%	R-15	1770,1650,1805,1711		
+h05-votes	votes	1.6%	R-15	1829,1646,1992,1728	1.6%	68
+h06-name	holder	Jack Clark	R-14	110,1731,458,1813	Jack Clark	68
+h06-offered	offered	3,378,378	R-14	852,1731,1170,1813	3,378,378	68
+h06-shares	shares	238,893,462	R-14	1296,1731,1710,1813	238,893,462	68
+h06-bar	bar	1.6%	R-14	1770,1735,1805,1796		
+h06-votes	votes	1.6%	R-14	1829,1731,1992,1813	1.6%	68
+h07-name	holder	Daniela Amodei	R-04	110,1816,624,1898	Daniela Amodei	68
+h07-offered	offered	3,378,378	R-04	852,1816,1170,1898	3,378,378	68
+h07-shares	shares	238,030,562	R-04	1299,1816,1710,1898	238,030,562	68
+h07-bar	bar	1.6%	R-04	1770,1820,1805,1881		
+h07-votes	votes	1.6%	R-04	1829,1816,1992,1898	1.6%	68
+h08-name	holder	Dario Amodei	R-01	110,1901,554,1983	Dario Amodei	68
+h08-offered	offered	3,378,378	R-01	852,1901,1170,1983	3,378,378	68
+h08-shares	shares	237,259,602	R-01	1310,1901,1710,1983	237,259,602	68
+h08-bar	bar	1.6%	R-01	1770,1905,1805,1966		
+h08-votes	votes	1.6%	R-01	1829,1901,1992,1983	1.6%	68
+h09-name	holder	Krishna Rao	R-05	110,1998,504,2080	Krishna Rao	68
+h09-offered	offered	—	R-05	1102,1998,1170,2080	—	68
+h09-shares	shares	9,497,900	R-05	1388,1998,1710,2080	9,497,900	68
+h09-votes	votes	less than 1%	R-05 N-star	1770,1998,2180,2080	less than 1%	68
+h10-name	holder	Vas Narasimhan	R-08	110,2083,644,2165	Vas Narasimhan	68
+h10-offered	offered	—	R-08	1102,2083,1170,2165	—	68
+h10-shares	shares	176,050	R-08	1461,2083,1710,2165	176,050	68
+h10-votes	votes	less than 1%	R-08 N-star	1770,2083,2180,2165	less than 1%	68
+h11-name	holder	Reed Hastings	R-06	110,2168,584,2250	Reed Hastings	68
+h11-offered	offered	—	R-06	1102,2168,1170,2250	—	68
+h11-shares	shares	9,410	R-06	1537,2168,1710,2250	9,410	68
+h11-votes	votes	less than 1%	R-06 N-star	1770,2168,2180,2250	less than 1%	68
+h12-name	holder	Christopher Liddell	R-07	110,2253,734,2335	Christopher Liddell	68
+h12-offered	offered	—	R-07	1102,2253,1170,2335	—	68
+h12-shares	shares	9,410	R-07	1537,2253,1710,2335	9,410	68
+h12-votes	votes	less than 1%	R-07 N-star	1770,2253,2180,2335	less than 1%	68
+h13-name	holder	Long-Term Benefit Trust	R-11	110,2350,910,2432	Long-Term Benefit Trust	68
+h13-offered	offered	—	R-11	1102,2350,1170,2432	—	68
+h13-shares	shares	1 share, Class T	R-11	1207,2350,1710,2432	1 share, Class T	68
+h13-votes	votes	—	R-11	1770,2350,1838,2432	—	68
+lt-quote	quotation	Left out of the votes column. The Trust "generally has the authority to elect and remove the Class T directors, who together will constitute a majority of the authorized members of our board of directors".	N-dagger	170,2435,2569,2666	Left out of the votes column. The Trust "generally has the authority to elect and / remove the Class T directors, who together will constitute a majority of the / authorized members of our board of directors".	64
+lt-page	page	Page 299	N-dagger	2594,2589,2889,2666	Page 299	64
+h14-name	holder	Yasmin Razavi	R-09	110,2688,584,2769	Yasmin Razavi	68
+h14-offered	offered	—	R-09	1102,2688,1170,2769	—	68
+h14-shares	shares	—	R-09	1642,2688,1710,2769	—	68
+h14-votes	votes	—	R-09	1770,2688,1838,2769	—	68
+foot	foot	Source: Anthropic, PBC, prospectus dated November 18, 2026 (Form 424(b)(4)), "Principal and Selling Stockholders", pages 298 to 301, "as of September 30, 2026", as adjusted for the offering and the concurrent private placement, with no exercise of the underwriters' option. Cells as printed; rows in this card's order, not the table's; * is "less than 1%"; Offered is the column "Shares of Class A Being Offered". The table lists the named executive officers, the directors, holders of more than 5% of a class of voting securities and the selling stockholders; other holders are not in it. It has no column for Class N stock. Not drawn: "Shares subject to voting proxies" and "Total", printed under Dario Amodei, and the row of all executive officers and directors as a group (7 persons). No row is added to another.	P-cover P-heading P-basis P-leadin P-5pct P-colhead N-star N-dagger N-16 R-02 R-03 R-10	110,2794,2826,2991	Source: Anthropic, PBC, prospectus dated November 18, 2026 (Form 424(b)(4)), "Principal and Selling Stockholders", pages 298 to 301, "as of September 30, 2026", as / adjusted for the offering and the concurrent private placement, with no exercise of the underwriters' option. Cells as printed; rows in this card's order, not the table's; * is / "less than 1%"; Offered is the column "Shares of Class A Being Offered". The table lists the named executive officers, the directors, holders of more than 5% of a class of / voting securities and the selling stockholders; other holders are not in it. It has no column for Class N stock. Not drawn: "Shares subject to voting proxies" and "Total", / printed under Dario Amodei, and the row of all executive officers and directors as a group (7 persons). No row is added to another.	34

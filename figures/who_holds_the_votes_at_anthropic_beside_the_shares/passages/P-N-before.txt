@@ -1,0 +1,15 @@
+P-N-before: the two counts with the words that date them (the sentence runs over the foot of the page)
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 121
+Where: lines 9704 to 9713 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+common stock converts into Class A common stock upon transfer to an unaffiliated third party, these shares
+could also become significant to the voting power of our Class A common stock following any such transfer.
+Amazon and Google will hold 1,936,452,353 and 1,654,477,818 shares of our Class N common stock,
+121
+Table of Contents
+respectively, immediately prior to the completion of this offering and the concurrent private placement (after
+giving effect to the Preferred Stock Conversion and the Convertible Notes Conversion), and will hold
+1,936,452,353 and 1,774,959,745 shares of our Class N common stock, respectively, immediately following the

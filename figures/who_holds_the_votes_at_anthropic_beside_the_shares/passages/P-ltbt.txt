@@ -1,0 +1,10 @@
+P-ltbt: what LTBT stands for
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 14
+Where: lines 1367 to 1367 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+the specific public benefit purpose that we promote. Our specific public benefit purpose is the responsible
+development and maintenance of advanced AI for the long-term benefit of humanity (the “Company Purpose”).
+In addition, a financially disinterested trust, which we refer to as the Long-Term Benefit Trust (the “LTBT”) and

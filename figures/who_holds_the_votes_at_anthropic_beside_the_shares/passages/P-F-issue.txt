@@ -1,0 +1,13 @@
+P-F-issue: the Class F share is issued to the Founder LLC
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 113
+Where: lines 9213 to 9214 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+result, the LTBT may have interests that differ from yours, and it may exercise its power in a way with which
+you disagree or in a way that may be adverse to your interests. Immediately prior to the completion of this
+offering, we will also issue a single share of Class F common stock, a special class of our common stock, to the
+Founder LLC. Our Class F common stock will be entitled to an aggregate number of votes that equals 50.1% of
+the total voting power of our outstanding shares of capital stock as of the applicable record date with respect to
+matters submitted to stockholders generally, including the election of our directors other than the Class T

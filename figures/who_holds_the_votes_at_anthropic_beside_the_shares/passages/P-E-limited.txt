@@ -1,0 +1,13 @@
+P-E-limited: the Class E vote in one sentence
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 113
+Where: lines 9218 to 9219 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+matters submitted to stockholders generally, including the election of our directors other than the Class T
+directors. Immediately prior to the completion of this offering, we will also authorize a special class of our
+common stock, Class E common stock, which we will issue to our employees, excluding our co-founders. Our
+Class E common stock will be entitled to vote only on certain limited matters and will not have any economic
+rights. Under this governance structure, we expect that the LTBT and the Founder LLC will collectively have the
+ability to elect all members of our board of directors, and the Founder LLC will have the ability to determine the

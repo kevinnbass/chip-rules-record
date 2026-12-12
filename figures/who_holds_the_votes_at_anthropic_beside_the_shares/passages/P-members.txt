@@ -1,0 +1,14 @@
+P-members: who the members of the Founder LLC are, with the next sentence
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 256
+Where: lines 23184 to 23186 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+Our Class F common stock will be voted by the Founder LLC in a manner determined in accordance with the
+Founder LLC Agreement. Generally, the Founder LLC will vote as determined by a majority of the members of
+the Founder LLC entitled to vote thereunder. Our seven co-founders will initially be the sole members. Upon
+the incapacity or death of any of our co-founders, a successor member may be admitted to the Founder LLC
+until the tenth anniversary of the completion of this offering. We refer to our seven co-founders and any
+successors in the Founder LLC as “Continuing Founders.”
+When there have been fewer than three Continuing Founders (not including any successor member who is a

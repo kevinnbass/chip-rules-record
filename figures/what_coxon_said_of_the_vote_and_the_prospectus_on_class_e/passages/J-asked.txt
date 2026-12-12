@@ -1,0 +1,9 @@
+J-asked: the question the answer follows
+Source: YouTube's automatic English captions (kind "asr") of the Jubilee video "20 People Ask Anthropic Insider Anything (ft. Jacob Coxon)"; timed text, one cue per line of speech, no speaker names
+https://www.youtube.com/watch?v=su7u4Ign1H8
+Where: cues 0:18:24 to 0:18:29 of the caption file (times in the video; build/fold.py)
+Whose words: a questioner in the video (the captions name no speaker)
+
+0:18:24  >> What were the differences uh you found
+0:18:26  working at OpenAI and then working at
+0:18:29  Anthropic?

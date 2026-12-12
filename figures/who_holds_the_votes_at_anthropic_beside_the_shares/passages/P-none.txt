@@ -1,0 +1,13 @@
+P-none: no Class E share outstanding
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 302
+Where: lines 29192 to 29193 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+5,323,285,271 shares of our Class N common stock outstanding, held by 81 stockholders of record, one share of
+our Class T common stock outstanding, held by one stockholder of record, one share of our Class F common
+stock outstanding, held by one stockholder of record, and no shares of our Class E common stock or preferred
+stock outstanding.
+As more fully described below, the following table summarizes certain key terms of each class or series of our
+common stock that will be authorized following the completion of this offering:

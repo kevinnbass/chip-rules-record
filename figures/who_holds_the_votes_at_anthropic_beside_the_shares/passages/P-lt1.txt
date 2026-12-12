@@ -1,0 +1,11 @@
+P-lt1: what the asterisk in the table means
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 299
+Where: lines 29052 to 29052 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+______________
+*Represents beneficial ownership of less than 1%.
+†Represents the percentage of the total votes attributable to all outstanding shares of our Class A common stock and Class F common stock. Does not include (i) our Class T
+common stock, which is held by the LTBT, and which generally has the authority to elect and remove the Class T directors, who together will constitute a majority of the

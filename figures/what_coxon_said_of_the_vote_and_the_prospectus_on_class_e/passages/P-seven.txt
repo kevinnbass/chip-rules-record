@@ -1,0 +1,13 @@
+P-seven: the board upon the completion of the offering: seven authorized seats, one vacant
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 265
+Where: lines 24030 to 24031 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+offering. Each of our current directors will continue to serve as a director until the next annual meeting and
+until the election and qualification of their successor, or until their earlier death, resignation, or removal.
+Upon the completion of this offering, our board of directors will consist of seven authorized directors, with one
+seat vacant, elected as follows:
+•The holder of our Class T common stock, the LTBT, will generally have the authority to elect and
+remove the four Class T directors, subject to the procedures described in the section titled “Our

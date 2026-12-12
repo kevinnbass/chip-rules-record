@@ -1,0 +1,14 @@
+P-N-more: further Class N issuable after the offering
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 122
+Where: lines 9716 to 9718 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+giving effect to the Preferred Stock Conversion and the Convertible Notes Conversion), and will hold
+1,936,452,353 and 1,774,959,745 shares of our Class N common stock, respectively, immediately following the
+offering and the concurrent private placement. An aggregate of an additional 1,547,676,309 shares of Class N
+common stock will be issuable after this offering upon conversion of remaining outstanding convertible
+promissory notes, all of which are held by Amazon, that cannot convert immediately prior to the completion of
+this offering without exceeding the applicable ownership cap. Additional shares of Class N common stock may
+also be issued following this offering and the concurrent private placement pursuant to the Public Benefit

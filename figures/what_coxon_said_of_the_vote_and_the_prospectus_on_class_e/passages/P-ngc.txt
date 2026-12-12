@@ -1,0 +1,12 @@
+P-ngc: what NGC stands for
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 16
+Where: lines 1447 to 1447 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+stockholders of companies that are subject to all of the Nasdaq Global Select Market corporate governance
+requirements. Although we qualify as a “controlled company,” we do not expect to rely on this exemption except
+with respect to our nominating and corporate governance committee (“NGC”), which will not consist entirely of
+independent directors. Our board of directors currently consists of a majority of independent directors and our
+audit and compensation committees currently consist entirely of independent directors. See the sections titled

@@ -1,0 +1,15 @@
+P-N-share: Class N as a share of the stock
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 121
+Where: lines 9695 to 9698 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+Immediately prior to the completion of this offering and the concurrent private placement, after giving effect to
+the Preferred Stock Conversion, Convertible Notes Conversion, and Initial Public Benefit Issuance, we will have
+5,323,285,271 shares of Class N common stock outstanding, representing approximately 44.5% of our
+outstanding capital stock prior to this offering and the concurrent private placement and approximately 42.6%
+of our outstanding capital stock following the completion of this offering and the concurrent private placement
+(in each case, excluding our Class T common stock, Class F common stock, and Class E common stock). After
+giving effect to the Preferred Stock Conversion and the Convertible Notes Conversion, Amazon and Google will
+each hold greater than five percent of our outstanding capital stock. Although our Class N common stock is

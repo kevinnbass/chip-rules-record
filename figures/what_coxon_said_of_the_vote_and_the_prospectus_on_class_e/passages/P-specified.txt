@@ -1,0 +1,14 @@
+P-specified: what the Specified Class T Director is: one seat
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 253
+Where: lines 23020 to 23022 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+our NGC will be composed of one Class T director and two directors who are not Class T directors and will act
+by majority vote.
+With respect to one of the Class T director seats (the “Specified Class T Director”), the LTBT’s ability to
+nominate that director, to remove that director without cause, or to change the director designated as the
+Specified Class T Director is subject to the concurrence of our NGC. If our NGC does not concur with such
+nomination, removal, or change in designation within 15 days of receiving notice, the matter will be submitted
+to a vote of the holders of our Class E common stock unless the LTBT elects to withdraw the notice. If submitted

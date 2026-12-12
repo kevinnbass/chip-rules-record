@@ -1,0 +1,13 @@
+P-four: how many Class T directors
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 265
+Where: lines 24032 to 24033 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+Upon the completion of this offering, our board of directors will consist of seven authorized directors, with one
+seat vacant, elected as follows:
+•The holder of our Class T common stock, the LTBT, will generally have the authority to elect and
+remove the four Class T directors, subject to the procedures described in the section titled “Our
+Governance Structure and Its Goals—Long-Term Benefit Trust—Election and Removal of Directors.”
+The initial Class T directors will be Mr. Hastings, Dr. Narasimhan, Mr. Liddell, and one vacancy. Mr.

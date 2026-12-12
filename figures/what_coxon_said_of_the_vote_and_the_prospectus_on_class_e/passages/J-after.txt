@@ -1,0 +1,11 @@
+J-after: the words just after
+Source: YouTube's automatic English captions (kind "asr") of the Jubilee video "20 People Ask Anthropic Insider Anything (ft. Jacob Coxon)"; timed text, one cue per line of speech, no speaker names
+https://www.youtube.com/watch?v=su7u4Ign1H8
+Where: cues 0:19:29 to 0:19:36 of the caption file (times in the video; build/fold.py)
+Whose words: the speaker answering the questions in the video (the guest, Jacob Coxon; the captions name no speaker)
+
+0:19:29  company. And this is just a more
+0:19:31  indication of like this is quite an
+0:19:32  ideology-driven thing. Like they want
+0:19:34  employees to be giving away their
+0:19:36  wealth. They want them to be thinking

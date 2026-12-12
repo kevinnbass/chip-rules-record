@@ -1,0 +1,7 @@
+V-title: the title of the video
+Source: The YouTube watch page of the same video, channel Jubilee (its title, publication date and chapter list)
+https://www.youtube.com/watch?v=su7u4Ign1H8
+Where: line 20 of the page as saved (build/fold.py)
+Whose words: Jubilee's (the video page)
+
+20 People Ask Anthropic Insider Anything (ft. Jacob Coxon)

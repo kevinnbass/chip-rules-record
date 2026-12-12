@@ -1,0 +1,17 @@
+P-cofounders: the co-founders together
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 114
+Where: lines 9273 to 9278 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+calendar days and (ii) the time when there is no Class F common stock outstanding, including as a result of a
+redemption thereof agreed to by a Supermajority (as defined below) of the Continuing Founders or upon the
+dissolution of the Founder LLC (the “Class F Sunset Time”). Upon the completion of this offering, based on
+beneficial ownership as of September 30, 2026, our co-founders will collectively hold approximately (i) 11.0% of
+the total voting power of our outstanding capital stock with respect to matters submitted to stockholders
+generally, excluding through their interests in the Founder LLC, and (ii) 61.1% of the total voting power of our
+outstanding capital stock with respect to matters submitted to stockholders generally, including through their
+interests in the Founder LLC.
+The voting powers of the LTBT and the Founder LLC are not derived from or proportionate to economic
+interests in our company and will not be subject to dilution or the loss of rights upon the issuance of additional

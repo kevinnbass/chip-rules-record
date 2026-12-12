@@ -1,0 +1,7 @@
+J-name: the machine captions mishear the name: the control "Coxon" is not found in the captions
+Source: YouTube's automatic English captions (kind "asr") of the Jubilee video "20 People Ask Anthropic Insider Anything (ft. Jacob Coxon)"; timed text, one cue per line of speech, no speaker names
+https://www.youtube.com/watch?v=su7u4Ign1H8
+Where: cues 0:00:32 to 0:00:32 of the caption file (times in the video; build/fold.py)
+Whose words: the speaker answering the questions in the video (the guest, Jacob Coxon; the captions name no speaker)
+
+0:00:32  Hi, I'm Jacob Clarkson. I worked at

@@ -1,0 +1,13 @@
+P-E-nocof: the co-founders get no Class E
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 259
+Where: lines 23344 to 23345 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+one share of Class E common stock for each share of Class A common stock that such employee has pledged to
+donate through our donation matching program, or any similar program we may establish in the future. The
+timing for issuing Class E common stock will be determined after the completion of this offering. Our co-
+founders will not receive any shares of Class E common stock, and to the extent that a holder of Class E
+common stock later serves as a successor to any co-founder’s interest in the Founder LLC, that holder will not
+be able to vote any Class E common stock they hold during the period of such service.

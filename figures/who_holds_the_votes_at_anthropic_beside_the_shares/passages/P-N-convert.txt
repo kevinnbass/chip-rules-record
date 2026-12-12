@@ -1,0 +1,13 @@
+P-N-convert: Class N becomes Class A on a sale or transfer (the table of the classes)
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 17
+Where: lines 1653 to 1658 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+Converts into Class
+A common stock
+upon a sale or
+transfer to an
+unaffiliated third
+party

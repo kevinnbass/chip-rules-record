@@ -1,0 +1,10 @@
+P-all-option: the total with the underwriters' option
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 21
+Where: lines 2182 to 2184 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+13,219,642,276 shares (or 13,366,642,276 shares if the
+underwriters exercise their option to purchase additional
+shares of our Class A common stock in full)

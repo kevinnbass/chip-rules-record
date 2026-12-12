@@ -1,0 +1,14 @@
+P-determine: what the filing expects the Class F share to do, with the sentence's opening words; the same sentence stands on page 312 too, where its next words differ
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 113
+Where: lines 9220 to 9222 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+common stock, Class E common stock, which we will issue to our employees, excluding our co-founders. Our
+Class E common stock will be entitled to vote only on certain limited matters and will not have any economic
+rights. Under this governance structure, we expect that the LTBT and the Founder LLC will collectively have the
+ability to elect all members of our board of directors, and the Founder LLC will have the ability to determine the
+outcome of all matters submitted to a vote of our stockholders generally for the foreseeable future. Accordingly,
+holders of our Class A common stock generally will not be able to affect the outcome of any matter submitted to
+a vote of our stockholders or the election of our directors, regardless of how they vote, unless a majority of the

@@ -1,0 +1,33 @@
+P-votes17: the table of the classes, the summary: votes per share, the fifth column is Class E (1)
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 17
+Where: lines 1464 to 1549 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+Our Capital Structure
+The following table summarizes certain key terms of each class or series of our common stock that will be
+authorized following the completion of this offering:
+Category of
+Rights
+Class A Common
+Stock
+Class N
+Common Stock
+Class T Common
+Stock
+Class F Common
+Stock
+Class E Common
+Stock
+Votes per share
+1
+0
+1
+50.1% of
+outstanding voting
+power on record
+date
+1
+Matters on which
+entitled to vote

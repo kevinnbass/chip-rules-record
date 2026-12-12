@@ -1,0 +1,43 @@
+element_id	kind	text	rests_on	box	lines	size_px	value
+headline-highlight-1	highlight	50.1%	P-count-F P-fifty-whole				
+headline	headline	One share. 50.1% of the votes.	P-count-F P-fifty-whole	110,90,2689,296	One share. 50.1% of the votes.	172	
+sub	sub-head	Anthropic after its offering: 13,219,642,276 shares outstanding. The votes are those on matters submitted to stockholders generally. Prospectus of Nov. 18, 2026, pages 21, 299	P-date P-count-all P-fifty-whole	110,300,2672,434	Anthropic after its offering: 13,219,642,276 shares outstanding. The votes are those on matters / submitted to stockholders generally. Prospectus of Nov. 18, 2026, pages 21, 299	56	
+whose	sub-head	The 50.1% share is Class F, issued to the Founder LLC of the seven co-founders and voted as the Continuing Founders decide, "with each Continuing Founder entitled to one vote". Pages 113, 300	P-F-issue P-seven P-F-voted P-fifty-whole	110,442,2674,561	The 50.1% share is Class F, issued to the Founder LLC of the seven co-founders and voted as the Continuing / Founders decide, "with each Continuing Founder entitled to one vote". Pages 113, 300	50	
+head-shares	bar head	SHARES	P-count-all	763,612,1157,727	SHARES	96	
+head-votes	bar head	VOTES	P-fifty-whole	1776,612,2104,727	VOTES	96	
+head-shares-sub	bar sub-head	13,219,642,276 outstanding. Page 21	P-count-all	546,734,1374,792	13,219,642,276 outstanding. Page 21	48	
+head-votes-sub	bar sub-head	on matters submitted to stockholders generally. Page 299	P-fifty-whole	1518,734,2362,848	on matters submitted to stockholders / generally. Page 299	48	
+b-sA	block	shares A 7583103996 shares	P-count-A	770,890,1150,1544			7583103996
+b-sN	block	shares N 5636538278 shares	P-count-N	770,1544,1150,2030			5636538278
+b-sF	block	shares F 1 share	P-count-F	770,858,1150,870			1
+b-vF	block	votes F 50.1 percent	P-fifty-whole	1760,890,2120,1461			50.1
+b-vA	block	votes A 49.9 percent	P-A-cap	1760,1461,2120,2030			49.9
+b-vN	block	votes N 0 percent	P-N-novote	1760,2030,2120,2030			0
+sN-inside	label	NO VOTE	P-N-novote	798,1744,1122,1830	NO VOTE	72	
+b-vCo	block	votes co-founders 61.1 percent	P-cofounders	2130,890,2148,1587			61.1
+sF-name	label	Class F: 1 share	P-count-F	110,824,561,896	Class F: 1 share	60	
+sF-gloss	label	held by the Founder LLC. Pages 21, 301	P-count-F P-F-holder	110,896,678,1010	held by the Founder LLC. / Pages 21, 301	48	
+sA-name	label	Class A shares	P-count-A	110,1070,573,1147	Class A shares	64	
+sA-num	number	7,583,103,996	P-count-A	110,1151,650,1242	7,583,103,996	76	
+sA-gloss	label	1 vote a share. Pages 20, 299	P-count-A P-A-one	110,1248,438,1362	1 vote a share. / Pages 20, 299	48	
+sN-name	label	Class N shares	P-count-N	110,1594,574,1671	Class N shares	64	
+sN-num	number	5,636,538,278	P-count-N	110,1675,672,1766	5,636,538,278	76	
+sN-gloss	label	approximately 42.6% of the capital stock; holders include Amazon and Google. Pages 20, 121	P-count-N P-N-share P-N-names	110,1772,680,1999	approximately 42.6% of / the capital stock; holders / include Amazon and / Google. Pages 20, 121	48	
+vF-num	number	50.1%	P-fifty-whole	2192,860,2706,1064	50.1%	170	
+vF-name	label	Class F: the Founder LLC	P-fifty-whole P-F-holder	2192,1066,2843,1131	Class F: the Founder LLC	54	
+vF-gloss	label	Fixed. Covers the election of the directors other than the Class T directors. Pages 15, 299	P-fifty-whole P-fifty-election	2192,1135,2896,1299	Fixed. Covers the election of the / directors other than the Class T / directors. Pages 15, 299	46	
+vCo	label	The co-founders, with the Founder LLC: approximately 61.1%, by beneficial ownership as of Sept. 30, 2026. Page 114	P-cofounders	2192,1317,2873,1535	The co-founders, with the / Founder LLC: approximately / 61.1%, by beneficial ownership / as of Sept. 30, 2026. Page 114	46	
+vA-num	number	49.9%	P-A-cap	2192,1545,2627,1701	49.9%	130	
+vA-name	label	All Class A: "limited to an aggregate of 49.9%". Page 299	P-A-cap	2192,1703,2807,1881	All Class A: "limited to an / aggregate of 49.9%". / Page 299	50	
+vN-name	label	Class N: no vote	P-N-novote	2192,1891,2619,1955	Class N: no vote	54	
+vN-gloss	label	while Class N, except as required by law. Page 17	P-N-novote P-N-convert	2192,1955,2744,2070	while Class N, except as / required by law. Page 17	48	
+E-head	box head	Class E: 0 shares	P-count-E	144,2136,611,2203	Class E: 0 shares	56	
+E-sub	box sub-head	for employees, not the co-founders	P-issued P-E-nocof	144,2203,664,2317	for employees, not the / co-founders	48	
+E-text	box text	One share per six months worked and per Class A share pledged to donate. Votes only on one Class T seat, when a board committee does not agree with what the Trust proposes for that seat, and on certain proposals on the Trust's terms. Timing of issue: to be set after the offering. Pages 21, 253, 258, 259	P-count-E P-issued P-matters P-specified P-timing	144,2327,954,2810	One share per six months worked / and per Class A share pledged to / donate. Votes only on one Class T / seat, when a board committee does / not agree with what the Trust / proposes for that seat, and on / certain proposals on the Trust's / terms. Timing of issue: to be set after / the offering. Pages 21, 253, 258, 259	46	
+T-head	box head	Class T: 1 share	P-count-T	1064,2136,1487,2203	Class T: 1 share	56	
+T-sub	box sub-head	held by the Long-Term Benefit Trust	P-T-holder P-ltbt	1064,2203,1765,2317	held by the Long-Term Benefit / Trust	48	
+T-text	box text	"Election of Class T directors, which constitute a majority of our board of directors": four of seven seats, one of the four vacant. Generally not entitled to vote on matters submitted to stockholders. Pages 17, 265, 299	P-count-T P-T-elect P-four P-seats P-vacant P-T-notgeneral	1064,2327,1755,2756	"Election of Class T directors, / which constitute a majority of / our board of directors": four of / seven seats, one of the four / vacant. Generally not entitled to / vote on matters submitted to / stockholders. / Pages 17, 265, 299	46	
+D-head	box head	Inside Class A: "Shares subject to voting proxies"	P-row	1884,2136,2807,2269	Inside Class A: "Shares subject to / voting proxies"	56	
+D-sub	box sub-head	4,621,120 Class A shares on Sept. 30, 2026: less than 1%	P-row P-note2 P-lt1 P-table-date	1884,2269,2544,2384	4,621,120 Class A shares on / Sept. 30, 2026: less than 1%	48	
+D-text	box text	Held by two donor-advised funds. Anthropic's chief executive "has the right to vote" shares "currently owned or subsequently acquired by the DAFs", not those given by the chief executive or family members or affiliates. The board may designate another proxyholder. Pages 293, 294, 298 to 300	P-note2 P-funds P-proxy P-excluded P-designate P-row P-lt1 P-table-date	1884,2394,2836,2822	Held by two donor-advised funds. / Anthropic's chief executive "has the right to / vote" shares "currently owned or / subsequently acquired by the DAFs", not / those given by the chief executive or family / members or affiliates. The board may / designate another proxyholder. / Pages 293, 294, 298 to 300	46	
+foot	source line	Source: Anthropic, PBC, prospectus (Form 424(b)(4)), Nov. 18, 2026, pages 15 to 302. Counts of shares outstanding after the offering and the concurrent private placement, without the underwriters' option to buy more; the ownership table as of Sept. 30, 2026. Bar heights to scale; the one Class F share drawn as a line. Highlight added.	P-date P-count-all P-option P-table-date P-fifty-election P-none	110,2858,2836,2934	Source: Anthropic, PBC, prospectus (Form 424(b)(4)), Nov. 18, 2026, pages 15 to 302. Counts of shares outstanding after the offering and the concurrent private placement, without / the underwriters' option to buy more; the ownership table as of Sept. 30, 2026. Bar heights to scale; the one Class F share drawn as a line. Highlight added.	32	

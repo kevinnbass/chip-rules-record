@@ -1,0 +1,17 @@
+string_id	kind	text	rests_on	highlighted
+headline	headline	Anthropic will issue one Class E share for each share an employee pledges to donate.	P-pledged P-issued	
+left-head	column head	WHAT COXON SAID	J-vote V-title	
+left-sub	column sub-head	Jacob Coxon on Jubilee, YouTube, Dec. 4, 2026	V-title V-date	
+left-who	who	Coxon "had worked at Anthropic for four months" (IBTimes, Sept. 10, 2026).	I-four I-date P-date	
+left-lead	lead-in	Of "a employee board seat or like seat on a trust", at 19:18:	J-seat J-vote	
+left-quote	quote	"the vote is in proportion to how much of your equity you've promised to donate to charity. So the more you promise to donate your equity, the more vote you have in the say of the company."	J-vote	the more you promise to donate your equity, the more vote you have
+right-head	column head	WHAT THE PROSPECTUS SAYS	P-pledged	
+right-sub	column sub-head	Anthropic's prospectus, Nov. 18, 2026	P-date P-heading	
+r1-lead	lead-in	To be issued to employees:	P-issued	
+r1-page	page	Page 259	P-pledged	
+r1-quote	quote	"(ii) one share of Class E common stock for each share of Class A common stock that such employee has pledged to donate through our donation matching program, or any similar program we may establish in the future."	P-pledged P-issued	for each share of Class A common stock that such employee has pledged to donate
+r1-other	lead-in	Item (i): "one share of Class E common stock for each six months of employment completed with us".	P-tenure P-issued	
+r2-lead	lead-in	What the Class E vote covers:	P-matters	
+r2-page	page	Page 258	P-matters	
+r2-quote	quote	"Our Class E common stock will not have any right to vote except on certain specified matters (or as otherwise required by law): the nomination or proposed removal of the Specified Class T Director or a change in the director designated as the Specified Class T Director (in circumstances where our NGC does not concur with the LTBT's proposed action) and certain proposals to amend the terms of the LTBT and the rights of our Class T common stock or to redeem our Class T common stock."	P-matters	will not have any right to vote except on certain specified matters
+foot	source line	Sources: Jubilee, YouTube, Dec. 4, 2026, automatic captions at 19:18; IBTimes, Sept. 10, 2026; Anthropic, PBC, prospectus (Form 424(b)(4)), Nov. 18, 2026, pages 258 and 259. LTBT: the Long-Term Benefit Trust. NGC: the board's nominating and corporate governance committee. Highlights added.	V-title V-date J-vote I-date P-date P-pledged P-matters P-ltbt P-ngc	

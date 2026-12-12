@@ -1,0 +1,13 @@
+P-none-asof: the date and assumptions of that count
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 302
+Where: lines 29187 to 29188 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+•30,000,000,000 shares are designated as Class E common stock (the “Class E common stock”); and
+•30,000,000,000 shares are designated as preferred stock.
+As of September 30, 2026, assuming the Preferred Stock Conversion, Convertible Notes Conversion, Class F
+Stock Issuance, Initial Public Benefit Issuance, and RSU Settlement occurred as of such date, there were
+6,626,752,642 shares of our Class A common stock outstanding, held by 4,786 stockholders of record,
+5,323,285,271 shares of our Class N common stock outstanding, held by 81 stockholders of record, one share of

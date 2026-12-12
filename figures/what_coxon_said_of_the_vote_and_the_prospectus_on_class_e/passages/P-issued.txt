@@ -1,0 +1,15 @@
+P-issued: the list the pledge sentence is item (ii) of: what Class E is issued for
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 259
+Where: lines 23340 to 23343 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+common stock (subject to a quorum of a majority of outstanding Class E common stock).
+Our amended and restated certificate of incorporation, which will become effective immediately prior to the
+completion of this offering, will authorize Class E common stock, which will be issued to our employees as
+follows: (i) one share of Class E common stock for each six months of employment completed with us and (ii)
+one share of Class E common stock for each share of Class A common stock that such employee has pledged to
+donate through our donation matching program, or any similar program we may establish in the future. The
+timing for issuing Class E common stock will be determined after the completion of this offering. Our co-
+founders will not receive any shares of Class E common stock, and to the extent that a holder of Class E

@@ -1,0 +1,16 @@
+P-F-end: how the Class F share ends
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 256
+Where: lines 23188 to 23192 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+until the tenth anniversary of the completion of this offering. We refer to our seven co-founders and any
+successors in the Founder LLC as “Continuing Founders.”
+When there have been fewer than three Continuing Founders (not including any successor member who is a
+“Non-Qualifying Member” as defined in the Founder LLC Agreement) for 90 consecutive calendar days, a 450-
+day transition period will commence (the “Class F Transition Period”). Upon completion of the Class F
+Transition Period, all of our Class F common stock and Class E common stock then issued and outstanding will
+be redeemed by us for no consideration and certain other governance changes will take effect.
+Regardless of the length of time that has elapsed since the completion of this offering or the circumstances that
+resulted in the removal of a Continuing Founder, one or more successor members may be admitted to the

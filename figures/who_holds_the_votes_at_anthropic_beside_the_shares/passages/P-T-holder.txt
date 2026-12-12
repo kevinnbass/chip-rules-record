@@ -1,0 +1,12 @@
+P-T-holder: who holds Class T (note 10 to the ownership table)
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 301
+Where: lines 29132 to 29132 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+stock options exercisable within 60 days of September 30, 2026, and (iii) 1,438,050 shares of Class A common stock issuable upon settlement of RSUs for which the service-based
+vesting condition will be satisfied within 60 days of September 30, 2026.
+(10)Consists of one share of Class T common stock held of record by the LTBT.
+(11)Consists of one share of Class F common stock held of record by the Founder LLC.
+(12)Consists of (i) 241,348,140 shares of Class A common stock held of record by Mr. Brown or by trusts over which Mr. Brown exercises investment or voting control, (ii) 2,185,400

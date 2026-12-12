@@ -1,0 +1,11 @@
+P-count-F: Class F shares after the offering
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 21
+Where: lines 2159 to 2166 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+Class F common stock to be outstanding after
+this offering and the concurrent private
+placement
+1 share

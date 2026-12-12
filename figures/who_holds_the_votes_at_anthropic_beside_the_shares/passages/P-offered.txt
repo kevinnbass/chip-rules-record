@@ -1,0 +1,13 @@
+P-offered: shares issued in the offering and the private placement
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 298
+Where: lines 27374 to 27375 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+Issuance, and the RSU Settlement).
+We have based our calculation of the percentage of beneficial ownership after this offering and the concurrent
+private placement on 956,351,354 shares of our Class A common stock issued by us in this offering, 313,253,007
+shares of our Class N common stock issued by us in the concurrent private placement, and one share of our
+Class F common stock issued to the Founder LLC in connection with this offering, and 6,626,752,642 shares of
+our Class A common stock, 5,323,285,271 shares of our Class N common stock, and one share of our Class T

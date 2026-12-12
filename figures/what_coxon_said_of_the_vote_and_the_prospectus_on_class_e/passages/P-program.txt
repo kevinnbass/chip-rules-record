@@ -1,0 +1,14 @@
+P-program: the donation matching program, its first description
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 150
+Where: lines 11607 to 11609 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+additional resources, and to make other business and operational decisions, in furtherance of the Company
+Purpose outside of, and in addition to, these equity contributions.
+In addition, we maintain a donation matching program through which employees can pledge a meaningful
+portion of their equity awards or equivalent cash proceeds to a donor-advised fund or other nonprofit
+organization, and we match those donations with shares of our Class N common stock. In the same way the
+Company Purpose defines how we direct our work as an organization, our donation matching program reflects
+a parallel commitment by our employees to direct the personal financial value created by that work toward the

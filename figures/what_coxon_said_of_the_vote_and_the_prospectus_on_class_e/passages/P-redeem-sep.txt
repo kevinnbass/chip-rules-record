@@ -1,0 +1,13 @@
+P-redeem-sep: what happens to Class E when an employee leaves
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 259
+Where: lines 23348 to 23349 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+common stock later serves as a successor to any co-founder’s interest in the Founder LLC, that holder will not
+be able to vote any Class E common stock they hold during the period of such service.
+Following an employee’s separation from employment with us other than for cause, one-half of such employee’s
+then-outstanding shares of Class E common stock will be automatically redeemed by us annually, and all of
+such employee’s shares will be automatically redeemed upon such employee’s death, incapacity, termination for
+cause, or commencement of service with a direct competitor. All shares of Class E common stock will also be

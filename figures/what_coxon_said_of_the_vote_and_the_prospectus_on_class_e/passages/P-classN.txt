@@ -1,0 +1,13 @@
+P-classN: the class the company matches donations with: no vote
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 303
+Where: lines 29626 to 29627 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+held on all matters submitted to a vote of stockholders generally, including the election of the directors
+other than the Class T directors.
+•Class N common stock. Holders of our Class N common stock are not entitled to vote on any matter
+that is submitted to a vote of stockholders, except as otherwise required by law, such as certain
+amendments to our amended and restated certificate of incorporation that would adversely affect the
+powers, preferences, or special rights of our Class N common stock without so adversely affecting our

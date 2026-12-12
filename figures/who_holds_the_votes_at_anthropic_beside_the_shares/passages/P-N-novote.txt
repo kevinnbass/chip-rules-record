@@ -1,0 +1,14 @@
+P-N-novote: the Class N vote (the table of the classes)
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 17
+Where: lines 1571 to 1577 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+Not entitled to vote
+except as required
+by law, in which
+case our Class N
+common stock will
+have one vote per
+share

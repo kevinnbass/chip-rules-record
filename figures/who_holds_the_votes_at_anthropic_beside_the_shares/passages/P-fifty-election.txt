@@ -1,0 +1,14 @@
+P-fifty-election: the Class F vote, the directors it elects
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 15
+Where: lines 1406 to 1408 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+special class of our common stock, to a limited liability company of which our seven co-founders will initially be
+the sole members (the “Founder LLC”).
+Our Class F common stock will be entitled to an aggregate number of votes that equals 50.1% of the total voting
+power of our outstanding shares of capital stock with respect to matters submitted to stockholders generally,
+including the election of our directors other than the Class T directors.
+Board Governance
+Decisions regarding our business and affairs are made by our board of directors. Immediately prior to the

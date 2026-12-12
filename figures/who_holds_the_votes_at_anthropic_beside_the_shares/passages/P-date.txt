@@ -1,0 +1,7 @@
+P-date: the date the cover prints (the cover has no page number)
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Where: lines 348 to 348 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+Prospectus dated November 18, 2026

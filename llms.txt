@@ -24,6 +24,9 @@
 - [figures/match_act_in_the_defense_bill/REPRODUCE.md](figures/match_act_in_the_defense_bill/REPRODUCE.md): The MATCH Act, text by text
 - [figures/three_chip_acts_in_the_defense_bill/REPRODUCE.md](figures/three_chip_acts_in_the_defense_bill/REPRODUCE.md): Three chip bills, one defense bill
 - [figures/one_pledged_share_in_anthropics_filings/REPRODUCE.md](figures/one_pledged_share_in_anthropics_filings/REPRODUCE.md): One pledged share, in Anthropic's own filings
+- [figures/who_holds_the_votes_at_anthropic_beside_the_shares/REPRODUCE.md](figures/who_holds_the_votes_at_anthropic_beside_the_shares/REPRODUCE.md): Who holds the votes at Anthropic, beside who holds the shares
+- [figures/anthropic_holders_votes_beside_shares/REPRODUCE.md](figures/anthropic_holders_votes_beside_shares/REPRODUCE.md): Anthropic's principal and selling stockholders: the votes beside the shares
+- [figures/what_coxon_said_of_the_vote_and_the_prospectus_on_class_e/REPRODUCE.md](figures/what_coxon_said_of_the_vote_and_the_prospectus_on_class_e/REPRODUCE.md): What Jacob Coxon said of the vote, beside the prospectus on Class E stock
 
 ## Claims checked
 - [claims_checked/INDEX.md](claims_checked/INDEX.md): the eight claims and their verdicts

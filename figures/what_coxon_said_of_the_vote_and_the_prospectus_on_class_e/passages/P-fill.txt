@@ -1,0 +1,13 @@
+P-fill: the vacant seat is a Class T seat
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 265
+Where: lines 24040 to 24041 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+will have the authority to elect and remove the remaining three directors, who will initially be Dr.
+Amodei, Ms. Amodei, and Ms. Razavi.
+Following the completion of this offering, the LTBT intends to fill the vacant Class T director seat once a
+candidate is identified, which would result in four Class T directors and a full board of seven directors.
+With respect to tie votes, in general the affirmative vote of a majority of the directors present at a meeting (at
+which a quorum is present) is required for an act of our board of directors. If the directors present at a meeting

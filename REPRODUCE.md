@@ -194,6 +194,42 @@ Its last line:
 reproduce: PASS
 ```
 
+## Who holds the votes at Anthropic, beside who holds the shares
+
+```sh
+(cd figures/who_holds_the_votes_at_anthropic_beside_the_shares && python3 -I -B build/reproduce.py --out ../rebuilt_who_holds_the_votes_at_anthropic_beside_the_shares --fonts /usr/share/fonts/opentype/inter)
+```
+
+Its last line:
+
+```text
+reproduce: PASS
+```
+
+## Anthropic's principal and selling stockholders: the votes beside the shares
+
+```sh
+(cd figures/anthropic_holders_votes_beside_shares && python3 -I -B build/reproduce.py --out ../rebuilt_anthropic_holders_votes_beside_shares --fonts /usr/share/fonts/opentype/inter)
+```
+
+Its last line:
+
+```text
+reproduce: PASS
+```
+
+## What Jacob Coxon said of the vote, beside the prospectus on Class E stock
+
+```sh
+(cd figures/what_coxon_said_of_the_vote_and_the_prospectus_on_class_e && python3 -I -B build/reproduce.py --out ../rebuilt_what_coxon_said_of_the_vote_and_the_prospectus_on_class_e --fonts /usr/share/fonts/opentype/inter)
+```
+
+Its last line:
+
+```text
+reproduce: PASS
+```
+
 ## Jen Easterly on CBS, and what CISA did (a posted text with its references)
 
 Nothing is drawn; every quotation is found again.

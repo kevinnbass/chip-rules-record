@@ -1,0 +1,11 @@
+J-seat: what the vote is a vote on, in the words just before it
+Source: YouTube's automatic English captions (kind "asr") of the Jubilee video "20 People Ask Anthropic Insider Anything (ft. Jacob Coxon)"; timed text, one cue per line of speech, no speaker names
+https://www.youtube.com/watch?v=su7u4Ign1H8
+Where: cues 0:19:07 to 0:19:16 of the caption file (times in the video; build/fold.py)
+Whose words: the speaker answering the questions in the video (the guest, Jacob Coxon; the captions name no speaker)
+
+0:19:07  like so they have a employee board seat
+0:19:10  or like seat on a trust. So that means
+0:19:12  the employees control uh some ownership
+0:19:14  over the decision-making of the company.
+0:19:16  The employees can like vote for it. But

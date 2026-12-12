@@ -1,0 +1,13 @@
+P-classT: what Class T elects
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 253
+Where: lines 23009 to 23010 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+of our board of directors pursuant to Delaware law, a majority of whom are elected by the LTBT.
+Election and Removal of Directors
+As the sole holder of Class T common stock, the LTBT generally has the authority to elect and remove the Class
+T directors, who together will constitute a majority of the authorized members of our board of directors. Our
+Class T common stock will not vote on the election or removal of directors elected by the holders of our Class A
+common stock and Class F common stock, who will be elected or removed solely by the holders of Class A

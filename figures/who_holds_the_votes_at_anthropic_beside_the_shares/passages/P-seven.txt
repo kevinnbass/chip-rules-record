@@ -1,0 +1,10 @@
+P-seven: who is in the Founder LLC
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 300
+Where: lines 29071 to 29071 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+††We expect that our seven co-founders, including Dr. Amodei and Ms. Amodei, will enter into the Founder LLC Agreement shortly before the completion of this offering. The
+Founder LLC Agreement will provide that the share of Class F common stock will be voted, consented, or not consented, in the manner determined by a vote of the Continuing
+Founders as prescribed by the Founder LLC Agreement, with each Continuing Founder entitled to one vote. With respect to each of our co-founders, the voting power percentage

@@ -1,0 +1,12 @@
+P-note2-discretion: note (2) to the ownership table: the third form of the discretion wording
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 300
+Where: lines 29083 to 29083 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+more information, see the sections titled “Our Governance Structure and Its Goals—Founder Voting Structure” and “—Our Co-Founders.”
+(2)Dr. Amodei has entered into the Voting Proxy Agreements with the DAFs (as further described elsewhere in this prospectus), pursuant to which Dr. Amodei has the authority (and
+irrevocable proxy) to direct the vote and vote certain shares of Class A common stock held by the DAFs, at his discretion on all matters to be voted upon by stockholders.
+(3)Consists of (i) 238,319,540 shares of Class A common stock held of record by Ms. Amodei or by trusts over which Ms. Amodei exercises investment or voting control, (ii) 2,185,400
+shares of Class A common stock subject to stock options exercisable within 60 days of September 30, 2026, (iii) 130,550 shares of Class A common stock subject to stock options

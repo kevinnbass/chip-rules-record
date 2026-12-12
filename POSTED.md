@@ -20,4 +20,8 @@ No figure in this repository has been posted yet. When one is, its row gains the
 | match_act_in_the_defense_bill | `5b50fea5f1fc5aa53dcddaf0899912a28e6a1c797f102b8d8dc23f7830868e78` | not yet |
 | three_chip_acts_in_the_defense_bill | `ba75eaffea5d3a24a4281b3ac115b31cab7f89fc527edb65c42e0431da4bd7ab` | not yet |
 | one_pledged_share_in_anthropics_filings | `de877ced63ee7316c734e6edcf444d64ef61b2b32637cf884bee55021eff0ab0` | not yet |
+| who_holds_the_votes_at_anthropic_beside_the_shares | `bf9e4cbcdaa9dbbffda84dbb4f69eb255b01e4cbdd9040a14ce82f0375a1f8f5` | not yet |
+| who_holds_the_votes_at_anthropic_beside_the_shares (`figure_b.png`) | `0297ef4edd44a8e1827df4bb5a89465146a491f5d55b158663fc15f9290e226c` | not yet |
+| anthropic_holders_votes_beside_shares | `a0f75923217b4af5bff387c2b397657aa94df79c910277eb36acc094092d5b03` | not yet |
+| what_coxon_said_of_the_vote_and_the_prospectus_on_class_e | `89900e6a85244dcb28491d9160fe1d90d46b4d44f7f50f3d5ab9e1fc08c78dbd` | not yet |
 | resident-examiners-and-the-1918-commissar-order (`card.png`) | `e7a0612a2cb44c5e0bd7f1473fbc6fdbf9d21f57bd022220e147411b5889a576` | not yet |

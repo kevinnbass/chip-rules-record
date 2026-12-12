@@ -1,0 +1,13 @@
+J-vote: the left column
+Source: YouTube's automatic English captions (kind "asr") of the Jubilee video "20 People Ask Anthropic Insider Anything (ft. Jacob Coxon)"; timed text, one cue per line of speech, no speaker names
+https://www.youtube.com/watch?v=su7u4Ign1H8
+Where: cues 0:19:18 to 0:19:29 of the caption file (times in the video; build/fold.py)
+Whose words: the speaker answering the questions in the video (the guest, Jacob Coxon; the captions name no speaker)
+
+0:19:18  the vote is in proportion to how much of
+0:19:20  your equity
+0:19:22  you've promised to donate to charity.
+0:19:25  So the more you promise to donate your
+0:19:27  equity,
+0:19:28  the more vote you have in the say of the
+0:19:29  company. And this is just a more

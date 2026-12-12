@@ -1,0 +1,13 @@
+P-funds: the two funds
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 293
+Where: lines 27151 to 27152 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+for an aggregate purchase price of $156,716,898.
+Irrevocable Proxy Agreements
+We are party to certain irrevocable proxy agreements with Daffy Charitable Fund and Dechomai Asset Trust
+(such entities, “DAFs”), dated as of October 6, 2025 and December 20, 2024, respectively (together, “Voting
+Proxy Agreements”). Each of the DAFs has entered into a master donation agreement with us pursuant to which
+the DAFs may from time to time receive donations of shares directly from us or from one or more of our

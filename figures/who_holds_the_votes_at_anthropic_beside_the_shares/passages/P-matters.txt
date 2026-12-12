@@ -1,0 +1,16 @@
+P-matters: what Class E votes on
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 258
+Where: lines 23312 to 23316 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+described under “Certain Relationships and Related Person Transactions—Irrevocable Proxy Agreements.”
+Class E Common Stock
+Our Class E common stock will not have any right to vote except on certain specified matters (or as otherwise
+required by law): the nomination or proposed removal of the Specified Class T Director or a change in the
+director designated as the Specified Class T Director (in circumstances where our NGC does not concur with the
+LTBT’s proposed action) and certain proposals to amend the terms of the LTBT and the rights of our Class T
+common stock or to redeem our Class T common stock.
+When voting upon a proposal to nominate or remove the Specified Class T Director or a change in the director
+designated as the Specified Class T Director (in circumstances where our NGC does not concur with the LTBT’s

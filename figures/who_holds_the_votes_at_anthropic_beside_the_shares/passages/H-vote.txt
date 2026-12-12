@@ -1,0 +1,10 @@
+H-vote: the vote (Exhibit 10.13, section 1.1.1)
+Source: Irrevocable Proxy Agreement among Anthropic, PBC, Dechomai Asset Trust and the Proxyholder, dated as of 12/20/2024 (Exhibit 10.13 to the Form S-1 filed Oct. 26, 2026)
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit1013-sx1.htm
+Where: lines 23 to 23 of the page with its tags removed (build/fold.py)
+Whose words: the agreement's (Anthropic, the fund and the Proxyholder)
+
+ARTICLE 1 IRREVOCABLE PROXY
+1.1    Scope of Proxy.
+1.1.1    Stockholder agrees that the Proxyholder shall have the sole right to vote the Shares, as the Proxyholder determines in his or her sole and absolute discretion (including for any reason or no reason), on all matters submitted to a vote of stockholders of the Corporation at a meeting of stockholders or through any action by consent of stockholders (whether of any particular stockholder(s), any individual class or series of stock, of multiple classes or series of stock voting together and whether sought on contractual matters or on consents or votes of the stockholders); provided that, as and when
+1

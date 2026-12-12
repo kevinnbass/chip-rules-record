@@ -1,0 +1,26 @@
+P-ceo-total: the table adds the row into the chief executive's Total of Class A before the offering
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 299
+Where: lines 27696 to 27782 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+Shares subject to voting
+proxies(2)
+4,621,120
+*
+—
+—
+—
+—
+*
+—
+4,621,120
+*
+—
+—
+—
+—
+*
+Total
+245,259,100

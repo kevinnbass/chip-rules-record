@@ -1,0 +1,10 @@
+P-N-names: the two holders, named
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 121
+Where: lines 9704 to 9704 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+common stock converts into Class A common stock upon transfer to an unaffiliated third party, these shares
+could also become significant to the voting power of our Class A common stock following any such transfer.
+Amazon and Google will hold 1,936,452,353 and 1,654,477,818 shares of our Class N common stock,

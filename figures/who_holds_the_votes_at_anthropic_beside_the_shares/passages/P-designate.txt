@@ -1,0 +1,13 @@
+P-designate: the board may designate another proxyholder
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 294
+Where: lines 27170 to 27171 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+in his sole and absolute discretion; provided, however, that any shares of our voting securities held by the DAFs
+as a result of a stock transfer or donation by our Chief Executive Officer or any of such officer’s family members
+or affiliates will not be considered Voting Shares for purposes of the Voting Proxy Agreements. Our board of
+directors may, from time to time, designate certain other individuals as the proxyholder subject to the terms set
+forth in the Voting Proxy Agreements.
+Employment Arrangements with Immediate Family Members of Our

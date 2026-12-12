@@ -1,0 +1,13 @@
+P-holders: holders of record before the offering
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 302
+Where: lines 29189 to 29190 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+As of September 30, 2026, assuming the Preferred Stock Conversion, Convertible Notes Conversion, Class F
+Stock Issuance, Initial Public Benefit Issuance, and RSU Settlement occurred as of such date, there were
+6,626,752,642 shares of our Class A common stock outstanding, held by 4,786 stockholders of record,
+5,323,285,271 shares of our Class N common stock outstanding, held by 81 stockholders of record, one share of
+our Class T common stock outstanding, held by one stockholder of record, one share of our Class F common
+stock outstanding, held by one stockholder of record, and no shares of our Class E common stock or preferred

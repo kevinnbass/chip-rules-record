@@ -1,0 +1,7 @@
+V-date: the publication time the page carries (Pacific time)
+Source: The YouTube watch page of the same video, channel Jubilee (its title, publication date and chapter list)
+https://www.youtube.com/watch?v=su7u4Ign1H8
+Where: line 20 of the page as saved (build/fold.py)
+Whose words: Jubilee's (the video page)
+
+"publishDate":"2026-12-04T09:00:30-08:00"

@@ -1,0 +1,13 @@
+P-beneficial: how the ownership table counts options
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 298
+Where: lines 27380 to 27381 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+common stock, outstanding immediately after the completion of this offering and the concurrent private
+placement, assuming no exercise of the underwriters’ option to purchase up to an additional 147,000,000
+shares of our Class A common stock from us. We have deemed shares of our Class A common stock subject to
+stock options that are currently exercisable or exercisable within 60 days of September 30, 2026 or issuable
+pursuant to RSUs which are subject to vesting and settlement conditions expected to occur within 60 days of
+September 30, 2026 (assuming the satisfaction of the performance-based and service-based vesting conditions)

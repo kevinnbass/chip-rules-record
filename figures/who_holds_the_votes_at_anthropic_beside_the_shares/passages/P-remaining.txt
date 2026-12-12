@@ -1,0 +1,13 @@
+P-remaining: who elects the directors other than the Class T directors
+Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Printed page: 265
+Where: lines 24037 to 24038 of the page with its tags removed (build/fold.py)
+Whose words: Anthropic's (its prospectus)
+
+The initial Class T directors will be Mr. Hastings, Dr. Narasimhan, Mr. Liddell, and one vacancy. Mr.
+Liddell will serve as the Specified Class T Director.
+•The holders of our Class A common stock and Class F common stock, voting together as a single class,
+will have the authority to elect and remove the remaining three directors, who will initially be Dr.
+Amodei, Ms. Amodei, and Ms. Razavi.
+Following the completion of this offering, the LTBT intends to fill the vacant Class T director seat once a

@@ -1,0 +1,8 @@
+J-inspiring: how the speaker judges it, a few seconds later
+Source: YouTube's automatic English captions (kind "asr") of the Jubilee video "20 People Ask Anthropic Insider Anything (ft. Jacob Coxon)"; timed text, one cue per line of speech, no speaker names
+https://www.youtube.com/watch?v=su7u4Ign1H8
+Where: cues 0:19:42 to 0:19:44 of the caption file (times in the video; build/fold.py)
+Whose words: the speaker answering the questions in the video (the guest, Jacob Coxon; the captions name no speaker)
+
+0:19:42  In a way that is both kind of inspiring
+0:19:44  and also like very dangerous because

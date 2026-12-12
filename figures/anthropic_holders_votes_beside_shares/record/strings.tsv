@@ -1,0 +1,70 @@
+string_id	kind	text	rests_on	highlighted	view	read_from
+headline	headline	One share carries 50.1% of the votes. Each co-founder's Class A shares: 1.6%.	R-12 R-01 R-04 R-13 R-14 R-15 R-16 R-17 N-11 N-dagger		main	record/facts.tsv, the facts named in rests_on
+sub	sub-head	Anthropic's prospectus. Votes "on matters submitted to stockholders generally". The share is the Founder LLC's; its members, by page 256: "Our seven co-founders will initially be the sole members."	N-dagger-para N-11 P-heading P-members		main	record/facts.tsv, the facts named in rests_on
+head-name	column head	Holder	P-heading		both	record/facts.tsv, the facts named in rests_on
+head-offered	column head	Offered	P-colhead		both	record/facts.tsv, the facts named in rests_on
+head-shares	column head	Shares after	R-12 P-basis		both	record/facts.tsv, the facts named in rests_on
+head-votes	column head	% of total voting power after the offering	N-dagger		both	record/facts.tsv, the facts named in rests_on
+h01-name	holder	Founder LLC	R-12		both	record/facts.tsv, the facts named in rests_on
+h01-offered	offered	—	R-12		both	record/facts.tsv, the facts named in rests_on
+h01-shares	shares	1 share, Class F	R-12		both	record/facts.tsv, the facts named in rests_on
+h01-votes	votes	50.1%	R-12		both	record/facts.tsv, the facts named in rests_on
+h02-name	holder	Tom Brown	R-13		both	record/facts.tsv, the facts named in rests_on
+h02-offered	offered	3,378,378	R-13		both	record/facts.tsv, the facts named in rests_on
+h02-shares	shares	240,794,662	R-13		both	record/facts.tsv, the facts named in rests_on
+h02-votes	votes	1.6%	R-13		both	record/facts.tsv, the facts named in rests_on
+h03-name	holder	Sam McCandlish	R-16		both	record/facts.tsv, the facts named in rests_on
+h03-offered	offered	3,378,378	R-16		both	record/facts.tsv, the facts named in rests_on
+h03-shares	shares	240,005,472	R-16		both	record/facts.tsv, the facts named in rests_on
+h03-votes	votes	1.6%	R-16		both	record/facts.tsv, the facts named in rests_on
+h04-name	holder	Christopher Olah	R-17		both	record/facts.tsv, the facts named in rests_on
+h04-offered	offered	3,378,378	R-17		both	record/facts.tsv, the facts named in rests_on
+h04-shares	shares	239,504,042	R-17		both	record/facts.tsv, the facts named in rests_on
+h04-votes	votes	1.6%	R-17		both	record/facts.tsv, the facts named in rests_on
+h05-name	holder	Jared Kaplan	R-15		both	record/facts.tsv, the facts named in rests_on
+h05-offered	offered	3,378,378	R-15		both	record/facts.tsv, the facts named in rests_on
+h05-shares	shares	238,972,792	R-15		both	record/facts.tsv, the facts named in rests_on
+h05-votes	votes	1.6%	R-15		both	record/facts.tsv, the facts named in rests_on
+h06-name	holder	Jack Clark	R-14		both	record/facts.tsv, the facts named in rests_on
+h06-offered	offered	3,378,378	R-14		both	record/facts.tsv, the facts named in rests_on
+h06-shares	shares	238,893,462	R-14		both	record/facts.tsv, the facts named in rests_on
+h06-votes	votes	1.6%	R-14		both	record/facts.tsv, the facts named in rests_on
+h07-name	holder	Daniela Amodei	R-04		both	record/facts.tsv, the facts named in rests_on
+h07-offered	offered	3,378,378	R-04		both	record/facts.tsv, the facts named in rests_on
+h07-shares	shares	238,030,562	R-04		both	record/facts.tsv, the facts named in rests_on
+h07-votes	votes	1.6%	R-04		both	record/facts.tsv, the facts named in rests_on
+h08-name	holder	Dario Amodei	R-01		both	record/facts.tsv, the facts named in rests_on
+h08-offered	offered	3,378,378	R-01		both	record/facts.tsv, the facts named in rests_on
+h08-shares	shares	237,259,602	R-01		both	record/facts.tsv, the facts named in rests_on
+h08-votes	votes	1.6%	R-01		both	record/facts.tsv, the facts named in rests_on
+h09-name	holder	Krishna Rao	R-05		both	record/facts.tsv, the facts named in rests_on
+h09-offered	offered	—	R-05		both	record/facts.tsv, the facts named in rests_on
+h09-shares	shares	9,497,900	R-05		both	record/facts.tsv, the facts named in rests_on
+h09-votes	votes	less than 1%	R-05 N-star		both	record/facts.tsv, the facts named in rests_on
+h10-name	holder	Vas Narasimhan	R-08		both	record/facts.tsv, the facts named in rests_on
+h10-offered	offered	—	R-08		both	record/facts.tsv, the facts named in rests_on
+h10-shares	shares	176,050	R-08		both	record/facts.tsv, the facts named in rests_on
+h10-votes	votes	less than 1%	R-08 N-star		both	record/facts.tsv, the facts named in rests_on
+h11-name	holder	Reed Hastings	R-06		both	record/facts.tsv, the facts named in rests_on
+h11-offered	offered	—	R-06		both	record/facts.tsv, the facts named in rests_on
+h11-shares	shares	9,410	R-06		both	record/facts.tsv, the facts named in rests_on
+h11-votes	votes	less than 1%	R-06 N-star		both	record/facts.tsv, the facts named in rests_on
+h12-name	holder	Christopher Liddell	R-07		both	record/facts.tsv, the facts named in rests_on
+h12-offered	offered	—	R-07		both	record/facts.tsv, the facts named in rests_on
+h12-shares	shares	9,410	R-07		both	record/facts.tsv, the facts named in rests_on
+h12-votes	votes	less than 1%	R-07 N-star		both	record/facts.tsv, the facts named in rests_on
+h13-name	holder	Long-Term Benefit Trust	R-11		both	record/facts.tsv, the facts named in rests_on
+h13-offered	offered	—	R-11		both	record/facts.tsv, the facts named in rests_on
+h13-shares	shares	1 share, Class T	R-11		both	record/facts.tsv, the facts named in rests_on
+h13-votes	votes	—	R-11		both	record/facts.tsv, the facts named in rests_on
+h14-name	holder	Yasmin Razavi	R-09		both	record/facts.tsv, the facts named in rests_on
+h14-offered	offered	—	R-09		both	record/facts.tsv, the facts named in rests_on
+h14-shares	shares	—	R-09		both	record/facts.tsv, the facts named in rests_on
+h14-votes	votes	—	R-09		both	record/facts.tsv, the facts named in rests_on
+fl-quote	quotation	"a fixed 50.1% of the voting power of our outstanding capital stock as of the applicable record date on matters submitted to stockholders generally"	N-dagger-para		both	record/facts.tsv, the facts named in rests_on
+fl-page	page	Page 299	N-dagger-para		both	record/facts.tsv, the facts named in rests_on
+cof-head	bracket	The seven co-founders, members of the Founder LLC. Each row "does not include the voting power of our Class F common stock held by the Founder LLC".	N-ddagger N-1 N-3 N-12 N-13 N-14 N-15 N-16		both	record/facts.tsv, the facts named in rests_on
+cof-page	page	Page 300	N-ddagger		both	record/facts.tsv, the facts named in rests_on
+lt-quote	quotation	Left out of the votes column. The Trust "generally has the authority to elect and remove the Class T directors, who together will constitute a majority of the authorized members of our board of directors".	N-dagger		both	record/facts.tsv, the facts named in rests_on
+lt-page	page	Page 299	N-dagger		both	record/facts.tsv, the facts named in rests_on
+foot	foot	Source: Anthropic, PBC, prospectus dated November 18, 2026 (Form 424(b)(4)), "Principal and Selling Stockholders", pages 298 to 301, "as of September 30, 2026", as adjusted for the offering and the concurrent private placement, with no exercise of the underwriters' option. Cells as printed; rows in this card's order, not the table's; * is "less than 1%"; Offered is the column "Shares of Class A Being Offered". The table lists the named executive officers, the directors, holders of more than 5% of a class of voting securities and the selling stockholders; other holders are not in it. It has no column for Class N stock. Not drawn: "Shares subject to voting proxies" and "Total", printed under Dario Amodei, and the row of all executive officers and directors as a group (7 persons). No row is added to another.	P-cover P-heading P-basis P-leadin P-5pct P-colhead N-star N-dagger N-16 R-02 R-03 R-10		main	record/facts.tsv, the facts named in rests_on

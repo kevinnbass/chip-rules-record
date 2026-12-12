@@ -1,4 +1,4 @@
-# The chip rules and what they cost: the record behind sixteen figures
+# The chip rules and what they cost: the record behind nineteen figures
 
 Figures on the U.S. export controls on chips and chipmaking tools, China's controls on minerals, and what each side's rules did, built from public records (the Federal Register, Census Bureau and China Customs statistics, company filings, government reports, published articles), with the records, sources, build scripts and checks to rebuild each figure. `chip-rules-record` is a working name.
 
@@ -140,6 +140,30 @@ A card that follows one share an Anthropic employee pledges to charity through s
 
 Record: 11 cells and 108 facts from 9 sources, each found again in its source; 67 drawn strings and marks and 88 statements, each tied to its cells, facts or strings. [REPRODUCE](figures/one_pledged_share_in_anthropics_filings/REPRODUCE.md) · [AUDIT](figures/one_pledged_share_in_anthropics_filings/AUDIT.md) · [LIMITS](figures/one_pledged_share_in_anthropics_filings/LIMITS.md)
 
+### Who holds the votes at Anthropic, beside who holds the shares
+
+![Who holds the votes at Anthropic, beside who holds the shares](figures/who_holds_the_votes_at_anthropic_beside_the_shares/figure.png)
+
+The card sets Anthropic's shares, class by class, beside its votes on matters submitted to stockholders generally, as Anthropic's prospectus (Form 424(b)(4), November 18, 2026) counts them after its offering, and names the classes and the one arrangement that stand outside that vote.
+
+Record: `record/facts.tsv`, `record/blocks.tsv` and `record/strings.tsv` hold every fact with its source and place and every string drawn; `elements.tsv` lists what is drawn and `claims.tsv` the statements; `build/check_figure.py` and `build/check_claims.py` check them, `build/requote.py` finds the quoted words again in the downloaded sources and `build/selftest.py` plants faults. [REPRODUCE](figures/who_holds_the_votes_at_anthropic_beside_the_shares/REPRODUCE.md) · [LIMITS](figures/who_holds_the_votes_at_anthropic_beside_the_shares/LIMITS.md)
+
+### Anthropic's principal and selling stockholders: the votes beside the shares
+
+![Anthropic's principal and selling stockholders: the votes beside the shares](figures/anthropic_holders_votes_beside_shares/figure.png)
+
+The card draws the table "Principal and Selling Stockholders" of Anthropic, PBC's prospectus (pages 298 to 301), one row a holder, ranked by the table's own voting power after the offering.
+
+Record: `record/facts.tsv`, `record/ownership_rows.tsv`, `record/ownership_notes.tsv` and `record/strings.tsv` hold every fact with its source and place and every string drawn; `elements.tsv` lists what is drawn and `claims.tsv` the statements; `build/check_figure.py` and `build/check_claims.py` check them, `build/requote.py` finds the quoted words again in the downloaded sources and `build/selftest.py` plants faults. [REPRODUCE](figures/anthropic_holders_votes_beside_shares/REPRODUCE.md) · [LIMITS](figures/anthropic_holders_votes_beside_shares/LIMITS.md)
+
+### What Jacob Coxon said of the vote, beside the prospectus on Class E stock
+
+![What Jacob Coxon said of the vote, beside the prospectus on Class E stock](figures/what_coxon_said_of_the_vote_and_the_prospectus_on_class_e/figure.png)
+
+The card sets what Jacob Coxon said in a Jubilee video published on YouTube on December 4, 2026 (from its automatic captions) beside two quotations from Anthropic's prospectus (November 18, 2026) on its Class E common stock.
+
+Record: `record/facts.tsv` and `record/strings.tsv` hold every fact with its source and place and every string drawn; `elements.tsv` lists what is drawn and `claims.tsv` the statements; `build/check_figure.py` and `build/check_claims.py` check them, `build/requote.py` finds the quoted words again in the downloaded sources and `build/selftest.py` plants faults. [REPRODUCE](figures/what_coxon_said_of_the_vote_and_the_prospectus_on_class_e/REPRODUCE.md) · [LIMITS](figures/what_coxon_said_of_the_vote_and_the_prospectus_on_class_e/LIMITS.md)
+
 ## Claims checked
 
 Eight sentences Chris McGuire published, each beside the public record: his words, the record's words, every source with address, date saved and sha256. [INDEX](claims_checked/INDEX.md)
@@ -178,11 +202,11 @@ Each figure's LIMITS.md says what its tables show, gives word for word the limit
 
 ## Layout
 
-- `figures/<slug>/`: one folder per figure, with its own REPRODUCE.md, AUDIT.md, LIMITS.md and MANIFEST.sha256; each REPRODUCE.md lists every file of its folder and what it is for.
+- `figures/<slug>/`: one folder per figure, with its own REPRODUCE.md, LIMITS.md and MANIFEST.sha256, and an AUDIT.md where a separate audit was written (the three cards on Anthropic's share classes have none); each REPRODUCE.md lists every file of its folder and what it is for.
 - `claims_checked/<nn_slug>/`: one folder per claim checked, with README.md, claims.tsv, sources.tsv, card.png and card_elements.tsv; `claims_checked/INDEX.md` lists them; `claims_checked/cards_build/` draws and checks the cards.
 - `references/<slug>/`: one folder per posted text, with its README.md (every sentence and the page it rests on), references.tsv, sources.tsv, passages/, tables/ (where a sentence rests on figures), REPRODUCE.md, AUDIT.md, LIMITS.md and MANIFEST.sha256.
 - `safe-ai-act/<slug>/`: one folder per card that sets a bill's text beside another document, with card.png, record/quotations.tsv, elements.tsv, claims.tsv, sources.tsv, build/, REPRODUCE.md, AUDIT.md, LIMITS.md and MANIFEST.sha256.
-- `sources/sources.tsv`: every source of every figure and claim page here (305 rows), with the figure or claim page that uses it, its public address, the date saved and the sha256 of the copy read.
+- `sources/sources.tsv`: every source of every figure and claim page here (313 rows), with the figure or claim page that uses it, its public address, the date saved and the sha256 of the copy read.
 - `MANIFEST.sha256`: sha256 and size of every file in this tree.
 
 Corrections are welcome as issues: name the figure, and the drawn string (`elements.tsv`) or the record row.
