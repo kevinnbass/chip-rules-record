@@ -1,4 +1,4 @@
-# The chip rules and what they cost: the record behind twenty-six figures
+# The chip rules and what they cost: the record behind twenty-seven figures
 
 Figures on the U.S. export controls on chips and chipmaking tools, China's controls on minerals, and what each side's rules did, built from public records (the Federal Register, Census Bureau and China Customs statistics, company filings, government reports, published articles), with the records, sources, build scripts and checks to rebuild each figure. `chip-rules-record` is a working name.
 
@@ -11,6 +11,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 - [llms.txt](llms.txt): a short index of this repository
 
 ## Figures
+
+### Rep. Bill Foster's next bill: "licenses to operate advanced GPUs"
+
+![Rep. Bill Foster's next bill: a license to operate a GPU](figures/foster_next_bill_a_license_to_operate_a_gpu/CARD.png)
+
+The chip bill that the House passed 331 to 0 says on page 15 that its section on chip security does not ask for a kill switch. Rep. Bill Foster, who calls it "my bill", told MIT Technology Review six weeks earlier that he wants stricter legislation in the new year: a license to operate an advanced GPU, checked before it can connect. In May 2025 he had told Reuters about chips that do not boot without a license. The page has the three papers word for word.
+
+Folder: [figures/foster_next_bill_a_license_to_operate_a_gpu/](figures/foster_next_bill_a_license_to_operate_a_gpu/) · [LIMITS](figures/foster_next_bill_a_license_to_operate_a_gpu/LIMITS.md)
 
 ### One bill, both halves: no new AI data centers in America, and no AI chips for any country without comparable laws
 

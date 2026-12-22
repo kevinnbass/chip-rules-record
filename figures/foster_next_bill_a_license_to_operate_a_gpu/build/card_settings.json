@@ -1,0 +1,37 @@
+{
+ "card": {
+  "title": [],
+  "foot": [
+   "MIT Technology Review, Nov. 12, 2026, on its interview with Rep. Foster.",
+   "No text of the bill yet."
+  ]
+ },
+ "picture": {
+  "kind": "halves",
+  "table": "card",
+  "tables": [
+   "card"
+  ],
+  "over": "words_over_the_cut",
+  "more": "small_words",
+  "label": "label",
+  "high": 2940,
+  "beside": false,
+  "halves": [
+   {
+    "half": "1",
+    "cuts": [
+     "CUT_bill"
+    ]
+   },
+   {
+    "half": "2",
+    "cuts": [
+     "CUT_article"
+    ],
+    "size": 152,
+    "tone": "emphasis"
+   }
+  ]
+ }
+}

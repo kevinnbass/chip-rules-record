@@ -1,0 +1,5 @@
+
+The chip bill, passed 331 to 0, page 15: No kill switch in this one. “may hinder the capability or functionality of a covered integrated circuit product, such as a kill switch or geofencing mechanism”
+Bill Foster’s next bill, for the new year: A license to operate advanced GPUs. “The new rule would require licenses to operate advanced GPUs, and before a GPU could connect, its valid license would need to be verified.”
+MIT Technology Review, Nov. 12, 2026, on its interview with Rep. Foster.
+No text of the bill yet.

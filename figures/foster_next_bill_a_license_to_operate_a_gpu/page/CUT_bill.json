@@ -1,0 +1,25 @@
+{
+ "sha256": "4abd1f5a405bc583b55a337b741572501e1709078fce7f2fc949bacc5136eea1",
+ "document": "S. 6088, Export Controls Modernization Act of 2026, as passed by both houses, page 15",
+ "box": [
+  2352,
+  2799,
+  6258,
+  3514
+ ],
+ "pad": 34,
+ "page": 15,
+ "words": "(c) R ULES OF C ONSTRUCTION .—Nothing in this section may be construed to direct the Under Secretary— (1) to require any chip security mechanisms that— (A) may hinder the capability or functionality of a covered integrated circuit product, such as a kill switch or geofencing mechanism; or",
+ "marked_words": "such as a kill switch",
+ "marks": [
+  [
+   2597,
+   514,
+   3861,
+   634
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf",
+ "page_sha256": "3208ea0aa99ed0724ed432de73f2ebeaebae62a6f3b8cc55af510b235e719e9d",
+ "how": "Whole words of page 15, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

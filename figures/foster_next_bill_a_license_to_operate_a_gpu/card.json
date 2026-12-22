@@ -1,0 +1,158 @@
+{
+ "card": {
+  "accent": "",
+  "apart": true,
+  "beside": false,
+  "foot": [
+   "MIT Technology Review, Nov. 12, 2026, on its interview with Rep. Foster.",
+   "No text of the bill yet."
+  ],
+  "halves": [
+   {
+    "cuts": [
+     {
+      "cut": "CUT_bill",
+      "marks": [
+       [
+        2597,
+        514,
+        3861,
+        634
+       ]
+      ],
+      "page": 15,
+      "pieces": [],
+      "says": "may hinder the capability or functionality of a covered integrated circuit product, such as a kill switch or geofencing mechanism"
+     }
+    ],
+    "does": "No kill switch in this one",
+    "more": "",
+    "section": "The chip bill, passed 331 to 0, page 15",
+    "size": 119,
+    "tone": "ink"
+   },
+   {
+    "cuts": [
+     {
+      "cut": "CUT_article",
+      "marks": [
+       [
+        822,
+        23,
+        1126,
+        76
+       ],
+       [
+        22,
+        119,
+        718,
+        172
+       ],
+       [
+        610,
+        215,
+        1054,
+        268
+       ],
+       [
+        22,
+        311,
+        750,
+        364
+       ]
+      ],
+      "page": null,
+      "pieces": [],
+      "says": "The new rule would require licenses to operate advanced GPUs, and before a GPU could connect, its valid license would need to be verified."
+     }
+    ],
+    "does": "A license to operate advanced GPUs",
+    "more": "",
+    "section": "Bill Foster’s next bill, for the new year",
+    "size": 152,
+    "tone": "emphasis"
+   }
+  ],
+  "high": 2940,
+  "kind": "halves",
+  "title": [],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    2758,
+    788,
+    2825
+   ],
+   "text": "No text of the bill yet."
+  },
+  {
+   "box": [
+    130,
+    2664,
+    2359,
+    2732
+   ],
+   "text": "MIT Technology Review, Nov. 12, 2026, on its interview with Rep. Foster."
+  },
+  {
+   "box": [
+    130,
+    185,
+    1413,
+    257
+   ],
+   "text": "The chip bill, passed 331 to 0, page 15"
+  },
+  {
+   "box": [
+    130,
+    283,
+    1443,
+    373
+   ],
+   "text": "No kill switch in this one"
+  },
+  {
+   "box": [
+    130,
+    1210,
+    1392,
+    1280
+   ],
+   "text": "Bill Foster’s next bill, for the new year"
+  },
+  {
+   "box": [
+    130,
+    1306,
+    2672,
+    1449
+   ],
+   "text": "A license to operate advanced GPUs"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    413,
+    2869,
+    1016
+   ],
+   "name": "CUT_bill"
+  },
+  {
+   "box": [
+    130,
+    1489,
+    2869,
+    2458
+   ],
+   "name": "CUT_article"
+  }
+ ],
+ "size": 1
+}

@@ -1,0 +1,42 @@
+{
+ "sha256": "074f692748b13c08057dfac59a3ffaa6a29885f32ed5ed420b58e8d0abef7c00",
+ "document": "MIT Technology Review, November 12, 2026",
+ "box": [
+  34,
+  3986,
+  1182,
+  4373
+ ],
+ "words": "The new rule would require licenses to operate advanced GPUs, and before a GPU could connect, its valid license would need to be verified.",
+ "marked_words": "licenses to operate advanced GPUs ... its valid license would need to be verified",
+ "marks": [
+  [
+   822,
+   23,
+   1126,
+   76
+  ],
+  [
+   22,
+   119,
+   718,
+   172
+  ],
+  [
+   610,
+   215,
+   1054,
+   268
+  ],
+  [
+   22,
+   311,
+   750,
+   364
+  ]
+ ],
+ "address": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
+ "page_sha256": "7bffe76fd9fe57bfbbce7e15855e0e4e081269b6fd071ad81617e0476e14d1c1",
+ "seen": "2026-12-22T19:58:49Z",
+ "how": "Whole lines, as an ordinary browser 332 points wide showed the page on December 22, 2026, nothing set anew."
+}
