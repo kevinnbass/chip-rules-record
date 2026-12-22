@@ -18,7 +18,7 @@ Post: https://x.com/ChrisRMcGuire/status/2130353826028769559 (2026-12-08 11:28 C
 
 **What is settled and what is not:** The verdict is on the words "explicitly states". Whether the dropped rule would have slowed the scheme is a separate question, which the document does not answer. Its statements are allegations.
 
-**How it was read:** The public PDF is a scan with no text layer. All its pages were read by eye twice, independently; the two reads agree on paragraph 12(a) letter for letter.
+**How it was read:** The public PDF is a scan with no text layer. AI models read the images of all its pages twice, in separate runs; the two readings agree on paragraph 12(a) letter for letter.
 
 Every sentence of the post and of its short form, with what it rests on: `claims.tsv`. The sources: `sources.tsv`. The card's every string: `card_elements.tsv`. Where the page picture comes from and how to make it again: `build/REPRODUCE.md`.
 
