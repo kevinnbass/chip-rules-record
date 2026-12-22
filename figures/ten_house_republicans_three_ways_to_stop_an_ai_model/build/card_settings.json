@@ -1,0 +1,51 @@
+{
+ "card": {
+  "title": [
+   "Ten House Republicans,",
+   "three off switches for AI"
+  ],
+  "foot": [
+   "For an emergency or an incident. Two bills and one draft, 2026."
+  ]
+ },
+ "picture": {
+  "kind": "switches",
+  "table": "measures",
+  "people": "republicans",
+  "count": "republicans",
+  "tables": [
+   "measures",
+   "republicans"
+  ],
+  "rows": [
+   {
+    "measure": "FRONTIER Act, H.R. 9925",
+    "cuts": [
+     {
+      "cut": "CUT_frontier_penalty",
+      "says": "imprisoned not more than 10 years"
+     }
+    ]
+   },
+   {
+    "measure": "AI Kill Switch Act, H.R. 9917",
+    "cuts": [
+     {
+      "cut": "CUT_kill_switch",
+      "says": "Shut down such technology."
+     }
+    ]
+   },
+   {
+    "measure": "SAFE AI Act, discussion draft",
+    "cuts": [
+     {
+      "cut": "CUT_draft",
+      "says": "temporarily halt"
+     }
+    ]
+   }
+  ],
+  "over": "words_over_the_cut"
+ }
+}

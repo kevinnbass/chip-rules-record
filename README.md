@@ -1,4 +1,4 @@
-# The chip rules and what they cost: the record behind twenty-four figures
+# The chip rules and what they cost: the record behind twenty-five figures
 
 Figures on the U.S. export controls on chips and chipmaking tools, China's controls on minerals, and what each side's rules did, built from public records (the Federal Register, Census Bureau and China Customs statistics, company filings, government reports, published articles), with the records, sources, build scripts and checks to rebuild each figure. `chip-rules-record` is a working name.
 
@@ -11,6 +11,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 - [llms.txt](llms.txt): a short index of this repository
 
 ## Figures
+
+### Ten House Republicans have put their names on a bill or a draft that would let Washington stop an AI model
+
+![Ten House Republicans have put their names on a bill or a draft that would let Washington stop an AI model](figures/ten_house_republicans_three_ways_to_stop_an_ai_model/CARD.png)
+
+Two bills and one draft of 2026 would let a cabinet secretary order a company to stop an AI model in an emergency or after an incident: the FRONTIER Act with seven House Republicans, the AI Kill Switch Act with two, the draft of the SAFE AI Act with one. The page has the ten names, the words of the three texts, and what happens to somebody who breaks the order: up to 10 years in prison in the FRONTIER Act for a person who does it willfully, up to $20 million a day for a company in the AI Kill Switch Act.
+
+Folder: [figures/ten_house_republicans_three_ways_to_stop_an_ai_model/](figures/ten_house_republicans_three_ways_to_stop_an_ai_model/) · [LIMITS](figures/ten_house_republicans_three_ways_to_stop_an_ai_model/LIMITS.md)
 
 ### Senator Slotkin's AI plan: "A pause in frontier AI development MUST go hand-in-hand with a complete stop in selling our best chips to China"
 

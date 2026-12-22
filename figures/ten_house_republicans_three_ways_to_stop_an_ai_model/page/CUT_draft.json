@@ -1,0 +1,36 @@
+{
+ "sha256": "a6ecf2b49f7d590897ea2c6aad51d80bed2714f8d026d4af915361968c07ad81",
+ "document": "SAFE AI Act, discussion draft of December 2, 2026, page 88",
+ "box": [
+  800,
+  5679,
+  5926,
+  5839
+ ],
+ "pad": 48,
+ "page": 88,
+ "words": "temporarily halt, in whole or in part, the development, internal deployment, or external",
+ "marked_words": "temporarily halt",
+ "marks": [
+  [
+   54,
+   45,
+   990,
+   214
+  ]
+ ],
+ "rows": [
+  [
+   16,
+   48,
+   2170,
+   208
+  ]
+ ],
+ "row_words": [
+  "temporarily halt, in whole or in part,"
+ ],
+ "address": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+ "page_sha256": "5f3b7d44aa7e2bd7aea572c2a88c0f3cb94e5878b545f15b9853192ed29c3f6f",
+ "how": "Whole words of page 88, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

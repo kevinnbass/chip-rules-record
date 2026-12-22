@@ -1,0 +1,353 @@
+{
+ "card": {
+  "foot": [
+   "For an emergency or an incident. Two bills and one draft, 2026."
+  ],
+  "kind": "switches",
+  "rows": [
+   {
+    "cuts": [
+     {
+      "cut": "CUT_frontier_penalty",
+      "marks": [
+       [
+        4148,
+        53,
+        4383,
+        208
+       ],
+       [
+        677,
+        365,
+        2975,
+        520
+       ]
+      ],
+      "page": 70,
+      "pieces": [
+       [
+        642,
+        46,
+        4426,
+        202
+       ],
+       [
+        642,
+        363,
+        3647,
+        514
+       ]
+      ],
+      "says": "imprisoned not more than 10 years"
+     }
+    ],
+    "kind": "H.R. 9925, page 70",
+    "name": "FRONTIER Act",
+    "names": [
+     "Erin Houchin",
+     "Jay Obernolte",
+     "Scott Franklin",
+     "Joe Wilson",
+     "Nicole Malliotakis",
+     "James Gallagher",
+     "Daniel Meuser"
+    ],
+    "number": 7,
+    "over": "Break the stop order on purpose:"
+   },
+   {
+    "cuts": [
+     {
+      "cut": "CUT_kill_switch",
+      "marks": [
+       [
+        35,
+        48,
+        1951,
+        203
+       ]
+      ],
+      "page": 4,
+      "pieces": [],
+      "says": "Shut down such technology."
+     }
+    ],
+    "kind": "H.R. 9917, page 4",
+    "name": "AI Kill Switch Act",
+    "names": [
+     "Nathaniel Moran",
+     "Anna Paulina Luna"
+    ],
+    "number": 2,
+    "over": "What the order can do:"
+   },
+   {
+    "cuts": [
+     {
+      "cut": "CUT_draft",
+      "marks": [
+       [
+        54,
+        45,
+        990,
+        214
+       ]
+      ],
+      "page": 88,
+      "pieces": [
+       [
+        16,
+        48,
+        2170,
+        208
+       ]
+      ],
+      "says": "temporarily halt"
+     }
+    ],
+    "kind": "discussion draft, page 88",
+    "name": "SAFE AI Act",
+    "names": [
+     "Celeste Maloy"
+    ],
+    "number": 1,
+    "over": "What the order can do:"
+   }
+  ],
+  "title": [
+   "Ten House Republicans,",
+   "three off switches for AI"
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1667,
+    257
+   ],
+   "text": "Ten House Republicans,"
+  },
+  {
+   "box": [
+    130,
+    291,
+    1675,
+    396
+   ],
+   "text": "three off switches for AI"
+  },
+  {
+   "box": [
+    130,
+    2817,
+    2083,
+    2885
+   ],
+   "text": "For an emergency or an incident. Two bills and one draft, 2026."
+  },
+  {
+   "box": [
+    130,
+    500,
+    437,
+    857
+   ],
+   "text": "7"
+  },
+  {
+   "box": [
+    600,
+    500,
+    1375,
+    587
+   ],
+   "text": "FRONTIER Act"
+  },
+  {
+   "box": [
+    1415,
+    541,
+    1915,
+    598
+   ],
+   "text": "H.R. 9925, page 70"
+  },
+  {
+   "box": [
+    600,
+    654,
+    2374,
+    724
+   ],
+   "text": "Erin Houchin, Jay Obernolte, Scott Franklin, Joe Wilson,"
+  },
+  {
+   "box": [
+    600,
+    750,
+    2225,
+    820
+   ],
+   "text": "Nicole Malliotakis, James Gallagher, Daniel Meuser"
+  },
+  {
+   "box": [
+    600,
+    850,
+    1516,
+    909
+   ],
+   "text": "Break the stop order on purpose:"
+  },
+  {
+   "box": [
+    130,
+    1397,
+    437,
+    1751
+   ],
+   "text": "2"
+  },
+  {
+   "box": [
+    600,
+    1397,
+    1514,
+    1484
+   ],
+   "text": "AI Kill Switch Act"
+  },
+  {
+   "box": [
+    1554,
+    1438,
+    2003,
+    1495
+   ],
+   "text": "H.R. 9917, page 4"
+  },
+  {
+   "box": [
+    600,
+    1551,
+    1757,
+    1615
+   ],
+   "text": "Nathaniel Moran, Anna Paulina Luna"
+  },
+  {
+   "box": [
+    600,
+    1645,
+    1238,
+    1692
+   ],
+   "text": "What the order can do:"
+  },
+  {
+   "box": [
+    130,
+    2100,
+    437,
+    2439
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    600,
+    2100,
+    1244,
+    2187
+   ],
+   "text": "SAFE AI Act"
+  },
+  {
+   "box": [
+    1284,
+    2141,
+    1936,
+    2198
+   ],
+   "text": "discussion draft, page 88"
+  },
+  {
+   "box": [
+    600,
+    2254,
+    1058,
+    2323
+   ],
+   "text": "Celeste Maloy"
+  },
+  {
+   "box": [
+    600,
+    2353,
+    1238,
+    2400
+   ],
+   "text": "What the order can do:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    2600,
+    504,
+    2869,
+    639
+   ],
+   "name": "a switch"
+  },
+  {
+   "box": [
+    600,
+    925,
+    2869,
+    1258
+   ],
+   "name": "CUT_frontier_penalty"
+  },
+  {
+   "box": [
+    2600,
+    1401,
+    2869,
+    1536
+   ],
+   "name": "a switch"
+  },
+  {
+   "box": [
+    600,
+    1708,
+    2285,
+    1960
+   ],
+   "name": "CUT_kill_switch"
+  },
+  {
+   "box": [
+    2600,
+    2104,
+    2869,
+    2239
+   ],
+   "name": "a switch"
+  },
+  {
+   "box": [
+    600,
+    2416,
+    2235,
+    2592
+   ],
+   "name": "CUT_draft"
+  }
+ ],
+ "size": 1
+}

@@ -1,0 +1,49 @@
+{
+ "sha256": "86bdb8207edf046d4f346df452ec4d71e27131939645553a043629dc2e7d4a92",
+ "document": "FRONTIER Act, H.R. 9925, as introduced, page 70",
+ "box": [
+  1450,
+  4019,
+  5894,
+  4488
+ ],
+ "pad": 46,
+ "page": 70,
+ "words": "11 fined not more than $1,000,000 per violation, im- 12 prisoned not more than 10 years, or both.",
+ "marked_words": "im- ... prisoned not more than 10 years",
+ "marks": [
+  [
+   4148,
+   53,
+   4383,
+   208
+  ],
+  [
+   677,
+   365,
+   2975,
+   520
+  ]
+ ],
+ "rows": [
+  [
+   642,
+   46,
+   4426,
+   202
+  ],
+  [
+   642,
+   363,
+   3647,
+   514
+  ]
+ ],
+ "row_words": [
+  "fined not more than $1,000,000 per violation, im-",
+  "prisoned not more than 10 years, or both."
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/pdf/BILLS-119hr9925ih.pdf",
+ "page_sha256": "e7e3979ade64ed862cb8d8af9ebbb006da522cf2e2f073704f0e8e2383189eed",
+ "how": "Whole words of page 70, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}
