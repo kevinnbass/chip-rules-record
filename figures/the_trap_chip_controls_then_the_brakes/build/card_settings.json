@@ -1,0 +1,17 @@
+{
+ "card": {
+  "title": [
+   "The trap has one step left."
+  ],
+  "foot": [],
+  "cut": "Senator Elissa Slotkin's AI plan, December 7, 2026, page 2",
+  "reads": "A pause in frontier AI development MUST go hand-in-hand with a complete stop in selling our best chips to China."
+ },
+ "picture": {
+  "kind": "trapdoor",
+  "table": "steps",
+  "tables": [
+   "steps"
+  ]
+ }
+}

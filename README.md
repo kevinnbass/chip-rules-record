@@ -1,4 +1,4 @@
-# The chip rules and what they cost: the record behind twenty-three figures
+# The chip rules and what they cost: the record behind twenty-four figures
 
 Figures on the U.S. export controls on chips and chipmaking tools, China's controls on minerals, and what each side's rules did, built from public records (the Federal Register, Census Bureau and China Customs statistics, company filings, government reports, published articles), with the records, sources, build scripts and checks to rebuild each figure. `chip-rules-record` is a working name.
 
@@ -11,6 +11,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 - [llms.txt](llms.txt): a short index of this repository
 
 ## Figures
+
+### Senator Slotkin's AI plan: "A pause in frontier AI development MUST go hand-in-hand with a complete stop in selling our best chips to China"
+
+![Senator Slotkin's AI plan: "A pause in frontier AI development MUST go hand-in-hand with a complete stop in selling our best chips to China"](figures/the_trap_chip_controls_then_the_brakes/CARD.png)
+
+Senator Elissa Slotkin's AI plan of December 7, 2026 calls for "an immediate pause on three things": the development of frontier AI models, the build-out of data centers, and the sale of the best chips to China. Page 2 says: "A pause in frontier AI development MUST go hand-in-hand with a complete stop in selling our best chips to China." On December 21 the House passed the Export Controls Modernization Act, 331 to 0, with 101 not voting. On January 3 Democrats take over both houses. The page also has the ten House Republicans who have put their names on two bills and a draft that would let a cabinet secretary stop an AI model.
+
+Folder: [figures/the_trap_chip_controls_then_the_brakes/](figures/the_trap_chip_controls_then_the_brakes/) · [LIMITS](figures/the_trap_chip_controls_then_the_brakes/LIMITS.md)
 
 ### An Anthropic trustee was at the White House on the day the 2023 chip rules came out
 

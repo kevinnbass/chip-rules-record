@@ -1,0 +1,450 @@
+{
+ "card": {
+  "cut": {
+   "caption": "Senator Elissa Slotkin’s AI plan, December 7, 2026, page 2",
+   "marks": [
+    [
+     54,
+     44,
+     5572,
+     213
+    ],
+    [
+     54,
+     234,
+     1169,
+     403
+    ]
+   ],
+   "reads": "A pause in frontier AI development MUST go hand-in-hand with a complete stop in selling our best chips to China.",
+   "rows": [
+    [
+     47,
+     48,
+     2568,
+     207
+    ],
+    [
+     2572,
+     48,
+     5611,
+     207
+    ],
+    [
+     47,
+     238,
+     1216,
+     397
+    ]
+   ]
+  },
+  "foot": [],
+  "kind": "trapdoor",
+  "steps": [
+   {
+    "number": "",
+    "taken": true,
+    "when": "October 2022",
+    "who": "",
+    "words": "The first chip rules"
+   },
+   {
+    "number": "10",
+    "taken": true,
+    "when": "Since July 2026",
+    "who": "",
+    "words": "Republicans back bills that could stop an AI model"
+   },
+   {
+    "number": "",
+    "taken": true,
+    "when": "November 2026",
+    "who": "Dario Amodei",
+    "words": "“building more slowly and carefully”"
+   },
+   {
+    "number": "331 to 0",
+    "taken": true,
+    "when": "Dec. 21, 2026",
+    "who": "",
+    "words": "The House votes for chip controls"
+   },
+   {
+    "number": "",
+    "taken": false,
+    "when": "January 3",
+    "who": "from Senator Slotkin’s AI plan. Democrats take over Congress.",
+    "words": "“A pause in frontier AI development”"
+   }
+  ],
+  "title": [
+   "The trap has one step left."
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1799,
+    257
+   ],
+   "text": "The trap has one step left."
+  },
+  {
+   "box": [
+    130,
+    2156,
+    2237,
+    2232
+   ],
+   "text": "Senator Elissa Slotkin’s AI plan, December 7, 2026, page 2"
+  },
+  {
+   "box": [
+    132,
+    1332,
+    537,
+    1380
+   ],
+   "text": "October 2022"
+  },
+  {
+   "box": [
+    132,
+    1408,
+    451,
+    1469
+   ],
+   "text": "The first"
+  },
+  {
+   "box": [
+    132,
+    1513,
+    500,
+    1590
+   ],
+   "text": "chip rules"
+  },
+  {
+   "box": [
+    587,
+    1332,
+    1055,
+    1392
+   ],
+   "text": "Since July 2026"
+  },
+  {
+   "box": [
+    587,
+    1416,
+    835,
+    1557
+   ],
+   "text": "10"
+  },
+  {
+   "box": [
+    587,
+    1585,
+    1053,
+    1662
+   ],
+   "text": "Republicans"
+  },
+  {
+   "box": [
+    587,
+    1690,
+    942,
+    1751
+   ],
+   "text": "back bills"
+  },
+  {
+   "box": [
+    587,
+    1796,
+    969,
+    1856
+   ],
+   "text": "that could"
+  },
+  {
+   "box": [
+    587,
+    1906,
+    868,
+    1977
+   ],
+   "text": "stop an"
+  },
+  {
+   "box": [
+    587,
+    2006,
+    920,
+    2066
+   ],
+   "text": "AI model"
+  },
+  {
+   "box": [
+    1107,
+    1332,
+    1578,
+    1380
+   ],
+   "text": "November 2026"
+  },
+  {
+   "box": [
+    1107,
+    1408,
+    1446,
+    1485
+   ],
+   "text": "“building"
+  },
+  {
+   "box": [
+    1107,
+    1514,
+    1564,
+    1590
+   ],
+   "text": "more slowly"
+  },
+  {
+   "box": [
+    1107,
+    1619,
+    1249,
+    1679
+   ],
+   "text": "and"
+  },
+  {
+   "box": [
+    1107,
+    1724,
+    1477,
+    1800
+   ],
+   "text": "carefully”"
+  },
+  {
+   "box": [
+    1107,
+    1828,
+    1512,
+    1877
+   ],
+   "text": "Dario Amodei"
+  },
+  {
+   "box": [
+    1627,
+    1332,
+    2015,
+    1388
+   ],
+   "text": "Dec. 21, 2026"
+  },
+  {
+   "box": [
+    1627,
+    1412,
+    2138,
+    1505
+   ],
+   "text": "331 to 0"
+  },
+  {
+   "box": [
+    1627,
+    1533,
+    2034,
+    1593
+   ],
+   "text": "The House"
+  },
+  {
+   "box": [
+    1627,
+    1638,
+    1962,
+    1698
+   ],
+   "text": "votes for"
+  },
+  {
+   "box": [
+    1627,
+    1742,
+    2119,
+    1819
+   ],
+   "text": "chip controls"
+  },
+  {
+   "box": [
+    2319,
+    1332,
+    2609,
+    1392
+   ],
+   "text": "January 3"
+  },
+  {
+   "box": [
+    2319,
+    1420,
+    2750,
+    1499
+   ],
+   "text": "“A pause in"
+  },
+  {
+   "box": [
+    2319,
+    1528,
+    2709,
+    1591
+   ],
+   "text": "frontier AI"
+  },
+  {
+   "box": [
+    2319,
+    1637,
+    2866,
+    1715
+   ],
+   "text": "development”"
+  },
+  {
+   "box": [
+    2319,
+    1743,
+    2711,
+    1792
+   ],
+   "text": "from Senator"
+  },
+  {
+   "box": [
+    2319,
+    1827,
+    2802,
+    1889
+   ],
+   "text": "Slotkin’s AI plan."
+  },
+  {
+   "box": [
+    2319,
+    1911,
+    2792,
+    1960
+   ],
+   "text": "Democrats take"
+  },
+  {
+   "box": [
+    2319,
+    1995,
+    2769,
+    2057
+   ],
+   "text": "over Congress."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    2272,
+    2415,
+    2458
+   ],
+   "name": "the cut"
+  },
+  {
+   "box": [
+    130,
+    2485,
+    2869,
+    2671
+   ],
+   "name": "the cut"
+  },
+  {
+   "box": [
+    130,
+    2698,
+    1230,
+    2884
+   ],
+   "name": "the cut"
+  },
+  {
+   "box": [
+    130,
+    1212,
+    570,
+    1301
+   ],
+   "name": "October 2022"
+  },
+  {
+   "box": [
+    585,
+    1212,
+    1090,
+    1301
+   ],
+   "name": "Since July 2026"
+  },
+  {
+   "box": [
+    1105,
+    1212,
+    1610,
+    1301
+   ],
+   "name": "November 2026"
+  },
+  {
+   "box": [
+    1625,
+    1212,
+    2170,
+    1301
+   ],
+   "name": "Dec. 21, 2026"
+  },
+  {
+   "box": [
+    1809,
+    381,
+    2091,
+    1212
+   ],
+   "name": "the person"
+  },
+  {
+   "box": [
+    2185,
+    1212,
+    2274,
+    2116
+   ],
+   "name": "the open door"
+  }
+ ],
+ "size": 1
+}

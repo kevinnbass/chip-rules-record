@@ -1,0 +1,56 @@
+{
+ "sha256": "8c3d5f1c39aa62c00c55396b73c45ade35dd8bf23ade76e78b671d7db1a63067",
+ "document": "Senator Elissa Slotkin, AI Plan Fact Sheet, December 7, 2026, page 2",
+ "box": [
+  801,
+  6340,
+  6438,
+  6689
+ ],
+ "pad": 48,
+ "page": 2,
+ "words": "A pause in frontier AI development MUST go hand-in-hand with a complete stop in selling our best chips to China. Selling our best AI chips to China while trying to win the AI race would be",
+ "marked_words": "A pause in frontier AI development MUST go hand-in-hand with a complete stop in selling our best chips to China",
+ "marks": [
+  [
+   54,
+   44,
+   5572,
+   213
+  ],
+  [
+   54,
+   234,
+   1169,
+   403
+  ]
+ ],
+ "rows": [
+  [
+   47,
+   48,
+   2568,
+   207
+  ],
+  [
+   2572,
+   48,
+   5611,
+   207
+  ],
+  [
+   47,
+   238,
+   1216,
+   397
+  ]
+ ],
+ "row_words": [
+  "A pause in frontier AI development MUST",
+  "go hand-in-hand with a complete stop in selling our",
+  "best chips to China."
+ ],
+ "address": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf",
+ "page_sha256": "3d562e6d25bc70dfa9b5a24589832e2a0a32694aa458420495df8a7756c9529f",
+ "how": "Whole words of page 2, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

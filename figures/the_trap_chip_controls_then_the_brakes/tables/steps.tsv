@@ -1,0 +1,6 @@
+date	said	number	words	quoted	who	taken	on_the_card	source_id	address
+2022-10-07	October 2022		The first chip rules	no		yes	yes	S1	https://www.federalregister.gov/d/2022-21658
+2026-07-23	Since July 2026	10	Republicans back bills that could stop an AI model	no		yes	yes	S2, S3, S4, S5, S6, S7	tables/republicans.tsv
+2026-11	November 2026		building more slowly and carefully	yes	Dario Amodei	yes	yes	S8	https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+2026-12-21	Dec. 21, 2026	331 to 0	The House votes for chip controls	no		yes	yes	S10, S11	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml
+2027-01-03	January 3		A pause in frontier AI development	yes	from Senator Slotkin's AI plan. Democrats take over Congress.	no	yes	S17, S18, S14	https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf

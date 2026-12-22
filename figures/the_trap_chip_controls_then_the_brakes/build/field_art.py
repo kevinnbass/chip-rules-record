@@ -1,0 +1,234 @@
+"""Cards that are one picture. "fields": two shares, each as one hundred little pages. "trapdoor": a walk of dated steps, a person on the last one taken, and the open step in the accent, over a cut from a page if there is one.
+"pipe": stations on one pipe with a number at each, over a cut from the page where it ends.
+Every count, date and word of a step comes from the tables."""
+from decimal import ROUND_HALF_UP, Decimal
+from io import BytesIO
+import json
+from pathlib import Path
+
+from PIL import Image, ImageDraw
+
+from art import STYLE, _DoesNotFit, _Text, _fonts
+from claim import curl, need, rows
+from claim_art import marked
+
+SIZE, MARGIN = 3000, 130
+SPAN = SIZE - 2 * MARGIN
+PALE = "#d9d3c5"
+BAR = {"accent": STYLE["accent"], "ink": STYLE["ink"]}
+WORD = {"accent": "emphasis", "ink": "ink"}
+WIDTHS = {5: (455, 520, 520, 560, 685)}
+
+
+def spec(settings, tables, pictures):
+    c, p = settings["card"], settings["picture"]
+    need(bool(pictures) == ("cut" in c), "this card has no cut" if pictures else "the cut is missing")
+    table = rows(tables[p["table"]])
+    out = dict(kind=p["kind"], title=[curl(x) for x in c["title"]], under=curl(c.get("under", "")), foot=[curl(x) for x in c["foot"]])
+    if p["kind"] == "fields":
+        out["sides"] = []
+        for s in p["sides"]:
+            [r] = [r for r in table if all(r[k] == v for k, v in s["where"].items())]
+            part, whole = int(r[p["part"]]), int(r[p["whole"]])
+            need(0 < part < whole, "a share between nothing and everything")
+            out["sides"].append(dict(name=curl(s["name"]), n=int((Decimal(100 * part) / whole).quantize(Decimal(1), ROUND_HALF_UP)), part=part, whole=whole, said=f"{part:,} of {whole:,} {p['things']}", tone=s["tone"]))
+        need(len(out["sides"]) == 2, "two fields")
+    elif p["kind"] == "trapdoor":
+        out["steps"] = [dict(when=curl(r["said"]), number=r["number"], words=curl(f'"{r["words"]}"' if r["quoted"] == "yes" else r["words"]), who=curl(r["who"]), taken=r["taken"] == "yes") for r in table if r["on_the_card"] == "yes"]
+        need([s["taken"] for s in out["steps"]] == [True] * (len(out["steps"]) - 1) + [False] and len(out["steps"]) in WIDTHS, "every step taken but the last one")
+        days = [r["date"] for r in table if r["on_the_card"] == "yes"]
+        need(days == sorted(days), "the steps stand by date")
+    elif p["kind"] == "pipe":
+        held = {r["number"]: r["value"] for r in table}
+        out["stations"] = []
+        for s in p["stations"]:
+            n = Decimal(held[s["number"]])
+            text = f"${(n / 10**6).quantize(Decimal('.1'), ROUND_HALF_UP)} million" if s.get("show") == "$ million" else str(n) if s.get("show") == "year" else f"{n:,}"
+            out["stations"].append(dict(number=text, name=curl(s["name"]), more=curl(s["more"])))
+        need(4 <= len(out["stations"]) <= 5, "four or five stations")
+        need("cut" in c, "the pipe ends in a cut")
+    else:
+        need(False, "unknown picture")
+    if "cut" in c:
+        info = json.loads(pictures["CUT.json"])
+        need(c.get("reads", "") in info["words"], "the cut does not say so")
+        out["cut"] = dict(caption=curl(c["cut"]), marks=info["marks"], rows=info.get("rows", []), reads=curl(c.get("reads", "")))
+    return out
+
+
+def alt(card):
+    out = [" ".join(card["title"]) + (" " + card["under"] if card["under"] else "")]
+    if card["kind"] == "fields":
+        out += [f"{s['name']}: {s['n']} in 100, {s['said']}, drawn as one hundred little pages with {s['n']} in colour." for s in card["sides"]]
+    elif card["kind"] == "pipe":
+        out += ["A pipe with " + str(len(card["stations"])) + " stations: " + ". ".join(f"{s['name']}: {s['number']}, {s['more']}" for s in card["stations"]) + ".", card["cut"]["caption"]]
+    else:
+        say = lambda s: ": ".join((s["when"], " ".join(x for x in (s["number"], s["words"]) if x))) + (f" ({s['who']})" if s["who"] else "")
+        out += ["A walk of steps. " + ". ".join(say(s) for s in card["steps"][:-1]) + ". A person stands on the last of them.", "In front of the person a trapdoor hangs open. " + say(card["steps"][-1]) + "."]
+        if "cut" in card:
+            out += [card["cut"]["caption"] + ": “" + card["cut"]["reads"] + "”"]
+    return "\n".join([*out, *card["foot"]]) + "\n"
+
+
+def sheet(pen, x, y, w, color):
+    """A little page with a folded corner and three lines of text."""
+    h, c = w * 1.3, w * .28
+    pen.polygon([(x, y), (x + w - c, y), (x + w, y + c), (x + w, y + h), (x, y + h)], fill=color)
+    for i in range(3):
+        top = y + h * (.42 + i * .17)
+        pen.rectangle((x + w * .2, top, x + w * (.8 if i < 2 else .58), top + w * .055), fill=STYLE["paper"])
+
+
+def person(pen, x, floor, h):
+    r, w = h * .13, h * .17
+    pen.ellipse((x - r, floor - h, x + r, floor - h + 2 * r), fill=STYLE["ink"])
+    pen.rounded_rectangle((x - w, floor - h * .70, x + w, floor - h * .30), radius=w * .8, fill=STYLE["ink"])
+    for s in (-1, 1):
+        pen.rounded_rectangle((x + s * w * .52 - w * .42, floor - h * .42, x + s * w * .52 + w * .42, floor), radius=w * .3, fill=STYLE["ink"])
+    return [round(x - w), round(floor - h), round(x + w), floor]
+
+
+def cut_of(cut, data):
+    """The marked cut, whole or in its pieces, all pieces at one scale: the page's pixels and the box of each on the card, counted from the first one's corner."""
+    if not cut["rows"]:
+        im = marked(data, cut["marks"], SPAN - 8, 500)
+        return [(im, [0, 0, im.width + 7, im.height + 7])]
+    whole, out, y, side, air, gap = marked(data, cut["marks"], *Image.open(BytesIO(data)).size), [], 0, 34, 20, 26
+    k = min(1, (SPAN - 8 - 2 * side) / max(r[2] - r[0] for r in cut["rows"]))
+    for r in cut["rows"]:
+        piece = whole.crop(r)
+        piece = piece.resize((round(piece.width * k), round(piece.height * k)), Image.Resampling.LANCZOS)
+        im = Image.new("RGB", (piece.width + 2 * side, piece.height + 2 * air), "white")
+        im.paste(piece, (side, air))
+        out.append((im, [0, y, im.width + 7, y + im.height + 7]))
+        y += im.height + 8 + gap
+    return out
+
+
+def draw(card, fonts, pictures):
+    font = _fonts(Path(fonts))
+    sans, serif = lambda px, weight="regular": font("sans", px, STYLE[weight]), lambda px: font("serif", px, STYLE["display_weight"])
+    image, lines, marks = Image.new("RGB", (SIZE, SIZE), STYLE["paper"]), [], []
+    pen = ImageDraw.Draw(image)
+
+    def put(words, face, left, top, color="ink", width=SPAN, limit=1):
+        t = _Text(words, face, width, "text", limit)
+        t.paint(pen, lines, left, top, color)
+        return top + t.height
+
+    y = 125
+    for line in card["title"]:
+        y = put(line, sans(140, "bold"), MARGIN, y) + 34
+    if card["under"]:
+        y = put(card["under"], sans(104), MARGIN, y + 14, "body")
+    top = y
+    y = SIZE - 115
+    for line in reversed(card["foot"]):
+        t = _Text(line, sans(72), SPAN, "foot")
+        y -= t.height
+        t.paint(pen, lines, MARGIN, y, "body")
+        y -= 26
+    low = y - 60
+    if "cut" in card:                                                                          # the page's own pixels, a thin line around them, the label over them
+        pieces = cut_of(card["cut"], pictures["CUT.png"])
+        y = low - pieces[-1][1][3] if card["foot"] else SIZE - 116 - pieces[-1][1][3]
+        for im, (l, a, r, b) in pieces:
+            pen.rectangle((MARGIN + l, y + a, MARGIN + r, y + b), fill=STYLE["line"])
+            image.paste(im, (MARGIN + l + 4, y + a + 4))
+            marks.append(dict(name="the cut", box=[MARGIN + l, y + a, MARGIN + r, y + b]))
+        cap = _Text(card["cut"]["caption"], sans(80, "bold"), SPAN, "caption", 2)
+        cap.paint(pen, lines, MARGIN, y - 40 - cap.height, "ink")
+        low = y - 40 - cap.height
+    if card["kind"] == "fields":
+        step, w, wide = 126, 82, 1260
+        field = low - (9 * step + round(w * 1.3))
+        for j, s in enumerate(card["sides"]):
+            x = MARGIN + j * (SPAN - wide)
+            said = _Text(s["said"], sans(86), wide, "count")
+            said.paint(pen, lines, x, field - 56 - said.height, "body")
+            big = _Text(str(s["n"]), serif(400), wide, "share", figures=True)
+            base = field - 56 - said.height - 44 - big.height
+            big.paint(pen, lines, x, base, WORD[s["tone"]])
+            of = _Text("in 100", sans(124, "bold"), wide - big.width - 44, "of a hundred")
+            of.paint(pen, lines, x + big.width + 44, base + big.first_baseline - of.first_baseline, WORD[s["tone"]])
+            name = _Text(s["name"], sans(100, "bold"), wide, "name", 2)
+            if base - 46 - name.height < top + 60:
+                raise _DoesNotFit("the title and the names touch")
+            name.paint(pen, lines, x, base - 46 - name.height, "ink")
+            for k in range(100):
+                sheet(pen, x + k % 10 * step, field + k // 10 * step, w, BAR[s["tone"]] if k < s["n"] else PALE)
+            marks.append(dict(name=s["name"], box=[x, field, x + 9 * step + w, field + 9 * step + round(w * 1.3)], step=step, sheet=w, n=s["n"], tone=s["tone"]))
+    elif card["kind"] == "pipe":
+        many, end = len(card["stations"]), low
+        w, tops, bodies = SPAN // many, [], []
+        size = 260
+        while max(serif(size).getlength(part) for s in card["stations"] for part in s["number"].split()[:1]) > w - 46:
+            size -= 2
+        for s in card["stations"]:
+            head, *tail = s["number"].split()
+            tops.append([_Text(head, serif(size), w - 30, "number", figures=True)] + ([_Text(" ".join(tail), sans(100, "bold"), w - 30, "unit")] if tail else []))
+            bodies.append([[_Text(q[0], face, w, "station") for q in _Text(words, face, w - 44, "station", limit).lines] for words, face, limit in ((s["name"], sans(84, "bold"), 2), (s["more"], sans(68), 4))])
+        over = max(sum(t.height for t in b) + 24 * (len(b) - 1) for b in tops) + 60
+        under = max(104 * len(a) + 88 * len(b) for a, b in bodies) + 80
+        r, half = 124, 66
+        free = end - top - over - under - 2 * r
+        if free < 160:
+            raise _DoesNotFit("the stations have too many words")
+        axis = top + round(free * .55) + over + r
+        pen.rounded_rectangle((MARGIN, axis - half, MARGIN + SPAN - 1, axis + half), radius=half, fill=STYLE["ink"])
+        for i, (numbers, (name, more)) in enumerate(zip(tops, bodies)):
+            x, here, tone = MARGIN + i * w + w // 2, axis - r - 60, i == many - 1
+            pen.ellipse((x - r, axis - r, x + r, axis + r), fill=STYLE["paper"], outline=STYLE["accent"] if tone else STYLE["ink"], width=38)
+            if tone:
+                pen.ellipse((x - 58, axis - 58, x + 58, axis + 58), fill=STYLE["accent"])
+            for t in reversed(numbers):
+                here -= t.height
+                t.paint(pen, lines, x - t.width // 2, here, "emphasis" if tone else "ink")
+                here -= 24
+            base = axis + r + 60 + 62                                                      # every line in the middle of its station, one step from line to line
+            for t in name:
+                t.paint(pen, lines, x - t.width // 2, base - t.first_baseline, "emphasis" if tone else "ink")
+                base += 104
+            for t in more:
+                t.paint(pen, lines, x - t.width // 2, base - 8 - t.first_baseline, "body")
+                base += 88
+            marks.append(dict(name=card["stations"][i]["name"], box=[x - r, axis - r, x + r, axis + r]))
+    else:
+        widths, last = WIDTHS[len(card["steps"])], len(card["steps"]) - 1
+
+        def column(i, x, w, y, paint):
+            """The words of a step under its board: the day, the number as wide as there is room, the words, who said them. Gives back where they end."""
+            s = card["steps"][i]
+            left, room, ink, soft = (x + 134, w - 134, "emphasis", "emphasis") if i == last else (x + 2, w - 46, "ink", "body")
+            px = 190
+            while s["number"] and serif(px).getlength(s["number"]) > room:
+                px -= 2
+            large = 97 if i == last else 82
+            while max(sans(large, "bold").getlength(q) for q in s["words"].split()) > room:          # the longest word sets the size
+                large -= 1
+            for words, face, color, limit, gap in ((s["when"], sans(64, "medium"), soft, 1, 0), (s["number"], serif(px), ink, 1, 24), (s["words"], sans(large, "bold"), ink, 5, 28), (s["who"], sans(66, "medium"), soft, 5, 28)):
+                if words:
+                    b = _Text(words, face, room, "a step", limit)
+                    if paint:
+                        b.paint(pen, lines, left, y + gap, color)
+                    y += gap + b.height
+            return y
+        floor = min(1720, low - (90 if "cut" in card else 0) - 120 - max(column(i, 0, w, 0, False) for i, w in enumerate(widths)))
+        if floor < top + (560 if "cut" in card else 900):
+            raise _DoesNotFit("the steps have too many words")
+        x = MARGIN
+        for i, w in enumerate(widths):
+            s = card["steps"][i]
+            column(i, x, w, floor + 120, True)
+            if i == last:
+                pen.rectangle((x, floor, x + 89, low - 40), fill=STYLE["accent"])                    # the door hangs down, dashes show where the floor was
+                for a in range(x + 122, x + w, 100):
+                    pen.rectangle((a, floor + 33, min(a + 59, x + w - 1), floor + 56), fill=STYLE["accent"])
+                marks.append(dict(name="the open door", box=[x, floor, x + 89, low - 40]))
+            else:
+                pen.rectangle((x, floor, x + w - 15, floor + 89), fill=STYLE["ink"])
+                marks.append(dict(name=s["when"], box=[x, floor, x + w - 15, floor + 89]))
+            if i == last - 1:
+                marks.append(dict(name="the person", box=person(pen, x + w * .58, floor, floor - top - (90 if "cut" in card else 190))))
+            x += w
+    return image, dict(lines=lines, marks=marks, size=1)
