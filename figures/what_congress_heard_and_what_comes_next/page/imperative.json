@@ -1,0 +1,31 @@
+{
+ "sha256": "964f64d3dc230e83fcb42bf2d312c1acf8fe62ba25a2662f43a7f2dd88fab873",
+ "document": "Testimony of Ben Buchanan, House Intelligence Committee, July 21, 2026",
+ "box": [
+  400,
+  1251,
+  3094,
+  1522
+ ],
+ "pad": 24,
+ "page": 2,
+ "words": "enjoy a distinct advantage over nations that cannot. In my view, it is an imperative that the United States lead the world, as it currently does. We must continue to take actions, such as denying advanced chips and chipmaking equipment to China, that ensure this lead endures.",
+ "marked_words": "it is an imperative that the United States lead the world",
+ "marks": [
+  [
+   1880,
+   22,
+   2639,
+   106
+  ],
+  [
+   27,
+   118,
+   851,
+   203
+  ]
+ ],
+ "address": "https://www.congress.gov/119/meeting/house/119472/witnesses/HHRG-119-IG00-Wstate-BuchananB-20260721.pdf",
+ "page_sha256": "3026fe817590f446b691b61b304d1441999b2d5835f5827868528d8a128ef751",
+ "how": "Whole words of page 2, rendered from the PDF at 432 dots an inch, with blank paper above and below, nothing set anew."
+}

@@ -1,0 +1,308 @@
+{
+ "card": {
+  "items": [
+   {
+    "after": 84,
+    "kind": "words",
+    "size": 122,
+    "text": "The plan, in the words of Biden’s AI adviser",
+    "weight": "bold"
+   },
+   {
+    "after": 44,
+    "color": "body",
+    "kind": "words",
+    "size": 104,
+    "text": "Then",
+    "weight": "bold"
+   },
+   {
+    "after": 56,
+    "kind": "step",
+    "mark": "1",
+    "size": 158,
+    "text": "“deny China computing power”"
+   },
+   {
+    "after": 56,
+    "kind": "step",
+    "mark": "2",
+    "size": 158,
+    "text": "“build a lead over them”"
+   },
+   {
+    "after": 72,
+    "kind": "step",
+    "mark": "3",
+    "size": 158,
+    "text": "“go slowly”"
+   },
+   {
+    "after": 90,
+    "document": "The Cognitive Revolution, November 21, 2026, the show's own transcript",
+    "file": "slowly.png",
+    "kind": "cut",
+    "marked": "go slowly and appropriately ... even before we showed up in the White House",
+    "marks": [
+     [
+      27,
+      26,
+      853,
+      93
+     ],
+     [
+      183,
+      243,
+      1605,
+      310
+     ]
+    ],
+    "words": "go slowly and appropriately through the the hurdles in the period that we find ourselves in right now. And that was the theory of the case for better or for worse from even before we showed up in the White House."
+   },
+   {
+    "after": 70,
+    "kind": "rule"
+   },
+   {
+    "after": 44,
+    "color": "emphasis",
+    "kind": "words",
+    "size": 104,
+    "text": "Now",
+    "weight": "bold"
+   },
+   {
+    "after": 50,
+    "kind": "words",
+    "lines": 2,
+    "size": 92,
+    "text": "“we need to act quickly to re-establish an even larger lead than we have. And then"
+   },
+   {
+    "after": 46,
+    "color": "emphasis",
+    "face": "serif",
+    "kind": "words",
+    "lines": 2,
+    "size": 236,
+    "text": "we’ve got to slow down the United States"
+   },
+   {
+    "after": 84,
+    "kind": "words",
+    "size": 92,
+    "text": "to make sure we are spending that lead well.”"
+   },
+   {
+    "after": 70,
+    "kind": "rule"
+   },
+   {
+    "after": 38,
+    "kind": "words",
+    "size": 122,
+    "text": "“I am an outside advisor to Anthropic”",
+    "weight": "bold"
+   },
+   {
+    "after": 64,
+    "document": "Truth in Testimony form of Ben Buchanan, House Intelligence Committee, hearing of July 21, 2026",
+    "file": "form.png",
+    "kind": "cut",
+    "marked": "I am an outside advisor to Anthropic",
+    "marks": [
+     [
+      6,
+      22,
+      1166,
+      93
+     ]
+    ],
+    "words": "I am an outside advisor to Anthropic, and AI company, and on the FOCI board of Endgame, a cybersecurity company, but I am not representing either entity and I am uncertain if they have interests in this hearing."
+   },
+   {
+    "after": 0,
+    "color": "body",
+    "kind": "words",
+    "lines": 3,
+    "size": 72,
+    "text": "Ben Buchanan, The Cognitive Revolution, Nov. 21, 2026. Then: the plan “from even before we showed up in the White House”. Form of the House hearing of July 21, 2026."
+   }
+  ]
+ },
+ "cuts": [
+  {
+   "box": [
+    134,
+    1080,
+    2865,
+    1448
+   ],
+   "file": "slowly.png"
+  },
+  {
+   "box": [
+    134,
+    2929,
+    2865,
+    3161
+   ],
+   "file": "form.png"
+  }
+ ],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2512,
+    240
+   ],
+   "text": "The plan, in the words of Biden’s AI adviser"
+  },
+  {
+   "box": [
+    130,
+    324,
+    376,
+    401
+   ],
+   "text": "Then"
+  },
+  {
+   "box": [
+    130,
+    448,
+    233,
+    562
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    360,
+    443,
+    2726,
+    599
+   ],
+   "text": "“deny China computing power”"
+  },
+  {
+   "box": [
+    130,
+    652,
+    233,
+    771
+   ],
+   "text": "2"
+  },
+  {
+   "box": [
+    360,
+    649,
+    2172,
+    771
+   ],
+   "text": "“build a lead over them”"
+  },
+  {
+   "box": [
+    130,
+    857,
+    233,
+    974
+   ],
+   "text": "3"
+  },
+  {
+   "box": [
+    360,
+    854,
+    1200,
+    1009
+   ],
+   "text": "“go slowly”"
+  },
+  {
+   "box": [
+    130,
+    1619,
+    349,
+    1696
+   ],
+   "text": "Now"
+  },
+  {
+   "box": [
+    130,
+    1740,
+    1774,
+    1827
+   ],
+   "text": "“we need to act quickly to re-establish an"
+  },
+  {
+   "box": [
+    130,
+    1858,
+    1723,
+    1946
+   ],
+   "text": "even larger lead than we have. And then"
+  },
+  {
+   "box": [
+    130,
+    1996,
+    2717,
+    2228
+   ],
+   "text": "we’ve got to slow down"
+  },
+  {
+   "box": [
+    130,
+    2298,
+    2088,
+    2479
+   ],
+   "text": "the United States"
+  },
+  {
+   "box": [
+    130,
+    2525,
+    1919,
+    2613
+   ],
+   "text": "to make sure we are spending that lead well.”"
+  },
+  {
+   "box": [
+    130,
+    2773,
+    2251,
+    2887
+   ],
+   "text": "“I am an outside advisor to Anthropic”"
+  },
+  {
+   "box": [
+    130,
+    3230,
+    2694,
+    3298
+   ],
+   "text": "Ben Buchanan, The Cognitive Revolution, Nov. 21, 2026. Then: the plan “from even"
+  },
+  {
+   "box": [
+    130,
+    3322,
+    2823,
+    3390
+   ],
+   "text": "before we showed up in the White House”. Form of the House hearing of July 21, 2026."
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "card": {
+  "items": [
+   {
+    "after": 90,
+    "kind": "words",
+    "size": 112,
+    "text": "What Ben Buchanan told Congress, and a podcast",
+    "weight": "bold"
+   },
+   {
+    "after": 40,
+    "color": "body",
+    "kind": "words",
+    "size": 92,
+    "text": "To Congress, July 21, 2026",
+    "weight": "bold"
+   },
+   {
+    "after": 44,
+    "face": "serif",
+    "kind": "words",
+    "lines": 2,
+    "size": 150,
+    "text": "“it is an imperative that the United States lead the world”"
+   },
+   {
+    "after": 90,
+    "document": "Testimony of Ben Buchanan, House Intelligence Committee, July 21, 2026",
+    "file": "imperative.png",
+    "kind": "cut",
+    "marked": "it is an imperative that the United States lead the world",
+    "marks": [
+     [
+      1880,
+      22,
+      2639,
+      106
+     ],
+     [
+      27,
+      118,
+      851,
+      203
+     ]
+    ],
+    "words": "enjoy a distinct advantage over nations that cannot. In my view, it is an imperative that the United States lead the world, as it currently does. We must continue to take actions, such as denying advanced chips and chipmaking equipment to China, that ensure this lead endures."
+   },
+   {
+    "after": 40,
+    "color": "body",
+    "kind": "words",
+    "size": 92,
+    "text": "To a podcast, Nov. 21, 2026",
+    "weight": "bold"
+   },
+   {
+    "after": 44,
+    "color": "emphasis",
+    "face": "serif",
+    "kind": "words",
+    "lines": 2,
+    "size": 150,
+    "text": "“we’ve got to slow down the United States”"
+   },
+   {
+    "after": 90,
+    "document": "The Cognitive Revolution, November 21, 2026, the show's own transcript",
+    "file": "slow.png",
+    "kind": "cut",
+    "marked": "we've got to slow down the United States",
+    "marks": [
+     [
+      27,
+      243,
+      1261,
+      310
+     ]
+    ],
+    "words": "um I think we need to act quickly to to r- re-establish an even larger lead than we have. And then we've got to slow down the United States to make sure we are spending that lead well. It will not be"
+   },
+   {
+    "after": 76,
+    "kind": "rule"
+   },
+   {
+    "after": 50,
+    "face": "serif",
+    "kind": "words",
+    "size": 400,
+    "text": "331 to 0"
+   },
+   {
+    "after": 70,
+    "kind": "words",
+    "size": 104,
+    "text": "the House on chip controls, Dec. 21, 2026"
+   },
+   {
+    "after": 0,
+    "color": "body",
+    "kind": "words",
+    "lines": 2,
+    "size": 72,
+    "text": "Buchanan’s written testimony. The Cognitive Revolution, the show’s own transcript. Clerk of the House, roll call 382."
+   }
+  ]
+ },
+ "cuts": [
+  {
+   "box": [
+    134,
+    808,
+    2865,
+    1130
+   ],
+   "file": "imperative.png"
+  },
+  {
+   "box": [
+    134,
+    1710,
+    2865,
+    2458
+   ],
+   "file": "slow.png"
+  }
+ ],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2704,
+    232
+   ],
+   "text": "What Ben Buchanan told Congress, and a podcast"
+  },
+  {
+   "box": [
+    130,
+    322,
+    1257,
+    411
+   ],
+   "text": "To Congress, July 21, 2026"
+  },
+  {
+   "box": [
+    130,
+    451,
+    2095,
+    597
+   ],
+   "text": "“it is an imperative that the"
+  },
+  {
+   "box": [
+    130,
+    643,
+    2229,
+    760
+   ],
+   "text": "United States lead the world”"
+  },
+  {
+   "box": [
+    130,
+    1225,
+    1268,
+    1313
+   ],
+   "text": "To a podcast, Nov. 21, 2026"
+  },
+  {
+   "box": [
+    130,
+    1353,
+    1845,
+    1501
+   ],
+   "text": "“we’ve got to slow down"
+  },
+  {
+   "box": [
+    130,
+    1545,
+    1442,
+    1662
+   ],
+   "text": "the United States”"
+  },
+  {
+   "box": [
+    130,
+    2635,
+    1754,
+    2931
+   ],
+   "text": "331 to 0"
+  },
+  {
+   "box": [
+    130,
+    2981,
+    2004,
+    3079
+   ],
+   "text": "the House on chip controls, Dec. 21, 2026"
+  },
+  {
+   "box": [
+    130,
+    3149,
+    1869,
+    3217
+   ],
+   "text": "Buchanan’s written testimony. The Cognitive Revolution,"
+  },
+  {
+   "box": [
+    130,
+    3241,
+    1946,
+    3309
+   ],
+   "text": "the show’s own transcript. Clerk of the House, roll call 382."
+  }
+ ]
+}

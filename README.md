@@ -1,4 +1,4 @@
-# The chip rules and what they cost: the record behind twenty figures
+# The chip rules and what they cost: the record behind twenty-three figures
 
 Figures on the U.S. export controls on chips and chipmaking tools, China's controls on minerals, and what each side's rules did, built from public records (the Federal Register, Census Bureau and China Customs statistics, company filings, government reports, published articles), with the records, sources, build scripts and checks to rebuild each figure. `chip-rules-record` is a working name.
 
@@ -19,6 +19,30 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 On October 17, 2023 the Commerce Department released its new package of chip rules. The White House visitor log of that day has Jason Matheny, a trustee of Anthropic's Long-Term Benefit Trust and the chief executive of RAND, arriving at 12:44 PM to see Tarun Chhabra of the National Security Council, in a group of one. The log gives no subject, and the visit was booked on September 27. It is one of 12 days on which the log has Matheny with Chhabra, March 2023 to August 2024.
 
 Folder: [figures/anthropic_trustee_at_the_white_house_on_chip_rule_day/](figures/anthropic_trustee_at_the_white_house_on_chip_rule_day/) · [LIMITS](figures/anthropic_trustee_at_the_white_house_on_chip_rule_day/LIMITS.md)
+
+### The plan behind the chip rules, in the words of Biden's AI adviser
+
+![The plan behind the chip rules, in the words of Biden's AI adviser](figures/buchanan_deny_china_then_slow_down_the_united_states/CARD.png)
+
+Ben Buchanan on a podcast of November 21, 2026: "deny China computing power", "build a lead over them", then "go slowly and appropriately through the hurdles", as "the theory of the case" from "even before we showed up in the White House". And on what to do now: "we've got to slow down the United States". Buchanan is an outside advisor to Anthropic, by a disclosure form to the House.
+
+Folder: [figures/buchanan_deny_china_then_slow_down_the_united_states/](figures/buchanan_deny_china_then_slow_down_the_united_states/) · [LIMITS](figures/buchanan_deny_china_then_slow_down_the_united_states/LIMITS.md)
+
+### Dario Amodei's essay, and Amodei's visit to Ben Buchanan at the White House
+
+![Dario Amodei's essay, and Amodei's visit to Ben Buchanan at the White House](figures/amodeis_essay_and_the_visit_to_buchanan/CARD.png)
+
+Ben Buchanan says that Dario Amodei's essay "The Big Blob of Compute" "certainly had an impact on me". On June 26, 2024 the White House visitor log has Amodei coming to see Buchanan, in a group of one, arrived at 4:45 PM. In July 2026 Buchanan told the House: "I am an outside advisor to Anthropic".
+
+Folder: [figures/amodeis_essay_and_the_visit_to_buchanan/](figures/amodeis_essay_and_the_visit_to_buchanan/) · [LIMITS](figures/amodeis_essay_and_the_visit_to_buchanan/LIMITS.md)
+
+### What Ben Buchanan told Congress about the lead over China, and what Buchanan told a podcast
+
+![What Ben Buchanan told Congress about the lead over China, and what Buchanan told a podcast](figures/what_congress_heard_and_what_comes_next/CARD.png)
+
+In written testimony of July 21, 2026 Ben Buchanan told the House Intelligence Committee that "it is an imperative that the United States lead the world" and that chips must be kept from China. On a podcast of November 21, 2026 Buchanan said what comes after the lead: "we've got to slow down the United States". On December 21, 2026 the House passed the Export Controls Modernization Act, 331 to 0, with 101 not voting.
+
+Folder: [figures/what_congress_heard_and_what_comes_next/](figures/what_congress_heard_and_what_comes_next/) · [LIMITS](figures/what_congress_heard_and_what_comes_next/LIMITS.md)
 
 ### Chipmaking tools: what left America
 

@@ -1,0 +1,25 @@
+{
+ "sha256": "40923a03e317a97f3763aee47befd73ef86b69dc3d487e4b47c635a093f46127",
+ "document": "The Cognitive Revolution, November 21, 2026, the show's own transcript",
+ "box": [
+  32,
+  3893,
+  1648,
+  4194
+ ],
+ "pad": 18,
+ "words": "twenty eighteen or so and twenty twenty uh I read the the Dario essay, The Big Blob of Compute, which certainly had an impact on me uh of course, the",
+ "marked_words": "certainly had an impact on me",
+ "marks": [
+  [
+   27,
+   244,
+   941,
+   311
+  ]
+ ],
+ "address": "https://www.cognitiverevolution.ai/spend-the-lead-on-safety-biden-ai-advisors-ben-buchanan-tantum-collins-on-the-fate-of-the-world/",
+ "page_sha256": "af1eb50886efa3cd4186e6e2b36db203e4928341c9b7f599804a2a52fbe160a3",
+ "seen": "2026-12-22T06:23:45Z",
+ "how": "Whole lines, as an ordinary browser 430 points wide showed the page on December 22, 2026, with blank paper above and below, nothing set anew."
+}

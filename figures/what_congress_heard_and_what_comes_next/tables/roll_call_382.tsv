@@ -1,0 +1,433 @@
+bioguide	name	party	state	vote
+A000370	Adams	D	NC	Yea
+A000055	Aderholt	R	AL	Yea
+A000371	Aguilar	D	CA	Yea
+A000379	Alford	R	MO	Not Voting
+A000372	Allen	R	GA	Yea
+A000380	Amo	D	RI	Yea
+A000369	Amodei (NV)	R	NV	Not Voting
+A000381	Ansari	D	AZ	Yea
+A000375	Arrington	R	TX	Yea
+A000148	Auchincloss	D	MA	Yea
+B001291	Babin	R	TX	Yea
+B001298	Bacon	R	NE	Yea
+B001307	Baird	R	IN	Yea
+B001306	Balderson	R	OH	Yea
+B001318	Balint	D	VT	Yea
+B001282	Barr	R	KY	Not Voting
+B001300	Barragán	D	CA	Yea
+B001321	Barrett	R	MI	Yea
+B001322	Baumgartner	R	WA	Yea
+B001314	Bean (FL)	R	FL	Yea
+B001281	Beatty	D	OH	Yea
+B001323	Begich	R	AK	Yea
+B001324	Bell	D	MO	Yea
+B000668	Bentz	R	OR	Yea
+B001287	Bera	D	CA	Yea
+B001301	Bergman	R	MI	Not Voting
+B001292	Beyer	D	VA	Yea
+B000740	Bice	R	OK	Not Voting
+B001302	Biggs (AZ)	R	AZ	Yea
+B001325	Biggs (SC)	R	SC	Yea
+B001257	Bilirakis	R	FL	Yea
+B000490	Bishop	D	GA	Yea
+B001328	Blair	D	GA	Yea
+B000825	Boebert	R	CO	Yea
+B001278	Bonamici	D	OR	Yea
+B001295	Bost	R	IL	Yea
+B001296	Boyle (PA)	D	PA	Yea
+B001317	Brecheen	R	OK	Yea
+B001327	Bresnahan	R	PA	Yea
+B001313	Brown	D	OH	Yea
+B001285	Brownley	D	CA	Not Voting
+B001260	Buchanan	R	FL	Not Voting
+B001315	Budzinski	D	IL	Yea
+B001309	Burchett	R	TN	Yea
+B001316	Burlison	R	MO	Yea
+B001326	Bynum	D	OR	Yea
+C000059	Calvert	R	CA	Not Voting
+C001039	Cammack	R	FL	Not Voting
+C001112	Carbajal	D	CA	Yea
+C001126	Carey	R	OH	Yea
+C001072	Carson	D	IN	Yea
+C001103	Carter (GA)	R	GA	Yea
+C001125	Carter (LA)	D	LA	Yea
+C001051	Carter (TX)	R	TX	Yea
+C001131	Casar	D	TX	Yea
+C001055	Case	D	HI	Yea
+C001117	Casten	D	IL	Yea
+C001066	Castor (FL)	D	FL	Yea
+C001091	Castro (TX)	D	TX	Yea
+C001080	Chu	D	CA	Yea
+C001133	Ciscomani	R	AZ	Yea
+C001123	Cisneros	D	CA	Yea
+C001101	Clark (MA)	D	MA	Yea
+C001067	Clarke (NY)	D	NY	Yea
+C001061	Cleaver	D	MO	Yea
+C001118	Cline	R	VA	Yea
+C001115	Cloud	R	TX	Yea
+C000537	Clyburn	D	SC	Yea
+C001116	Clyde	R	GA	Yea
+C001068	Cohen	D	TN	Not Voting
+C001053	Cole	R	OK	Yea
+C001129	Collins	R	GA	Yea
+C001108	Comer	R	KY	Not Voting
+C001136	Conaway	D	NJ	Yea
+C001110	Correa	D	CA	Not Voting
+C001059	Costa	D	CA	Not Voting
+C001069	Courtney	D	CT	Yea
+C001119	Craig	D	MN	Not Voting
+C001132	Crane	R	AZ	Yea
+C001137	Crank	R	CO	Yea
+C001087	Crawford	R	AR	Yea
+C001120	Crenshaw	R	TX	Not Voting
+C001130	Crockett	D	TX	Yea
+C001121	Crow	D	CO	Yea
+C001063	Cuellar	D	TX	Yea
+D000629	Davids (KS)	D	KS	Yea
+D000626	Davidson	R	OH	Yea
+D000096	Davis (IL)	D	IL	Yea
+D000230	Davis (NC)	D	NC	Yea
+D000594	De La Cruz	R	TX	Yea
+D000631	Dean (PA)	D	PA	Yea
+D000197	DeGette	D	CO	Not Voting
+D000216	DeLauro	D	CT	Yea
+D000617	DelBene	D	WA	Not Voting
+D000530	Deluzio	D	PA	Yea
+D000623	DeSaulnier	D	CA	Not Voting
+D000616	DesJarlais	R	TN	Not Voting
+D000635	Dexter	D	OR	Yea
+D000600	Diaz-Balart	R	FL	Yea
+D000624	Dingell	D	MI	Not Voting
+D000399	Doggett	D	TX	Not Voting
+D000032	Donalds	R	FL	Not Voting
+D000634	Downing	R	MT	Not Voting
+D000628	Dunn (FL)	R	FL	Not Voting
+E000246	Edwards	R	NC	Not Voting
+E000301	Elfreth	D	MD	Yea
+E000071	Ellzey	R	TX	Yea
+E000294	Emmer	R	MN	Yea
+E000299	Escobar	D	TX	Not Voting
+E000297	Espaillat	D	NY	Yea
+E000298	Estes	R	KS	Yea
+E000300	Evans (CO)	R	CO	Yea
+E000296	Evans (PA)	D	PA	Yea
+E000235	Ezell	R	MS	Not Voting
+F000246	Fallon	R	TX	Yea
+F000482	Fedorchak	R	ND	Yea
+F000446	Feenstra	R	IA	Yea
+F000110	Fields	D	LA	Not Voting
+F000481	Figures	D	AL	Yea
+F000484	Fine	R	FL	Yea
+F000475	Finstad	R	MN	Yea
+F000470	Fischbach	R	MN	Yea
+F000471	Fitzgerald	R	WI	Yea
+F000466	Fitzpatrick	R	PA	Yea
+F000459	Fleischmann	R	TN	Yea
+F000468	Fletcher	D	TX	Yea
+F000474	Flood	R	NE	Yea
+F000480	Fong	R	CA	Yea
+F000454	Foster	D	IL	Yea
+F000477	Foushee	D	NC	Yea
+F000450	Foxx	R	NC	Yea
+F000462	Frankel, Lois	D	FL	Not Voting
+F000472	Franklin, Scott	R	FL	Yea
+F000483	Friedman	D	CA	Yea
+F000476	Frost	D	FL	Yea
+F000478	Fry	R	SC	Not Voting
+F000469	Fulcher	R	ID	Yea
+F000485	Fuller	R	GA	Yea
+G000607	Gallagher	R	CA	Not Voting
+G000559	Garamendi	D	CA	Not Voting
+G000597	Garbarino	R	NY	Yea
+G000598	Garcia (CA)	D	CA	Not Voting
+G000586	García (IL)	D	IL	Yea
+G000587	Garcia (TX)	D	TX	Yea
+G000603	Gill (TX)	R	TX	Yea
+G000602	Gillen	D	NY	Yea
+G000593	Gimenez	R	FL	Yea
+G000592	Golden (ME)	D	ME	Yea
+G000599	Goldman (NY)	D	NY	Not Voting
+G000601	Goldman (TX)	R	TX	Not Voting
+G000581	Gonzalez, V.	D	TX	Yea
+G000589	Gooden	R	TX	Yea
+G000604	Goodlander	D	NH	Yea
+G000565	Gosar	R	AZ	Yea
+G000583	Gottheimer	D	NJ	Yea
+G000546	Graves	R	MO	Yea
+G000605	Gray	D	CA	Not Voting
+G000553	Green, Al (TX)	D	TX	Yea
+G000568	Griffith	R	VA	Yea
+G000606	Grijalva	D	AZ	Yea
+G000576	Grothman	R	WI	Yea
+G000591	Guest	R	MS	Yea
+G000558	Guthrie	R	KY	Yea
+H001096	Hageman	R	WY	Yea
+H001098	Hamadeh (AZ)	R	AZ	Yea
+H001090	Harder (CA)	D	CA	Yea
+H001099	Haridopolos	R	FL	Yea
+H001101	Harrigan	R	NC	Yea
+H001052	Harris (MD)	R	MD	Yea
+H001102	Harris (NC)	R	NC	Yea
+H001086	Harshbarger	R	TN	Yea
+H001081	Hayes	D	CT	Not Voting
+H001077	Higgins (LA)	R	LA	Not Voting
+H001072	Hill (AR)	R	AR	Yea
+H001047	Himes	D	CT	Yea
+H001091	Hinson	R	IA	Yea
+H001066	Horsford	D	NV	Yea
+H001093	Houchin	R	IN	Yea
+H001085	Houlahan	D	PA	Yea
+H000874	Hoyer	D	MD	Yea
+H001094	Hoyle (OR)	D	OR	Yea
+H001067	Hudson	R	NC	Yea
+H001068	Huffman	D	CA	Not Voting
+H001058	Huizenga	R	MI	Yea
+H001095	Hunt	R	TX	Yea
+H001100	Hurd (CO)	R	CO	Yea
+I000056	Issa	R	CA	Not Voting
+I000058	Ivey	D	MD	Yea
+J000311	Jack	R	GA	Yea
+J000309	Jackson (IL)	D	IL	Yea
+J000304	Jackson (TX)	R	TX	Yea
+J000305	Jacobs	D	CA	Not Voting
+J000307	James	R	MI	Not Voting
+J000298	Jayapal	D	WA	Not Voting
+J000294	Jeffries	D	NY	Yea
+J000288	Johnson (GA)	D	GA	Not Voting
+J000299	Johnson (LA)	R	LA	Yea
+J000301	Johnson (SD)	R	SD	Yea
+J000310	Johnson (TX)	D	TX	Not Voting
+J000289	Jordan	R	OH	Yea
+J000295	Joyce (OH)	R	OH	Yea
+J000302	Joyce (PA)	R	PA	Yea
+K000400	Kamlager-Dove	D	CA	Yea
+K000009	Kaptur	D	OH	Yea
+K000398	Kean	R	NJ	Yea
+K000375	Keating	D	MA	Yea
+K000385	Kelly (IL)	D	IL	Yea
+K000388	Kelly (MS)	R	MS	Yea
+K000376	Kelly (PA)	R	PA	Yea
+K000402	Kennedy (NY)	D	NY	Yea
+K000403	Kennedy (UT)	R	UT	Yea
+K000389	Khanna	D	CA	Not Voting
+K000399	Kiggans (VA)	R	VA	Yea
+K000401	Kiley (CA)	I	CA	Not Voting
+K000397	Kim	R	CA	Yea
+K000405	Knott	R	NC	Not Voting
+K000391	Krishnamoorthi	D	IL	Yea
+K000392	Kustoff	R	TN	Yea
+L000585	LaHood	R	IL	Yea
+L000598	LaLota	R	NY	Yea
+L000601	Landsman	D	OH	Not Voting
+L000600	Langworthy	R	NY	Not Voting
+L000560	Larsen (WA)	D	WA	Yea
+L000557	Larson (CT)	D	CT	Yea
+L000606	Latimer	D	NY	Yea
+L000566	Latta	R	OH	Yea
+L000599	Lawler	R	NY	Yea
+L000597	Lee (FL)	R	FL	Yea
+L000590	Lee (NV)	D	NV	Yea
+L000602	Lee (PA)	D	PA	Yea
+L000273	Leger Fernandez	D	NM	Yea
+L000595	Letlow	R	LA	Yea
+L000593	Levin	D	CA	Yea
+L000607	Liccardo	D	CA	Yea
+L000582	Lieu	D	CA	Yea
+L000397	Lofgren	D	CA	Not Voting
+L000583	Loudermilk	R	GA	Yea
+L000491	Lucas	R	OK	Yea
+L000596	Luna	R	FL	Not Voting
+L000603	Luttrell	R	TX	Yea
+L000562	Lynch	D	MA	Yea
+M000194	Mace	R	SC	Not Voting
+M001230	Mackenzie	R	PA	Yea
+M001223	Magaziner	D	RI	Yea
+M000317	Malliotakis	R	NY	Yea
+M001228	Maloy	R	UT	Yea
+M000871	Mann	R	KS	Yea
+M001231	Mannion	D	NY	Yea
+M001184	Massie	R	KY	Not Voting
+M001199	Mast	R	FL	Yea
+M001163	Matsui	D	CA	Not Voting
+M001208	McBath	D	GA	Yea
+M001238	McBride	D	DE	Yea
+M001157	McCaul	R	TX	Yea
+M001136	McClain	R	MI	Not Voting
+M001232	McClain Delaney	D	MD	Yea
+M001227	McClellan	D	VA	Yea
+M001177	McClintock	R	CA	Not Voting
+M001143	McCollum	D	MN	Yea
+M001218	McCormick	R	GA	Not Voting
+M001237	McDonald Rivet	D	MI	Yea
+M001240	McDowell	R	NC	Yea
+M001220	McGarvey	D	KY	Yea
+M000312	McGovern	D	MA	Yea
+M001239	McGuire	R	VA	Yea
+M001229	McIver	D	NJ	Yea
+M001137	Meeks	D	NY	Yea
+M001246	Mejia	D	NJ	Yea
+M001245	Menefee	D	TX	Yea
+M001226	Menendez	D	NJ	Yea
+M001188	Meng	D	NY	Yea
+M001233	Messmer	R	IN	Yea
+M001204	Meuser	R	PA	Yea
+M000687	Mfume	D	MD	Not Voting
+M001211	Miller (IL)	R	IL	Yea
+M001222	Miller (OH)	R	OH	Not Voting
+M001205	Miller (WV)	R	WV	Not Voting
+M001215	Miller-Meeks	R	IA	Yea
+M001216	Mills	R	FL	Yea
+M001241	Min	D	CA	Yea
+M001194	Moolenaar	R	MI	Yea
+M001212	Moore (AL)	R	AL	Yea
+M001236	Moore (NC)	R	NC	Not Voting
+M001213	Moore (UT)	R	UT	Yea
+M001160	Moore (WI)	D	WI	Yea
+M001235	Moore (WV)	R	WV	Yea
+M001224	Moran	R	TX	Yea
+M001206	Morelle	D	NY	Yea
+M001234	Morrison	D	MN	Yea
+M001217	Moskowitz	D	FL	Yea
+M001196	Moulton	D	MA	Yea
+M001214	Mrvan	D	IN	Yea
+M001225	Mullin	D	CA	Not Voting
+M001210	Murphy	R	NC	Not Voting
+N000002	Nadler	D	NY	Yea
+N000015	Neal	D	MA	Yea
+N000191	Neguse	D	CO	Yea
+N000026	Nehls	R	TX	Yea
+N000189	Newhouse	R	WA	Not Voting
+N000188	Norcross	D	NJ	Not Voting
+N000190	Norman	R	SC	Not Voting
+N000193	Nunn (IA)	R	IA	Yea
+O000019	Obernolte	R	CA	Not Voting
+O000172	Ocasio-Cortez	D	NY	Yea
+O000175	Ogles	R	TN	Yea
+O000176	Olszewski	D	MD	Yea
+O000173	Omar	D	MN	Yea
+O000177	Onder	R	MO	Not Voting
+O000086	Owens	R	UT	Yea
+P000034	Pallone	D	NJ	Yea
+P000609	Palmer	R	AL	Yea
+P000613	Panetta	D	CA	Yea
+P000614	Pappas	D	NH	Yea
+P000622	Patronis	R	FL	Yea
+P000197	Pelosi	D	CA	Not Voting
+G000600	Perez	D	WA	Yea
+P000605	Perry	R	PA	Not Voting
+P000608	Peters	D	CA	Yea
+P000620	Pettersen	D	CO	Yea
+P000048	Pfluger	R	TX	Not Voting
+P000597	Pingree	D	ME	Yea
+P000607	Pocan	D	WI	Yea
+P000621	Pou	D	NJ	Yea
+P000617	Pressley	D	MA	Yea
+Q000023	Quigley	D	IL	Yea
+R000617	Ramirez	D	IL	Not Voting
+R000621	Randall	D	WA	Not Voting
+R000606	Raskin	D	MD	Yea
+R000610	Reschenthaler	R	PA	Not Voting
+R000622	Riley (NY)	D	NY	Yea
+R000620	Rivas	D	CA	Yea
+R000575	Rogers (AL)	R	AL	Yea
+R000395	Rogers (KY)	R	KY	Not Voting
+R000612	Rose	R	TN	Yea
+R000305	Ross	D	NC	Yea
+R000603	Rouzer	R	NC	Yea
+R000614	Roy	R	TX	Not Voting
+R000599	Ruiz	D	CA	Not Voting
+R000619	Rulli	R	OH	Yea
+R000609	Rutherford	R	FL	Yea
+R000579	Ryan	D	NY	Yea
+S000168	Salazar	R	FL	Not Voting
+S001226	Salinas	D	OR	Yea
+S001156	Sánchez	D	CA	Yea
+S001176	Scalise	R	LA	Yea
+S001205	Scanlon	D	PA	Yea
+S001145	Schakowsky	D	IL	Not Voting
+S001228	Schmidt	R	KS	Yea
+S001190	Schneider	D	IL	Yea
+S001221	Scholten	D	MI	Yea
+S001216	Schrier	D	WA	Not Voting
+S001183	Schweikert	R	AZ	Yea
+S000185	Scott (VA)	D	VA	Yea
+S001189	Scott, Austin	R	GA	Yea
+S001224	Self	R	TX	Yea
+S000250	Sessions	R	TX	Yea
+S001185	Sewell	D	AL	Not Voting
+S000344	Sherman	D	CA	Yea
+S001229	Shreve	R	IN	Yea
+S001231	Simon	D	CA	Yea
+S001148	Simpson	R	ID	Yea
+S001195	Smith (MO)	R	MO	Yea
+S001172	Smith (NE)	R	NE	Yea
+S000522	Smith (NJ)	R	NJ	Yea
+S000510	Smith (WA)	D	WA	Not Voting
+S001199	Smucker	R	PA	Yea
+S001225	Sorensen	D	IL	Yea
+S001200	Soto	D	FL	Yea
+S000929	Spartz	R	IN	Yea
+S001218	Stansbury	D	NM	Yea
+S001211	Stanton	D	AZ	Yea
+S001212	Stauber	R	MN	Yea
+S001196	Stefanik	R	NY	Not Voting
+S001213	Steil	R	WI	Yea
+S001214	Steube	R	FL	Not Voting
+S001215	Stevens	D	MI	Not Voting
+S001159	Strickland	D	WA	Not Voting
+S001220	Strong	R	AL	Yea
+S001188	Stutzman	R	IN	Yea
+S001230	Subramanyam	D	VA	Yea
+S001201	Suozzi	D	NY	Yea
+S001223	Sykes	D	OH	Not Voting
+T000472	Takano	D	CA	Yea
+T000490	Taylor	R	OH	Yea
+T000493	Tedford	R	OK	Yea
+T000478	Tenney	R	NY	Yea
+T000488	Thanedar	D	MI	Yea
+T000460	Thompson (CA)	D	CA	Yea
+T000193	Thompson (MS)	D	MS	Yea
+T000467	Thompson (PA)	R	PA	Yea
+T000165	Tiffany	R	WI	Yea
+T000480	Timmons	R	SC	Not Voting
+T000468	Titus	D	NV	Yea
+T000481	Tlaib	D	MI	Not Voting
+T000487	Tokuda	D	HI	Yea
+T000469	Tonko	D	NY	Yea
+T000474	Torres (CA)	D	CA	Yea
+T000486	Torres (NY)	D	NY	Not Voting
+T000482	Trahan	D	MA	Yea
+T000491	Tran	D	CA	Yea
+T000463	Turner (OH)	R	OH	Yea
+U000040	Underwood	D	IL	Yea
+V000129	Valadao	R	CA	Yea
+V000133	Van Drew	R	NJ	Yea
+V000134	Van Duyne	R	TX	Yea
+V000139	Van Epps	R	TN	Yea
+V000135	Van Orden	R	WI	Yea
+V000130	Vargas	D	CA	Not Voting
+V000136	Vasquez	D	NM	Yea
+V000131	Veasey	D	TX	Not Voting
+V000081	Velázquez	D	NY	Not Voting
+V000138	Vindman	D	VA	Yea
+W000812	Wagner	R	MO	Not Voting
+W000832	Wahab	D	CA	Yea
+W000798	Walberg	R	MI	Yea
+W000831	Walkinshaw	D	VA	Yea
+W000797	Wasserman Schultz	D	FL	Yea
+W000187	Waters	D	CA	Not Voting
+W000822	Watson Coleman	D	NJ	Not Voting
+W000814	Weber (TX)	R	TX	Yea
+W000806	Webster (FL)	R	FL	Not Voting
+W000821	Westerman	R	AR	Yea
+W000830	Whitesides	D	CA	Yea
+W000829	Wied	R	WI	Not Voting
+W000788	Williams (GA)	D	GA	Yea
+W000816	Williams (TX)	R	TX	Yea
+W000808	Wilson (FL)	D	FL	Yea
+W000795	Wilson (SC)	R	SC	Yea
+W000804	Wittman	R	VA	Not Voting
+W000809	Womack	R	AR	Yea
+Y000067	Yakym	R	IN	Yea
+Z000018	Zinke	R	MT	Not Voting

@@ -1,0 +1,25 @@
+{
+ "sha256": "2badec0a0740bcf98035a96fa4ab19380fea9add53f8bcd0e29ee6f5837b61e7",
+ "document": "Truth in Testimony form of Ben Buchanan, House Intelligence Committee, hearing of July 21, 2026",
+ "box": [
+  333,
+  3800,
+  3327,
+  4015
+ ],
+ "pad": 20,
+ "page": 1,
+ "words": "I am an outside advisor to Anthropic, and AI company, and on the FOCI board of Endgame, a cybersecurity company, but I am not representing either entity and I am uncertain if they have interests in this hearing.",
+ "marked_words": "I am an outside advisor to Anthropic",
+ "marks": [
+  [
+   6,
+   22,
+   1166,
+   93
+  ]
+ ],
+ "address": "https://docs.house.gov/meetings/IG/IG00/20260721/119472/HHRG-119-IG00-TTF-BuchananB-20260721.pdf",
+ "page_sha256": "bd942c812572be6b7cc5bf06c3bb143e498fe1587ea273223edd8d136fbf2c14",
+ "how": "Whole words of page 1, rendered from the PDF at 432 dots an inch, with blank paper above and below, nothing set anew."
+}

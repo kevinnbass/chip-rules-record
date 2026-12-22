@@ -1,0 +1,259 @@
+{
+ "card": {
+  "items": [
+   {
+    "after": 84,
+    "kind": "words",
+    "size": 150,
+    "text": "Dario Amodei’s essay, and the visit",
+    "weight": "bold"
+   },
+   {
+    "after": 34,
+    "color": "emphasis",
+    "kind": "words",
+    "size": 104,
+    "text": "2018 to 2020",
+    "weight": "bold"
+   },
+   {
+    "after": 40,
+    "kind": "words",
+    "size": 116,
+    "text": "Ben Buchanan reads Amodei’s essay",
+    "weight": "bold"
+   },
+   {
+    "after": 80,
+    "document": "The Cognitive Revolution, November 21, 2026, the show's own transcript",
+    "file": "blob.png",
+    "kind": "cut",
+    "marked": "certainly had an impact on me",
+    "marks": [
+     [
+      27,
+      244,
+      941,
+      311
+     ]
+    ],
+    "words": "twenty eighteen or so and twenty twenty uh I read the the Dario essay, The Big Blob of Compute, which certainly had an impact on me uh of course, the"
+   },
+   {
+    "after": 34,
+    "color": "emphasis",
+    "kind": "words",
+    "size": 104,
+    "text": "October 7, 2022",
+    "weight": "bold"
+   },
+   {
+    "after": 84,
+    "kind": "words",
+    "size": 96,
+    "text": "First chip rules. Buchanan is at the White House."
+   },
+   {
+    "after": 44,
+    "color": "emphasis",
+    "kind": "words",
+    "size": 104,
+    "text": "June 26, 2024",
+    "weight": "bold"
+   },
+   {
+    "after": 44,
+    "face": "serif",
+    "kind": "words",
+    "lines": 2,
+    "size": 236,
+    "text": "Dario Amodei to see Ben Buchanan"
+   },
+   {
+    "after": 84,
+    "color": "body",
+    "kind": "words",
+    "size": 84,
+    "text": "Group of 1, arrived 4:45 PM, OEOB 492. White House visitor log."
+   },
+   {
+    "after": 34,
+    "color": "emphasis",
+    "kind": "words",
+    "size": 104,
+    "text": "July 21, 2026",
+    "weight": "bold"
+   },
+   {
+    "after": 36,
+    "kind": "words",
+    "size": 116,
+    "text": "“I am an outside advisor to Anthropic”",
+    "weight": "bold"
+   },
+   {
+    "after": 66,
+    "document": "Truth in Testimony form of Ben Buchanan, House Intelligence Committee, hearing of July 21, 2026",
+    "file": "form.png",
+    "kind": "cut",
+    "marked": "I am an outside advisor to Anthropic",
+    "marks": [
+     [
+      6,
+      22,
+      1166,
+      93
+     ]
+    ],
+    "words": "I am an outside advisor to Anthropic, and AI company, and on the FOCI board of Endgame, a cybersecurity company, but I am not representing either entity and I am uncertain if they have interests in this hearing."
+   },
+   {
+    "after": 0,
+    "color": "body",
+    "kind": "words",
+    "lines": 2,
+    "size": 72,
+    "text": "Ben Buchanan, The Cognitive Revolution, Nov. 21, 2026, and disclosure form, House hearing, July 21, 2026. The log gives no subject."
+   }
+  ]
+ },
+ "cuts": [
+  {
+   "box": [
+    134,
+    616,
+    2865,
+    1185
+   ],
+   "file": "blob.png"
+  },
+  {
+   "box": [
+    134,
+    2683,
+    2865,
+    2915
+   ],
+   "file": "form.png"
+  }
+ ],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2502,
+    266
+   ],
+   "text": "Dario Amodei’s essay, and the visit"
+  },
+  {
+   "box": [
+    130,
+    350,
+    767,
+    429
+   ],
+   "text": "2018 to 2020"
+  },
+  {
+   "box": [
+    130,
+    463,
+    2085,
+    572
+   ],
+   "text": "Ben Buchanan reads Amodei’s essay"
+  },
+  {
+   "box": [
+    130,
+    1270,
+    888,
+    1364
+   ],
+   "text": "October 7, 2022"
+  },
+  {
+   "box": [
+    130,
+    1398,
+    2136,
+    1488
+   ],
+   "text": "First chip rules. Buchanan is at the White House."
+  },
+  {
+   "box": [
+    130,
+    1572,
+    818,
+    1666
+   ],
+   "text": "June 26, 2024"
+  },
+  {
+   "box": [
+    130,
+    1710,
+    1996,
+    1891
+   ],
+   "text": "Dario Amodei to"
+  },
+  {
+   "box": [
+    130,
+    2012,
+    2181,
+    2193
+   ],
+   "text": "see Ben Buchanan"
+  },
+  {
+   "box": [
+    130,
+    2237,
+    2462,
+    2317
+   ],
+   "text": "Group of 1, arrived 4:45 PM, OEOB 492. White House visitor log."
+  },
+  {
+   "box": [
+    130,
+    2401,
+    759,
+    2500
+   ],
+   "text": "July 21, 2026"
+  },
+  {
+   "box": [
+    130,
+    2534,
+    2147,
+    2643
+   ],
+   "text": "“I am an outside advisor to Anthropic”"
+  },
+  {
+   "box": [
+    130,
+    2986,
+    2345,
+    3054
+   ],
+   "text": "Ben Buchanan, The Cognitive Revolution, Nov. 21, 2026, and disclosure"
+  },
+  {
+   "box": [
+    130,
+    3078,
+    2019,
+    3146
+   ],
+   "text": "form, House hearing, July 21, 2026. The log gives no subject."
+  }
+ ]
+}
