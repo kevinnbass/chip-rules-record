@@ -1,0 +1,25 @@
+{
+ "sha256": "4468bcc149fedd1fc9011bfd72ccb51776811bb0ab33a0762bcf66a488936578",
+ "document": "Statement of Jensen Huang to the House Intelligence Committee, December 10, 2026, as printed by GSM Global",
+ "box": [
+  836,
+  4004,
+  1987,
+  4066
+ ],
+ "pad": 12,
+ "words": "performing periodic physical inspections",
+ "marked_words": "performing periodic physical inspections",
+ "marks": [
+  [
+   4,
+   2,
+   1146,
+   83
+  ]
+ ],
+ "address": "https://gsmglobalnews.com/article/d20261210-huangintel2.html",
+ "page_sha256": "caad010998ad1f5f3d8f50ba7f5f544f51b017647dacb2c040e5fbfd4474455e",
+ "seen": "2026-12-22T20:01:41Z",
+ "how": "Whole words of one line, as an ordinary browser 620 points wide showed the page on December 22, 2026, with blank paper above and below, nothing set anew."
+}

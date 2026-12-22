@@ -1,0 +1,36 @@
+{
+ "sha256": "b23e8807d927e986d306d9c822038d7ca6da38e4536e23a5b83ab74f23da8693",
+ "document": "S. 6088, Export Controls Modernization Act of 2026, as passed by both houses, page 14",
+ "box": [
+  3072,
+  3778,
+  6258,
+  3893
+ ],
+ "pad": 34,
+ "page": 14,
+ "words": "(C) ping-based location verification through a trusted",
+ "marked_words": "ping-based location verification",
+ "marks": [
+  [
+   263,
+   34,
+   2053,
+   154
+  ]
+ ],
+ "rows": [
+  [
+   244,
+   34,
+   2079,
+   149
+  ]
+ ],
+ "row_words": [
+  "ping-based location verification"
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf",
+ "page_sha256": "3208ea0aa99ed0724ed432de73f2ebeaebae62a6f3b8cc55af510b235e719e9d",
+ "how": "Whole words of page 14, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

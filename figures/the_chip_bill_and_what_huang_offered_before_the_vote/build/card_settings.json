@@ -1,0 +1,52 @@
+{
+ "card": {
+  "title": [
+   "Jensen Huang offered it",
+   "before the vote"
+  ],
+  "foot": [
+   "The offer is for regional cloud companies. Statement as printed by GSM Global.",
+   "S. 6088, section 4, pages 13 and 14."
+  ]
+ },
+ "picture": {
+  "kind": "pairs",
+  "table": "card",
+  "quoted": "side_by_side",
+  "tables": [
+   "card",
+   "side_by_side"
+  ],
+  "first": "huang_december_10_2026",
+  "second": "chip_bill_december_21_2026",
+  "high": 3280,
+  "days": [
+   {
+    "day": "Dec. 10",
+    "who": "Huang to Congress"
+   },
+   {
+    "day": "Dec. 21",
+    "who": "The chip bill, passed 331 to 0"
+   }
+  ],
+  "between": "11 days",
+  "rows": [
+   {
+    "what": "inspections",
+    "first": "CUT_inspections_huang",
+    "second": "CUT_inspections_bill"
+   },
+   {
+    "what": "location",
+    "first": "CUT_location_huang",
+    "second": "CUT_location_bill"
+   },
+   {
+    "what": "ownership",
+    "first": "CUT_ownership_huang",
+    "second": ""
+   }
+  ]
+ }
+}

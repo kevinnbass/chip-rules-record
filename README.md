@@ -1,4 +1,4 @@
-# The chip rules and what they cost: the record behind twenty-seven figures
+# The chip rules and what they cost: the record behind twenty-eight figures
 
 Figures on the U.S. export controls on chips and chipmaking tools, China's controls on minerals, and what each side's rules did, built from public records (the Federal Register, Census Bureau and China Customs statistics, company filings, government reports, published articles), with the records, sources, build scripts and checks to rebuild each figure. `chip-rules-record` is a working name.
 
@@ -11,6 +11,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 - [llms.txt](llms.txt): a short index of this repository
 
 ## Figures
+
+### What Jensen Huang offered Congress against chip smuggling, eleven days before the vote on the chip bill
+
+![What Jensen Huang offered Congress against chip smuggling, eleven days before the vote on the chip bill](figures/the_chip_bill_and_what_huang_offered_before_the_vote/CARD.png)
+
+On December 10, 2026 Jensen Huang wrote to the House Intelligence Committee that Nvidia will keep owning the systems it supplies to regional cloud providers, inspect them and verify where they are. The chip bill that the House passed on December 21 lists on-site audits and location verification as proof that an exported chip was not smuggled. The page has both papers side by side, and what the bill's third way would ask for on top.
+
+Folder: [figures/the_chip_bill_and_what_huang_offered_before_the_vote/](figures/the_chip_bill_and_what_huang_offered_before_the_vote/) · [LIMITS](figures/the_chip_bill_and_what_huang_offered_before_the_vote/LIMITS.md)
 
 ### Rep. Bill Foster's next bill: "licenses to operate advanced GPUs"
 

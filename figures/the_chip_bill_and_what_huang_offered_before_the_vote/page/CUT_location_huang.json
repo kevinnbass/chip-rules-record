@@ -1,0 +1,25 @@
+{
+ "sha256": "c218cedc0f3ddc54792f82b43366b5d833b9aa6bf8ef256906bd1609a896265b",
+ "document": "Statement of Jensen Huang to the House Intelligence Committee, December 10, 2026, as printed by GSM Global",
+ "box": [
+  1142,
+  4124,
+  2069,
+  4186
+ ],
+ "pad": 12,
+ "words": "verify GPU identity and location",
+ "marked_words": "verify GPU identity and location",
+ "marks": [
+  [
+   5,
+   2,
+   910,
+   83
+  ]
+ ],
+ "address": "https://gsmglobalnews.com/article/d20261210-huangintel2.html",
+ "page_sha256": "caad010998ad1f5f3d8f50ba7f5f544f51b017647dacb2c040e5fbfd4474455e",
+ "seen": "2026-12-22T20:01:41Z",
+ "how": "Whole words of one line, as an ordinary browser 620 points wide showed the page on December 22, 2026, with blank paper above and below, nothing set anew."
+}

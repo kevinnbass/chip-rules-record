@@ -1,0 +1,365 @@
+{
+ "card": {
+  "between": "11 days",
+  "days": [
+   {
+    "day": "Dec. 10",
+    "who": "Huang to Congress"
+   },
+   {
+    "day": "Dec. 21",
+    "who": "The chip bill, passed 331 to 0"
+   }
+  ],
+  "foot": [
+   "The offer is for regional cloud companies. Statement as printed by GSM Global.",
+   "S. 6088, section 4, pages 13 and 14."
+  ],
+  "high": 3280,
+  "kind": "pairs",
+  "rows": [
+   {
+    "two": [
+     {
+      "cut": "CUT_inspections_huang",
+      "marks": [
+       [
+        4,
+        2,
+        1146,
+        83
+       ]
+      ],
+      "pieces": [],
+      "says": "performing periodic physical inspections"
+     },
+     {
+      "cut": "CUT_inspections_bill",
+      "marks": [
+       [
+        267,
+        34,
+        2419,
+        154
+       ]
+      ],
+      "pieces": [
+       [
+        246,
+        34,
+        2447,
+        149
+       ]
+      ],
+      "says": "periodic on-site audits or inventories"
+     }
+    ],
+    "word": "Inspections"
+   },
+   {
+    "two": [
+     {
+      "cut": "CUT_location_huang",
+      "marks": [
+       [
+        5,
+        2,
+        910,
+        83
+       ]
+      ],
+      "pieces": [],
+      "says": "verify GPU identity and location"
+     },
+     {
+      "cut": "CUT_location_bill",
+      "marks": [
+       [
+        263,
+        34,
+        2053,
+        154
+       ]
+      ],
+      "pieces": [
+       [
+        244,
+        34,
+        2079,
+        149
+       ]
+      ],
+      "says": "ping-based location verification"
+     }
+    ],
+    "word": "Location"
+   },
+   {
+    "two": [
+     {
+      "cut": "CUT_ownership_huang",
+      "marks": [
+       [
+        5,
+        2,
+        1419,
+        83
+       ]
+      ],
+      "pieces": [],
+      "says": "retain ownership of them for their entire useful life"
+     },
+     {
+      "cut": "",
+      "says": "not asked for"
+     }
+    ],
+    "word": "Nvidia keeps the machine"
+   }
+  ],
+  "title": [
+   "Jensen Huang offered it",
+   "before the vote"
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1674,
+    258
+   ],
+   "text": "Jensen Huang offered it"
+  },
+  {
+   "box": [
+    130,
+    292,
+    1112,
+    397
+   ],
+   "text": "before the vote"
+  },
+  {
+   "box": [
+    130,
+    3097,
+    1247,
+    3165
+   ],
+   "text": "S. 6088, section 4, pages 13 and 14."
+  },
+  {
+   "box": [
+    130,
+    3003,
+    2589,
+    3071
+   ],
+   "text": "The offer is for regional cloud companies. Statement as printed by GSM Global."
+  },
+  {
+   "box": [
+    130,
+    501,
+    472,
+    580
+   ],
+   "text": "Dec. 10"
+  },
+  {
+   "box": [
+    130,
+    606,
+    719,
+    672
+   ],
+   "text": "Huang to Congress"
+  },
+  {
+   "box": [
+    1988,
+    501,
+    2324,
+    579
+   ],
+   "text": "Dec. 21"
+  },
+  {
+   "box": [
+    1988,
+    605,
+    2870,
+    671
+   ],
+   "text": "The chip bill, passed 331 to 0"
+  },
+  {
+   "box": [
+    1231,
+    516,
+    1475,
+    589
+   ],
+   "text": "11 days"
+  },
+  {
+   "box": [
+    130,
+    886,
+    733,
+    991
+   ],
+   "text": "Inspections"
+  },
+  {
+   "box": [
+    130,
+    1102,
+    380,
+    1159
+   ],
+   "text": "Dec. 10"
+  },
+  {
+   "box": [
+    130,
+    1303,
+    376,
+    1359
+   ],
+   "text": "Dec. 21"
+  },
+  {
+   "box": [
+    130,
+    1634,
+    582,
+    1717
+   ],
+   "text": "Location"
+  },
+  {
+   "box": [
+    130,
+    1850,
+    380,
+    1907
+   ],
+   "text": "Dec. 10"
+  },
+  {
+   "box": [
+    130,
+    2051,
+    376,
+    2107
+   ],
+   "text": "Dec. 21"
+  },
+  {
+   "box": [
+    130,
+    2382,
+    1455,
+    2487
+   ],
+   "text": "Nvidia keeps the machine"
+  },
+  {
+   "box": [
+    130,
+    2598,
+    380,
+    2655
+   ],
+   "text": "Dec. 10"
+  },
+  {
+   "box": [
+    130,
+    2799,
+    376,
+    2855
+   ],
+   "text": "Dec. 21"
+  },
+  {
+   "box": [
+    592,
+    2799,
+    1022,
+    2855
+   ],
+   "text": "not asked for"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    789,
+    614,
+    1869,
+    624
+   ],
+   "name": "the arrow"
+  },
+  {
+   "box": [
+    1870,
+    585,
+    1918,
+    653
+   ],
+   "name": "the arrow's head"
+  },
+  {
+   "box": [
+    560,
+    1042,
+    2256,
+    1219
+   ],
+   "name": "CUT_inspections_huang"
+  },
+  {
+   "box": [
+    560,
+    1242,
+    2422,
+    1419
+   ],
+   "name": "CUT_inspections_bill"
+  },
+  {
+   "box": [
+    560,
+    1790,
+    1938,
+    1967
+   ],
+   "name": "CUT_location_huang"
+  },
+  {
+   "box": [
+    560,
+    1990,
+    2123,
+    2167
+   ],
+   "name": "CUT_location_bill"
+  },
+  {
+   "box": [
+    560,
+    2538,
+    2659,
+    2715
+   ],
+   "name": "CUT_ownership_huang"
+  }
+ ],
+ "size": 1
+}

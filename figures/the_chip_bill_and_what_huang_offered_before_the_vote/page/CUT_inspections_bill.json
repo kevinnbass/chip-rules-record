@@ -1,0 +1,36 @@
+{
+ "sha256": "9effe945aab59b3fd05dcdd28752641fab9408949f7cdd2fee85e65186056f5a",
+ "document": "S. 6088, Export Controls Modernization Act of 2026, as passed by both houses, page 13",
+ "box": [
+  3072,
+  9039,
+  6258,
+  9154
+ ],
+ "pad": 34,
+ "page": 13,
+ "words": "(A) periodic on-site audits or inventories at the end-",
+ "marked_words": "periodic on-site audits or inventories",
+ "marks": [
+  [
+   267,
+   34,
+   2419,
+   154
+  ]
+ ],
+ "rows": [
+  [
+   246,
+   34,
+   2447,
+   149
+  ]
+ ],
+ "row_words": [
+  "periodic on-site audits or inventories"
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf",
+ "page_sha256": "3208ea0aa99ed0724ed432de73f2ebeaebae62a6f3b8cc55af510b235e719e9d",
+ "how": "Whole words of page 13, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}
