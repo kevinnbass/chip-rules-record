@@ -1,0 +1,411 @@
+{
+ "card": {
+  "day": "October 17, 2023",
+  "foot": [
+   "Matheny was also the chief executive of RAND. The visit was booked on September 27. The log gives no subject.",
+   "Trustee of Anthropic’s Long-Term Benefit Trust from its start in 2023 to December 2023."
+  ],
+  "log": {
+   "name": "The White House visitor log",
+   "said": "to see Tarun Chhabra, who led export controls at the White House",
+   "small": "Group of 1, OEOB 412A.",
+   "time": "12:44 PM",
+   "who": "Jason Matheny, Anthropic trustee, arrives alone"
+  },
+  "page": {
+   "cut": {
+    "file": "CUT.png",
+    "marked": "released a package of rules",
+    "marks": [
+     [
+      841,
+      220,
+      1160,
+      294
+     ],
+     [
+      30,
+      316,
+      535,
+      390
+     ]
+    ],
+    "words": "Washington, D.C.--Today, the U.S. Department of Commerce’s Bureau of Industry and Security (BIS) released a package of rules designed to update export controls on advanced computing semiconductors and semiconductor"
+   },
+   "name": "The Commerce Department"
+  },
+  "strip": {
+   "days": [
+    [
+     "2023-03-09",
+     true
+    ],
+    [
+     "2023-05-23",
+     true
+    ],
+    [
+     "2023-07-14",
+     true
+    ],
+    [
+     "2023-10-17",
+     true
+    ],
+    [
+     "2023-11-17",
+     true
+    ],
+    [
+     "2024-01-18",
+     false
+    ],
+    [
+     "2024-01-19",
+     false
+    ],
+    [
+     "2024-02-15",
+     true
+    ],
+    [
+     "2024-02-16",
+     true
+    ],
+    [
+     "2024-02-27",
+     true
+    ],
+    [
+     "2024-05-15",
+     true
+    ],
+    [
+     "2024-08-26",
+     true
+    ]
+   ],
+   "labels": [
+    [
+     "2023-03-09",
+     "March 2023"
+    ],
+    [
+     "2023-10-17",
+     "October 17"
+    ],
+    [
+     "2024-08-26",
+     "August 2024"
+    ]
+   ],
+   "name": "Matheny to see Chhabra, by the log: 12 days",
+   "note": "Hollow: booked, with no arrival time in the log.",
+   "red": "2023-10-17"
+  },
+  "title": "An Anthropic trustee at the White House, the day the chip rules came out"
+ },
+ "cuts": [
+  {
+   "box": [
+    134,
+    945,
+    1420,
+    1558
+   ],
+   "file": "CUT.png"
+  }
+ ],
+ "dots": [
+  {
+   "arrived": true,
+   "at": [
+    201,
+    2395
+   ],
+   "color": "#141413",
+   "day": "2023-03-09"
+  },
+  {
+   "arrived": true,
+   "at": [
+    569,
+    2395
+   ],
+   "color": "#141413",
+   "day": "2023-05-23"
+  },
+  {
+   "arrived": true,
+   "at": [
+    824,
+    2395
+   ],
+   "color": "#141413",
+   "day": "2023-07-14"
+  },
+  {
+   "arrived": true,
+   "at": [
+    1289,
+    2395
+   ],
+   "color": "#c96442",
+   "day": "2023-10-17"
+  },
+  {
+   "arrived": true,
+   "at": [
+    1441,
+    2395
+   ],
+   "color": "#141413",
+   "day": "2023-11-17"
+  },
+  {
+   "arrived": false,
+   "at": [
+    1745,
+    2395
+   ],
+   "color": "#141413",
+   "day": "2024-01-18"
+  },
+  {
+   "arrived": false,
+   "at": [
+    1750,
+    2323
+   ],
+   "color": "#141413",
+   "day": "2024-01-19"
+  },
+  {
+   "arrived": true,
+   "at": [
+    1882,
+    2395
+   ],
+   "color": "#141413",
+   "day": "2024-02-15"
+  },
+  {
+   "arrived": true,
+   "at": [
+    1887,
+    2323
+   ],
+   "color": "#141413",
+   "day": "2024-02-16"
+  },
+  {
+   "arrived": true,
+   "at": [
+    1941,
+    2251
+   ],
+   "color": "#141413",
+   "day": "2024-02-27"
+  },
+  {
+   "arrived": true,
+   "at": [
+    2323,
+    2395
+   ],
+   "color": "#141413",
+   "day": "2024-05-15"
+  },
+  {
+   "arrived": true,
+   "at": [
+    2828,
+    2395
+   ],
+   "color": "#141413",
+   "day": "2024-08-26"
+  }
+ ],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2177,
+    249
+   ],
+   "text": "An Anthropic trustee at the White"
+  },
+  {
+   "box": [
+    130,
+    294,
+    2474,
+    418
+   ],
+   "text": "House, the day the chip rules came out"
+  },
+  {
+   "box": [
+    130,
+    508,
+    2089,
+    722
+   ],
+   "text": "October 17, 2023"
+  },
+  {
+   "box": [
+    130,
+    806,
+    1266,
+    890
+   ],
+   "text": "The Commerce Department"
+  },
+  {
+   "box": [
+    1575,
+    806,
+    2690,
+    891
+   ],
+   "text": "The White House visitor log"
+  },
+  {
+   "box": [
+    1575,
+    951,
+    2856,
+    1149
+   ],
+   "text": "12:44 PM"
+  },
+  {
+   "box": [
+    1575,
+    1215,
+    2418,
+    1323
+   ],
+   "text": "Jason Matheny,"
+  },
+  {
+   "box": [
+    1575,
+    1362,
+    2550,
+    1471
+   ],
+   "text": "Anthropic trustee,"
+  },
+  {
+   "box": [
+    1575,
+    1510,
+    2261,
+    1596
+   ],
+   "text": "arrives alone"
+  },
+  {
+   "box": [
+    1575,
+    1646,
+    2682,
+    1719
+   ],
+   "text": "to see Tarun Chhabra, who led"
+  },
+  {
+   "box": [
+    1575,
+    1755,
+    2842,
+    1833
+   ],
+   "text": "export controls at the White House"
+  },
+  {
+   "box": [
+    1575,
+    1877,
+    2312,
+    1945
+   ],
+   "text": "Group of 1, OEOB 412A."
+  },
+  {
+   "box": [
+    130,
+    2105,
+    1815,
+    2185
+   ],
+   "text": "Matheny to see Chhabra, by the log: 12 days"
+  },
+  {
+   "box": [
+    130,
+    2475,
+    504,
+    2528
+   ],
+   "text": "March 2023"
+  },
+  {
+   "box": [
+    1117,
+    2475,
+    1462,
+    2527
+   ],
+   "text": "October 17"
+  },
+  {
+   "box": [
+    2471,
+    2475,
+    2870,
+    2541
+   ],
+   "text": "August 2024"
+  },
+  {
+   "box": [
+    130,
+    2569,
+    1511,
+    2634
+   ],
+   "text": "Hollow: booked, with no arrival time in the log."
+  },
+  {
+   "box": [
+    130,
+    2718,
+    2756,
+    2819
+   ],
+   "text": "Matheny was also the chief executive of RAND. The visit"
+  },
+  {
+   "box": [
+    130,
+    2855,
+    2732,
+    2958
+   ],
+   "text": "was booked on September 27. The log gives no subject."
+  },
+  {
+   "box": [
+    130,
+    3006,
+    2838,
+    3074
+   ],
+   "text": "Trustee of Anthropic’s Long-Term Benefit Trust from its start in 2023 to December 2023."
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "sha256": "569ed5a02d05ded35cbd0f9c09515334c17f86f8b48766c95622addfc9268d14",
+ "document": "Bureau of Industry and Security, release of October 17, 2023",
+ "box": [
+  61,
+  3810,
+  1332,
+  4378
+ ],
+ "pad": 19,
+ "words": "Washington, D.C.--Today, the U.S. Department of Commerce’s Bureau of Industry and Security (BIS) released a package of rules designed to update export controls on advanced computing semiconductors and semiconductor",
+ "marked_words": "released a package of rules",
+ "marks": [
+  [
+   841,
+   220,
+   1160,
+   294
+  ],
+  [
+   30,
+   316,
+   535,
+   390
+  ]
+ ],
+ "address": "https://www.bis.gov/press-release/commerce-strengthens-restrictions-advanced-computing-semiconductors-semiconductor-manufacturing-equipment",
+ "page_sha256": "98f421a1e4de55a9d6577c53e644a1c93d3b0b1acefe082914cc10dfe982bbed",
+ "seen": "2026-12-22T06:28:59Z",
+ "how": "Whole lines, as an ordinary browser 360 points wide showed the page on December 22, 2026, with blank paper above and below, nothing set anew."
+}

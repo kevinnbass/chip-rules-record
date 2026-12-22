@@ -1,4 +1,4 @@
-# The chip rules and what they cost: the record behind nineteen figures
+# The chip rules and what they cost: the record behind twenty figures
 
 Figures on the U.S. export controls on chips and chipmaking tools, China's controls on minerals, and what each side's rules did, built from public records (the Federal Register, Census Bureau and China Customs statistics, company filings, government reports, published articles), with the records, sources, build scripts and checks to rebuild each figure. `chip-rules-record` is a working name.
 
@@ -11,6 +11,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 - [llms.txt](llms.txt): a short index of this repository
 
 ## Figures
+
+### An Anthropic trustee was at the White House on the day the 2023 chip rules came out
+
+![An Anthropic trustee was at the White House on the day the 2023 chip rules came out](figures/anthropic_trustee_at_the_white_house_on_chip_rule_day/CARD.png)
+
+On October 17, 2023 the Commerce Department released its new package of chip rules. The White House visitor log of that day has Jason Matheny, a trustee of Anthropic's Long-Term Benefit Trust and the chief executive of RAND, arriving at 12:44 PM to see Tarun Chhabra of the National Security Council, in a group of one. The log gives no subject, and the visit was booked on September 27. It is one of 12 days on which the log has Matheny with Chhabra, March 2023 to August 2024.
+
+Folder: [figures/anthropic_trustee_at_the_white_house_on_chip_rule_day/](figures/anthropic_trustee_at_the_white_house_on_chip_rule_day/) · [LIMITS](figures/anthropic_trustee_at_the_white_house_on_chip_rule_day/LIMITS.md)
 
 ### Chipmaking tools: what left America
 
