@@ -269,7 +269,7 @@ The card's strings and claims are checked against the record, and the folder aga
 Its last line:
 
 ```text
-manifest check: 25 files listed, 0 mismatches
+manifest check: 26 files listed, 0 mismatches
 ```
 
 ## Check the tree

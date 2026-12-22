@@ -35,7 +35,7 @@ The last line each command prints:
 - `self-test: all 9 faults caught`
 - `claims check: 20 claims, 0 errors`
 - `reproduce: byte for byte`
-- `manifest check: 25 files listed, 0 mismatches`
+- `manifest check: 26 files listed, 0 mismatches`
 - `word test: 27 files, 0 hits`
 - `word test control: 4 of 4 planted faults caught`
 
