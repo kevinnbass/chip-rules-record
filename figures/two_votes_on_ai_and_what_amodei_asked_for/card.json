@@ -1,0 +1,144 @@
+{
+ "card": {
+  "cut": {
+   "caption": "Dario Amodei of Anthropic, November 2026",
+   "marks": [
+    [
+     715,
+     47,
+     2554,
+     150
+    ],
+    [
+     43,
+     230,
+     2668,
+     333
+    ],
+    [
+     43,
+     414,
+     1540,
+     517
+    ]
+   ],
+   "reads": "We can get the best of both worlds by combining carefully designed domestic regulation of AI with strong export controls",
+   "rows": [
+    [
+     0,
+     0,
+     2711,
+     562
+    ]
+   ]
+  },
+  "foot": [
+   "The essay came out between the two votes. 101 House members did not vote."
+  ],
+  "high": 3150,
+  "kind": "votes",
+  "small": null,
+  "title": [],
+  "under": "",
+  "votes": [
+   {
+    "date": "2025-07-01",
+    "day": "July 1, 2025",
+    "number": "99 to 1",
+    "said": "The Senate strikes the pause on state AI laws"
+   },
+   {
+    "date": "2026-12-21",
+    "day": "December 21, 2026",
+    "number": "331 to 0",
+    "said": "The House passes the chip bill"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    2967,
+    2560,
+    3035
+   ],
+   "text": "The essay came out between the two votes. 101 House members did not vote."
+  },
+  {
+   "box": [
+    130,
+    2167,
+    1742,
+    2242
+   ],
+   "text": "Dario Amodei of Anthropic, November 2026"
+  },
+  {
+   "box": [
+    130,
+    125,
+    2378,
+    623
+   ],
+   "text": "99 to 1"
+  },
+  {
+   "box": [
+    130,
+    681,
+    2597,
+    793
+   ],
+   "text": "The Senate strikes the pause on state AI laws"
+  },
+  {
+   "box": [
+    130,
+    819,
+    629,
+    911
+   ],
+   "text": "July 1, 2025"
+  },
+  {
+   "box": [
+    130,
+    1154,
+    2809,
+    1643
+   ],
+   "text": "331 to 0"
+  },
+  {
+   "box": [
+    130,
+    1701,
+    1774,
+    1812
+   ],
+   "text": "The House passes the chip bill"
+  },
+  {
+   "box": [
+    130,
+    1838,
+    947,
+    1923
+   ],
+   "text": "December 21, 2026"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    2282,
+    2869,
+    2881
+   ],
+   "name": "the cut"
+  }
+ ],
+ "size": 1
+}

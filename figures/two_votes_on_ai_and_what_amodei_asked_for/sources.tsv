@@ -1,0 +1,17 @@
+source_id	what	address	sha256
+V1	Senate, vote 363 of 2025, July 1, 2025, with the names	https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00363.htm	d9f630f6f8dd134a9381b6f96694e48d0bd3ca49fa3fe2e0ebc724ee2acfffe5
+V2	Congressional Record, June 28, 2025, Senate, pages S3706 and S3707, the pause in the text	https://www.govinfo.gov/content/pkg/CREC-2025-06-28/pdf/CREC-2025-06-28.pdf	2a6ceea1e801e964f536ce2aac1b44ee19180a49dedf9a6d540629671ac93470
+V3	S. 6088, Export Controls Modernization Act of 2026, official status file, with the vote of December 21, 2026	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml	9bc5423a02956b2014b5837ff4bf55d2c33220297b7311b1140f856245126205
+V4	Congressional Record, December 21, 2026, House, debate on pages H8129 to H8132, vote with the names on H8153 and H8154	https://www.govinfo.gov/content/pkg/CREC-2026-12-21/pdf/CREC-2026-12-21.pdf	24450f4afda0e294160ba87ab01e7addbc01137c402aed02ad5528cd2f9436aa
+B1	S. 6088, text as passed by both houses	https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm	730f9237e04d41411303a73fc331c3a4c6adda027e11cc9444d0f2fc602e2232
+A1	Dario Amodei, "We Must Pace the Frontier, Part 2", November 2026	https://darioamodei.com/post/we-must-pace-the-frontier-part-2	e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222
+A2	Dario Amodei, post on X, December 6, 2026	https://x.com/DarioAmodei/status/2129813875638100084	5e1df6b8457e147a73a32b45211856b544c313e0d7a7faad0fabb28a1bda65ea
+A3	Dario Amodei, "A statement from Dario Amodei on Anthropic's commitment to American AI leadership", October 21, 2025	https://www.anthropic.com/news/statement-dario-amodei-american-ai-leadership	21ceaca186b10d08e7d5f4c2fd57e7ff36ae98bc99640ef9f25c3fe92a7a1e9f
+C1	H.R. 6875, AI OVERWATCH Act, as introduced	https://www.govinfo.gov/content/pkg/BILLS-119hr6875ih/html/BILLS-119hr6875ih.htm	f288032e60a4b83b4ce9a2a786fc377fcb0c6b55f1bff609c8563ae07d0d6c0f
+C2	S. 4456, AI OVERWATCH Act, as introduced	https://www.govinfo.gov/content/pkg/BILLS-119s4456is/html/BILLS-119s4456is.htm	a575e5a86f0d04dd78fa031065f1ade1da6a82f491646115307f58e2549bd54e
+C3	H.R. 8170, MATCH Act, as introduced	https://www.govinfo.gov/content/pkg/BILLS-119hr8170ih/html/BILLS-119hr8170ih.htm	92572933a66bfdfb8c4bb2abd29f036678bbdcb58d02f9b76d6d10d3260a4654
+C4	S. 4281, MATCH Act, as introduced	https://www.govinfo.gov/content/pkg/BILLS-119s4281is/html/BILLS-119s4281is.htm	3526fc6d3ca6651f82c17c03ad29188dd2d2dfd92f27f1278a78a689308aca0b
+C5	H.R. 3447, Chip Security Act, as introduced	https://www.govinfo.gov/content/pkg/BILLS-119hr3447ih/html/BILLS-119hr3447ih.htm	2b38ef755d23d274ab3a1a8a58dad21dee53bc7c0cfc398a7877147f05f63ba7
+C6	S. 1705, Chip Security Act, as introduced	https://www.govinfo.gov/content/pkg/BILLS-119s1705is/html/BILLS-119s1705is.htm	f62aca80cde5df5ae7ec6b15b1a9fef51dbf39f3dc28f454a602c1255620219b
+O1	S. 146, TAKE IT DOWN Act, official status file	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s146.xml	507f707f72296d4b2e9a7389bc5763114bba6cc3e9c7011787f4b5325e022ef6
+O2	H.R. 2683, Remote Access Security Act, official status file	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2683.xml	66970851dd360b013d2ad791a4dae0b7428131f05f6aea8fa7a8aefed6b23986

@@ -1,0 +1,44 @@
+{
+ "sha256": "db4b73f9289f33fcc9739b0c7c0484b9fb6f1fbce747010600ada4e6795041cf",
+ "document": "Dario Amodei, We Must Pace the Frontier, Part 2, November 2026",
+ "box": [
+  360,
+  5968,
+  3071,
+  6530
+ ],
+ "words": "democracies. We can get the best of both worlds by combining carefully designed domestic regulation of AI with strong export controls blocking the shipment",
+ "marked_words": "We can get the best of both worlds by combining carefully designed domestic regulation of AI with strong export controls",
+ "marks": [
+  [
+   715,
+   47,
+   2554,
+   150
+  ],
+  [
+   43,
+   230,
+   2668,
+   333
+  ],
+  [
+   43,
+   414,
+   1540,
+   517
+  ]
+ ],
+ "address": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+ "page_sha256": "e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222",
+ "seen": "2026-12-22T20:25:15Z",
+ "how": "Whole lines, as an ordinary browser 599 points wide showed the page on December 22, 2026, nothing set anew.",
+ "rows": [
+  [
+   0,
+   0,
+   2711,
+   562
+  ]
+ ]
+}

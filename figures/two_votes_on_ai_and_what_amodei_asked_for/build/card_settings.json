@@ -1,0 +1,28 @@
+{
+ "card": {
+  "title": [],
+  "cut": "Dario Amodei of Anthropic, November 2026",
+  "reads": "We can get the best of both worlds by combining carefully designed domestic regulation of AI with strong export controls",
+  "foot": [
+   "The essay came out between the two votes. 101 House members did not vote."
+  ]
+ },
+ "picture": {
+  "kind": "votes",
+  "table": "votes",
+  "tables": [
+   "votes"
+  ],
+  "high": 3150,
+  "votes": [
+   {
+    "chamber": "Senate",
+    "said": "The Senate strikes the pause on state AI laws"
+   },
+   {
+    "chamber": "House",
+    "said": "The House passes the chip bill"
+   }
+  ]
+ }
+}

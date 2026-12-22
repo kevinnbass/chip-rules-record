@@ -1,4 +1,4 @@
-# The chip rules and what they cost: the record behind twenty-eight figures
+# The chip rules and what they cost: the record behind twenty-nine figures
 
 Figures on the U.S. export controls on chips and chipmaking tools, China's controls on minerals, and what each side's rules did, built from public records (the Federal Register, Census Bureau and China Customs statistics, company filings, government reports, published articles), with the records, sources, build scripts and checks to rebuild each figure. `chip-rules-record` is a working name.
 
@@ -11,6 +11,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 - [llms.txt](llms.txt): a short index of this repository
 
 ## Figures
+
+### Two votes on AI, 99 to 1 in the Senate and 331 to 0 in the House, and what Dario Amodei had written about both
+
+![Two votes on AI, 99 to 1 in the Senate and 331 to 0 in the House, and what Dario Amodei had written about both](figures/two_votes_on_ai_and_what_amodei_asked_for/CARD.png)
+
+In July 2025 the Senate struck a ten-year pause on state AI laws, 99 to 1. In December 2026 the House passed the chip bill, 331 to 0. Dario Amodei had fought the pause in public and had asked Congress for three acts that are now in the chip bill, and one sentence of the essay puts both subjects together. The page has both votes by party and one paragraph of the essay beside the sections of the bill. It does not show that Anthropic brought about either vote.
+
+Folder: [figures/two_votes_on_ai_and_what_amodei_asked_for/](figures/two_votes_on_ai_and_what_amodei_asked_for/) · [LIMITS](figures/two_votes_on_ai_and_what_amodei_asked_for/LIMITS.md)
 
 ### What Jensen Huang offered Congress against chip smuggling, eleven days before the vote on the chip bill
 
