@@ -1,0 +1,36 @@
+{
+ "sha256": "a9f3e37f6966ab6787fe919a31b88b797c0ed7f1d786bb0957885f3fcfad775b",
+ "document": "S. 4214, Artificial Intelligence Data Center Moratorium Act, as introduced, page 12, line 25",
+ "box": [
+  1450,
+  8390,
+  5894,
+  8544
+ ],
+ "pad": 46,
+ "page": 12,
+ "words": "25 shall prohibit the export, reexport, or in-country transfer",
+ "marked_words": "shall prohibit the export",
+ "marks": [
+  [
+   341,
+   50,
+   2076,
+   205
+  ]
+ ],
+ "rows": [
+  [
+   306,
+   46,
+   4427,
+   199
+  ]
+ ],
+ "row_words": [
+  "shall prohibit the export, reexport, or in-country transfer"
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s4214is/pdf/BILLS-119s4214is.pdf",
+ "page_sha256": "533ac2321df5b84fb22d80c62503977e3df874c9e0199b23883e0f0de7133ade",
+ "how": "Whole words of page 12, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

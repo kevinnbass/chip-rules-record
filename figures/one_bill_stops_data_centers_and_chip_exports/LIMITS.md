@@ -1,0 +1,15 @@
+# Limits
+
+- **It is one bill, and it has not moved.** S. 4214 went to the Senate Committee on Commerce, Science, and Transportation on March 25, 2026, H.R. 9442 to two House committees on June 24, 2026. The official status files, read on December 22, 2026, show no action after that, only new names. Senator Sanders is alone on the Senate bill. 22 of 535 members have a name on it. It ends with this Congress on January 3, 2027.
+- **Both parties have members against it.** PBS NewsHour writes that "lawmakers of both parties have rejected the idea of a moratorium", and prints Senator John Fetterman, a Democrat: "I refuse to help hand the lead in AI to China".
+- **It stops data centers and not AI models.** Data centers that run today may go on running, but not be upgraded. A data center counts when its buildings and equipment "are used for the development or operation of artificial intelligence models at scale", or when they "have a maximum rated power capacity or total peak power load in excess of 20 megawatts" and have the power supply or the liquid cooling of an AI center.
+- **Approval by the government is the first of several conditions**, all of them are on the page. Building may go on only when laws do all of it.
+- **The chip half is for every country and not for China.** The word China is not in the bill. A country does not have to stop building data centers to get the chips, it has to have laws comparable to those of section 3(b)(1). Which countries have such laws today was not looked at.
+- **The chip half is for chips that go into AI at scale**, not for every chip.
+- **The release speaks of one kind of race**, the whole sentence is on the page. It says what this bill's export ban is for. It says nothing about other chip controls.
+- **None of this was hidden.** Both sponsors wrote about the export ban in their releases, and Roll Call reported on the first day that the exports would stop "to countries that don't have similar regulations in place".
+- **The vote of December 21 sets nobody apart.** Nobody in the House voted against S. 6088, and 101 members did not vote. S. 6088 is about China and other named countries, and has no stop at home in it.
+- **Members who back chip bills do not lean to a pause.** By [the page on the seven](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/main/figures/HK4-chip-export-bill-and-a-data-center-pause-7), 3 of the 124 members on the side of chip limits are on a bill for a data center pause, beside 20 of the other 409.
+- **The table of others is a floor.** It comes from the members' posts on X that were saved, most of them from October 28 to December 22, 2026, and from the lists of names on the bills. Speeches, videos and releases were not searched. Members who want a test, an approval or an emergency brake for AI are not in it, because none of these is a stop.
+- **A name on a bill is not a vote**, and says nothing of what a member thinks of each section.
+- **The findings in section 2 quote leaders of the industry on the dangers of AI** and on slowing down, among them Elon Musk, Dario Amodei, Demis Hassabis and Sam Altman.

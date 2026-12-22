@@ -1,0 +1,56 @@
+{
+ "sha256": "09782285fb9accb391a3ca7c9b55f293bddede774517bd3a2c60d0e950203b77",
+ "document": "S. 4214, Artificial Intelligence Data Center Moratorium Act, as introduced, page 13, lines 3 to 5",
+ "box": [
+  1534,
+  1527,
+  5895,
+  2304
+ ],
+ "pad": 46,
+ "page": 13,
+ "words": "3 (1) to or in any country that does not have in 4 effect statutes or regulations that are comparable to 5 the laws described in section 3(b)(1); or",
+ "marked_words": "any country that does not have in ... effect statutes or regulations that are comparable",
+ "marks": [
+  [
+   1837,
+   49,
+   4299,
+   204
+  ],
+  [
+   593,
+   361,
+   4100,
+   516
+  ]
+ ],
+ "rows": [
+  [
+   894,
+   46,
+   4343,
+   198
+  ],
+  [
+   558,
+   359,
+   4343,
+   510
+  ],
+  [
+   558,
+   669,
+   3420,
+   822
+  ]
+ ],
+ "row_words": [
+  "(1) to or in any country that does not have in",
+  "effect statutes or regulations that are comparable to",
+  "the laws described in section 3(b)(1); or"
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s4214is/pdf/BILLS-119s4214is.pdf",
+ "page_sha256": "533ac2321df5b84fb22d80c62503977e3df874c9e0199b23883e0f0de7133ade",
+ "how": "Whole words of page 13, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

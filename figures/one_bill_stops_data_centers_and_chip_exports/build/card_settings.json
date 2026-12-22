@@ -1,0 +1,38 @@
+{
+ "card": {
+  "title": [
+   "One bill, both halves"
+  ],
+  "accent": "Senator Sanders: the bill \"would slow down the development of AI\"",
+  "foot": [
+   "S. 4214, Senator Sanders, March 25, 2026. H.R. 9442, Rep. Ocasio-Cortez and",
+   "20 House Democrats, June 24, 2026. No vote on either."
+  ]
+ },
+ "picture": {
+  "kind": "halves",
+  "table": "halves",
+  "tables": [
+   "halves"
+  ],
+  "over": "words_over_the_cut",
+  "beside": false,
+  "high": 3200,
+  "halves": [
+   {
+    "half": "1",
+    "cuts": [
+     "CUT_stop"
+    ]
+   },
+   {
+    "half": "2",
+    "cuts": [
+     "CUT_prohibit",
+     "CUT_country"
+    ]
+   }
+  ],
+  "more": "small_words"
+ }
+}

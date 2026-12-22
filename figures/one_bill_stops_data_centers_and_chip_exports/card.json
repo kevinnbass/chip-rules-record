@@ -1,0 +1,244 @@
+{
+ "card": {
+  "accent": "Senator Sanders: the bill “would slow down the development of AI”",
+  "beside": false,
+  "foot": [
+   "S. 4214, Senator Sanders, March 25, 2026. H.R. 9442, Rep. Ocasio-Cortez and",
+   "20 House Democrats, June 24, 2026. No vote on either."
+  ],
+  "halves": [
+   {
+    "cuts": [
+     {
+      "cut": "CUT_stop",
+      "marks": [
+       [
+        3358,
+        362,
+        4299,
+        517
+       ],
+       [
+        257,
+        674,
+        1986,
+        829
+       ]
+      ],
+      "page": 8,
+      "pieces": [
+       [
+        222,
+        46,
+        4343,
+        199
+       ],
+       [
+        222,
+        359,
+        4342,
+        511
+       ],
+       [
+        222,
+        673,
+        2030,
+        823
+       ]
+      ],
+      "says": "the construction or upgrading of new or existing artificial intelligence data centers may not commence or proceed until"
+     }
+    ],
+    "does": "No new AI data centers in America",
+    "more": "until laws require government approval of AI before release, and more",
+    "section": "Section 3, page 8"
+   },
+   {
+    "cuts": [
+     {
+      "cut": "CUT_prohibit",
+      "marks": [
+       [
+        341,
+        50,
+        2076,
+        205
+       ]
+      ],
+      "page": 12,
+      "pieces": [
+       [
+        306,
+        46,
+        4427,
+        199
+       ]
+      ],
+      "says": "shall prohibit the export, reexport, or in-country transfer"
+     },
+     {
+      "cut": "CUT_country",
+      "marks": [
+       [
+        1837,
+        49,
+        4299,
+        204
+       ],
+       [
+        593,
+        361,
+        4100,
+        516
+       ]
+      ],
+      "page": 13,
+      "pieces": [
+       [
+        894,
+        46,
+        4343,
+        198
+       ],
+       [
+        558,
+        359,
+        4343,
+        510
+       ],
+       [
+        558,
+        669,
+        3420,
+        822
+       ]
+      ],
+      "says": "to or in any country that does not have in effect statutes or regulations that are comparable to the laws described in section 3(b)(1)"
+     }
+    ],
+    "does": "No AI chips for any country without laws like that",
+    "more": "",
+    "section": "Section 4, pages 12 and 13"
+   }
+  ],
+  "high": 3200,
+  "kind": "halves",
+  "title": [
+   "One bill, both halves"
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1422,
+    250
+   ],
+   "text": "One bill, both halves"
+  },
+  {
+   "box": [
+    130,
+    3022,
+    1864,
+    3085
+   ],
+   "text": "20 House Democrats, June 24, 2026. No vote on either."
+  },
+  {
+   "box": [
+    130,
+    2928,
+    2580,
+    2996
+   ],
+   "text": "S. 4214, Senator Sanders, March 25, 2026. H.R. 9442, Rep. Ocasio-Cortez and"
+  },
+  {
+   "box": [
+    130,
+    2758,
+    2857,
+    2842
+   ],
+   "text": "Senator Sanders: the bill “would slow down the development of AI”"
+  },
+  {
+   "box": [
+    130,
+    344,
+    647,
+    406
+   ],
+   "text": "Section 3, page 8"
+  },
+  {
+   "box": [
+    130,
+    432,
+    2016,
+    522
+   ],
+   "text": "No new AI data centers in America"
+  },
+  {
+   "box": [
+    130,
+    554,
+    2467,
+    627
+   ],
+   "text": "until laws require government approval of AI before release, and more"
+  },
+  {
+   "box": [
+    130,
+    1517,
+    913,
+    1579
+   ],
+   "text": "Section 4, pages 12 and 13"
+  },
+  {
+   "box": [
+    130,
+    1605,
+    2803,
+    1717
+   ],
+   "text": "No AI chips for any country without laws like that"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    667,
+    2869,
+    1239
+   ],
+   "name": "CUT_stop"
+  },
+  {
+   "box": [
+    130,
+    1757,
+    2869,
+    1923
+   ],
+   "name": "CUT_prohibit"
+  },
+  {
+   "box": [
+    130,
+    1946,
+    2651,
+    2517
+   ],
+   "name": "CUT_country"
+  }
+ ],
+ "size": 1
+}

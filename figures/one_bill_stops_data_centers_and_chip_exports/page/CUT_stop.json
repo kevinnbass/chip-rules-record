@@ -1,0 +1,56 @@
+{
+ "sha256": "51b9b956f3e5cb23bd496a4e7970d2caa2e75d09dda7f684bc7341429b7524be",
+ "document": "S. 4214, Artificial Intelligence Data Center Moratorium Act, as introduced, page 8, lines 5 to 7",
+ "box": [
+  1534,
+  2150,
+  5895,
+  2928
+ ],
+ "pad": 46,
+ "page": 8,
+ "words": "5 ment of this Act, the construction or upgrading of new 6 or existing artificial intelligence data centers may not com- 7 mence or proceed until—",
+ "marked_words": "may not com- ... mence or proceed until—",
+ "marks": [
+  [
+   3358,
+   362,
+   4299,
+   517
+  ],
+  [
+   257,
+   674,
+   1986,
+   829
+  ]
+ ],
+ "rows": [
+  [
+   222,
+   46,
+   4343,
+   199
+  ],
+  [
+   222,
+   359,
+   4342,
+   511
+  ],
+  [
+   222,
+   673,
+   2030,
+   823
+  ]
+ ],
+ "row_words": [
+  "ment of this Act, the construction or upgrading of new",
+  "or existing artificial intelligence data centers may not com-",
+  "mence or proceed until—"
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s4214is/pdf/BILLS-119s4214is.pdf",
+ "page_sha256": "533ac2321df5b84fb22d80c62503977e3df874c9e0199b23883e0f0de7133ade",
+ "how": "Whole words of page 8, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

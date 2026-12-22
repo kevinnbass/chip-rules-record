@@ -1,4 +1,4 @@
-# The chip rules and what they cost: the record behind twenty-five figures
+# The chip rules and what they cost: the record behind twenty-six figures
 
 Figures on the U.S. export controls on chips and chipmaking tools, China's controls on minerals, and what each side's rules did, built from public records (the Federal Register, Census Bureau and China Customs statistics, company filings, government reports, published articles), with the records, sources, build scripts and checks to rebuild each figure. `chip-rules-record` is a working name.
 
@@ -11,6 +11,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 - [llms.txt](llms.txt): a short index of this repository
 
 ## Figures
+
+### One bill, both halves: no new AI data centers in America, and no AI chips for any country without comparable laws
+
+![One bill, both halves: no new AI data centers in America, and no AI chips for any country without comparable laws](figures/one_bill_stops_data_centers_and_chip_exports/CARD.png)
+
+The Artificial Intelligence Data Center Moratorium Act of Senator Bernie Sanders and Representative Alexandria Ocasio-Cortez is 13 pages long. Section 3 stops the building of AI data centers in the United States until laws are passed, the first of them for government approval of AI products before release. Section 4 stops the export of AI chips to every country without comparable laws. 21 House Democrats and Senator Sanders have their names on it. It has had no vote. The page has both halves in the printed words, the 22 names, and the sentence of the sponsors on what the chip half is for.
+
+Folder: [figures/one_bill_stops_data_centers_and_chip_exports/](figures/one_bill_stops_data_centers_and_chip_exports/) · [LIMITS](figures/one_bill_stops_data_centers_and_chip_exports/LIMITS.md)
 
 ### Ten House Republicans have put their names on a bill or a draft that would let Washington stop an AI model
 

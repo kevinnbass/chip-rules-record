@@ -1,0 +1,23 @@
+source_id	what	address	sha256
+B1	S. 4214, Artificial Intelligence Data Center Moratorium Act, as introduced March 25, 2026, printed text, 13 pages	https://www.govinfo.gov/content/pkg/BILLS-119s4214is/pdf/BILLS-119s4214is.pdf	533ac2321df5b84fb22d80c62503977e3df874c9e0199b23883e0f0de7133ade
+B2	H.R. 9442, Artificial Intelligence Data Center Moratorium Act, as introduced June 24, 2026, printed text, 13 pages	https://www.govinfo.gov/content/pkg/BILLS-119hr9442ih/pdf/BILLS-119hr9442ih.pdf	43612c45a4ca0bcb128977801c9470f0382a3cb1a0183558da4e4f4a06dd24a2
+B3	S. 4214, the same text as a web page	https://www.govinfo.gov/content/pkg/BILLS-119s4214is/html/BILLS-119s4214is.htm	582944d9a48dc87860304b4392f122ad8549609f4150964cb82d429568f94d93
+B4	H.R. 9442, the same text as a web page	https://www.govinfo.gov/content/pkg/BILLS-119hr9442ih/html/BILLS-119hr9442ih.htm	43500a0a6b34e0a17872a0e2ce09f7b48c95ab08010bd57def4697639b3eb0e2
+B5	S. 4214, official status file, read December 22, 2026	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4214.xml	9ac924884e1bcabcc891320057f5dca72093b6609303c1fda70d068195103829
+B6	H.R. 9442, official status file, read December 22, 2026	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9442.xml	ff10ba5db14f3ce2bc8d74730a504fc9eac7ee5f2f61c1da0ae80f188cefd4c9
+R1	Senator Bernie Sanders, release on the bill, March 25, 2026	https://www.sanders.senate.gov/press-releases/news-sanders-ocasio-cortez-announce-ai-data-center-moratorium-act/	6c690f2a86a29af8532f297cb6e3ac942de38d439b677f9d11904777b57ba3ff
+R2	Representative Alexandria Ocasio-Cortez, release on the House bill, June 24, 2026	https://ocasio-cortez.house.gov/media/press-releases/ocasio-cortez-introduces-house-version-ai-data-center-moratorium-act	61a61ab6a5a9179d674f0f615ec6af6480befa951d8ca7f8ec732e3cb5beecb9
+N1	Roll Call, "Data center moratorium pitched as counter to AI impacts", March 25, 2026	https://rollcall.com/2026/03/25/data-center-moratorium-pitched-as-counter-to-ai-impacts/	441834443601cf0799d44aef32b0f04fe7d136294f22fab69acec173b4371a05
+N2	PBS NewsHour, on the same bill, March 2026	https://www.pbs.org/newshour/politics/ocasio-cortez-and-sanders-push-bill-to-impose-ai-data-center-moratorium	4ec7ff31f0600050a80dbcf337bee076afe06aeb9c3922ee2ca3612e631b6837
+V1	S. 6088, Export Controls Modernization Act of 2026, official status file, with the vote of December 21, 2026	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml	9bc5423a02956b2014b5837ff4bf55d2c33220297b7311b1140f856245126205
+V2	Congressional Record, December 21, 2026, pages H8153 and H8154, roll call 382, with the names	https://www.govinfo.gov/content/pkg/CREC-2026-12-21/pdf/CREC-2026-12-21.pdf	24450f4afda0e294160ba87ab01e7addbc01137c402aed02ad5528cd2f9436aa
+V3	S. 6088, Export Controls Modernization Act of 2026, text as passed by both houses	https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm	730f9237e04d41411303a73fc331c3a4c6adda027e11cc9444d0f2fc602e2232
+H1	S. 5889, Moratorium on AI Data Centers Act, as introduced December 9, 2026	https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm	cedd75bd4c595930e61373d23f4ad22a2d5c32603f21e2aa6241f00f6b7c5127
+C1	H.R. 3447, Chip Security Act, official status file, read December 22, 2026	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3447.xml	5fa06cfe520f15edfe0ca28e57b95375233e53ddad5dbe932757ecb2b860bcd6
+C2	H.R. 8170, MATCH Act, official status file, read December 22, 2026	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8170.xml	71dd5fa2fd6cce2aa465f48d4cf36adfeff5eb5ab97fa48a4f5b332965dfe4d6
+P1	Senator Elissa Slotkin, post on X, 2026-12-08	https://x.com/ElissaSlotkin/status/2130452615414550706	28e25f64fab17928654bb5a24a3a4fb5608155e808d93bf3e5f688dcc7528126
+P2	Senator Elizabeth Warren, post on X, 2026-12-21	https://x.com/SenWarren/status/2135156403606040930	99aa89a3a2219583d5770290a73a58b13e6cb969b729bd448ee1db5c42f36758
+P3	Senator Josh Hawley, post on X, 2026-12-14	https://x.com/HawleyMO/status/2132504703787262291	cbbd04bbc118e0f4e77cdb04cf3e9586529c30359c6c9584e2c2004cdc85fa94
+P4	Representative Ro Khanna, post on X, 2026-12-03	https://x.com/RepRoKhanna/status/2128607400617795928	37339c7dabf9de726f51f128b8d3ace2acf72939780252e1c52d39be650d3f90
+P5	Representative Ro Khanna, post on X, 2026-12-19	https://x.com/RoKhanna/status/2134222401454166080	40f92ba5a353d23cdb81f1e17aec82c00ae26221a4f8273a13ef3105e2abcc2b
+P6	Representative George Whitesides, post on X, 2026-11-23	https://x.com/Rep_Whitesides/status/2124934800985489821	4a23d0265da13d8e1f140bd82592d5fcd503be1dacc8e91c5f191b6f03477672
