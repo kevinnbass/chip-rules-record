@@ -1,0 +1,65 @@
+{
+ "card": {
+  "title": [
+   "What to do with America's lead over China:",
+   "slow America down"
+  ],
+  "under": "Four people from Biden's White House, in their own words",
+  "cut": "Jake Sullivan, September 16, 2022",
+  "reads": "we must maintain as large of a lead as possible",
+  "foot": [
+   "McGuire says in the same answer that the US needs to stay ahead of China,",
+   "and wants to spend some of the lead on safety."
+  ]
+ },
+ "picture": {
+  "kind": "voices",
+  "table": "the_statements",
+  "tables": [
+   "the_statements",
+   "what_they_said_before"
+  ],
+  "high": 3440,
+  "before": {
+   "table": "what_they_said_before",
+   "post": "national security adviser"
+  },
+  "rows": [
+   {
+    "no": "1",
+    "post": "national security adviser",
+    "at": "in London",
+    "says": [
+     "impose a degree of *slowdown*"
+    ]
+   },
+   {
+    "no": "3",
+    "post": "National Security Council",
+    "at": "at Brookings",
+    "says": [
+     "to pace the frontier, to *slow down*"
+    ]
+   },
+   {
+    "no": "4",
+    "post": "special adviser for AI",
+    "at": "on The Cognitive Revolution",
+    "says": [
+     "we've got to *slow down* the United States"
+    ]
+   }
+  ],
+  "last": {
+   "no": "5",
+   "post": "National Security Council",
+   "at": "on Pod Save America",
+   "says": [
+    "slowing China down gives us the ability",
+    "to actually *slow ourselves down* more",
+    "while also protecting ourselves."
+   ],
+   "big": "That was always the thesis."
+  }
+ }
+}

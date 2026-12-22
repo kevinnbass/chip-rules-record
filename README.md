@@ -1,4 +1,4 @@
-# The chip rules and what they cost: the record behind twenty-nine figures
+# The chip rules and what they cost: the record behind thirty figures
 
 Figures on the U.S. export controls on chips and chipmaking tools, China's controls on minerals, and what each side's rules did, built from public records (the Federal Register, Census Bureau and China Customs statistics, company filings, government reports, published articles), with the records, sources, build scripts and checks to rebuild each figure. `chip-rules-record` is a working name.
 
@@ -11,6 +11,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 - [llms.txt](llms.txt): a short index of this repository
 
 ## Figures
+
+### Four people from Biden's White House say what to do with America's lead over China: slow America down
+
+![Four quotations of 2026 with the words slow down in color, and the sentence That was always the thesis](figures/that_was_always_the_thesis_four_from_bidens_white_house/CARD.png)
+
+In September 2022, three weeks before the first chip rules, Jake Sullivan told the public that America must maintain "as large of a lead as possible". In October and November 2026 four people from that White House, Sullivan, Thomas Wright, Ben Buchanan and Chris McGuire, said that the lead is to be used for slowing America's AI down. McGuire: "That was always the thesis." The page has every passage word for word, with its time on the recording. It does not show that Congress was deceived, and it says what all four want the time for.
+
+Folder: [figures/that_was_always_the_thesis_four_from_bidens_white_house/](figures/that_was_always_the_thesis_four_from_bidens_white_house/) · [LIMITS](figures/that_was_always_the_thesis_four_from_bidens_white_house/LIMITS.md)
 
 ### Two votes on AI, 99 to 1 in the Senate and 331 to 0 in the House, and what Dario Amodei had written about both
 

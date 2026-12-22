@@ -1,0 +1,31 @@
+{
+ "sha256": "75c84703130a4cff50445e4622d94c8ea26ff4c8030e3acde947434e0fffc1be",
+ "document": "Jake Sullivan, September 16, 2022",
+ "box": [
+  81,
+  7003,
+  3013,
+  7507
+ ],
+ "pad": 29,
+ "words": "Given the foundational nature of certain technologies, such as advanced logic and memory chips, we must maintain as large of a lead as possible.",
+ "marked_words": "we must maintain as large of a lead as possible",
+ "marks": [
+  [
+   2278,
+   225,
+   2726,
+   346
+  ],
+  [
+   52,
+   403,
+   2019,
+   524
+  ]
+ ],
+ "address": "https://bidenwhitehouse.archives.gov/briefing-room/speeches-remarks/2022/09/16/remarks-by-national-security-advisor-jake-sullivan-at-the-special-competitive-studies-project-global-emerging-technologies-summit/",
+ "page_sha256": "a523e7eef9a1ed50fcd4b1a4e9ac0b069a7b79ec783d2ae837cf237819dcf3a8",
+ "seen": "2026-12-22T21:40:33Z",
+ "how": "Whole lines, as an ordinary browser 442 points wide showed the page on December 22, 2026, with blank paper above and below, nothing set anew."
+}

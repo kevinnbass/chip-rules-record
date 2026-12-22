@@ -1,0 +1,283 @@
+{
+ "card": {
+  "cut": {
+   "caption": "Jake Sullivan, September 16, 2022",
+   "marks": [
+    [
+     2278,
+     225,
+     2726,
+     346
+    ],
+    [
+     52,
+     403,
+     2019,
+     524
+    ]
+   ],
+   "reads": "we must maintain as large of a lead as possible",
+   "rows": []
+  },
+  "first": {
+   "name": "2022",
+   "rest": "Jake Sullivan, Biden’s national security adviser, September 16"
+  },
+  "foot": [
+   "McGuire says in the same answer that the US needs to stay ahead of China,",
+   "and wants to spend some of the lead on safety."
+  ],
+  "high": 3440,
+  "kind": "voices",
+  "last": {
+   "big": "That was always the thesis.",
+   "name": "Chris McGuire",
+   "rest": "Biden’s National Security Council, on Pod Save America, Nov. 24, 2026",
+   "says": [
+    "slowing China down gives us the ability",
+    "to actually *slow ourselves down* more",
+    "while also protecting ourselves."
+   ]
+  },
+  "rows": [
+   {
+    "name": "Jake Sullivan",
+    "rest": "Biden’s national security adviser, in London, Oct. 8, 2026",
+    "says": [
+     "impose a degree of *slowdown*"
+    ]
+   },
+   {
+    "name": "Thomas Wright",
+    "rest": "Biden’s National Security Council, at Brookings, Oct. 21, 2026",
+    "says": [
+     "to pace the frontier, to *slow down*"
+    ]
+   },
+   {
+    "name": "Ben Buchanan",
+    "rest": "Biden’s special adviser for AI, on The Cognitive Revolution, Nov. 21, 2026",
+    "says": [
+     "we’ve got to *slow down* the United States"
+    ]
+   }
+  ],
+  "title": [
+   "What to do with America’s lead over China:",
+   "slow America down"
+  ],
+  "under": "Four people from Biden’s White House, in their own words"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2859,
+    229
+   ],
+   "text": "What to do with America’s lead over China:"
+  },
+  {
+   "box": [
+    130,
+    263,
+    1387,
+    366
+   ],
+   "text": "slow America down"
+  },
+  {
+   "box": [
+    130,
+    414,
+    2724,
+    511
+   ],
+   "text": "Four people from Biden’s White House, in their own words"
+  },
+  {
+   "box": [
+    130,
+    3258,
+    1600,
+    3325
+   ],
+   "text": "and wants to spend some of the lead on safety."
+  },
+  {
+   "box": [
+    130,
+    3164,
+    2494,
+    3232
+   ],
+   "text": "McGuire says in the same answer that the US needs to stay ahead of China,"
+  },
+  {
+   "box": [
+    130,
+    557,
+    321,
+    616
+   ],
+   "text": "2022"
+  },
+  {
+   "box": [
+    347,
+    558,
+    2403,
+    631
+   ],
+   "text": "Jake Sullivan, Biden’s national security adviser, September 16"
+  },
+  {
+   "box": [
+    130,
+    1147,
+    543,
+    1198
+   ],
+   "text": "Jake Sullivan"
+  },
+  {
+   "box": [
+    569,
+    1146,
+    2227,
+    1211
+   ],
+   "text": "Biden’s national security adviser, in London, Oct. 8, 2026"
+  },
+  {
+   "box": [
+    130,
+    1241,
+    2106,
+    1370
+   ],
+   "text": "“impose a degree of slowdown”"
+  },
+  {
+   "box": [
+    130,
+    1465,
+    614,
+    1529
+   ],
+   "text": "Thomas Wright"
+  },
+  {
+   "box": [
+    640,
+    1464,
+    2435,
+    1529
+   ],
+   "text": "Biden’s National Security Council, at Brookings, Oct. 21, 2026"
+  },
+  {
+   "box": [
+    130,
+    1559,
+    2321,
+    1687
+   ],
+   "text": "“to pace the frontier, to slow down”"
+  },
+  {
+   "box": [
+    130,
+    1782,
+    582,
+    1833
+   ],
+   "text": "Ben Buchanan"
+  },
+  {
+   "box": [
+    608,
+    1781,
+    2736,
+    1846
+   ],
+   "text": "Biden’s special adviser for AI, on The Cognitive Revolution, Nov. 21, 2026"
+  },
+  {
+   "box": [
+    130,
+    1876,
+    2832,
+    2006
+   ],
+   "text": "“we’ve got to slow down the United States”"
+  },
+  {
+   "box": [
+    130,
+    2109,
+    580,
+    2160
+   ],
+   "text": "Chris McGuire"
+  },
+  {
+   "box": [
+    606,
+    2108,
+    2684,
+    2173
+   ],
+   "text": "Biden’s National Security Council, on Pod Save America, Nov. 24, 2026"
+  },
+  {
+   "box": [
+    130,
+    2217,
+    2813,
+    2356
+   ],
+   "text": "“slowing China down gives us the ability"
+  },
+  {
+   "box": [
+    130,
+    2406,
+    2618,
+    2544
+   ],
+   "text": "to actually slow ourselves down more"
+  },
+  {
+   "box": [
+    130,
+    2594,
+    2227,
+    2733
+   ],
+   "text": "while also protecting ourselves."
+  },
+  {
+   "box": [
+    130,
+    2809,
+    2835,
+    3010
+   ],
+   "text": "That was always the thesis.”"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    665,
+    2037,
+    1036
+   ],
+   "name": "the cut"
+  }
+ ],
+ "size": 1
+}
