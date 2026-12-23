@@ -1,5 +1,7 @@
 # Reproduce: who holds the votes at Anthropic, beside who holds the shares
 
+**Corrected on Dec. 23, 2026: page numbers.** Every page of Anthropic's prospectus stood here one too high, on the card as well. The number is printed at the foot of a page, but in the file it stands before the page's words, and our reader had taken it for the end of the page. No amount, no share and no quotation changed.
+
 The card sets Anthropic's shares, class by class, beside its votes on matters submitted to stockholders generally, as Anthropic's prospectus (Form 424(b)(4), November 18, 2026) counts them after its offering, and names the classes and the one arrangement that stand outside that vote. These directions rebuild it and check every element from this folder alone. Run each command from this folder; nothing is written into it.
 
 You need Python 3 with the library pinned in `build/requirements.txt` (the card was built with Python 3.14.4 and pillow 12.3.0) and the Inter fonts of the Debian and Ubuntu package fonts-inter, in the folder given to `--fonts`; `build/draw.py` checks each font's sha256. With the same versions the picture comes out byte for byte; with another font rasteriser `reproduce.py` says how far it differs and passes only within the tolerance it states.
@@ -97,24 +99,24 @@ plant 2 caught: elements.tsv sub: stockholders generally -> stockholders
 plant 3 caught: elements.tsv sub: Nov. 18 -> Nov. 19
 plant 4 caught: elements.tsv head-shares-sub: 13,219,642,276 -> 13,219,642,267
 plant 5 caught: elements.tsv whose: one vote -> two votes
-plant 6 caught: elements.tsv whose: Pages 113, 300 -> Pages 113, 301
+plant 6 caught: elements.tsv whose: Pages 112, 299 -> Pages 112, 300
 plant 7 caught: elements.tsv sF-name: 1 share -> 2 shares
-plant 8 caught: elements.tsv sF-gloss: Pages 21, 301 -> Pages 21, 300
+plant 8 caught: elements.tsv sF-gloss: Pages 20, 300 -> Pages 20, 299
 plant 9 caught: elements.tsv sA-num: 7,583,103,996 -> 7,583,103,969
 plant 10 caught: elements.tsv sN-num: 5,636,538,278 -> 5,636,538,287
 plant 11 caught: elements.tsv sN-gloss: 42.6% -> 44.5%
 plant 12 caught: elements.tsv vF-num: 50.1% -> 60.1%
 plant 13 caught: elements.tsv vA-num: 49.9% -> 39.9%
 plant 14 caught: elements.tsv vCo: 61.1% -> 62.1%
-plant 15 caught: elements.tsv vCo: Page 114 -> Page 113
-plant 16 caught: elements.tsv vN-gloss: Page 17 -> Page 18
+plant 15 caught: elements.tsv vCo: Page 113 -> Page 112
+plant 16 caught: elements.tsv vN-gloss: Page 16 -> Page 17
 plant 17 caught: elements.tsv T-text: a majority of our board -> the profits of our board
-plant 18 caught: elements.tsv T-text: Pages 17, 265, 299 -> Pages 17, 266, 299
+plant 18 caught: elements.tsv T-text: Pages 16, 264, 298 -> Pages 16, 265, 298
 plant 19 caught: elements.tsv E-head: 0 shares -> 10 shares
 plant 20 caught: elements.tsv vCo: , by beneficial ownership as of Sept. 30, 2026 -> 
 plant 21 caught: elements.tsv vCo: Sept. 30 -> Sept. 29
 plant 22 caught: elements.tsv vF-gloss: Covers the election of -> Elects
-plant 23 caught: elements.tsv D-text: 298 to 300 -> 298 to 302
+plant 23 caught: elements.tsv D-text: 297 to 299 -> 297 to 301
 plant 24 caught: elements.tsv E-text: to be set after -> after
 plant 25 caught: elements.tsv D-text: "has the right to vote" -> "votes"
 plant 26 caught: elements.tsv D-text: Anthropic's chief executive -> He
@@ -137,8 +139,8 @@ plant 42 caught: claims.tsv C36: remaining three -> remaining four
 plant 43 caught: claims.tsv C14: 4,621,120 -> 4,621,210
 plant 44 caught: claims.tsv C01: P-count-N -> P-count-Z
 plant 45 caught: record/facts.tsv P-count-A: 7,583,103,996 -> 7,583,103,969
-plant 46 caught: record/facts.tsv P-fifty-whole: 299 -> 298
-plant 47 caught: record/facts.tsv P-determine: 113 -> 312
+plant 46 caught: record/facts.tsv P-fifty-whole: 298 -> 299
+plant 47 caught: record/facts.tsv P-determine: 112 -> 311
 plant 48 caught: record/facts.tsv P-flat: regardless of how -> depending on how
 plant 49 caught: record/facts.tsv P-proxy: line 27165 -> line 27166
 plant 50 caught: record/facts.tsv P-row: 4,621,120 -> 4,621,210
@@ -167,4 +169,4 @@ manifest: every file as listed
 - `passages/`: each quotation with the lines around it in the prospectus and the agreements.
 - `sources.tsv`: the address, date, time saved, sha256 and size of each source. `LIMITS.md`: what the card does not show.
 - The tables are plain tab-separated text; a quotation mark in them is an ordinary character.
-- Matching (`build/fold.py`): lower case, letters and digits only, so spacing, line breaks, hyphens and the shape of quotation marks do not matter. A line is a line of the page with its tags removed. A printed page ends at its number; the cover has none.
+- Matching (`build/fold.py`): lower case, letters and digits only, so spacing, line breaks, hyphens and the shape of quotation marks do not matter. A line is a line of the page with its tags removed. A page begins at its number in the file, though the number is printed at its foot; the cover has none.

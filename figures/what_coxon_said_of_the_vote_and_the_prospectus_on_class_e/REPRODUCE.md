@@ -1,5 +1,7 @@
 # Reproduce: what Jacob Coxon said of the vote, beside the prospectus on Class E stock
 
+**Corrected on Dec. 23, 2026: page numbers.** Every page of Anthropic's prospectus stood here one too high, on the card as well. The number is printed at the foot of a page, but in the file it stands before the page's words, and our reader had taken it for the end of the page. No amount, no share and no quotation changed. The names of two facts (`P-votes17`, `P-votes302`) keep the old number.
+
 The card sets what Jacob Coxon said in a Jubilee video published on YouTube on December 4, 2026 (from its automatic captions) beside two quotations from Anthropic's prospectus (November 18, 2026) on its Class E common stock. These directions rebuild it and check every element from this folder alone. Run each command from this folder; nothing is written into it.
 
 You need Python 3 with the library pinned in `build/requirements.txt` (the card was built with Python 3.14.4 and pillow 12.3.0) and the Inter fonts of the Debian and Ubuntu package fonts-inter, in the folder given to `--fonts`; `build/draw.py` checks each font's sha256. With the same versions the picture comes out byte for byte; with another font rasteriser `reproduce.py` says how far it differs and passes only within the tolerance it states.
@@ -96,19 +98,19 @@ plant 7 caught: elements.tsv left-quote-highlight-1: the more vote you have -> t
 plant 8 caught: elements.tsv right-head: PROSPECTUS -> CHARTER
 plant 9 caught: elements.tsv right-sub: Nov. 18 -> Nov. 19
 plant 10 caught: elements.tsv r1-lead: employees -> founders
-plant 11 caught: elements.tsv r1-page: Page 259 -> Page 258
+plant 11 caught: elements.tsv r1-page: Page 258 -> Page 257
 plant 12 caught: elements.tsv r1-quote: has pledged to donate -> has donated
 plant 13 caught: elements.tsv r1-quote-highlight-1: pledged to donate -> pledged to give
 plant 14 caught: elements.tsv r1-other: six months -> three months
 plant 15 caught: elements.tsv r2-lead: covers -> excludes
-plant 16 caught: elements.tsv r2-page: Page 258 -> Page 259
+plant 16 caught: elements.tsv r2-page: Page 257 -> Page 258
 plant 17 caught: elements.tsv r2-quote: does not concur -> does concur
 plant 18 caught: elements.tsv r2-quote-highlight-1: except on certain specified matters -> on all matters
 plant 19 caught: elements.tsv foot: 34 -> 12
 plant 20 caught: elements.tsv r2-quote: 68 -> 40
 plant 21 caught: record/strings.tsv r1-quote: such employee -> each employee
 plant 22 caught: record/strings.tsv r2-quote: will not have -> will have
-plant 23 caught: record/strings.tsv r2-page: Page 258 -> Page 257
+plant 23 caught: record/strings.tsv r2-page: Page 257 -> Page 256
 plant 24 caught: claims.tsv C04: six months -> three months
 plant 25 caught: claims.tsv C03: four months -> five months
 plant 26 caught: claims.tsv C05: P-matters -> P-nothing
@@ -116,7 +118,7 @@ plant 27 caught: claims.tsv C12: no shares of -> ten shares of
 plant 28 caught: claims.tsv C17: 15 days -> 30 days
 plant 29 caught: record/facts.tsv J-vote: to charity -> to politics
 plant 30 caught: record/facts.tsv J-vote: cue 0:19:18 -> cue 0:19:07
-plant 31 caught: record/facts.tsv P-pledged: 259 -> 258
+plant 31 caught: record/facts.tsv P-pledged: 258 -> 259
 plant 32 caught: record/facts.tsv P-matters: line 23312 -> line 23313
 plant 33 caught: record/facts.tsv I-four: four months -> six weeks
 plant 34 caught: record/facts.tsv P-timing: will be determined after -> was determined before
@@ -144,4 +146,4 @@ manifest: every file as listed
 - `passages/`: each quotation with the lines around it in the prospectus and the agreements; of the captions, the cues the words span with their times; of the article and the video page, the words alone.
 - `sources.tsv`: the address, date, time saved, sha256 and size of each source. `LIMITS.md`: what the card does not show.
 - The tables are plain tab-separated text; a quotation mark in them is an ordinary character.
-- Matching (`build/fold.py`): lower case, letters and digits only, so spacing, line breaks, hyphens and the shape of quotation marks do not matter. A line is a line of the page with its tags removed (the video page is read whole, scripts and tags kept). A caption cue is one timed line of the caption file, named by its start time in the video. A printed page ends at its number; the cover has none.
+- Matching (`build/fold.py`): lower case, letters and digits only, so spacing, line breaks, hyphens and the shape of quotation marks do not matter. A line is a line of the page with its tags removed (the video page is read whole, scripts and tags kept). A caption cue is one timed line of the caption file, named by its start time in the video. A page begins at its number in the file, though the number is printed at its foot; the cover has none.

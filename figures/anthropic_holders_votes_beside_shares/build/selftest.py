@@ -87,7 +87,7 @@ PLANTS = [
     ('two holder rows in the wrong order', swap_rows),
     ('a string drawn that is in no record', add_line),
     ('a string of the record not drawn', drop_line),
-    ('a page number that is not its fact\'s', both('fl-page', lambda t: 'Page 298')),
+    ('a page number that is not its fact\'s', both('fl-page', lambda t: 'Page 297')),
     ('a refused word: economic', both('sub', lambda t: t + ' No economic rights.')),
     ('a refused word: voted by', both('cof-head', lambda t: t.replace('The seven co-founders,', 'The share is voted by the seven co-founders,'))),
     ('a refused word: the 80% pledge', both('headline', lambda t: t + ' After the 80% pledge.')),

@@ -264,7 +264,7 @@ Record: 11 cells and 108 facts from 9 sources, each found again in its source; 6
 
 ![Who holds the votes at Anthropic, beside who holds the shares](figures/who_holds_the_votes_at_anthropic_beside_the_shares/figure.png)
 
-The card sets Anthropic's shares, class by class, beside its votes on matters submitted to stockholders generally, as Anthropic's prospectus (Form 424(b)(4), November 18, 2026) counts them after its offering, and names the classes and the one arrangement that stand outside that vote.
+The card sets Anthropic's shares, class by class, beside its votes on matters submitted to stockholders generally, as Anthropic's prospectus (Form 424(b)(4), November 18, 2026) counts them after its offering, and names the classes and the one arrangement that stand outside that vote. Corrected on Dec. 23, 2026: page numbers.
 
 Record: `record/facts.tsv`, `record/blocks.tsv` and `record/strings.tsv` hold every fact with its source and place and every string drawn; `elements.tsv` lists what is drawn and `claims.tsv` the statements; `build/check_figure.py` and `build/check_claims.py` check them, `build/requote.py` finds the quoted words again in the downloaded sources and `build/selftest.py` plants faults. [REPRODUCE](figures/who_holds_the_votes_at_anthropic_beside_the_shares/REPRODUCE.md) · [LIMITS](figures/who_holds_the_votes_at_anthropic_beside_the_shares/LIMITS.md)
 
@@ -272,7 +272,7 @@ Record: `record/facts.tsv`, `record/blocks.tsv` and `record/strings.tsv` hold ev
 
 ![Anthropic's principal and selling stockholders: the votes beside the shares](figures/anthropic_holders_votes_beside_shares/figure.png)
 
-The card draws the table "Principal and Selling Stockholders" of Anthropic, PBC's prospectus (pages 298 to 301), one row a holder, ranked by the table's own voting power after the offering.
+The card draws the table "Principal and Selling Stockholders" of Anthropic, PBC's prospectus (pages 297 to 300), one row a holder, ranked by the table's own voting power after the offering. Corrected on Dec. 23, 2026: page numbers.
 
 Record: `record/facts.tsv`, `record/ownership_rows.tsv`, `record/ownership_notes.tsv` and `record/strings.tsv` hold every fact with its source and place and every string drawn; `elements.tsv` lists what is drawn and `claims.tsv` the statements; `build/check_figure.py` and `build/check_claims.py` check them, `build/requote.py` finds the quoted words again in the downloaded sources and `build/selftest.py` plants faults. [REPRODUCE](figures/anthropic_holders_votes_beside_shares/REPRODUCE.md) · [LIMITS](figures/anthropic_holders_votes_beside_shares/LIMITS.md)
 
@@ -280,7 +280,7 @@ Record: `record/facts.tsv`, `record/ownership_rows.tsv`, `record/ownership_notes
 
 ![What Jacob Coxon said of the vote, beside the prospectus on Class E stock](figures/what_coxon_said_of_the_vote_and_the_prospectus_on_class_e/figure.png)
 
-The card sets what Jacob Coxon said in a Jubilee video published on YouTube on December 4, 2026 (from its automatic captions) beside two quotations from Anthropic's prospectus (November 18, 2026) on its Class E common stock.
+The card sets what Jacob Coxon said in a Jubilee video published on YouTube on December 4, 2026 (from its automatic captions) beside two quotations from Anthropic's prospectus (November 18, 2026) on its Class E common stock. Corrected on Dec. 23, 2026: page numbers.
 
 Record: `record/facts.tsv` and `record/strings.tsv` hold every fact with its source and place and every string drawn; `elements.tsv` lists what is drawn and `claims.tsv` the statements; `build/check_figure.py` and `build/check_claims.py` check them, `build/requote.py` finds the quoted words again in the downloaded sources and `build/selftest.py` plants faults. [REPRODUCE](figures/what_coxon_said_of_the_vote_and_the_prospectus_on_class_e/REPRODUCE.md) · [LIMITS](figures/what_coxon_said_of_the_vote_and_the_prospectus_on_class_e/LIMITS.md)
 

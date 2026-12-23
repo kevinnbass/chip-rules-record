@@ -136,20 +136,22 @@ def span(f, scope):
 
 
 def printed_pages(text_lines):
-    """The page number the prospectus prints for each line. A page ends at its number: a line holding only a number,
-    with the words "Table of Contents" (the next page's head) within the 12 lines after it. Returns a list of
-    (last line, page); stops if the numbers do not rise."""
-    ends = []
+    """The page number the prospectus prints for each line. A page begins at its number: the number is printed at the foot
+    of the sheet, but in the file it stands before the words of that sheet. It is a line holding only a number, with the
+    words "Table of Contents" (the same sheet's head) within the 12 lines after it. Returns a list of (first line, page);
+    stops if the numbers do not rise. The filing's own table of contents is a test: "Principal and Selling Stockholders"
+    is on 297 there."""
+    starts = []
     for i, ln in enumerate(text_lines):
         if re.fullmatch(r'\s*\d{1,3}\s*', ln) and any('Table of Contents' in x for x in text_lines[i + 1:i + 13]):
-            ends.append((i + 1, int(ln)))
-    for (a, p), (b, q) in zip(ends, ends[1:]):
+            starts.append((i + 1, int(ln)))
+    for (a, p), (b, q) in zip(starts, starts[1:]):
         if q <= p:
             raise SystemExit(f'fold: page numbers do not rise: {p} at line {a}, {q} at line {b}')
-    return ends
+    return starts
 
 
-def page_of(ends, line):
-    """The printed page of a line, or '-' where the page before it was not read (then the page is not certain)."""
-    i = bisect.bisect_left([e[0] for e in ends], line)
-    return str(ends[i][1]) if 0 < i < len(ends) and ends[i][1] == ends[i - 1][1] + 1 else '-'
+def page_of(starts, line):
+    """The printed page of a line, or '-' where the page after it was not read (then the page is not certain)."""
+    i = bisect.bisect_right([e[0] for e in starts], line) - 1
+    return str(starts[i][1]) if 0 <= i < len(starts) - 1 and starts[i + 1][1] == starts[i][1] + 1 else '-'

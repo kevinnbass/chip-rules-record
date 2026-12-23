@@ -1,7 +1,7 @@
 P-A-one: the Class A vote, per share
 Source: Anthropic, PBC, prospectus (Form 424(b)(4)); its cover reads "Prospectus dated November 18, 2026"
 https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
-Printed page: 299
+Printed page: 298
 Where: lines 29058 to 29058 of the page with its tags removed (build/fold.py)
 Whose words: Anthropic's (its prospectus)
 

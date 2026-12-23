@@ -1,6 +1,8 @@
 # Reproduce the figure
 
-The figure draws the table "Principal and Selling Stockholders" of Anthropic, PBC's prospectus (pages 298 to 301), one row a holder, ranked by the table's own voting power after the offering. Everything printed is in `record/strings.tsv`; every string rests on rows of `record/facts.tsv`, each found again in the saved prospectus.
+**Corrected on Dec. 23, 2026: page numbers.** Every page of Anthropic's prospectus stood here one too high, on the card as well. The number is printed at the foot of a page, but in the file it stands before the page's words, and our reader had taken it for the end of the page. No amount, no share and no quotation changed. The names of two facts (`P-noaffect-312`, `P-114-date`) keep the old number.
+
+The figure draws the table "Principal and Selling Stockholders" of Anthropic, PBC's prospectus (pages 297 to 300), one row a holder, ranked by the table's own voting power after the offering. Everything printed is in `record/strings.tsv`; every string rests on rows of `record/facts.tsv`, each found again in the saved prospectus.
 
 ## What you need
 - Python 3 with Pillow (`build/requirements.txt`).
