@@ -1,0 +1,42 @@
+{
+ "sha256": "e153a6ce3ff30661c5ff6814e5f55a2726295449ecdf4d7631cb600d1748bbe8",
+ "document": "12 tentative ideas for US AI policy, April 17, 2023",
+ "box": [
+  60,
+  54,
+  2666,
+  174
+ ],
+ "words": "Require certain kinds of AI incident reporting ,",
+ "marked_words": "AI incident reporting",
+ "marks": [
+  [
+   1361,
+   3,
+   2533,
+   117
+  ]
+ ],
+ "rows": [
+  [
+   8,
+   0,
+   1355,
+   119
+  ],
+  [
+   1358,
+   1,
+   2606,
+   120
+  ]
+ ],
+ "row_words": [
+  "Require certain kinds of",
+  "AI incident reporting ,"
+ ],
+ "address": "https://web.archive.org/web/20230601120910/https://www.openphilanthropy.org/research/12-tentative-ideas-for-us-ai-policy/",
+ "page_sha256": "f28014edf03829ea4d666cc93c5710d83beb62e2baf5088d8937d63afd6430f1",
+ "seen": "2026-12-23T11:19:45Z",
+ "how": "set from the saved page without its style files, in the browser's own type"
+}

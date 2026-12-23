@@ -1,0 +1,8 @@
+An Anthropic board member listed 12 ideas for AI laws. Five are in a law or a bill now.
+Luke Muehlhauser, April 17, 2023: “12 tentative ideas for US AI policy”
+Where the 12 ideas are now, in one form or another: In the chip bill that Congress passed: numbers 2, 3; In California’s AI safety law: numbers 5, 6, 10; In neither: numbers 1, 4, 7, 8, 9, 11, 12.
+What most of the 12 do, in his own footnote. He didn’t say which ones: “most of the policies in the main text help with slowing AI progress in the future”
+Number 3. What he wrote in 2023: “Track stocks and flows of cutting-edge chips, and license big clusters.” Where it is now: In the chip bill, for chips abroad. No license for clusters in it. Number 10. What he wrote in 2023: “Require certain kinds of AI incident reporting” Where it is now: Law in California. SB 53, 2025. Number 12. What he wrote in 2023: “Create means for rapid shutdown of large compute clusters and training runs.” Where it is now: Passed in California, vetoed. SB 1047, 2024.
+These were his own opinions, he wrote, “not Anthropic’s”, and none of the ideas were new. His day job was
+at the charity that’s called Coefficient Giving now, and he left Anthropic’s board in May 2024. Nothing
+shows that anybody who wrote these laws used his list. As of December 23, 2026, the bill isn’t signed.

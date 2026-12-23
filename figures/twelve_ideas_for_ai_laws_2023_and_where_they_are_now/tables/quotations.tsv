@@ -1,0 +1,47 @@
+id	source_id	place	words
+Q98	S13	on the law	report incidents to the State within 72 hours of determining that an incident occurred
+Q01	S1	idea 1	Software export controls. Control the export (to anyone) of "frontier AI models," i.e. models with highly general capabilities over some threshold
+Q02	S1	idea 2	Require hardware security features on cutting-edge chips.
+Q02b	S1	idea 2, what for	to verify compliance with export controls and domestic regulations, monitor chip activity without leaking sensitive IP, limit usage (e.g. via interconnect limits), or even intervene in an emergency (e.g. remote shutdown)
+Q03	S1	idea 3	Track stocks and flows of cutting-edge chips, and license big clusters.
+Q03b	S1	idea 3, how	should be tracked, and a license should be required to bring together large masses of them
+Q04	S1	idea 4	Track and require a license to develop frontier AI models.
+Q05	S1	idea 5	Information security requirements. Require that frontier AI models be subject to extra-stringent information security protections
+Q06	S1	idea 6	Testing and evaluation requirements. Require that frontier AI models be subject to extra-stringent safety testing and evaluation, including some evaluation by an independent auditor meeting certain criteria.
+Q07	S1	idea 7	Fund specific genres of alignment, interpretability, and model evaluation R&D.
+Q08	S1	idea 8	Fund defensive information security R&D, again to help limit unintended proliferation of dangerous models.
+Q09	S1	idea 9	Create a narrow antitrust safe harbor for AI safety & security collaboration.
+Q10	S1	idea 10	Require certain kinds of AI incident reporting, similar to incident reporting requirements in other industries (e.g. aviation)
+Q11	S1	idea 11	Clarify the liability of AI developers for concrete AI harms, especially clear physical or financial harms
+Q12	S1	idea 12	Create means for rapid shutdown of large compute clusters and training runs.
+Q20	S1	note 5, on what most of the ideas do	Moreover, I think creating the ability to slow AI progress during the most dangerous period (in the future) is more important than slowing AI progress now, and most of the policies in the main text help with slowing AI progress in the future, whereas some policies that slow AI today don't help much with slowing AI progress in the future.
+Q21	S1	note 4, on the board	Besides my day job at Open Philanthropy, I am also a Board member at Anthropic, though I have no shares in the company and am not compensated by it. Again, these opinions are my own, not Anthropic's.
+Q22	S1	before the list, on what the list is for	below are some of my current personal guesses about US policy options that would reduce existential risk from AI in expectation (in no order).
+Q23	S1	before the list	None of these ideas are original to me.
+Q24	S1	before the list	These are my own tentative opinions, not Open Philanthropy's.
+Q25	S1	before the list	I might easily change my opinions in response to further analysis or further developments.
+Q26	S1	before the list	I think the US generally over-regulates, and that most people underrate the enormous benefits of rapid innovation.
+Q30	S1	note 5	"US boosting" interventions, such as semiconductor manufacturing subsidies or AI R&D funding. One year ago I was weakly in favor of these policies, but recent analyses have nudged me into weakly expecting these interventions are net-negative given e.g. the likelihood that they shorten AI timelines. But more analysis could flip me back.
+Q31	S1	note 5	"US boosting" by increasing high-skill immigration may be an exception here because it relocates rather than creates a key AI input (talent), but I'm unsure, e.g. because skilled workers may accelerate AI faster in the US than in other jurisdictions.
+Q32	S1	note 5	I'd guess this is unhelpful because it accelerates AI R&D broadly and creates a larger number of people who can train dangerously large models, though the implementation details matter.
+Q33	S1	note 5	These controls have both pros and cons from my perspective, though it's worth noting that they may be a necessary complement to some of the policies I tentatively recommend in this post. For example, the controls on semiconductor manufacturing equipment help to preserve a unified supply chain to which future risk-reducing compute governance mechanisms can be applied.
+Q40	S2	on the board	Luke Muehlhauser has decided to step down from his Board role to focus on his work at Open Philanthropy.
+Q50	S3	page 16, (e)(1)(A)	to be secured by a chip security mechanism that enables reliable verification of whether the product has been illegally diverted to destinations of concern
+Q51	S3	page 21, (e)(3)(B)	maintain a record of covered integrated circuit products and include in the record the location and current end-user of each such product
+Q52	S3	page 15, (c)(1)(A), what nothing in the section directs	may hinder the capability or functionality of a covered integrated circuit product, such as a kill switch or geofencing mechanism
+Q53	S3	page 15, (c)(6), what nothing in the section directs	to apply any requirements or regulations under this section to any covered integrated circuit products in the United States
+Q54	S3	page 13, (a)(4)	illegal diversion of advanced integrated circuits and computing hardware, particularly illegal diversion to the People's Republic of China and the Russian Federation, is a significant and growing issue
+Q60	S4	22757.12 (a)(7), what a large developer has to write down, follow and publish	Cybersecurity practices to secure unreleased model weights from unauthorized modification or transfer by internal or external parties.
+Q61	S4	22757.12 (a)(5), the same	Using third parties to assess the potential for catastrophic risks and the effectiveness of mitigations of catastrophic risks.
+Q62	S4	22757.13 (c)(1)	frontier developer shall report any critical safety incident pertaining to one or more of its frontier models to the Office of Emergency Services within 15 days of discovering the critical safety incident.
+Q70	S5	22603 (a)(2)(A), before the training of a covered model	Implement the capability to promptly enact a full shutdown.
+Q71	S5	22604 (a)(6), whoever runs a computing cluster	Implement the capability to promptly enact a full shutdown of any resources being used to train or operate models under the customer's control.
+Q72	S5	22606 (a)(1)	For a violation that causes death or bodily harm to another human, harm to property, theft or misappropriation of property
+Q73	S6	first line	I am returning Senate Bill 1047 without my signature.
+Q80	S7	summary	adds a new control on artificial intelligence (AI) model weights for certain advanced closed-weight dual-use AI models.
+Q81	S8	first line	announced a rescission of the Biden Administration's AI Diffusion Rule
+Q90	S9	the program	is a partnership between the National Science Foundation, Open Philanthropy and Good Ventures
+Q91	S10	first line	today announced an investment of $10.9 million to support research that will help ensure advances in artificial intelligence go hand in hand with user safety.
+Q95	S11	page 3	Congress should clarify antitrust guidelines to allow AI labs to share information about tactics used by PRC AI labs that engage in distillation attacks
+Q96	S12	30:45	The White House now has kind of a de facto licensing regime for model releases.
+Q97	S12	about 1:00:00, on emergency options such as shutting down data centers	They all have various costs, and in many cases there's a danger created by creating them at all. It's a dicey area to work in and figure out, but I think probably we want to have some emergency brakes for AI.

@@ -1,0 +1,42 @@
+{
+ "sha256": "a90731e5a4eef28aef1e3ab09bb522af73b8b9ed5622e441d9b3807d83943314",
+ "document": "12 tentative ideas for US AI policy, April 17, 2023",
+ "box": [
+  60,
+  54,
+  2561,
+  318
+ ],
+ "words": "Track stocks and flows of cutting-edge chips, and license big clusters.",
+ "marked_words": "Track stocks and flows of cutting-edge chips,",
+ "marks": [
+  [
+   12,
+   2,
+   2467,
+   117
+  ]
+ ],
+ "rows": [
+  [
+   8,
+   0,
+   2501,
+   120
+  ],
+  [
+   10,
+   145,
+   1322,
+   264
+  ]
+ ],
+ "row_words": [
+  "Track stocks and flows of cutting-edge chips,",
+  "and license big clusters."
+ ],
+ "address": "https://web.archive.org/web/20230601120910/https://www.openphilanthropy.org/research/12-tentative-ideas-for-us-ai-policy/",
+ "page_sha256": "f28014edf03829ea4d666cc93c5710d83beb62e2baf5088d8937d63afd6430f1",
+ "seen": "2026-12-23T11:19:45Z",
+ "how": "set from the saved page without its style files, in the browser's own type"
+}

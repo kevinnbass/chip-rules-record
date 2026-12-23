@@ -1,0 +1,84 @@
+{
+ "card": {
+  "title": [
+   "An Anthropic board member listed 12 ideas",
+   "for AI laws. Five are in a law or a bill now."
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "These were his own opinions, he wrote, \"not Anthropic's\", and none of the ideas were new. His day job was",
+   "at the charity that's called Coefficient Giving now, and he left Anthropic's board in May 2024. Nothing",
+   "shows that anybody who wrote these laws used his list. As of December 23, 2026, the bill isn't signed."
+  ]
+ },
+ "picture": {
+  "kind": "dozen",
+  "table": "the_twelve",
+  "tables": [
+   "the_twelve",
+   "quotations"
+  ],
+  "high": 3040,
+  "title_size": 134,
+  "who": [
+   "Luke Muehlhauser, April 17, 2023: \"12 tentative ideas for US AI policy\""
+  ],
+  "who_size": 78,
+  "where": "Where the 12 ideas are now, in one form or another",
+  "keys": [
+   [
+    "bill",
+    "In the chip bill that Congress passed"
+   ],
+   [
+    "law",
+    "In California's AI safety law"
+   ],
+   [
+    "none",
+    "In neither"
+   ]
+  ],
+  "most": {
+   "cut": "CUT_most",
+   "row": "Q20",
+   "label": "What most of the 12 do, in his own footnote. He didn't say which ones:"
+  },
+  "heads": [
+   "What he wrote in 2023",
+   "Where it is now"
+  ],
+  "rows": [
+   {
+    "n": 3,
+    "cut": "CUT_track",
+    "row": "Q03",
+    "now": [
+     "In the chip bill,",
+     "for chips abroad"
+    ],
+    "sub": "No license for clusters in it"
+   },
+   {
+    "n": 10,
+    "cut": "CUT_inc",
+    "row": "Q10",
+    "now": [
+     "Law in California"
+    ],
+    "sub": "SB 53, 2025"
+   },
+   {
+    "n": 12,
+    "cut": "CUT_stop",
+    "row": "Q12",
+    "now": [
+     "Passed in California,",
+     "vetoed"
+    ],
+    "sub": "SB 1047, 2024"
+   }
+  ]
+ }
+}

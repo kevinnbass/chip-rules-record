@@ -1,0 +1,834 @@
+{
+ "card": {
+  "count": {
+   "bill": 2,
+   "law": 3,
+   "none": 7
+  },
+  "foot": [
+   "These were his own opinions, he wrote, “not Anthropic’s”, and none of the ideas were new. His day job was",
+   "at the charity that’s called Coefficient Giving now, and he left Anthropic’s board in May 2024. Nothing",
+   "shows that anybody who wrote these laws used his list. As of December 23, 2026, the bill isn’t signed."
+  ],
+  "foot_size": 58,
+  "heads": [
+   "What he wrote in 2023",
+   "Where it is now"
+  ],
+  "high": 3040,
+  "keys": [
+   [
+    "bill",
+    "In the chip bill that Congress passed"
+   ],
+   [
+    "law",
+    "In California’s AI safety law"
+   ],
+   [
+    "none",
+    "In neither"
+   ]
+  ],
+  "kind": "dozen",
+  "kinds": {
+   "1": "none",
+   "2": "bill",
+   "3": "bill",
+   "4": "none",
+   "5": "law",
+   "6": "law",
+   "7": "none",
+   "8": "none",
+   "9": "none",
+   "10": "law",
+   "11": "none",
+   "12": "none"
+  },
+  "most": {
+   "cut": "CUT_most",
+   "label": "What most of the 12 do, in his own footnote. He didn’t say which ones:",
+   "marks": [
+    [
+     33,
+     146,
+     2280,
+     260
+    ]
+   ],
+   "rows": [
+    [
+     988,
+     0,
+     2878,
+     119
+    ],
+    [
+     28,
+     144,
+     2288,
+     263
+    ]
+   ],
+   "says": "most of the policies in the main text help with slowing AI progress in the future"
+  },
+  "now": [
+   {
+    "cut": "CUT_track",
+    "kind": "bill",
+    "label": "",
+    "marks": [
+     [
+      12,
+      2,
+      2467,
+      117
+     ]
+    ],
+    "n": 3,
+    "now": [
+     "In the chip bill,",
+     "for chips abroad"
+    ],
+    "rows": [
+     [
+      8,
+      0,
+      2501,
+      120
+     ],
+     [
+      10,
+      145,
+      1322,
+      264
+     ]
+    ],
+    "says": "Track stocks and flows of cutting-edge chips, and license big clusters.",
+    "sub": "No license for clusters in it"
+   },
+   {
+    "cut": "CUT_inc",
+    "kind": "law",
+    "label": "",
+    "marks": [
+     [
+      1361,
+      3,
+      2533,
+      117
+     ]
+    ],
+    "n": 10,
+    "now": [
+     "Law in California"
+    ],
+    "rows": [
+     [
+      8,
+      0,
+      1355,
+      119
+     ],
+     [
+      1358,
+      1,
+      2606,
+      120
+     ]
+    ],
+    "says": "Require certain kinds of AI incident reporting",
+    "sub": "SB 53, 2025"
+   },
+   {
+    "cut": "CUT_stop",
+    "kind": "none",
+    "label": "",
+    "marks": [
+     [
+      985,
+      2,
+      2003,
+      116
+     ],
+     [
+      12,
+      147,
+      1257,
+      261
+     ]
+    ],
+    "n": 12,
+    "now": [
+     "Passed in California,",
+     "vetoed"
+    ],
+    "rows": [
+     [
+      12,
+      0,
+      2037,
+      119
+     ],
+     [
+      8,
+      145,
+      2315,
+      264
+     ]
+    ],
+    "says": "Create means for rapid shutdown of large compute clusters and training runs.",
+    "sub": "SB 1047, 2024"
+   }
+  ],
+  "title": [
+   "An Anthropic board member listed 12 ideas",
+   "for AI laws. Five are in a law or a bill now."
+  ],
+  "title_size": 134,
+  "under": "",
+  "where": "Where the 12 ideas are now, in one form or another",
+  "who": [
+   "Luke Muehlhauser, April 17, 2023: “12 tentative ideas for US AI policy”"
+  ],
+  "who_size": 78
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2779,
+    251
+   ],
+   "text": "An Anthropic board member listed 12 ideas"
+  },
+  {
+   "box": [
+    130,
+    285,
+    2594,
+    386
+   ],
+   "text": "for AI laws. Five are in a law or a bill now."
+  },
+  {
+   "box": [
+    130,
+    2869,
+    2679,
+    2925
+   ],
+   "text": "shows that anybody who wrote these laws used his list. As of December 23, 2026, the bill isn’t signed."
+  },
+  {
+   "box": [
+    130,
+    2787,
+    2649,
+    2843
+   ],
+   "text": "at the charity that’s called Coefficient Giving now, and he left Anthropic’s board in May 2024. Nothing"
+  },
+  {
+   "box": [
+    130,
+    2706,
+    2780,
+    2761
+   ],
+   "text": "These were his own opinions, he wrote, “not Anthropic’s”, and none of the ideas were new. His day job was"
+  },
+  {
+   "box": [
+    130,
+    454,
+    2451,
+    527
+   ],
+   "text": "Luke Muehlhauser, April 17, 2023: “12 tentative ideas for US AI policy”"
+  },
+  {
+   "box": [
+    130,
+    615,
+    1795,
+    678
+   ],
+   "text": "Where the 12 ideas are now, in one form or another"
+  },
+  {
+   "box": [
+    208.0,
+    769.0,
+    248.0,
+    843.0
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    428.5,
+    767.0,
+    489.5,
+    843.0
+   ],
+   "text": "2"
+  },
+  {
+   "box": [
+    659.5,
+    767.0,
+    722.5,
+    844.0
+   ],
+   "text": "3"
+  },
+  {
+   "box": [
+    888.5,
+    769.0,
+    955.5,
+    844.0
+   ],
+   "text": "4"
+  },
+  {
+   "box": [
+    1122.5,
+    769.0,
+    1183.5,
+    844.0
+   ],
+   "text": "5"
+  },
+  {
+   "box": [
+    1352.5,
+    767.0,
+    1415.5,
+    844.0
+   ],
+   "text": "6"
+  },
+  {
+   "box": [
+    1588.0,
+    769.0,
+    1644.0,
+    844.0
+   ],
+   "text": "7"
+  },
+  {
+   "box": [
+    1815.5,
+    767.0,
+    1878.5,
+    844.0
+   ],
+   "text": "8"
+  },
+  {
+   "box": [
+    2046.5,
+    767.0,
+    2109.5,
+    844.0
+   ],
+   "text": "9"
+  },
+  {
+   "box": [
+    2256.0,
+    767.0,
+    2362.0,
+    844.0
+   ],
+   "text": "10"
+  },
+  {
+   "box": [
+    2501.0,
+    769.0,
+    2581.0,
+    843.0
+   ],
+   "text": "11"
+  },
+  {
+   "box": [
+    2721.5,
+    767.0,
+    2822.5,
+    843.0
+   ],
+   "text": "12"
+  },
+  {
+   "box": [
+    208,
+    945,
+    1244,
+    1008
+   ],
+   "text": "In the chip bill that Congress passed"
+  },
+  {
+   "box": [
+    1396,
+    945,
+    2152,
+    1008
+   ],
+   "text": "In California’s AI safety law"
+  },
+  {
+   "box": [
+    2304,
+    946,
+    2571,
+    995
+   ],
+   "text": "In neither"
+  },
+  {
+   "box": [
+    130,
+    1117,
+    2422,
+    1184
+   ],
+   "text": "What most of the 12 do, in his own footnote. He didn’t say which ones:"
+  },
+  {
+   "box": [
+    130,
+    1661,
+    886,
+    1716
+   ],
+   "text": "What he wrote in 2023"
+  },
+  {
+   "box": [
+    2000,
+    1661,
+    2510,
+    1714
+   ],
+   "text": "Where it is now"
+  },
+  {
+   "box": [
+    196.5,
+    1817.0,
+    259.5,
+    1894.0
+   ],
+   "text": "3"
+  },
+  {
+   "box": [
+    2000,
+    1761,
+    2551,
+    1840
+   ],
+   "text": "In the chip bill,"
+  },
+  {
+   "box": [
+    2000,
+    1857,
+    2630,
+    1936
+   ],
+   "text": "for chips abroad"
+  },
+  {
+   "box": [
+    2000,
+    1958,
+    2660,
+    2002
+   ],
+   "text": "No license for clusters in it"
+  },
+  {
+   "box": [
+    175.0,
+    2125.0,
+    281.0,
+    2202.0
+   ],
+   "text": "10"
+  },
+  {
+   "box": [
+    2000,
+    2069,
+    2644,
+    2132
+   ],
+   "text": "Law in California"
+  },
+  {
+   "box": [
+    2000,
+    2169,
+    2315,
+    2221
+   ],
+   "text": "SB 53, 2025"
+  },
+  {
+   "box": [
+    177.5,
+    2393.0,
+    278.5,
+    2469.0
+   ],
+   "text": "12"
+  },
+  {
+   "box": [
+    2000,
+    2337,
+    2785,
+    2412
+   ],
+   "text": "Passed in California,"
+  },
+  {
+   "box": [
+    2000,
+    2434,
+    2269,
+    2496
+   ],
+   "text": "vetoed"
+  },
+  {
+   "box": [
+    2000,
+    2533,
+    2363,
+    2585
+   ],
+   "text": "SB 1047, 2024"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    707,
+    326,
+    903
+   ],
+   "holds": [
+    "1"
+   ],
+   "name": "square 1",
+   "stands": "none"
+  },
+  {
+   "box": [
+    361,
+    707,
+    557,
+    903
+   ],
+   "holds": [
+    "2"
+   ],
+   "name": "square 2",
+   "stands": "bill"
+  },
+  {
+   "box": [
+    593,
+    707,
+    789,
+    903
+   ],
+   "holds": [
+    "3"
+   ],
+   "name": "square 3",
+   "stands": "bill"
+  },
+  {
+   "box": [
+    824,
+    707,
+    1020,
+    903
+   ],
+   "holds": [
+    "4"
+   ],
+   "name": "square 4",
+   "stands": "none"
+  },
+  {
+   "box": [
+    1055,
+    707,
+    1251,
+    903
+   ],
+   "holds": [
+    "5"
+   ],
+   "name": "square 5",
+   "stands": "law"
+  },
+  {
+   "box": [
+    1286,
+    707,
+    1482,
+    903
+   ],
+   "holds": [
+    "6"
+   ],
+   "name": "square 6",
+   "stands": "law"
+  },
+  {
+   "box": [
+    1518,
+    707,
+    1714,
+    903
+   ],
+   "holds": [
+    "7"
+   ],
+   "name": "square 7",
+   "stands": "none"
+  },
+  {
+   "box": [
+    1749,
+    707,
+    1945,
+    903
+   ],
+   "holds": [
+    "8"
+   ],
+   "name": "square 8",
+   "stands": "none"
+  },
+  {
+   "box": [
+    1980,
+    707,
+    2176,
+    903
+   ],
+   "holds": [
+    "9"
+   ],
+   "name": "square 9",
+   "stands": "none"
+  },
+  {
+   "box": [
+    2211,
+    707,
+    2407,
+    903
+   ],
+   "holds": [
+    "10"
+   ],
+   "name": "square 10",
+   "stands": "law"
+  },
+  {
+   "box": [
+    2443,
+    707,
+    2639,
+    903
+   ],
+   "holds": [
+    "11"
+   ],
+   "name": "square 11",
+   "stands": "none"
+  },
+  {
+   "box": [
+    2674,
+    707,
+    2870,
+    903
+   ],
+   "holds": [
+    "12"
+   ],
+   "name": "square 12",
+   "stands": "none"
+  },
+  {
+   "box": [
+    130,
+    943,
+    186,
+    999
+   ],
+   "holds": [],
+   "name": "key bill",
+   "stands": "bill"
+  },
+  {
+   "box": [
+    1318,
+    943,
+    1374,
+    999
+   ],
+   "holds": [],
+   "name": "key law",
+   "stands": "law"
+  },
+  {
+   "box": [
+    2226,
+    943,
+    2282,
+    999
+   ],
+   "holds": [],
+   "name": "key none",
+   "stands": "none"
+  },
+  {
+   "box": [
+    130,
+    1209,
+    2112,
+    1371
+   ],
+   "name": "line 1 of CUT_most"
+  },
+  {
+   "box": [
+    130,
+    1381,
+    2490,
+    1543
+   ],
+   "name": "line 2 of CUT_most"
+  },
+  {
+   "box": [
+    370,
+    1757,
+    1930,
+    1864
+   ],
+   "name": "line 1 of CUT_track"
+  },
+  {
+   "box": [
+    370,
+    1874,
+    1216,
+    1981
+   ],
+   "name": "line 2 of CUT_track"
+  },
+  {
+   "box": [
+    130,
+    1757,
+    326,
+    1953
+   ],
+   "holds": [
+    "3"
+   ],
+   "name": "row 3",
+   "stands": "bill"
+  },
+  {
+   "box": [
+    370,
+    2065,
+    1237,
+    2171
+   ],
+   "name": "line 1 of CUT_inc"
+  },
+  {
+   "box": [
+    370,
+    2181,
+    1177,
+    2287
+   ],
+   "name": "line 2 of CUT_inc"
+  },
+  {
+   "box": [
+    130,
+    2065,
+    326,
+    2261
+   ],
+   "holds": [
+    "10"
+   ],
+   "name": "row 10",
+   "stands": "law"
+  },
+  {
+   "box": [
+    370,
+    2333,
+    1647,
+    2439
+   ],
+   "name": "line 1 of CUT_stop"
+  },
+  {
+   "box": [
+    370,
+    2449,
+    1817,
+    2555
+   ],
+   "name": "line 2 of CUT_stop"
+  },
+  {
+   "box": [
+    130,
+    2333,
+    326,
+    2529
+   ],
+   "holds": [
+    "12"
+   ],
+   "name": "row 12",
+   "stands": "none"
+  },
+  {
+   "box": [
+    130,
+    2641,
+    2870,
+    2642
+   ],
+   "name": "the end"
+  }
+ ],
+ "size": 1
+}

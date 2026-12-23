@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### A member of Anthropic's board listed 12 "tentative" ideas for American AI policy in 2023. Five of them are in the chip bill or in a California law now, in one form or another
+
+![Twelve numbered squares for the twelve ideas of April 2023, five of them filled: two for the chip bill, three for California's law SB 53](figures/twelve_ideas_for_ai_laws_2023_and_where_they_are_now/CARD.png)
+
+Luke Muehlhauser worked at Open Philanthropy, now Coefficient Giving, and sat on Anthropic's board when he published the list in April 2023. In a note he wrote that most of the ideas "help with slowing AI progress in the future". The page holds each of the twelve against S. 6088, against California's SB 53 and the vetoed SB 1047, with the words of both sides and what is different. It was all said openly, and nothing here shows that anybody in Congress or in Sacramento used the list.
+
+Folder: [figures/twelve_ideas_for_ai_laws_2023_and_where_they_are_now/](figures/twelve_ideas_for_ai_laws_2023_and_where_they_are_now/) · [LIMITS](figures/twelve_ideas_for_ai_laws_2023_and_where_they_are_now/LIMITS.md)
+
 ### The head of AI governance grants at Coefficient Giving says that chip controls create "a lot of hooks" for more rules on the chips
 
 ![Luke Muehlhauser of Coefficient Giving on the chip controls, cut from the podcast's own transcript: "It creates a lot of hooks on requiring this or that about the chips". Under it pages 20 and 21 of the chip bill and the next bill of Rep. Bill Foster](figures/a_lot_of_hooks_chip_controls_and_ai_safety/CARD.png)

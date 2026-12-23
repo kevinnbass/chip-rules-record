@@ -1,0 +1,42 @@
+{
+ "sha256": "6069b18ddbdcef2aa14611b1895c4e4012aad02db33cce9ca5ceca5bc393fd1e",
+ "document": "12 tentative ideas for US AI policy, April 17, 2023",
+ "box": [
+  39,
+  1926,
+  2917,
+  2189
+ ],
+ "words": "most of the policies in the main text help with slowing AI progress in the future,",
+ "marked_words": "help with slowing AI progress in the future,",
+ "marks": [
+  [
+   33,
+   146,
+   2280,
+   260
+  ]
+ ],
+ "rows": [
+  [
+   988,
+   0,
+   2878,
+   119
+  ],
+  [
+   28,
+   144,
+   2288,
+   263
+  ]
+ ],
+ "row_words": [
+  "most of the policies in the main text",
+  "help with slowing AI progress in the future,"
+ ],
+ "address": "https://web.archive.org/web/20230601120910/https://www.openphilanthropy.org/research/12-tentative-ideas-for-us-ai-policy/",
+ "page_sha256": "f28014edf03829ea4d666cc93c5710d83beb62e2baf5088d8937d63afd6430f1",
+ "seen": "2026-12-23T11:19:45Z",
+ "how": "set from the saved page without its style files, in the browser's own type"
+}

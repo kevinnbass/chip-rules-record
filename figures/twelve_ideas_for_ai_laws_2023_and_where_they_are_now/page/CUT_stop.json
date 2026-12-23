@@ -1,0 +1,48 @@
+{
+ "sha256": "456b7eb641627de0112394701b1939561589ae3ea009d9037bcf416a2123a285",
+ "document": "12 tentative ideas for US AI policy, April 17, 2023",
+ "box": [
+  60,
+  53,
+  2375,
+  317
+ ],
+ "words": "Create means for rapid shutdown of large compute clusters and training runs .",
+ "marked_words": "rapid shutdown of large compute clusters",
+ "marks": [
+  [
+   985,
+   2,
+   2003,
+   116
+  ],
+  [
+   12,
+   147,
+   1257,
+   261
+  ]
+ ],
+ "rows": [
+  [
+   12,
+   0,
+   2037,
+   119
+  ],
+  [
+   8,
+   145,
+   2315,
+   264
+  ]
+ ],
+ "row_words": [
+  "Create means for rapid shutdown of",
+  "large compute clusters and training runs ."
+ ],
+ "address": "https://web.archive.org/web/20230601120910/https://www.openphilanthropy.org/research/12-tentative-ideas-for-us-ai-policy/",
+ "page_sha256": "f28014edf03829ea4d666cc93c5710d83beb62e2baf5088d8937d63afd6430f1",
+ "seen": "2026-12-23T11:19:44Z",
+ "how": "set from the saved page without its style files, in the browser's own type"
+}
