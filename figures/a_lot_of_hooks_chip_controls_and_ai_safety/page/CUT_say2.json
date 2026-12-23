@@ -1,0 +1,49 @@
+{
+ "sha256": "eaf84865c2ea1a47faaeb3dad61d874449c3221e8594f8b282a443538d2ebf73",
+ "document": "80,000 Hours no. 258, October 29, 2026, the show's own transcript",
+ "box": [
+  30,
+  861,
+  3292,
+  1372
+ ],
+ "words": "on requiring this or that about the chips, and that can lead to more compute governance options.",
+ "marked_words": "on",
+ "marks": [
+  [
+   2079,
+   2,
+   2250,
+   116
+  ]
+ ],
+ "rows": [
+  [
+   2073,
+   0,
+   3262,
+   119
+  ],
+  [
+   0,
+   192,
+   2872,
+   309
+  ],
+  [
+   0,
+   389,
+   1844,
+   511
+  ]
+ ],
+ "row_words": [
+  "on requiring this or",
+  "that about the chips, and that can lead to more",
+  "compute governance options."
+ ],
+ "address": "https://80000hours.org/podcast/episodes/luke-muehlhauser-ai-safety-grantmaking-founding/",
+ "page_sha256": "7073fa2bee30e16f3a6fffe80715423036585a8d904818a1efd95fad93b77a0a",
+ "seen": "2026-12-23T09:46:34Z",
+ "how": "The saved page in its own type, the browser's window 420 dots wide. Nothing set anew."
+}

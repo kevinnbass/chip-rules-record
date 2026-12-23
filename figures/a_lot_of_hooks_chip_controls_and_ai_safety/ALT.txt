@@ -1,0 +1,7 @@
+Are chip controls good for AI safety?
+Luke Muehlhauser, who leads the AI governance grants at Coefficient Giving, on a podcast, October 29, 2026: “It creates a lot of hooks on requiring this or that about the chips, and that can lead to more compute governance options.”
+The chip bill that Congress passed: Page 20: The government may ask for more later “or for additional mechanisms to be otherwise implemented, at the time the product is exported”. Page 21: And it may keep a record of the chips and “include in the record the location and current end-user of each such product”.
+2027: And the next bill, by the congressman behind this part “The new rule would require licenses to operate advanced GPUs”. Rep. Bill Foster’s plan, MIT Technology Review, November 12, 2026
+Muehlhauser calls it “a debatable question”, names China as the first reason and never says
+that the controls were made for this. This part of the bill is against smuggling. It asks for
+no kill switch (page 15) and leaves the chips in the United States alone.

@@ -1,0 +1,31 @@
+id	source_id	place	words
+Q01	S1	50:20, on the export controls, the host	Were NGO, nonprofit-y groups involved in that?
+Q02	S1	50:23, Muehlhauser	Yeah, I think very much so.
+Q03	S1	50:20 and after, on both administrations	government policymakers were relying quite a lot on support from various think tanks and the analyses that they did.
+Q04	S1	the last sentence of that answer	So yeah, I think nonprofits had a big influence on that.
+Q05	S1	51:20, the host	there are people on both sides of the argument about whether export controls have been net positive or net negative for AI safety. Is that something you have a take on?
+Q06	S1	Muehlhauser, first words	Yeah, I think it is a debatable question. It has tradeoffs. It has positive effects and negative effects.
+Q07	S1	the first reason	So limiting the amount of compute that goes to the most powerful authoritarian country in the world does seem kind of good from that angle.
+Q08	S1	52:16, the second reason	Then from an AI-takeover-risk angle, I think it's also helpful for that. The details of the export control regime matter a lot, but in general, these kinds of export controls will make where the chips are more trackable. It creates a lot of hooks on requiring this or that about the chips, and that can lead to more compute governance options.
+Q09	S1	right behind it	overall I think it's probably positive for AI safety — and it's maybe the most impactful thing that has happened in AI governance.
+Q10	S1	after the host said that the controls may make China less willing to slow down together	That's totally one of the ways that it can turn out to be net negative. That's something I worry about.
+Q11	S1	1:20:58, on a slowdown deal with China	It's clearly not very realistic right now.
+Q12	S1	1:23:10, on what the program pays for	we fund work on R&D for technical verification mechanisms that could be used in an agreement to verify that each party is abiding by the agreement.
+Q13	S1	1:47:45, on ways to check an agreement to slow down	That's the most promising path to international agreement, I think, is some kind of compute-verification stuff.
+Q14	S2	on the board	Luke Muehlhauser has decided to step down from his Board role to focus on his work at Open Philanthropy.
+Q15	S5	the post	Policymakers who read the Pacing the Frontier letter will ask "What exactly would it mean to develop options for pacing the frontier of AI?" Here are 23 low-regret candidates:
+Q24	S1	on that letter	We wish we could have the option to slow down. We need the government's help to create the options for how to slow down collectively.
+Q16	S6	heading over recommendations 15 to 19	Extend the US AI lead to give the US more time and leverage to manage AI R&D automation risks
+Q17	S6	recommendation 16	Congress should also pass the Chip Security Act, which would mandate privacy-preserving location verification of AI chips to prevent smuggling.
+Q18	S6	under the same heading	US companies could then shift compute resources they would otherwise use for automated AI R&D to accelerate alignment and security research, as well as commercial AI deployments that broadly benefit society.
+Q19	S6	on the word	Any decision to slow down AI progress should not be taken lightly.
+Q20	S7	the name of the grant	RFP on Hardware-Enabled Mechanisms for AI Compliance
+Q21	S8	second paragraph	For example, a location verification mechanism could allow AI chips to reliably attest to their location, enabling more effective enforcement of American export controls on AI chips. Similarly, if the US and China wanted to agree on a treaty to avoid an AI arms race, hardware-enabled mechanisms could enable verification of that agreement.
+Q22	S8	on chips and rules	One unique benefit of governing chips is they can verify and enforce compliance with rules about their own use
+Q25	S8	Offline Licensing	AI chips could be designed to require a valid, cryptographically-signed license to operate at full capacity. Without a valid license, chips would automatically throttle performance or disable key capabilities. Combined with location verification, this could allow automatic enforcement of export controls by denying licenses to chips located in restricted countries.
+Q26	S8	Offline Licensing	We're seeking to fund prototypes of their designs, or new designs that address flaws or ambiguities in their approaches.
+Q27	S8	Offline Licensing, open questions	Private keys will be needed to sign and issue cryptographic licenses. How should those keys be stored and secured to protect against sabotage?
+Q28	S8	at the end	We're planning to leave this RFP open until June 6th
+Q29	S10	on the next bill	Foster told MIT Technology Review he intends to introduce new, stricter legislation in the new year that would offer a workaround. The new rule would require licenses to operate advanced GPUs, and before a GPU could connect, its valid license would need to be verified.
+Q30	S11	the post	Now, after a 331-0 vote in the House, my bill to address that is headed to the president's desk to become law.
+Q23	S4	Gregory Meeks	Section 4 is the Chip Security Act, which addresses chip diversions

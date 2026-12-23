@@ -1,0 +1,42 @@
+{
+ "sha256": "63d1fb2dc0edfd70f125dc785cd9de6557ce36e37cd094e9feb1ffa5c6629c9f",
+ "document": "MIT Technology Review, November 12, 2026",
+ "box": [
+  42,
+  1226,
+  3465,
+  1544
+ ],
+ "words": "The new rule would require licenses to operate advanced GPUs,",
+ "marked_words": "licenses to operate advanced GPUs,",
+ "marks": [
+  [
+   30,
+   194,
+   2080,
+   315
+  ]
+ ],
+ "rows": [
+  [
+   1795,
+   0,
+   3423,
+   126
+  ],
+  [
+   0,
+   192,
+   2088,
+   318
+  ]
+ ],
+ "row_words": [
+  "The new rule would require",
+  "licenses to operate advanced GPUs,"
+ ],
+ "address": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
+ "page_sha256": "7bffe76fd9fe57bfbbce7e15855e0e4e081269b6fd071ad81617e0476e14d1c1",
+ "seen": "2026-12-23T09:46:35Z",
+ "how": "The saved page in its own type, the browser's window 474 dots wide. Nothing set anew."
+}

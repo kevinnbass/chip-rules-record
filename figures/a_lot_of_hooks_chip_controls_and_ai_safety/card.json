@@ -1,0 +1,434 @@
+{
+ "card": {
+  "also": null,
+  "answer": [
+   {
+    "cut": "CUT_say1",
+    "document": "80,000 Hours no. 258, October 29, 2026, the show's own transcript",
+    "marked": "a lot of hooks",
+    "marks": [
+     [
+      589,
+      2,
+      1412,
+      93
+     ]
+    ],
+    "page": "",
+    "rows": [
+     [
+      0,
+      0,
+      1420,
+      96
+     ]
+    ],
+    "says": "It creates a lot of hooks"
+   },
+   {
+    "cut": "CUT_say2",
+    "document": "80,000 Hours no. 258, October 29, 2026, the show's own transcript",
+    "marked": "on",
+    "marks": [],
+    "page": "",
+    "rows": [
+     [
+      2073,
+      0,
+      3262,
+      119
+     ],
+     [
+      0,
+      192,
+      2872,
+      309
+     ],
+     [
+      0,
+      389,
+      1844,
+      511
+     ]
+    ],
+    "says": "on requiring this or that about the chips, and that can lead to more compute governance options."
+   }
+  ],
+  "foot": [
+   "Muehlhauser calls it “a debatable question”, names China as the first reason and never says",
+   "that the controls were made for this. This part of the bill is against smuggling. It asks for",
+   "no kill switch (page 15) and leaves the chips in the United States alone."
+  ],
+  "foot_size": 66,
+  "high": 3570,
+  "kind": "answer",
+  "next": {
+   "cut": "CUT_next",
+   "document": "MIT Technology Review, November 12, 2026",
+   "label": "And the next bill, by the congressman behind this part",
+   "marked": "licenses to operate advanced GPUs,",
+   "marks": [
+    [
+     30,
+     194,
+     2080,
+     315
+    ]
+   ],
+   "page": "",
+   "rows": [
+    [
+     1795,
+     0,
+     3423,
+     126
+    ],
+    [
+     0,
+     192,
+     2088,
+     318
+    ]
+   ],
+   "says": "The new rule would require licenses to operate advanced GPUs,",
+   "source": "Rep. Bill Foster’s plan, MIT Technology Review, November 12, 2026",
+   "year": "2027"
+  },
+  "over": "The chip bill that Congress passed:",
+  "rows": [
+   {
+    "cut": "CUT_p20",
+    "document": "S. 6088, enrolled, page 20",
+    "label": "The government may ask for more later",
+    "marked": "additional mechanisms",
+    "marks": [
+     [
+      434,
+      34,
+      1759,
+      154
+     ]
+    ],
+    "page": "20",
+    "rows": [
+     [
+      12,
+      34,
+      3176,
+      149
+     ],
+     [
+      12,
+      159,
+      3175,
+      274
+     ]
+    ],
+    "says": "or for additional mechanisms to be otherwise implemented, at the time the product is exported,"
+   },
+   {
+    "cut": "CUT_p21",
+    "document": "S. 6088, enrolled, page 21",
+    "label": "And it may keep a record of the chips and",
+    "marked": "the location and current end-user",
+    "marks": [
+     [
+      2015,
+      34,
+      3388,
+      154
+     ],
+     [
+      39,
+      158,
+      530,
+      278
+     ]
+    ],
+    "page": "21",
+    "rows": [
+     [
+      797,
+      34,
+      3415,
+      149
+     ],
+     [
+      27,
+      159,
+      1743,
+      274
+     ]
+    ],
+    "says": "include in the record the location and current end-user of each such product;"
+   }
+  ],
+  "title": [
+   "Are chip controls",
+   "good for AI safety?"
+  ],
+  "title_size": 200,
+  "under": "",
+  "who": [
+   "Luke Muehlhauser, who leads the AI governance grants at",
+   "Coefficient Giving, on a podcast, October 29, 2026:"
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1702,
+    314
+   ],
+   "text": "Are chip controls"
+  },
+  {
+   "box": [
+    130,
+    348,
+    1889,
+    538
+   ],
+   "text": "good for AI safety?"
+  },
+  {
+   "box": [
+    130,
+    3390,
+    2140,
+    3455
+   ],
+   "text": "no kill switch (page 15) and leaves the chips in the United States alone."
+  },
+  {
+   "box": [
+    130,
+    3302,
+    2609,
+    3364
+   ],
+   "text": "that the controls were made for this. This part of the bill is against smuggling. It asks for"
+  },
+  {
+   "box": [
+    130,
+    3213,
+    2728,
+    3276
+   ],
+   "text": "Muehlhauser calls it “a debatable question”, names China as the first reason and never says"
+  },
+  {
+   "box": [
+    130,
+    602,
+    2329,
+    686
+   ],
+   "text": "Luke Muehlhauser, who leads the AI governance grants at"
+  },
+  {
+   "box": [
+    130,
+    712,
+    2087,
+    797
+   ],
+   "text": "Coefficient Giving, on a podcast, October 29, 2026:"
+  },
+  {
+   "box": [
+    130,
+    1638,
+    1612,
+    1727
+   ],
+   "text": "The chip bill that Congress passed:"
+  },
+  {
+   "box": [
+    130,
+    1818,
+    274,
+    1867
+   ],
+   "text": "page"
+  },
+  {
+   "box": [
+    130,
+    1899,
+    431,
+    2072
+   ],
+   "text": "20"
+  },
+  {
+   "box": [
+    750,
+    1814,
+    2161,
+    1887
+   ],
+   "text": "The government may ask for more later"
+  },
+  {
+   "box": [
+    130,
+    2218,
+    274,
+    2267
+   ],
+   "text": "page"
+  },
+  {
+   "box": [
+    130,
+    2299,
+    431,
+    2472
+   ],
+   "text": "21"
+  },
+  {
+   "box": [
+    750,
+    2213,
+    2229,
+    2287
+   ],
+   "text": "And it may keep a record of the chips and"
+  },
+  {
+   "box": [
+    130,
+    2609,
+    180,
+    2658
+   ],
+   "text": "in"
+  },
+  {
+   "box": [
+    130,
+    2701,
+    700,
+    2870
+   ],
+   "text": "2027"
+  },
+  {
+   "box": [
+    750,
+    2617,
+    2677,
+    2691
+   ],
+   "text": "And the next bill, by the congressman behind this part"
+  },
+  {
+   "box": [
+    750,
+    3057,
+    2479,
+    3114
+   ],
+   "text": "Rep. Bill Foster’s plan, MIT Technology Review, November 12, 2026"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    867,
+    2870,
+    1100
+   ],
+   "name": "line 1 of CUT_say1"
+  },
+  {
+   "box": [
+    130,
+    1118,
+    1300,
+    1259
+   ],
+   "name": "line 1 of CUT_say2"
+  },
+  {
+   "box": [
+    130,
+    1271,
+    2870,
+    1410
+   ],
+   "name": "line 2 of CUT_say2"
+  },
+  {
+   "box": [
+    130,
+    1422,
+    1911,
+    1566
+   ],
+   "name": "line 3 of CUT_say2"
+  },
+  {
+   "box": [
+    750,
+    1907,
+    2870,
+    2012
+   ],
+   "name": "line 1 of CUT_p20"
+  },
+  {
+   "box": [
+    750,
+    2024,
+    2869,
+    2129
+   ],
+   "name": "line 2 of CUT_p20"
+  },
+  {
+   "box": [
+    750,
+    2307,
+    2515,
+    2412
+   ],
+   "name": "line 1 of CUT_p21"
+  },
+  {
+   "box": [
+    750,
+    2424,
+    1927,
+    2529
+   ],
+   "name": "line 2 of CUT_p21"
+  },
+  {
+   "box": [
+    750,
+    2711,
+    2412,
+    2865
+   ],
+   "name": "line 1 of CUT_next"
+  },
+  {
+   "box": [
+    750,
+    2877,
+    2865,
+    3031
+   ],
+   "name": "line 2 of CUT_next"
+  }
+ ],
+ "size": 1
+}

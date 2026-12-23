@@ -1,0 +1,49 @@
+{
+ "sha256": "48fb2de1d9d7a86b1884229642dc797d1a9d3a38f78cda727370c39e3941e008",
+ "document": "S. 6088, enrolled, page 21",
+ "box": [
+  2832,
+  2924,
+  6259,
+  3164
+ ],
+ "pad": 34,
+ "page": 21,
+ "words": "products and include in the record the location and current end-user of each such product; and",
+ "marked_words": "the location and current end-user",
+ "marks": [
+  [
+   2015,
+   34,
+   3388,
+   154
+  ],
+  [
+   39,
+   158,
+   530,
+   278
+  ]
+ ],
+ "rows": [
+  [
+   797,
+   34,
+   3415,
+   149
+  ],
+  [
+   27,
+   159,
+   1743,
+   274
+  ]
+ ],
+ "row_words": [
+  "include in the record the location and current",
+  "end-user of each such product;"
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf",
+ "page_sha256": "3208ea0aa99ed0724ed432de73f2ebeaebae62a6f3b8cc55af510b235e719e9d",
+ "how": "Whole words of page 21, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

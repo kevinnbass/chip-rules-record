@@ -1,0 +1,54 @@
+{
+ "card": {
+  "title": [
+   "Are chip controls",
+   "good for AI safety?"
+  ],
+  "under": "",
+  "foot_size": 66,
+  "foot": [
+   "Muehlhauser calls it \"a debatable question\", names China as the first reason and never says",
+   "that the controls were made for this. This part of the bill is against smuggling. It asks for",
+   "no kill switch (page 15) and leaves the chips in the United States alone."
+  ]
+ },
+ "picture": {
+  "kind": "answer",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "the_bill"
+  ],
+  "high": 3570,
+  "title_size": 200,
+  "who": [
+   "Luke Muehlhauser, who leads the AI governance grants at",
+   "Coefficient Giving, on a podcast, October 29, 2026:"
+  ],
+  "answer": {
+   "row": "Q08",
+   "cuts": [
+    "CUT_say1",
+    "CUT_say2"
+   ]
+  },
+  "over": "The chip bill that Congress passed:",
+  "rows": [
+   {
+    "cut": "CUT_p20",
+    "label": "The government may ask for more later"
+   },
+   {
+    "cut": "CUT_p21",
+    "label": "And it may keep a record of the chips and"
+   }
+  ],
+  "next": {
+   "cut": "CUT_next",
+   "row": "Q29",
+   "year": "2027",
+   "label": "And the next bill, by the congressman behind this part",
+   "source": "Rep. Bill Foster's plan, MIT Technology Review, November 12, 2026"
+  }
+ }
+}

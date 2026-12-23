@@ -1,4 +1,4 @@
-# The chip rules and what they cost: the record behind thirty-five figures
+# The chip rules and what they cost: the record behind thirty-six figures
 
 Figures on the U.S. export controls on chips and chipmaking tools, China's controls on minerals, and what each side's rules did, built from public records (the Federal Register, Census Bureau and China Customs statistics, company filings, government reports, published articles), with the records, sources, build scripts and checks to rebuild each figure. `chip-rules-record` is a working name.
 
@@ -11,6 +11,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 - [llms.txt](llms.txt): a short index of this repository
 
 ## Figures
+
+### The head of AI governance grants at Coefficient Giving says that chip controls create "a lot of hooks" for more rules on the chips
+
+![Luke Muehlhauser of Coefficient Giving on the chip controls, cut from the podcast's own transcript: "It creates a lot of hooks on requiring this or that about the chips". Under it pages 20 and 21 of the chip bill and the next bill of Rep. Bill Foster](figures/a_lot_of_hooks_chip_controls_and_ai_safety/CARD.png)
+
+In August 2026 a podcast asked Luke Muehlhauser if the controls are good for AI safety. The first reason in the answer is China. The second is that they make the chips easier to track, and that this "can lead to more compute governance options". The page sets the whole answer beside the places in S. 6088 that leave room for more rules, the next bill that Rep. Bill Foster has announced, and a call for proposals on controls inside chips. Muehlhauser calls it "a debatable question" and never says that the controls were made for this.
+
+Folder: [figures/a_lot_of_hooks_chip_controls_and_ai_safety/](figures/a_lot_of_hooks_chip_controls_and_ai_safety/) · [LIMITS](figures/a_lot_of_hooks_chip_controls_and_ai_safety/LIMITS.md)
 
 ### America owns at least 301 million shares of Intel, and in the House debate on the chip bill nobody brought it up
 

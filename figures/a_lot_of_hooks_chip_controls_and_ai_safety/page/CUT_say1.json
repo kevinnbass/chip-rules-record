@@ -1,0 +1,35 @@
+{
+ "sha256": "794db34179782512a3ccfb1c50dbf2805b2a6b6c78103b27b806f111294304de",
+ "document": "80,000 Hours no. 258, October 29, 2026, the show's own transcript",
+ "box": [
+  680,
+  860,
+  2100,
+  956
+ ],
+ "words": "It creates a lot of hooks",
+ "marked_words": "a lot of hooks",
+ "marks": [
+  [
+   589,
+   2,
+   1412,
+   93
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1420,
+   96
+  ]
+ ],
+ "row_words": [
+  "It creates a lot of hooks"
+ ],
+ "address": "https://80000hours.org/podcast/episodes/luke-muehlhauser-ai-safety-grantmaking-founding/",
+ "page_sha256": "7073fa2bee30e16f3a6fffe80715423036585a8d904818a1efd95fad93b77a0a",
+ "seen": "2026-12-23T09:46:34Z",
+ "how": "The saved page in its own type, the browser's window 420 dots wide. Nothing set anew."
+}

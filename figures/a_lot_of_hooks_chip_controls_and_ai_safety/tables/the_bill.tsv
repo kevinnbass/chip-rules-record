@@ -1,0 +1,8 @@
+page	place_in_section_4	in_plain_words	words_of_the_bill
+16	(e)(1)(A)	Within one year Commerce shall require every covered chip that goes abroad to carry it	shall require any covered integrated circuit product that is exported, reexported, or in-country transferred to or within a foreign country to be secured by a chip security mechanism
+14	(b)(2)(C)	One kind of such a mechanism	ping-based location verification through a trusted landmark server
+20	(e)(2)(C)(i)	After a study within two years, Commerce may require more	require any covered integrated circuit product to incorporate the enhanced chip security mechanisms, or for additional mechanisms to be otherwise implemented
+20	(e)(3)(A)	Commerce may check who has the chip and where	the ownership and location of a covered integrated circuit product that has been exported
+21	(e)(3)(B)	Commerce may keep a record of them	maintain a record of covered integrated circuit products and include in the record the location and current end-user of each such product
+15	(c)(1)(A)	Nothing in the section directs a kill switch	may hinder the capability or functionality of a covered integrated circuit product, such as a kill switch or geofencing mechanism
+15	(c)(6)	Nothing in the section is for chips in the United States	to apply any requirements or regulations under this section to any covered integrated circuit products in the United States

@@ -1,0 +1,43 @@
+{
+ "sha256": "81265e50b3ee33413ba1d954234dbe064a503e8ec9cb32f87b31cc9594617fc3",
+ "document": "S. 6088, enrolled, page 20",
+ "box": [
+  3072,
+  7292,
+  6259,
+  7532
+ ],
+ "pad": 34,
+ "page": 20,
+ "words": "or for additional mechanisms to be otherwise imple- mented, at the time the product is exported,",
+ "marked_words": "additional mechanisms",
+ "marks": [
+  [
+   434,
+   34,
+   1759,
+   154
+  ]
+ ],
+ "rows": [
+  [
+   12,
+   34,
+   3176,
+   149
+  ],
+  [
+   12,
+   159,
+   3175,
+   274
+  ]
+ ],
+ "row_words": [
+  "or for additional mechanisms to be otherwise imple-",
+  "mented, at the time the product is exported,"
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf",
+ "page_sha256": "3208ea0aa99ed0724ed432de73f2ebeaebae62a6f3b8cc55af510b235e719e9d",
+ "how": "Whole words of page 20, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}
