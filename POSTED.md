@@ -1,6 +1,6 @@
 # POSTED
 
-No figure in this repository has been posted yet. When one is, its row gains the post's address and time, and the file posted must equal `figure.png` by sha256.
+This list was kept until December 11, 2026 and is not continued. A row that says "not yet" speaks of that day. Four of its hashes were changed on December 23, 2026, when the page numbers on those figures were corrected.
 
 | figure | figure.png (sha256) | posted |
 |---|---|---|

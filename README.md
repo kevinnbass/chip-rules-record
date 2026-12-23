@@ -1,4 +1,4 @@
-# The chip rules and what they cost: the record behind thirty-six figures
+# The chip rules and what they cost: the record behind each figure
 
 Figures on the U.S. export controls on chips and chipmaking tools, China's controls on minerals, and what each side's rules did, built from public records (the Federal Register, Census Bureau and China Customs statistics, company filings, government reports, published articles), with the records, sources, build scripts and checks to rebuild each figure. `chip-rules-record` is a working name.
 
@@ -7,7 +7,7 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 - [AGENTS.md](AGENTS.md): layout, commands, how to trace a number end to end, what never to do
 - [REPRODUCE.md](REPRODUCE.md): the steps to rebuild every figure and check it
 - [NOTICE](NOTICE): what the data are and what is not reproduced here
-- [POSTED.md](POSTED.md): which figures have been posted (none yet)
+- [POSTED.md](POSTED.md): the first figures and their hashes, a list that is not continued
 - [llms.txt](llms.txt): a short index of this repository
 
 ## Figures
@@ -154,7 +154,7 @@ Folder: [figures/what_congress_heard_and_what_comes_next/](figures/what_congress
 
 A figure of chipmaking equipment trade: U.S. exports under heading 8486 to mainland China in January to September 2026, down 62.2% (Census Bureau); China's imports under the same heading by declared origin in January to October 2026 (China Customs via ChinaData); and SEMI and SEAJ billings to buyers in China in 2025 and 2022.
 
-Record: 20 record rows from 22 sources, with the 398 trade cells behind its trade totals; 36 drawn strings and 11 factual sentences, each tied to its rows. [REPRODUCE](figures/chipmaking_tools_what_left_america/REPRODUCE.md) · [AUDIT](figures/chipmaking_tools_what_left_america/AUDIT.md) · [LIMITS](figures/chipmaking_tools_what_left_america/LIMITS.md)
+Record: 20 record rows from 22 sources, with the 398 trade cells behind its trade totals; 36 drawn strings and 11 factual sentences, each tied to its rows. Folder: [figures/chipmaking_tools_what_left_america/](figures/chipmaking_tools_what_left_america/) · [REPRODUCE](figures/chipmaking_tools_what_left_america/REPRODUCE.md) · [AUDIT](figures/chipmaking_tools_what_left_america/AUDIT.md) · [LIMITS](figures/chipmaking_tools_what_left_america/LIMITS.md)
 
 ### What the chip rules bought
 
@@ -162,7 +162,7 @@ Record: 20 record rows from 22 sources, with the 398 trade cells behind its trad
 
 A figure that sets the price of the China chip rules (Nvidia's $4.5 billion charge, AMD's MI308 charges and reversal) beside what is measured of their payoff (Hayakawa's estimated 56% drop in U.S. processor exports to China, Epoch AI's seven-month average gap between U.S. and Chinese models) and finds no estimate of the months the rules bought.
 
-Record: 11 record rows from 7 sources; 59 drawn strings and 11 factual sentences, each tied to its rows. [REPRODUCE](figures/what_the_chip_rules_bought/REPRODUCE.md) · [AUDIT](figures/what_the_chip_rules_bought/AUDIT.md) · [LIMITS](figures/what_the_chip_rules_bought/LIMITS.md)
+Record: 11 record rows from 7 sources; 59 drawn strings and 11 factual sentences, each tied to its rows. Folder: [figures/what_the_chip_rules_bought/](figures/what_the_chip_rules_bought/) · [REPRODUCE](figures/what_the_chip_rules_bought/REPRODUCE.md) · [AUDIT](figures/what_the_chip_rules_bought/AUDIT.md) · [LIMITS](figures/what_the_chip_rules_bought/LIMITS.md)
 
 ### Military AI: which program did the chip rules slow?
 
@@ -170,7 +170,7 @@ Record: 11 record rows from 7 sources; 59 drawn strings and 11 factual sentences
 
 A figure of the public records on Chinese military AI and the U.S. chip rules: the Pentagon's 2025 report, a PLA research lab's request for 16 Nvidia H100s, the PLA General Hospital's local deployment of DeepSeek R1, the Financial Times' report of DeepSeek's R2 delay, and Georgetown's study of 2,857 PLA award notices. None documents a delay in a military program.
 
-Record: 6 record rows from 6 sources; 58 drawn strings and 7 factual sentences, each tied to its rows. [REPRODUCE](figures/military_ai_which_program/REPRODUCE.md) · [AUDIT](figures/military_ai_which_program/AUDIT.md) · [LIMITS](figures/military_ai_which_program/LIMITS.md)
+Record: 6 record rows from 6 sources; 58 drawn strings and 7 factual sentences, each tied to its rows. Folder: [figures/military_ai_which_program/](figures/military_ai_which_program/) · [REPRODUCE](figures/military_ai_which_program/REPRODUCE.md) · [AUDIT](figures/military_ai_which_program/AUDIT.md) · [LIMITS](figures/military_ai_which_program/LIMITS.md)
 
 ### Chips for minerals
 
@@ -192,9 +192,9 @@ Record: 21 record rows from 15 sources; 63 drawn strings and 14 factual sentence
 
 ![American mineral plants, place by place](figures/american_mineral_plants_by_place/figure.png)
 
-A figure of six American plants and firms reached by China's export permits and listings, place by place: Syrah in Vidalia, Louisiana; AXT in Fremont, California; MP Materials and its Northlake, Texas plant; eVAC in Sumter, South Carolina; USA Rare Earth in Stillwater, Oklahoma. Each row gives what happened, whom it reached and what the records show.
+A figure of six American plants and firms that make or need minerals and magnets whose export China controls, place by place: Syrah in Vidalia, Louisiana; AXT in Fremont, California; MP Materials and its Northlake, Texas plant; eVAC in Sumter, South Carolina; USA Rare Earth in Stillwater, Oklahoma. Each row gives what happened, whom it reached and what the records show.
 
-Record: 21 record rows from 15 sources; 71 drawn strings and 19 factual sentences, each tied to its rows. [REPRODUCE](figures/american_mineral_plants_by_place/REPRODUCE.md) · [AUDIT](figures/american_mineral_plants_by_place/AUDIT.md) · [LIMITS](figures/american_mineral_plants_by_place/LIMITS.md)
+Record: 21 record rows from 15 sources; 71 drawn strings and 19 factual sentences, each tied to its rows. Folder: [figures/american_mineral_plants_by_place/](figures/american_mineral_plants_by_place/) · [REPRODUCE](figures/american_mineral_plants_by_place/REPRODUCE.md) · [AUDIT](figures/american_mineral_plants_by_place/AUDIT.md) · [LIMITS](figures/american_mineral_plants_by_place/LIMITS.md)
 
 ### The toolmakers: what they told investors
 
@@ -202,7 +202,7 @@ Record: 21 record rows from 15 sources; 71 drawn strings and 19 factual sentence
 
 A figure of what five American makers of chipmaking tools (Lam Research, KLA, Applied Materials, MKS Instruments, Entegris) told investors the October 7, 2022 chip rules would cost them, row by row: each company's forecast or reported hit, the place the record puts its people, and what the calls and filings leave uncounted.
 
-Record: 30 facts from 16 sources; 59 drawn strings and 9 factual sentences, each tied to its rows. [REPRODUCE](figures/toolmakers_what_they_told_investors/REPRODUCE.md) · [AUDIT](figures/toolmakers_what_they_told_investors/AUDIT.md) · [LIMITS](figures/toolmakers_what_they_told_investors/LIMITS.md)
+Record: 30 facts from 16 sources; 59 drawn strings and 9 factual sentences, each tied to its rows. Folder: [figures/toolmakers_what_they_told_investors/](figures/toolmakers_what_they_told_investors/) · [REPRODUCE](figures/toolmakers_what_they_told_investors/REPRODUCE.md) · [AUDIT](figures/toolmakers_what_they_told_investors/AUDIT.md) · [LIMITS](figures/toolmakers_what_they_told_investors/LIMITS.md)
 
 ### Tarbell and the TIME100 AI
 
@@ -218,7 +218,7 @@ Record: 18 facts from 41 sources; 47 drawn strings and 17 factual sentences, eac
 
 A figure of DeepSeek's own record of serving its open-weight model on Huawei Ascend chips: the release dates of the model, the Ascend code and the DeepInfer software, DeepSeek's December 1, 2026 estimates of off-peak revenue per accelerator-hour on Huawei and Nvidia setups, and which parts of the serving code are public.
 
-Record: 21 facts from 13 sources; 37 drawn strings and 12 factual sentences, each tied to its rows. [REPRODUCE](figures/deepseek_on_huawei/REPRODUCE.md) · [AUDIT](figures/deepseek_on_huawei/AUDIT.md) · [LIMITS](figures/deepseek_on_huawei/LIMITS.md)
+Record: 21 facts from 13 sources; 37 drawn strings and 12 factual sentences, each tied to its rows. Folder: [figures/deepseek_on_huawei/](figures/deepseek_on_huawei/) · [REPRODUCE](figures/deepseek_on_huawei/REPRODUCE.md) · [AUDIT](figures/deepseek_on_huawei/AUDIT.md) · [LIMITS](figures/deepseek_on_huawei/LIMITS.md)
 
 ### Yangtze Memory after the listing
 
@@ -226,7 +226,7 @@ Record: 21 facts from 13 sources; 37 drawn strings and 12 factual sentences, eac
 
 A figure of Yangtze Memory after its December 16, 2022 addition to the Entity List: its revenue, net result and staff from its draft prospectus, its NAND sales by quarter, its share of world and Chinese NAND revenue in the trackers' estimates, the licenses its Korean rivals needed for their plants in China, and SK hynix's held-up equipment and dropped Marcy, New York plant.
 
-Record: 75 facts from 21 sources; 133 drawn strings and 15 factual sentences, each tied to its rows. [REPRODUCE](figures/ymtc_after_the_listing/REPRODUCE.md) · [AUDIT](figures/ymtc_after_the_listing/AUDIT.md) · [LIMITS](figures/ymtc_after_the_listing/LIMITS.md)
+Record: 75 facts from 21 sources; 133 drawn strings and 15 factual sentences, each tied to its rows. Folder: [figures/ymtc_after_the_listing/](figures/ymtc_after_the_listing/) · [REPRODUCE](figures/ymtc_after_the_listing/REPRODUCE.md) · [AUDIT](figures/ymtc_after_the_listing/AUDIT.md) · [LIMITS](figures/ymtc_after_the_listing/LIMITS.md)
 
 ### Chip designers cut off from Huawei
 
@@ -234,7 +234,7 @@ Record: 75 facts from 21 sources; 133 drawn strings and 15 factual sentences, ea
 
 A figure of what followed Huawei's May 2019 addition to the Entity List, in the order it happened: Skyworks' inventory charge, TSMC's halt in shipments, Huawei's phone shipments in China in Canalys's estimates, the Mate 60 Pro with a chip made by SMIC, Commerce's revocation of Qualcomm's license, and Beijing's order against Micron.
 
-Record: 29 facts from 15 sources; 55 drawn strings and 13 factual sentences, each tied to its rows. [REPRODUCE](figures/chip_designers_cut_off_from_huawei/REPRODUCE.md) · [AUDIT](figures/chip_designers_cut_off_from_huawei/AUDIT.md) · [LIMITS](figures/chip_designers_cut_off_from_huawei/LIMITS.md)
+Record: 29 facts from 15 sources; 55 drawn strings and 13 factual sentences, each tied to its rows. Folder: [figures/chip_designers_cut_off_from_huawei/](figures/chip_designers_cut_off_from_huawei/) · [REPRODUCE](figures/chip_designers_cut_off_from_huawei/REPRODUCE.md) · [AUDIT](figures/chip_designers_cut_off_from_huawei/AUDIT.md) · [LIMITS](figures/chip_designers_cut_off_from_huawei/LIMITS.md)
 
 ### Jim Banks's AI Overwatch Act, text by text
 
@@ -258,7 +258,7 @@ Record: 28 cells and 83 facts from 7 sources, each cell's and fact's words found
 
 A card of the MATCH Act in four texts, provision by provision: H.R. 8170 as introduced by Mr. Baumgartner (April 2, 2026), S. 4281 as introduced by Mr. Ricketts (April 13, 2026), the substitute Mr. Baumgartner offered to H.R. 8170 for the committee's markup of April 22, 2026 (its pages stamped April 20, 2026), and section 10323 of the defense bill text as posted in the House on December 8, 2026, a bill as introduced. Section 10323 lists all deep ultraviolet immersion photolithography machines by name, as H.R. 8170 and S. 4281 did, and defines them by an export control number, 3B993.f.1, the number by which the substitute listed them without the name; it counts a tool in sufficient volumes at 75 percent of current and reasonably foreseeable demand, where S. 4281 had 75 percent of current demand and the two House texts no percent; it names cryogenic etch and cobalt deposition equipment only for its review to consider, and lists advanced hybrid bonding and thermocompression bonding equipment, which none of the three earlier texts names; it gives 150 days for the rules on U.S. equipment, where the substitute gave 240; and it ends after five years.
 
-Record: 32 cells and 60 facts from 6 sources, each cell's words found again in its text; 83 drawn strings and marks and 65 statements, each tied to its cells or facts. [REPRODUCE](figures/match_act_in_the_defense_bill/REPRODUCE.md) · [AUDIT](figures/match_act_in_the_defense_bill/AUDIT.md) · [LIMITS](figures/match_act_in_the_defense_bill/LIMITS.md)
+Record: 32 cells and 60 facts from 6 sources, each cell's words found again in its text; 83 drawn strings and marks and 65 statements, each tied to its cells or facts. Folder: [figures/match_act_in_the_defense_bill/](figures/match_act_in_the_defense_bill/) · [REPRODUCE](figures/match_act_in_the_defense_bill/REPRODUCE.md) · [AUDIT](figures/match_act_in_the_defense_bill/AUDIT.md) · [LIMITS](figures/match_act_in_the_defense_bill/LIMITS.md)
 
 ### Three chip bills, one defense bill
 
@@ -274,7 +274,7 @@ Record: 18 cells and 86 facts from 20 sources, each found again in its source, a
 
 A card that follows one share an Anthropic employee pledges to charity through six stations, each in the words of the company's own filings (the Donation Matching Plan and two irrevocable proxy agreements filed with the Form S-1 on October 26, 2026, and the prospectus dated November 18, 2026): the employee pledges and is to be issued one Class E share per pledged share, whose vote is narrow; the plan's Administrator, the Board or its committee, approves which funds and nonprofits may receive donated shares; from a donor-advised fund the employee directs the grant onward, of shares and match alike, while the company's match goes first to a fund or nonprofit the Administrator selects; at two funds, Daffy Charitable Fund and Dechomai Asset Trust, the Proxyholder, the Chief Executive Officer unless the Board designates another, has the sole right to vote the shares and the fund shall abstain; a recipient may be a 501(c)(3) or a 501(c)(4) organization; the company is told each recipient's name and EIN, and no filing names a recipient of donated or matching shares beyond the two funds. A strip gives the prospectus's three numbers of the program. The card shows rules, not where any share or dollar went.
 
-Record: 11 cells and 108 facts from 9 sources, each found again in its source; 67 drawn strings and marks and 88 statements, each tied to its cells, facts or strings. [REPRODUCE](figures/one_pledged_share_in_anthropics_filings/REPRODUCE.md) · [AUDIT](figures/one_pledged_share_in_anthropics_filings/AUDIT.md) · [LIMITS](figures/one_pledged_share_in_anthropics_filings/LIMITS.md)
+Record: 11 cells and 108 facts from 9 sources, each found again in its source; 67 drawn strings and marks and 88 statements, each tied to its cells, facts or strings. Folder: [figures/one_pledged_share_in_anthropics_filings/](figures/one_pledged_share_in_anthropics_filings/) · [REPRODUCE](figures/one_pledged_share_in_anthropics_filings/REPRODUCE.md) · [AUDIT](figures/one_pledged_share_in_anthropics_filings/AUDIT.md) · [LIMITS](figures/one_pledged_share_in_anthropics_filings/LIMITS.md)
 
 ### Who holds the votes at Anthropic, beside who holds the shares
 
@@ -282,7 +282,7 @@ Record: 11 cells and 108 facts from 9 sources, each found again in its source; 6
 
 The card sets Anthropic's shares, class by class, beside its votes on matters submitted to stockholders generally, as Anthropic's prospectus (Form 424(b)(4), November 18, 2026) counts them after its offering, and names the classes and the one arrangement that stand outside that vote. Corrected on Dec. 23, 2026: page numbers.
 
-Record: `record/facts.tsv`, `record/blocks.tsv` and `record/strings.tsv` hold every fact with its source and place and every string drawn; `elements.tsv` lists what is drawn and `claims.tsv` the statements; `build/check_figure.py` and `build/check_claims.py` check them, `build/requote.py` finds the quoted words again in the downloaded sources and `build/selftest.py` plants faults. [REPRODUCE](figures/who_holds_the_votes_at_anthropic_beside_the_shares/REPRODUCE.md) · [LIMITS](figures/who_holds_the_votes_at_anthropic_beside_the_shares/LIMITS.md)
+Record: `record/facts.tsv`, `record/blocks.tsv` and `record/strings.tsv` hold every fact with its source and place and every string drawn; `elements.tsv` lists what is drawn and `claims.tsv` the statements; `build/check_figure.py` and `build/check_claims.py` check them, `build/requote.py` finds the quoted words again in the downloaded sources and `build/selftest.py` plants faults. Folder: [figures/who_holds_the_votes_at_anthropic_beside_the_shares/](figures/who_holds_the_votes_at_anthropic_beside_the_shares/) · [REPRODUCE](figures/who_holds_the_votes_at_anthropic_beside_the_shares/REPRODUCE.md) · [LIMITS](figures/who_holds_the_votes_at_anthropic_beside_the_shares/LIMITS.md)
 
 ### Anthropic's principal and selling stockholders: the votes beside the shares
 
@@ -290,7 +290,7 @@ Record: `record/facts.tsv`, `record/blocks.tsv` and `record/strings.tsv` hold ev
 
 The card draws the table "Principal and Selling Stockholders" of Anthropic, PBC's prospectus (pages 297 to 300), one row a holder, ranked by the table's own voting power after the offering. Corrected on Dec. 23, 2026: page numbers.
 
-Record: `record/facts.tsv`, `record/ownership_rows.tsv`, `record/ownership_notes.tsv` and `record/strings.tsv` hold every fact with its source and place and every string drawn; `elements.tsv` lists what is drawn and `claims.tsv` the statements; `build/check_figure.py` and `build/check_claims.py` check them, `build/requote.py` finds the quoted words again in the downloaded sources and `build/selftest.py` plants faults. [REPRODUCE](figures/anthropic_holders_votes_beside_shares/REPRODUCE.md) · [LIMITS](figures/anthropic_holders_votes_beside_shares/LIMITS.md)
+Record: `record/facts.tsv`, `record/ownership_rows.tsv`, `record/ownership_notes.tsv` and `record/strings.tsv` hold every fact with its source and place and every string drawn; `elements.tsv` lists what is drawn and `claims.tsv` the statements; `build/check_figure.py` and `build/check_claims.py` check them, `build/requote.py` finds the quoted words again in the downloaded sources and `build/selftest.py` plants faults. Folder: [figures/anthropic_holders_votes_beside_shares/](figures/anthropic_holders_votes_beside_shares/) · [REPRODUCE](figures/anthropic_holders_votes_beside_shares/REPRODUCE.md) · [LIMITS](figures/anthropic_holders_votes_beside_shares/LIMITS.md)
 
 ### What Jacob Coxon said of the vote, beside the prospectus on Class E stock
 
@@ -298,7 +298,7 @@ Record: `record/facts.tsv`, `record/ownership_rows.tsv`, `record/ownership_notes
 
 The card sets what Jacob Coxon said in a Jubilee video published on YouTube on December 4, 2026 (from its automatic captions) beside two quotations from Anthropic's prospectus (November 18, 2026) on its Class E common stock. Corrected on Dec. 23, 2026: page numbers.
 
-Record: `record/facts.tsv` and `record/strings.tsv` hold every fact with its source and place and every string drawn; `elements.tsv` lists what is drawn and `claims.tsv` the statements; `build/check_figure.py` and `build/check_claims.py` check them, `build/requote.py` finds the quoted words again in the downloaded sources and `build/selftest.py` plants faults. [REPRODUCE](figures/what_coxon_said_of_the_vote_and_the_prospectus_on_class_e/REPRODUCE.md) · [LIMITS](figures/what_coxon_said_of_the_vote_and_the_prospectus_on_class_e/LIMITS.md)
+Record: `record/facts.tsv` and `record/strings.tsv` hold every fact with its source and place and every string drawn; `elements.tsv` lists what is drawn and `claims.tsv` the statements; `build/check_figure.py` and `build/check_claims.py` check them, `build/requote.py` finds the quoted words again in the downloaded sources and `build/selftest.py` plants faults. Folder: [figures/what_coxon_said_of_the_vote_and_the_prospectus_on_class_e/](figures/what_coxon_said_of_the_vote_and_the_prospectus_on_class_e/) · [REPRODUCE](figures/what_coxon_said_of_the_vote_and_the_prospectus_on_class_e/REPRODUCE.md) · [LIMITS](figures/what_coxon_said_of_the_vote_and_the_prospectus_on_class_e/LIMITS.md)
 
 ## Claims checked
 

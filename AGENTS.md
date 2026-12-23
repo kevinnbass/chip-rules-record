@@ -4,7 +4,7 @@ Layout, commands and rules of this repository. The builds use no network. Findin
 
 ## Layout
 
-Each `figures/<slug>/` holds `figure.png`, `elements.tsv` (every string drawn, with the rows or facts it rests on), `claims.tsv`, `record/`, `sources.tsv`, `build/`, `REPRODUCE.md`, `AUDIT.md`, `LIMITS.md` and `MANIFEST.sha256`. Its REPRODUCE.md lists every file and what it is for. Two kinds of folder:
+Each `figures/<slug>/` holds `README.md` (the finding, the figure, what the record shows and what it does not show), `figure.png`, `elements.tsv` (every string drawn, with the rows or facts it rests on), `claims.tsv`, `record/`, `sources.tsv`, `build/`, `REPRODUCE.md`, `AUDIT.md`, `LIMITS.md` and `MANIFEST.sha256`. Its REPRODUCE.md lists every file and what it is for. Two kinds of folder:
 
 - `chipmaking_tools_what_left_america`, `what_the_chip_rules_bought`, `military_ai_which_program`, `chips_for_minerals`, `rare_earths_pentagon_waivers`, `american_mineral_plants_by_place`: the record is `record/rows.tsv` (one row per fact, with the source's own words); `build/check.py` checks the drawn strings and the claims against it; `build/requote.py` finds the words again in downloaded sources.
 - `toolmakers_what_they_told_investors`, `tarbell_and_the_time100`, `deepseek_on_huawei`, `ymtc_after_the_listing`, `chip_designers_cut_off_from_huawei`: the record is `record/facts.tsv` and the tables draw.py reads; `build/check_record.py`, `build/check_claims.py` and `build/selftest.py` check them.
