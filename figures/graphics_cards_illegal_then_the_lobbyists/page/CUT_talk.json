@@ -1,0 +1,48 @@
+{
+ "sha256": "3abd2d99ed7eb60be19f98c787a10e6001abdf8e65a85394da9db975101287a1",
+ "document": "Artificial Intelligence and You, transcript of episode 178, page 7 of the PDF",
+ "page": 7,
+ "box": [
+  849,
+  6143,
+  6399,
+  6453
+ ],
+ "words": "You can also say that producing graphics cards above a certain capability level is now illegal,",
+ "marked_words": "producing graphics cards above a certain capability level is now illegal,",
+ "marks": [
+  [
+   3603,
+   2,
+   5543,
+   130
+  ],
+  [
+   9,
+   180,
+   2179,
+   308
+  ]
+ ],
+ "rows": [
+  [
+   2326,
+   0,
+   5550,
+   132
+  ],
+  [
+   0,
+   178,
+   2186,
+   310
+  ]
+ ],
+ "row_words": [
+  "You can also say that producing graphics cards above a",
+  "certain capability level is now illegal,"
+ ],
+ "address": "https://humancusp.files.wordpress.com/2023/11/transcript-178-3803.pdf",
+ "page_sha256": "b2d6f6d6fecfa0f4e14c7e8cacfe649f014f49f2625fa74cc6870e926fd03b34",
+ "how": "two lines of the page, rendered from the PDF at 864 dots an inch, nothing set anew"
+}

@@ -1,0 +1,58 @@
+{
+ "card": {
+  "title": [
+   "Illegal graphics cards",
+   "and a pause button for AI"
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The group wasn't asking for a pause. The first of its two passages is about its own model law, the second about",
+   "the Chip Security Act. That act is about smuggling and outlaws no graphics card. It came after the money, and",
+   "Tallinn's list gives the money as general support, one payment as an unconditional gift."
+  ]
+ },
+ "picture": {
+  "kind": "downline",
+  "table": "seven_payments",
+  "tables": [
+   "seven_payments"
+  ],
+  "high": 3480,
+  "title_size": 160,
+  "groups": {
+   "Center for AI Policy": "#31736b",
+   "Center for AI Safety Action Fund": "#a3c2bc"
+  },
+  "said_under": [
+   "From Jaan Tallinn, who led Anthropic's first funding round,",
+   "and from a group that got Tallinn's money"
+  ],
+  "stops": [
+   {
+    "day": "November 13, 2023",
+    "head": "Tallinn on a podcast, on what governments could do:",
+    "cut": "CUT_talk"
+   },
+   {
+    "day": "Then the money",
+    "head": "$3,159,000 to two groups that lobby Congress",
+    "bars": true
+   },
+   {
+    "day": "May 7, 2025",
+    "head": "the director of the Center for AI Policy, on its model law:",
+    "cut": "CUT_lw"
+   },
+   {
+    "day": "May 15, 2025",
+    "head": "the same group, eight days later:",
+    "cut": "CUT_week"
+   },
+   {
+    "day": "December 21, 2026",
+    "head": "Congress passes that act, inside the chip bill"
+   }
+  ]
+ }
+}

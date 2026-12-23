@@ -1,0 +1,48 @@
+{
+ "sha256": "26dbce7ca874d8fdda87fcbc4999c227bdfb96fb05fb1db2d1e20d2e52fb7dd9",
+ "document": "Center for AI Policy, Please Donate to CAIP, LessWrong, May 7, 2025",
+ "box": [
+  8,
+  489,
+  3911,
+  835
+ ],
+ "words": "creates a greater ability for the government to press the 'off switch' or a 'pause button'",
+ "marked_words": "press the 'off switch' or a 'pause button'",
+ "marks": [
+  [
+   3503,
+   2,
+   3843,
+   138
+  ],
+  [
+   58,
+   210,
+   2079,
+   343
+  ]
+ ],
+ "rows": [
+  [
+   711,
+   0,
+   3903,
+   141
+  ],
+  [
+   0,
+   208,
+   2082,
+   346
+  ]
+ ],
+ "row_words": [
+  "creates a greater ability for the government to press",
+  "the 'off switch' or a 'pause button'"
+ ],
+ "address": "https://www.lesswrong.com/posts/J7Ju6t6QCpgbnYx4D/please-donate-to-caip-post-1-of-7-on-ai-governance",
+ "page_sha256": "b842c130776ce14369ee8f70cae0c95b36266d0977362e18b35de8d0ad2d1c64",
+ "seen": "2026-12-23T13:45:40Z",
+ "how": "parts of two lines of one paragraph at a width of 500 pixels"
+}

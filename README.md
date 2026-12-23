@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### The man who led Anthropic's first funding round said that governments could make powerful graphics cards illegal, then gave $3,159,000 to two groups that lobby Congress
+
+![A line of time from November 2023 to May 2025: Jaan Tallinn's words on illegal graphics cards, seven payments of $3,159,000 to two groups that lobby Congress, and the pause button of one of the two](figures/graphics_cards_illegal_then_the_lobbyists/CARD.png)
+
+The words are from the show's own printed transcript, the payments from Tallinn's own list of donations. One of the two groups wrote that its model law would help the government to press a "pause button" on AI, and both came out for the Chip Security Act, which is part of the chip bill now. The bill itself is about smuggling to China, and it has no kill switch and no ban on graphics cards.
+
+Folder: [figures/graphics_cards_illegal_then_the_lobbyists/](figures/graphics_cards_illegal_then_the_lobbyists/) · [LIMITS](figures/graphics_cards_illegal_then_the_lobbyists/LIMITS.md)
+
 ### A member of Anthropic's board listed 12 "tentative" ideas for American AI policy in 2023. Five of them are in the chip bill or in a California law now, in one form or another
 
 ![Twelve numbered squares for the twelve ideas of April 2023, five of them filled: two for the chip bill, three for California's law SB 53](figures/twelve_ideas_for_ai_laws_2023_and_where_they_are_now/CARD.png)

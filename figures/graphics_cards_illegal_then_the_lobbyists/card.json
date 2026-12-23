@@ -1,0 +1,655 @@
+{
+ "card": {
+  "foot": [
+   "The group wasn’t asking for a pause. The first of its two passages is about its own model law, the second about",
+   "the Chip Security Act. That act is about smuggling and outlaws no graphics card. It came after the money, and",
+   "Tallinn’s list gives the money as general support, one payment as an unconditional gift."
+  ],
+  "foot_size": 56,
+  "high": 3480,
+  "kind": "downline",
+  "stops": [
+   {
+    "address": "https://humancusp.files.wordpress.com/2023/11/transcript-178-3803.pdf",
+    "cut": "CUT_talk",
+    "day": "November 13, 2023",
+    "head": "Tallinn on a podcast, on what governments could do:",
+    "marks": [
+     [
+      3603,
+      2,
+      5543,
+      130
+     ],
+     [
+      9,
+      180,
+      2179,
+      308
+     ]
+    ],
+    "rows": [
+     [
+      2326,
+      0,
+      5550,
+      132
+     ],
+     [
+      0,
+      178,
+      2186,
+      310
+     ]
+    ],
+    "says": "You can also say that producing graphics cards above a certain capability level is now illegal,"
+   },
+   {
+    "bars": [
+     {
+      "color": "#31736b",
+      "day": "November 17, 2023",
+      "group": "Center for AI Policy",
+      "part": 0.25,
+      "says": "$250,000"
+     },
+     {
+      "color": "#a3c2bc",
+      "day": "April 18, 2024",
+      "group": "Center for AI Safety Action Fund",
+      "part": 0.72,
+      "says": "$720,000"
+     },
+     {
+      "color": "#a3c2bc",
+      "day": "April 24, 2024",
+      "group": "Center for AI Safety Action Fund",
+      "part": 1.0,
+      "says": "$1,000,000"
+     },
+     {
+      "color": "#31736b",
+      "day": "June 5, 2024",
+      "group": "Center for AI Policy",
+      "part": 0.01,
+      "says": "$10,000"
+     },
+     {
+      "color": "#a3c2bc",
+      "day": "June 5, 2024",
+      "group": "Center for AI Safety Action Fund",
+      "part": 0.4,
+      "says": "$400,000"
+     },
+     {
+      "color": "#31736b",
+      "day": "November 15, 2024",
+      "group": "Center for AI Policy",
+      "part": 0.278,
+      "says": "$278,000"
+     },
+     {
+      "color": "#a3c2bc",
+      "day": "November 15, 2024",
+      "group": "Center for AI Safety Action Fund",
+      "part": 0.501,
+      "says": "$501,000"
+     }
+    ],
+    "day": "Then the money",
+    "head": "$3,159,000 to two groups that lobby Congress"
+   },
+   {
+    "address": "https://www.lesswrong.com/posts/J7Ju6t6QCpgbnYx4D/please-donate-to-caip-post-1-of-7-on-ai-governance",
+    "cut": "CUT_lw",
+    "day": "May 7, 2025",
+    "head": "the director of the Center for AI Policy, on its model law:",
+    "marks": [
+     [
+      3503,
+      2,
+      3843,
+      138
+     ],
+     [
+      58,
+      210,
+      2079,
+      343
+     ]
+    ],
+    "rows": [
+     [
+      711,
+      0,
+      3903,
+      141
+     ],
+     [
+      0,
+      208,
+      2082,
+      346
+     ]
+    ],
+    "says": "creates a greater ability for the government to press the ‘off switch’ or a ‘pause button’"
+   },
+   {
+    "address": "https://aipolicyus.substack.com/p/ai-policy-weekly-75",
+    "cut": "CUT_week",
+    "day": "May 15, 2025",
+    "head": "the same group, eight days later:",
+    "marks": [
+     [
+      50,
+      226,
+      3552,
+      357
+     ]
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      3531,
+      136
+     ],
+     [
+      0,
+      224,
+      3604,
+      360
+     ]
+    ],
+    "says": "The Center for AI Policy supports the Chip Security Act. Tracking the location of advanced AI chips is good policy,"
+   },
+   {
+    "day": "December 21, 2026",
+    "head": "Congress passes that act, inside the chip bill"
+   }
+  ],
+  "title": [
+   "Illegal graphics cards",
+   "and a pause button for AI"
+  ],
+  "title_size": 160,
+  "under": "",
+  "under_": [
+   "From Jaan Tallinn, who led Anthropic’s first funding round,",
+   "and from a group that got Tallinn’s money"
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1691,
+    277
+   ],
+   "text": "Illegal graphics cards"
+  },
+  {
+   "box": [
+    130,
+    311,
+    1971,
+    462
+   ],
+   "text": "and a pause button for AI"
+  },
+  {
+   "box": [
+    130,
+    3311,
+    2205,
+    3365
+   ],
+   "text": "Tallinn’s list gives the money as general support, one payment as an unconditional gift."
+  },
+  {
+   "box": [
+    130,
+    3231,
+    2790,
+    3285
+   ],
+   "text": "the Chip Security Act. That act is about smuggling and outlaws no graphics card. It came after the money, and"
+  },
+  {
+   "box": [
+    130,
+    3151,
+    2814,
+    3205
+   ],
+   "text": "The group wasn’t asking for a pause. The first of its two passages is about its own model law, the second about"
+  },
+  {
+   "box": [
+    130,
+    514,
+    1972,
+    584
+   ],
+   "text": "From Jaan Tallinn, who led Anthropic’s first funding round,"
+  },
+  {
+   "box": [
+    130,
+    610,
+    1447,
+    680
+   ],
+   "text": "and from a group that got Tallinn’s money"
+  },
+  {
+   "box": [
+    216,
+    782,
+    804,
+    840
+   ],
+   "text": "November 13, 2023"
+  },
+  {
+   "box": [
+    838,
+    782,
+    2337,
+    844
+   ],
+   "text": "Tallinn on a podcast, on what governments could do:"
+  },
+  {
+   "box": [
+    216,
+    1220,
+    708,
+    1282
+   ],
+   "text": "Then the money"
+  },
+  {
+   "box": [
+    742,
+    1212,
+    2067,
+    1282
+   ],
+   "text": "$3,159,000 to two groups that lobby Congress"
+  },
+  {
+   "box": [
+    216,
+    1315,
+    666,
+    1364
+   ],
+   "text": "November 17, 2023"
+  },
+  {
+   "box": [
+    953,
+    1310,
+    1204,
+    1364
+   ],
+   "text": "$250,000"
+  },
+  {
+   "box": [
+    2420,
+    1315,
+    2870,
+    1367
+   ],
+   "text": "Center for AI Policy"
+  },
+  {
+   "box": [
+    216,
+    1389,
+    536,
+    1441
+   ],
+   "text": "April 18, 2024"
+  },
+  {
+   "box": [
+    1244,
+    1384,
+    1491,
+    1438
+   ],
+   "text": "$720,000"
+  },
+  {
+   "box": [
+    2112,
+    1389,
+    2870,
+    1441
+   ],
+   "text": "Center for AI Safety Action Fund"
+  },
+  {
+   "box": [
+    216,
+    1463,
+    548,
+    1515
+   ],
+   "text": "April 24, 2024"
+  },
+  {
+   "box": [
+    1418,
+    1458,
+    1707,
+    1512
+   ],
+   "text": "$1,000,000"
+  },
+  {
+   "box": [
+    2112,
+    1463,
+    2870,
+    1515
+   ],
+   "text": "Center for AI Safety Action Fund"
+  },
+  {
+   "box": [
+    216,
+    1537,
+    528,
+    1586
+   ],
+   "text": "June 5, 2024"
+  },
+  {
+   "box": [
+    804,
+    1532,
+    1011,
+    1586
+   ],
+   "text": "$10,000"
+  },
+  {
+   "box": [
+    2420,
+    1537,
+    2870,
+    1589
+   ],
+   "text": "Center for AI Policy"
+  },
+  {
+   "box": [
+    216,
+    1611,
+    528,
+    1660
+   ],
+   "text": "June 5, 2024"
+  },
+  {
+   "box": [
+    1046,
+    1606,
+    1302,
+    1660
+   ],
+   "text": "$400,000"
+  },
+  {
+   "box": [
+    2112,
+    1611,
+    2870,
+    1663
+   ],
+   "text": "Center for AI Safety Action Fund"
+  },
+  {
+   "box": [
+    216,
+    1685,
+    675,
+    1734
+   ],
+   "text": "November 15, 2024"
+  },
+  {
+   "box": [
+    970,
+    1680,
+    1216,
+    1734
+   ],
+   "text": "$278,000"
+  },
+  {
+   "box": [
+    2420,
+    1685,
+    2870,
+    1737
+   ],
+   "text": "Center for AI Policy"
+  },
+  {
+   "box": [
+    216,
+    1759,
+    675,
+    1808
+   ],
+   "text": "November 15, 2024"
+  },
+  {
+   "box": [
+    1109,
+    1754,
+    1350,
+    1808
+   ],
+   "text": "$501,000"
+  },
+  {
+   "box": [
+    2112,
+    1759,
+    2870,
+    1811
+   ],
+   "text": "Center for AI Safety Action Fund"
+  },
+  {
+   "box": [
+    216,
+    1890,
+    579,
+    1952
+   ],
+   "text": "May 7, 2025"
+  },
+  {
+   "box": [
+    613,
+    1889,
+    2192,
+    1952
+   ],
+   "text": "the director of the Center for AI Policy, on its model law:"
+  },
+  {
+   "box": [
+    216,
+    2341,
+    615,
+    2403
+   ],
+   "text": "May 15, 2025"
+  },
+  {
+   "box": [
+    649,
+    2341,
+    1578,
+    2403
+   ],
+   "text": "the same group, eight days later:"
+  },
+  {
+   "box": [
+    216,
+    2761,
+    803,
+    2819
+   ],
+   "text": "December 21, 2026"
+  },
+  {
+   "box": [
+    837,
+    2760,
+    2104,
+    2823
+   ],
+   "text": "Congress passes that act, inside the chip bill"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    216,
+    864,
+    2870,
+    999
+   ],
+   "name": "line 1 of stop 1"
+  },
+  {
+   "box": [
+    216,
+    1007,
+    2032,
+    1142
+   ],
+   "name": "line 2 of stop 1"
+  },
+  {
+   "box": [
+    776,
+    1312,
+    931,
+    1362
+   ],
+   "name": "bar 1"
+  },
+  {
+   "box": [
+    776,
+    1386,
+    1222,
+    1436
+   ],
+   "name": "bar 2"
+  },
+  {
+   "box": [
+    776,
+    1460,
+    1396,
+    1510
+   ],
+   "name": "bar 3"
+  },
+  {
+   "box": [
+    776,
+    1534,
+    782,
+    1584
+   ],
+   "name": "bar 4"
+  },
+  {
+   "box": [
+    776,
+    1608,
+    1024,
+    1658
+   ],
+   "name": "bar 5"
+  },
+  {
+   "box": [
+    776,
+    1682,
+    948,
+    1732
+   ],
+   "name": "bar 6"
+  },
+  {
+   "box": [
+    776,
+    1756,
+    1087,
+    1806
+   ],
+   "name": "bar 7"
+  },
+  {
+   "box": [
+    216,
+    1972,
+    2870,
+    2115
+   ],
+   "name": "line 1 of stop 3"
+  },
+  {
+   "box": [
+    216,
+    2123,
+    1965,
+    2263
+   ],
+   "name": "line 2 of stop 3"
+  },
+  {
+   "box": [
+    216,
+    2423,
+    2817,
+    2549
+   ],
+   "name": "line 1 of stop 4"
+  },
+  {
+   "box": [
+    216,
+    2557,
+    2870,
+    2683
+   ],
+   "name": "line 2 of stop 4"
+  },
+  {
+   "box": [
+    141,
+    808,
+    147,
+    2788
+   ],
+   "name": "the line of time"
+  }
+ ],
+ "size": 1
+}

@@ -1,0 +1,27 @@
+id	source_id	place	words
+Q1	S2	third paragraph	The Series A round was led by Jaan Tallinn
+Q2	S3	page 7	So yeah, governments can make things illegal
+Q3	S3	page 7	you can make hardware illegal. You can also say that producing graphics cards above a certain capability level is now illegal, and suddenly you have much, much more runway as a civilization.
+Q4	S3	page 7	But I can certainly imagine scenarios where you have requirements to report the possession of hardware chips that can be used for AI training
+Q5	S3	page 8	So you can have them do random checks on companies
+Q6	S3	page 8	This is going to be a very harsh trade-off to navigate, like to what degree we sacrifice the freedom against our hopes to survive.
+Q7	S3	page 8, the host	until you start worrying about people with M3 MacBooks
+Q8	S3	page 8	if you let the Moore's Law continue, then the surveillance has to be more and more pervasive
+Q9	S4	page 1, the host	the first credible argument I've heard for how a pause in AI development could actually be implemented: Jaan said that governments could put controls on the hardware, the high-power GPU chips.
+Q10	S4	page 6	their research is not going to be there in time. So my focus for the foreseeable future will be on regulatory interventions and trying to educate lawmakers, and helping and perhaps hiring lobbyists to try to make the world safer.
+Q11	S5	fourth paragraph	requirements on permitting, hardware monitoring, civil liability reform, the formation of a dedicated federal government office, and instructions for emergency powers
+Q12	S6	Hardware Monitoring	Much of the point of these requirements is to help the government build an internal model of who's accumulating AI chips, what they plan to do with them, and what (if any) sudden changes are showing up in the market.
+Q13	S6	Hardware Monitoring	it also creates a greater ability for the government to press the 'off switch' or a 'pause button' if and when it decides that it is no longer tolerable for private companies to be developing superintelligence.
+Q14	S6	Hardware Monitoring	We're not advocating for a pause on AI development, but we do think the government should have the capacity to implement a pause if and when it decides to do so.
+Q15	S6	Hardware Monitoring	it might be too late, so we have to start building that capacity now.
+Q16	S6	Why not push for a ban or pause	it would not know who owns advanced AI chips
+Q17	S7	Senator Cotton Introduces the Chip Security Act	The Center for AI Policy supports the Chip Security Act. Tracking the location of advanced AI chips is good policy
+Q18	S8	first paragraph	proud to endorse the Chip Security Act
+Q19	S8	first paragraph	without kill switches, backdoors, or hardware changes
+Q20	S14	issues	national security threats, and export controls
+Q21	S15	issues	mitigating catastrophic risks from advanced, general-purpose artificial intelligence
+Q22	S16	page 15	may hinder the capability or functionality of a covered integrated circuit product, such as a kill switch or geofencing mechanism
+Q23	S16	page 16	to be secured by a chip security mechanism that enables reliable verification of whether the product has been illegally diverted to destinations of concern
+Q24	S16	page 21	maintain a record of covered integrated circuit products and include in the record the location and current end-user of each such product
+Q25	S6	Hardware Monitoring	a very modest reporting requirement for wholesalers who sell at least 100 specialized AI chips in the same quarter
+Q26	S17	Executive Summary	The Center for AI Policy (CAIP) is no more.

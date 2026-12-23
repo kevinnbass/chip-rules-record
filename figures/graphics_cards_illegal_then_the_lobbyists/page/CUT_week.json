@@ -1,0 +1,42 @@
+{
+ "sha256": "c688087bda5e0b6d7be28de8283b669f6240d52e1a8c6d469f0683b0de1c1092",
+ "document": "Center for AI Policy, AI Policy Weekly 75, May 15, 2025",
+ "box": [
+  18,
+  77,
+  3622,
+  437
+ ],
+ "words": "The Center for AI Policy supports the Chip Security Act. Tracking the location of advanced AI chips is good policy,",
+ "marked_words": "Tracking the location of advanced AI chips is good policy,",
+ "marks": [
+  [
+   50,
+   226,
+   3552,
+   357
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3531,
+   136
+  ],
+  [
+   0,
+   224,
+   3604,
+   360
+  ]
+ ],
+ "row_words": [
+  "The Center for AI Policy supports the Chip Security Act.",
+  "Tracking the location of advanced AI chips is good policy,"
+ ],
+ "address": "https://aipolicyus.substack.com/p/ai-policy-weekly-75",
+ "page_sha256": "66a00ef3448fe2998797544a669278242da8c38e3de87b7628c3d7b49317eb3c",
+ "seen": "2026-12-23T13:45:16Z",
+ "how": "two lines of one paragraph at a width of 480 pixels"
+}
