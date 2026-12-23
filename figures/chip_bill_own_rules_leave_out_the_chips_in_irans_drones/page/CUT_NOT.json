@@ -1,0 +1,56 @@
+{
+ "sha256": "410068fa890e4dbb580853e2ee7a9e0d2e333ee61d8c23125e121d23942e7f93",
+ "document": "S. 6088, as passed by both houses, enrolled bill, page 5",
+ "box": [
+  3072,
+  5370,
+  6258,
+  5607
+ ],
+ "pad": 34,
+ "page": 5,
+ "words": "that are not designed or marketed for use in a data center;",
+ "marked_words": "not designed or marketed for use in a data center",
+ "marks": [
+  [
+   2954,
+   33,
+   3148,
+   153
+  ],
+  [
+   39,
+   156,
+   2929,
+   276
+  ]
+ ],
+ "rows": [
+  [
+   2319,
+   34,
+   3175,
+   149
+  ],
+  [
+   12,
+   156,
+   1370,
+   271
+  ],
+  [
+   1380,
+   156,
+   2984,
+   271
+  ]
+ ],
+ "row_words": [
+  "that are not",
+  "designed or marketed",
+  "for use in a data center;"
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf",
+ "page_sha256": "3208ea0aa99ed0724ed432de73f2ebeaebae62a6f3b8cc55af510b235e719e9d",
+ "how": "Whole words of page 5, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

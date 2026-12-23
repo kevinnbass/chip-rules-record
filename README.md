@@ -1,4 +1,4 @@
-# The chip rules and what they cost: the record behind thirty figures
+# The chip rules and what they cost: the record behind thirty-one figures
 
 Figures on the U.S. export controls on chips and chipmaking tools, China's controls on minerals, and what each side's rules did, built from public records (the Federal Register, Census Bureau and China Customs statistics, company filings, government reports, published articles), with the records, sources, build scripts and checks to rebuild each figure. `chip-rules-record` is a working name.
 
@@ -11,6 +11,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 - [llms.txt](llms.txt): a short index of this repository
 
 ## Figures
+
+### The chip bill's own rules leave out the chips in Iran's drones
+
+![Page 5 of the bill, what it does not cover: chips that are not designed or marketed for use in a data center. Below it Nvidia's words for Jetson, the chips in the drones](figures/chip_bill_own_rules_leave_out_the_chips_in_irans_drones/CARD.png)
+
+On December 22, 2026 the New York Times reported Nvidia Jetson chips in Iranian drones used against American forces, and Senator Tom Cotton called it an example of why the Export Controls Modernization Act is needed. Cotton is the sponsor of the bill, S. 6088. It leaves out chips "that are not designed or marketed for use in a data center", on pages 5, 6 and 14, and Nvidia sells Jetson for robots and other machines. The page has every place in the bill whole, and what the bill does that reaches any export violation: higher fines, officers abroad and more years to prosecute. It does not show that the bill allows such a sale. Selling chips to Iran has been illegal since 1995.
+
+Folder: [figures/chip_bill_own_rules_leave_out_the_chips_in_irans_drones/](figures/chip_bill_own_rules_leave_out_the_chips_in_irans_drones/) · [LIMITS](figures/chip_bill_own_rules_leave_out_the_chips_in_irans_drones/LIMITS.md)
 
 ### Four people from Biden's White House say what to do with America's lead over China: slow America down
 

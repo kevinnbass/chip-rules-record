@@ -1,0 +1,60 @@
+{
+ "card": {
+  "title": [
+   "The chip bill's own rules leave out",
+   "the chips in Iran's drones"
+  ],
+  "foot": [
+   "Jetson Orin and Jetson Thor chips were in the drones, the New York Times reported",
+   "on December 22, 2026. Selling chips to Iran has been illegal since 1995.",
+   "The bill also raises the fines for all export violations."
+  ],
+  "foot_size": 72
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "words": "words",
+  "high": 3600,
+  "blocks": [
+   {
+    "label": "The bill, page 5, on what it does not cover",
+    "size": 92,
+    "scale": 1,
+    "scales": {
+     "CUT_OUT": 0.607,
+     "CUT_NOT": 1.45
+    },
+    "cuts": [
+     "CUT_OUT",
+     "CUT_NOT"
+    ]
+   },
+   {
+    "label": "The chips in the drones: Nvidia Jetson, in Nvidia's words",
+    "size": 92,
+    "scale": 2.4,
+    "cuts": [
+     "CUT_JETSON"
+    ]
+   }
+  ],
+  "row_of": {
+   "CUT_OUT": [
+    "quotations",
+    "Q01"
+   ],
+   "CUT_NOT": [
+    "quotations",
+    "Q01"
+   ],
+   "CUT_JETSON": [
+    "quotations",
+    "Q02"
+   ]
+  }
+ }
+}

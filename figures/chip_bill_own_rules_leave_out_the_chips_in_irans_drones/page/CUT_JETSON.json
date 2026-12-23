@@ -1,0 +1,49 @@
+{
+ "sha256": "07b11a4e1a6f6c00915438fafacefad81388e9dbd0ba077be7456c0a9f1820cb",
+ "document": "Nvidia, Jetson FAQ, read December 22, 2026",
+ "box": [
+  305,
+  1318,
+  3391,
+  1476
+ ],
+ "words": "It’s the ideal platform for advanced robotics and other autonomous products.",
+ "marked_words": "advanced robotics",
+ "marks": [
+  [
+   2250,
+   2,
+   2779,
+   44
+  ]
+ ],
+ "rows": [
+  [
+   1528,
+   0,
+   2146,
+   58
+  ],
+  [
+   2148,
+   0,
+   3086,
+   47
+  ],
+  [
+   0,
+   101,
+   690,
+   158
+  ]
+ ],
+ "row_words": [
+  "It’s the ideal platform",
+  "for advanced robotics and other",
+  "autonomous products."
+ ],
+ "address": "https://developer.nvidia.com/embedded/faq",
+ "page_sha256": "3019c9df4aaccb87de59459c1ec55e7f41d984e36a1dc405195bb425d3b1b377",
+ "seen": "2026-12-23T00:54:10Z",
+ "how": "From the page as a browser shows it at 1100 dots, four times enlarged, the optional cookies declined. Nothing is set anew."
+}

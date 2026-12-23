@@ -1,0 +1,8 @@
+section	about	first_page	last_page	reaches_a_jetson_sent_to_iran	why
+1	The name	1	1	no	The name of the law
+2	A license for chips sent to countries of concern	1	6	no	Leaves out chips that are not designed or marketed for use in a data center (pages 5 and 6)
+3	Machines that make chips	6	13	no	Covers the machines, and goods sent to chip factories in countries of concern
+4	Checking where a chip is after it was sold	13	21	no	Leaves out the same chips (page 14) and says it again (page 15)
+5	Fines, officers, licensing	22	27	yes	Holds for every good under the export law
+6	Copying of AI models	27	35	no	Covers models and accounts, not chips
+7	Fentanyl sanctions	36	36	no	Another subject

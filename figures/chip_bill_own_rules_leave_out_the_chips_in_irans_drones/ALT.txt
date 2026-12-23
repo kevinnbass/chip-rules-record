@@ -1,0 +1,6 @@
+The chip bill’s own rules leave out the chips in Iran’s drones
+The bill, page 5, on what it does not cover: “(D) EXCLUSION.—The term ‘covered integrated circuit’ does not include— (i) covered integrated circuits or products containing a covered integrated circuit” “that are not designed or marketed for use in a data center;”
+The chips in the drones: Nvidia Jetson, in Nvidia’s words: “It’s the ideal platform for advanced robotics and other autonomous products.”
+Jetson Orin and Jetson Thor chips were in the drones, the New York Times reported
+on December 22, 2026. Selling chips to Iran has been illegal since 1995.
+The bill also raises the fines for all export violations.

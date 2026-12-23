@@ -1,0 +1,26 @@
+id	source_id	page	words	where_used
+Q01	S1	5	(D) EXCLUSION.—The term ‘covered integrated circuit’ does not include— (i) covered integrated circuits or products containing a covered integrated circuit that are not designed or marketed for use in a data center;	card, page
+Q02	S5		It’s the ideal platform for advanced robotics and other autonomous products.	card, page
+Q03	S1	6	(D) EXCLUSION.—The term ‘restricted integrated circuit’ does not include— (i) restricted integrated circuits or products containing a restricted integrated circuit that are not designed or marketed for use in a data center;	page
+Q04	S1	14	The Under Secretary shall routinely modify the definition of the term “covered integrated circuit product” under subparagraph (A) for the purposes of this section to ensure only integrated circuits, computers, electronic assembly, or components designed or marketed for datacenter use are subject to the requirements of this section.	page
+Q05	S1	14	(C) EXCLUSION.—The term “covered integrated circuit” does not include— (i) covered integrated circuits or products containing a covered integrated circuit that are not designed or marketed for use in a data center;	page
+Q06	S1	15	Nothing in this section may be construed to direct the Under Secretary—	page, the opening words of Q07
+Q07	S1	15	to require chip security mechanisms for exports of integrated circuits, computers, electronic assemblies, or components that are not designed or marketed for artificial intelligence datacenter use;	page
+Q08	S1	22	by striking “$300,000” and inserting “$1,200,000”	page
+Q09	S1	22	by striking “twice the value of the transaction” and inserting “four times the value of the transaction”	page
+Q10	S1	24	to station not less than 30 export control officers at United States diplomatic or consular posts	page
+Q11	S1	24	Managing and conducting end-use checks with persons involved in transactions of items subject to the export controls policies	page
+Q12	S1	25	within 10 years after the latest date of the violation	page
+Q13	S1	2	a list of remote end users located in Belarus, China, Cuba, Iran, Macau, North Korea, and Russia	page
+Q14	S1	4	may add or modify technical parameters for the definition of ‘covered integrated circuit’	limits
+Q15	S1	15	to limit any other enforcement authority of the Under Secretary	page
+Q16	S3		A revolting example of why the Export Controls Modernization Act is so badly needed to protect our best chips from reaching enemy hands.	page
+Q17	S4		the Senate unanimously passed the Chip Security Act as part of the Export Controls Modernization Act	page
+Q18	S5		What Export Control Classification Number (ECCN) applies to Jetson modules and developer kits? The ECCN is 5A992.C.	page
+Q19	S6		the NVIDIA Jetson family is purpose-built physical AI hardware for robotics deployment	page
+Q20	S7		the same powerful technologies that drive data center and cloud deployments	limits
+Q21	S11		the exportation from the United States to Iran, the Government of Iran, or to any entity owned or controlled by the Government of Iran, or the financing of such exportation, of any goods	page
+Q22	S12		from the United States, or by a United States person, wherever located, of any goods, technology, or services to Iran or the Government of Iran is prohibited	page
+Q23	S14		3A090.a and 3A090.b do not apply to items that are not designed or marketed for use in datacenters and do not have a 'total processing performance' of 4800 or more.	page
+Q25	S6		brings entry-level edge AI to delivery and inspection drones, robots, and vision AI systems for physical AI applications	limits
+Q24	S1	4	classified under Export Control Classification Number 3A090 or 4A090 or related Export Control Classification Numbers	page

@@ -1,0 +1,15 @@
+source_id	what	address	sha256
+S1	S. 6088, Export Controls Modernization Act of 2026, enrolled, the text both houses passed, 36 pages	https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf	3208ea0aa99ed0724ed432de73f2ebeaebae62a6f3b8cc55af510b235e719e9d
+S2	S. 6088, official status file, as opened on December 22, 2026	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml	9bc5423a02956b2014b5837ff4bf55d2c33220297b7311b1140f856245126205
+S3	Senator Tom Cotton, post on X, December 22, 2026, 6:23 PM Central	https://x.com/SenTomCotton/status/2135531675501072428	55c94c73551ec61eac976704ef5cc01dbc93428148488048f8e75f9c52a9076a
+S4	Senator Tom Cotton, press release, December 20, 2026	https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/	ea6a3cf41bbe1b1480418c4c53ad3eefefbd3bb1c4a32a9fa7670aec985a0cab
+S5	Nvidia, Jetson FAQ, as opened in a browser on December 22, 2026	https://developer.nvidia.com/embedded/faq	3019c9df4aaccb87de59459c1ec55e7f41d984e36a1dc405195bb425d3b1b377
+S6	Nvidia, the page on the Jetson family, as opened on December 22, 2026	https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/	08d9249e79449df15b5f495669d138153bd0b2798173b9e8fadaa994deb39aaf
+S7	Nvidia, the page on Jetson Orin, as opened on December 22, 2026	https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/	34c67c10fb04465fd5537ee4ca4cb1342246ac0daae2811c705a39acefb5e8d4
+S8	The New York Times, post on X with its report, December 22, 2026, 3:54 PM Central	https://x.com/nytimes/status/2135494206630289786	9dd17465cd657b9e2551ca51e77b2d78182338616fb6b23688923aa5aab418a5
+S9	The Independent, on Yahoo News UK, on The New York Times' report, December 23, 2026, 12:19 AM UTC	https://www.independent.co.uk/news/world/americas/us-politics/nvidia-chips-iran-drone-attack-us-soldiers-b3107344.html	6a3fdc3428f6c9a3605ec3a7d0413d9025675ea66eabf5b4f80714ee07faefee
+S10	The Jerusalem Post, on The New York Times' report, December 23, 2026	https://www.jpost.com/international/article-919065	16b11cf8df3acedc3ec431cc59f9c7cf2bace7c00d40adb75b5573f47232696e
+S11	Executive Order 12959, May 6, 1995, Prohibiting Certain Transactions With Respect to Iran	https://www.govinfo.gov/content/pkg/WCPD-1995-05-15/html/WCPD-1995-05-15-Pg784.htm	d32a6337b65b2eb9dfce3c19d62a54fa693e987b3b20d5b8672f283bd260d7d7
+S12	31 CFR 560.204, exports to Iran, as in force on December 18, 2026	https://www.ecfr.gov/api/versioner/v1/full/2026-12-18/title-31.xml?part=560&section=560.204	62cc100cc76afb6d45a53c194bbe68ee607fc3e5d70f537935f22e477ccb97ee
+S13	31 CFR 560.205, re-exports to Iran from a third country, as in force on December 18, 2026	https://www.ecfr.gov/api/versioner/v1/full/2026-12-18/title-31.xml?part=560&section=560.205	0fdfe628d5363f76ae6ce5548882b5acfe22acf3a736b0c3bdf54a1d969c8308
+S14	15 CFR part 774, the Commerce Control List, as in force on December 18, 2026	https://www.ecfr.gov/api/versioner/v1/full/2026-12-18/title-15.xml?part=774	f1a7eb28f7f789f75e4e9c0586213aa3e61dcc45d084a8474fed3e8dcb29add3

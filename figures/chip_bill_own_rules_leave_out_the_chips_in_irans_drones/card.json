@@ -1,0 +1,316 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [
+       1
+      ],
+      "cut": "CUT_OUT",
+      "ground": null,
+      "marks": [],
+      "pieces": [
+       [
+        252,
+        34,
+        3415,
+        149
+       ],
+       [
+        12,
+        157,
+        1094,
+        272
+       ],
+       [
+        492,
+        279,
+        3415,
+        394
+       ],
+       [
+        252,
+        402,
+        2529,
+        517
+       ]
+      ],
+      "says": "(D) EXCLUSION.—The term ‘covered integrated circuit’ does not include— (i) covered integrated circuits or products containing a covered integrated circuit",
+      "source": ""
+     },
+     {
+      "beside": [],
+      "cut": "CUT_NOT",
+      "ground": null,
+      "marks": [
+       [
+        2954,
+        33,
+        3148,
+        153
+       ],
+       [
+        39,
+        156,
+        2929,
+        276
+       ]
+      ],
+      "pieces": [
+       [
+        2319,
+        34,
+        3175,
+        149
+       ],
+       [
+        12,
+        156,
+        1370,
+        271
+       ],
+       [
+        1380,
+        156,
+        2984,
+        271
+       ]
+      ],
+      "says": "that are not designed or marketed for use in a data center;",
+      "source": ""
+     }
+    ],
+    "label": "The bill, page 5, on what it does not cover",
+    "own": {
+     "CUT_NOT": 1.45,
+     "CUT_OUT": 0.607
+    },
+    "scale": 1,
+    "size": 92,
+    "then": []
+   },
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [],
+      "cut": "CUT_JETSON",
+      "ground": null,
+      "marks": [
+       [
+        2250,
+        2,
+        2779,
+        44
+       ]
+      ],
+      "pieces": [
+       [
+        1528,
+        0,
+        2146,
+        58
+       ],
+       [
+        2148,
+        0,
+        3086,
+        47
+       ],
+       [
+        0,
+        101,
+        690,
+        158
+       ]
+      ],
+      "says": "It’s the ideal platform for advanced robotics and other autonomous products.",
+      "source": ""
+     }
+    ],
+    "label": "The chips in the drones: Nvidia Jetson, in Nvidia’s words",
+    "own": {},
+    "scale": 2.4,
+    "size": 92,
+    "then": []
+   }
+  ],
+  "foot": [
+   "Jetson Orin and Jetson Thor chips were in the drones, the New York Times reported",
+   "on December 22, 2026. Selling chips to Iran has been illegal since 1995.",
+   "The bill also raises the fines for all export violations."
+  ],
+  "foot_size": 72,
+  "high": 3600,
+  "kind": "papers",
+  "title": [
+   "The chip bill’s own rules leave out",
+   "the chips in Iran’s drones"
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2272,
+    257
+   ],
+   "text": "The chip bill’s own rules leave out"
+  },
+  {
+   "box": [
+    130,
+    291,
+    1716,
+    423
+   ],
+   "text": "the chips in Iran’s drones"
+  },
+  {
+   "box": [
+    130,
+    3418,
+    1716,
+    3485
+   ],
+   "text": "The bill also raises the fines for all export violations."
+  },
+  {
+   "box": [
+    130,
+    3324,
+    2355,
+    3392
+   ],
+   "text": "on December 22, 2026. Selling chips to Iran has been illegal since 1995."
+  },
+  {
+   "box": [
+    130,
+    3230,
+    2745,
+    3298
+   ],
+   "text": "Jetson Orin and Jetson Thor chips were in the drones, the New York Times reported"
+  },
+  {
+   "box": [
+    130,
+    662,
+    1866,
+    751
+   ],
+   "text": "The bill, page 5, on what it does not cover"
+  },
+  {
+   "box": [
+    130,
+    2259,
+    2486,
+    2347
+   ],
+   "text": "The chips in the drones: Nvidia Jetson, in Nvidia’s words"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    788,
+    2117,
+    897
+   ],
+   "name": "CUT_OUT"
+  },
+  {
+   "box": [
+    2140,
+    788,
+    2864,
+    897
+   ],
+   "name": "CUT_OUT"
+  },
+  {
+   "box": [
+    130,
+    920,
+    1971,
+    1029
+   ],
+   "name": "CUT_OUT"
+  },
+  {
+   "box": [
+    130,
+    1052,
+    1579,
+    1161
+   ],
+   "name": "CUT_OUT"
+  },
+  {
+   "box": [
+    130,
+    1184,
+    1438,
+    1390
+   ],
+   "name": "CUT_NOT"
+  },
+  {
+   "box": [
+    130,
+    1413,
+    2166,
+    1619
+   ],
+   "name": "CUT_NOT"
+  },
+  {
+   "box": [
+    130,
+    1642,
+    2523,
+    1848
+   ],
+   "name": "CUT_NOT"
+  },
+  {
+   "box": [
+    130,
+    2385,
+    1680,
+    2563
+   ],
+   "name": "CUT_JETSON"
+  },
+  {
+   "box": [
+    130,
+    2586,
+    2448,
+    2738
+   ],
+   "name": "CUT_JETSON"
+  },
+  {
+   "box": [
+    130,
+    2761,
+    1853,
+    2937
+   ],
+   "name": "CUT_JETSON"
+  }
+ ],
+ "size": 1
+}

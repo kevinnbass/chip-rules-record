@@ -1,0 +1,53 @@
+{
+ "sha256": "d877d297e95620abb79bc9da9b3af5681d96789a1cb6fb38295373b123245003",
+ "document": "S. 6088, as passed by both houses, enrolled bill, page 5",
+ "box": [
+  2832,
+  5002,
+  6259,
+  5485
+ ],
+ "pad": 34,
+ "page": 5,
+ "words": "(D) EXCLUSION.—The term ‘covered integrated circuit’ does not include— (i) covered integrated circuits or products containing a covered integrated circuit",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   252,
+   34,
+   3415,
+   149
+  ],
+  [
+   12,
+   157,
+   1094,
+   272
+  ],
+  [
+   492,
+   279,
+   3415,
+   394
+  ],
+  [
+   252,
+   402,
+   2529,
+   517
+  ]
+ ],
+ "row_words": [
+  "(D) EXCLUSION.—The term ‘covered integrated circuit’",
+  "does not include—",
+  "(i) covered integrated circuits or products con-",
+  "taining a covered integrated circuit"
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf",
+ "page_sha256": "3208ea0aa99ed0724ed432de73f2ebeaebae62a6f3b8cc55af510b235e719e9d",
+ "how": "Whole words of page 5, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew.",
+ "beside": [
+  1
+ ]
+}
