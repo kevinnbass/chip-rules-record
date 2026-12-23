@@ -1,0 +1,69 @@
+{
+ "card": {
+  "title": [
+   "A veto on New Year's Day",
+   "leaves the Senate 15 minutes"
+  ],
+  "under": "President Trump got the chip bill on December 21. He has ten days, Sundays don't count.",
+  "foot": [
+   "The Senate can meet sooner than its calendar says, and the House would have",
+   "to vote, too. Some Democrats say that they would pass it again in January."
+  ],
+  "foot_size": 72
+ },
+ "picture": {
+  "kind": "clock",
+  "table": "ten_days",
+  "tables": [
+   "ten_days",
+   "senate_meetings"
+  ],
+  "meetings": "senate_meetings",
+  "high": 3380,
+  "end": "2027-01-03",
+  "given": "He got it, December 21",
+  "tenth": "Day ten, January 1",
+  "morning": "January 3, midnight to noon",
+  "law": [
+   "Law",
+   "on January 2, if he does nothing"
+  ],
+  "no": [
+   "15 minutes",
+   "to overrule a veto on day ten"
+  ],
+  "last": "11:45 AM, the Senate's last meeting",
+  "noon": "Noon, this Congress ends",
+  "ways": [
+   {
+    "case": "chip bill, S. 6088",
+    "said": [],
+    "veto": false
+   },
+   {
+    "case": "defense bill, H.R. 6395",
+    "said": [
+     "2020, defense bill",
+     "Vetoed on day ten"
+    ],
+    "veto": true
+   },
+   {
+    "case": "Epstein bill, H.R. 185",
+    "said": [
+     "2026, Epstein bill",
+     "Vetoed on day ten"
+    ],
+    "veto": true
+   },
+   {
+    "case": "housing bill, H.R. 6644",
+    "said": [
+     "2026, housing bill",
+     "Law without his signature"
+    ],
+    "veto": false
+   }
+  ]
+ }
+}

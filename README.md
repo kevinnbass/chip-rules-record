@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### If President Trump vetoes the chip bill on New Year's Day, the Senate has 15 minutes on its calendar to overrule him. If he does nothing, it becomes law on January 2.
+
+![A veto on New Year's Day leaves the Senate 15 minutes. A calendar from December 21 to January 3, ten days filled, the tenth is January 1. If he does nothing, it is law on January 2. If he vetoes it on day ten, the Senate's last planned meeting is fifteen minutes long, from 11:45 AM until this Congress ends at noon. Below, two bills that he vetoed on day ten, the defense bill of 2020 and the Epstein bill of 2026, and a housing bill that became law in July without his signature.](figures/the_chip_bill_and_the_ten_days/CARD.png)
+
+The chip bill, S. 6088, was presented to President Trump on December 21, 2026. The page counts the ten days that the Constitution gives a president, without Sundays, and holds the count against four older bills. It has the Senate's own order for its last meetings, the two vetoes that came on the tenth day, and what is said for and against a pocket veto. It does not say what the president will do.
+
+Folder: [figures/the_chip_bill_and_the_ten_days/](figures/the_chip_bill_and_the_ten_days/) · [LIMITS](figures/the_chip_bill_and_the_ten_days/LIMITS.md)
+
 ### An AI safety group wrote a law for Congress, and everybody who buys, gives or gets one of the strongest chips would have had to report it to the government. By the law's own number, Nvidia's best gaming card is one of them
 
 ![Nvidia's best gaming card with a red ribbon and a gift tag that says Copy to the government, and the model law of the Center for AI Policy from April 2024: a report to the government within 10 days, a fine of at least $5,000](figures/a_gaming_card_in_a_law_by_an_ai_safety_group/CARD.png)
