@@ -1,0 +1,77 @@
+line	page	kind	under	citation	name
+1	5	crime	Cybercrime and Computer Intrusions	18 U.S.C. § 371	Conspiracy
+2	5	crime	Cybercrime and Computer Intrusions	18 U.S.C. § 792 et seq.	Espionage
+3	5	crime	Cybercrime and Computer Intrusions	18 U.S.C. § 1028	Identity Theft
+4	5	crime	Cybercrime and Computer Intrusions	18 U.S.C. § 1028A	Aggravated Identity Theft
+5	5	crime	Cybercrime and Computer Intrusions	18 U.S.C. § 1030	Computer Fraud and Abuse Act
+6	5	crime	Cybercrime and Computer Intrusions	18 U.S.C. § 1037	Fraud Involving Commercial Email
+7	5	crime	Cybercrime and Computer Intrusions	18 U.S.C. § 1343	Wire Fraud
+8	5	crime	Cybercrime and Computer Intrusions	18 U.S.C. § 1349	Attempt and Conspiracy
+9	5	crime	Cybercrime and Computer Intrusions	18 U.S.C. §§ 1831-1832	Economic Espionage and Theft of Trade Secrets
+10	5	crime	Cybercrime and Computer Intrusions	18 U.S.C. § 1956	Money Laundering
+11	5	crime	Cybercrime and Computer Intrusions	22 U.S.C § 2778	Arms Export Control Act
+12	5	crime	Cybercrime and Computer Intrusions	50 U.S.C § 1701 et seq.	International Emergency Economic Powers Act
+13	6	crime	Protection of American SI Innovation and Critical Technology	18 U.S.C. § 371	Conspiracy
+14	6	crime	Protection of American SI Innovation and Critical Technology	18 U.S.C. § 1001	False statements
+15	6	crime	Protection of American SI Innovation and Critical Technology	18 U.S.C. § 1030	Computer Fraud and Abuse Act
+16	6	crime	Protection of American SI Innovation and Critical Technology	18 U.S.C. § 1343	Wire Fraud
+17	6	crime	Protection of American SI Innovation and Critical Technology	18 U.S.C. § 1349	Attempt and Conspiracy
+18	6	crime	Protection of American SI Innovation and Critical Technology	18 U.S.C. §§ 1831-1832	Economic Espionage and Theft of Trade Secrets
+19	6	crime	Protection of American SI Innovation and Critical Technology	18 U.S.C. § 1956	Money Laundering
+20	6	crime	Protection of American SI Innovation and Critical Technology	18 U.S.C. § 2511(1)(b)	Use of an electronic, mechanical, or other device to intercept communications
+21	6	crime	Protection of American SI Innovation and Critical Technology	22 U.S.C. § 2778	Arms Export Control Act
+22	6	crime	Protection of American SI Innovation and Critical Technology	50 U.S.C. § 1701 et seq.	International Emergency Economic Powers Act
+23	7	crime	Fraud and Market Misconduct	15 U.S.C. § 1	Sherman Act – Restraints of Trade
+24	7	crime	Fraud and Market Misconduct	15 U.S.C. § 2	Sherman Act – Monopolization, Attempted Monopolization, and Conspiracy to Monopolize
+25	7	crime	Fraud and Market Misconduct	7 U.S.C. §§ 9(1) and 13	Commodities Fraud
+26	7	crime	Fraud and Market Misconduct	7 U.S.C. § 13(a)(2)	Commodity Market Manipulation
+27	7	crime	Fraud and Market Misconduct	15 U.S.C. §§ 78j(b), 78ff and 17 C.F.R. § 240.10b-5	Securities Fraud
+28	7	crime	Fraud and Market Misconduct	15 U.S.C. § 78i	Manipulation of Security Practices
+29	7	crime	Fraud and Market Misconduct	18 U.S.C. § 371	Conspiracy
+30	7	crime	Fraud and Market Misconduct	18 U.S.C. § 641	Theft of Public Money, Property, or Records
+31	7	crime	Fraud and Market Misconduct	18 U.S.C. § 666	Theft or Bribery Concerning Programs Receiving Federal Funds
+32	7	crime	Fraud and Market Misconduct	18 U.S.C. § 1028	Identity Theft
+33	7	crime	Fraud and Market Misconduct	18 U.S.C. § 1028A	Aggravated Identity Theft
+34	7	crime	Fraud and Market Misconduct	18 U.S.C. § 1030	Computer Fraud and Abuse Act
+35	7	crime	Fraud and Market Misconduct	18 U.S.C. § 1031	Major Fraud Against the United States
+36	7	crime	Fraud and Market Misconduct	18 U.S.C. § 1343	Wire Fraud
+37	7	crime	Fraud and Market Misconduct	18 U.S.C. § 1344	Bank Fraud
+38	7	crime	Fraud and Market Misconduct	18 U.S.C. § 1347	Health Care Fraud
+39	7	crime	Fraud and Market Misconduct	18 U.S.C. § 1348	Securities and Commodities Fraud
+40	7	crime	Fraud and Market Misconduct	18 U.S.C. § 1349	Attempt and Conspiracy
+41	7	crime	Fraud and Market Misconduct	18 U.S.C. § 1956	Money Laundering
+42	7	crime	Fraud and Market Misconduct	18 U.S.C. § 1962	Racketeer Influenced and Corrupt Organizations Act
+43	7	crime	Identity Theft	18 U.S.C. § 371	Conspiracy
+44	7	crime	Identity Theft	18 U.S.C. § 1028	Identity Theft
+45	7	crime	Identity Theft	18 U.S.C. § 1028A	Aggravated Identity Theft
+46	8	crime	Identity Theft	18 U.S.C. § 1030	Computer Fraud and Abuse Act
+47	8	crime	Identity Theft	18 U.S.C. § 1343	Wire Fraud
+48	8	crime	Identity Theft	18 U.S.C. § 1349	Attempt and Conspiracy
+49	8	crime	Identity Theft	18 U.S.C. § 1542	Passport Fraud
+50	8	crime	Identity Theft	18 U.S.C. § 1962	Racketeer Influenced and Corrupt Organizations Act
+51	8	crime	Identity Theft	42 U.S.C. § 408	Social Security Fraud
+52	8	crime	Child Sexual Exploitation	18 U.S.C. § 875	Interstate Threats and Extortion
+53	8	crime	Child Sexual Exploitation	18 U.S.C. § 1591	Sex Trafficking of Children
+54	8	crime	Child Sexual Exploitation	18 U.S.C. § 1466A	Obscene Representations of the Sexual Abuse of Children
+55	8	crime	Child Sexual Exploitation	18 U.S.C. § 1962	Racketeer Influenced and Corrupt Organizations
+56	8	crime	Child Sexual Exploitation	18 U.S.C. § 2251 et seq.	Child Sexual Abuse Materials
+57	8	crime	Child Sexual Exploitation	18 U.S.C. § 2260	Production of CSAM for Importation
+58	8	crime	Child Sexual Exploitation	18 U.S.C. § 2422	Coercion and Enticement
+59	8	crime	Child Sexual Exploitation	47 U.S.C. § 223a	Notice and Removal of Nonconsensual Intimate Visual Depictions
+60	9	crime	Cyberstalking and Threats	18 U.S.C. § 873	Blackmail
+61	9	crime	Cyberstalking and Threats	18 U.S.C. § 875	Interstate Threats and Extortion
+62	9	crime	Cyberstalking and Threats	18 U.S.C. § 2261	Interstate Domestic Violence
+63	9	crime	Cyberstalking and Threats	18 U.S.C. § 2261A	Stalking and Cyberstalking
+64	9	crime	Drug Trafficking	18 U.S.C. § 1956	Money Laundering
+65	9	crime	Drug Trafficking	18 U.S.C. § 1962	Racketeer Influenced and Corrupt Organizations Act
+66	9	crime	Drug Trafficking	21 U.S.C. § 841	Controlled Substance Manufacturing, Distribution, and Possession with Intent
+67	9	crime	Drug Trafficking	21 U.S.C. § 843(b)	Use of Communication Facilities to Facilitate Drug Felonies
+68	9	crime	Drug Trafficking	21 U.S.C. § 846	Controlled Substance Attempt and Conspiracy
+69	9	crime	Drug Trafficking	21 U.S.C. § 848	Continuing Criminal Enterprise
+70	9	crime	Drug Trafficking	21 U.S.C. § 856	Maintaining Drug-Involved Premises
+71	9	crime	Drug Trafficking	21 U.S.C. §§ 813 and 802(32)	Controlled Substance Analogues
+72	9	crime	Drug Trafficking	21 U.S.C. § 951 et seq.	Import and Export of Controlled Substances
+73	10	civil	Civil enforcement	12 U.S.C. § 1833a	Financial Institutions Reform, Recovery, and Enforcement Act (FIRREA) Civil Penalties
+74	10	civil	Civil enforcement	18 U.S.C. § 981	Civil Forfeiture
+75	10	civil	Civil enforcement	18 U.S.C. § 1345	Injunctions Against Fraud
+76	10	civil	Civil enforcement	18 U.S.C. § 1964	Civil Remedies for Racketeering

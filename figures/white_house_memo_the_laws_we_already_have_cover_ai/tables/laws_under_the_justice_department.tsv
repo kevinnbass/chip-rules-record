@@ -1,0 +1,51 @@
+law	kind	citation	name	times	pages
+1	crime	18 U.S.C. § 371	Conspiracy	4	5, 6, 7
+2	crime	18 U.S.C. § 792 et seq.	Espionage	1	5
+3	crime	18 U.S.C. § 1028	Identity Theft	3	5, 7
+4	crime	18 U.S.C. § 1028A	Aggravated Identity Theft	3	5, 7
+5	crime	18 U.S.C. § 1030	Computer Fraud and Abuse Act	4	5, 6, 7, 8
+6	crime	18 U.S.C. § 1037	Fraud Involving Commercial Email	1	5
+7	crime	18 U.S.C. § 1343	Wire Fraud	4	5, 6, 7, 8
+8	crime	18 U.S.C. § 1349	Attempt and Conspiracy	4	5, 6, 7, 8
+9	crime	18 U.S.C. §§ 1831-1832	Economic Espionage and Theft of Trade Secrets	2	5, 6
+10	crime	18 U.S.C. § 1956	Money Laundering	4	5, 6, 7, 9
+11	crime	22 U.S.C § 2778	Arms Export Control Act	2	5, 6
+12	crime	50 U.S.C § 1701 et seq.	International Emergency Economic Powers Act	2	5, 6
+13	crime	18 U.S.C. § 1001	False statements	1	6
+14	crime	18 U.S.C. § 2511(1)(b)	Use of an electronic, mechanical, or other device to intercept communications	1	6
+15	crime	15 U.S.C. § 1	Sherman Act – Restraints of Trade	1	7
+16	crime	15 U.S.C. § 2	Sherman Act – Monopolization, Attempted Monopolization, and Conspiracy to Monopolize	1	7
+17	crime	7 U.S.C. §§ 9(1) and 13	Commodities Fraud	1	7
+18	crime	7 U.S.C. § 13(a)(2)	Commodity Market Manipulation	1	7
+19	crime	15 U.S.C. §§ 78j(b), 78ff and 17 C.F.R. § 240.10b-5	Securities Fraud	1	7
+20	crime	15 U.S.C. § 78i	Manipulation of Security Practices	1	7
+21	crime	18 U.S.C. § 641	Theft of Public Money, Property, or Records	1	7
+22	crime	18 U.S.C. § 666	Theft or Bribery Concerning Programs Receiving Federal Funds	1	7
+23	crime	18 U.S.C. § 1031	Major Fraud Against the United States	1	7
+24	crime	18 U.S.C. § 1344	Bank Fraud	1	7
+25	crime	18 U.S.C. § 1347	Health Care Fraud	1	7
+26	crime	18 U.S.C. § 1348	Securities and Commodities Fraud	1	7
+27	crime	18 U.S.C. § 1962	Racketeer Influenced and Corrupt Organizations Act	4	7, 8, 9
+28	crime	18 U.S.C. § 1542	Passport Fraud	1	8
+29	crime	42 U.S.C. § 408	Social Security Fraud	1	8
+30	crime	18 U.S.C. § 875	Interstate Threats and Extortion	2	8, 9
+31	crime	18 U.S.C. § 1591	Sex Trafficking of Children	1	8
+32	crime	18 U.S.C. § 1466A	Obscene Representations of the Sexual Abuse of Children	1	8
+33	crime	18 U.S.C. § 2251 et seq.	Child Sexual Abuse Materials	1	8
+34	crime	18 U.S.C. § 2260	Production of CSAM for Importation	1	8
+35	crime	18 U.S.C. § 2422	Coercion and Enticement	1	8
+36	crime	47 U.S.C. § 223a	Notice and Removal of Nonconsensual Intimate Visual Depictions	1	8
+37	crime	18 U.S.C. § 873	Blackmail	1	9
+38	crime	18 U.S.C. § 2261	Interstate Domestic Violence	1	9
+39	crime	18 U.S.C. § 2261A	Stalking and Cyberstalking	1	9
+40	crime	21 U.S.C. § 841	Controlled Substance Manufacturing, Distribution, and Possession with Intent	1	9
+41	crime	21 U.S.C. § 843(b)	Use of Communication Facilities to Facilitate Drug Felonies	1	9
+42	crime	21 U.S.C. § 846	Controlled Substance Attempt and Conspiracy	1	9
+43	crime	21 U.S.C. § 848	Continuing Criminal Enterprise	1	9
+44	crime	21 U.S.C. § 856	Maintaining Drug-Involved Premises	1	9
+45	crime	21 U.S.C. §§ 813 and 802(32)	Controlled Substance Analogues	1	9
+46	crime	21 U.S.C. § 951 et seq.	Import and Export of Controlled Substances	1	9
+47	civil	12 U.S.C. § 1833a	Financial Institutions Reform, Recovery, and Enforcement Act (FIRREA) Civil Penalties	1	10
+48	civil	18 U.S.C. § 981	Civil Forfeiture	1	10
+49	civil	18 U.S.C. § 1345	Injunctions Against Fraud	1	10
+50	civil	18 U.S.C. § 1964	Civil Remedies for Racketeering	1	10

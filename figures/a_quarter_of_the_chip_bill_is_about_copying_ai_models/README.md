@@ -2,7 +2,7 @@
 
 ![A quarter of the chip bill isn't about chips. A bar of the whole bill, counted by words, a quarter of it in color: copying AI models. "It is about copying AI models, and it protects only closed ones", over the cut from page 33 of the bill: "(2) CLOSED-SOURCE ARTIFICIAL INTELLIGENCE MODEL.—The term "closed-source artificial intelligence model" means any artificial intelligence model with all of the following characteristics: (A) Proprietary key technical information, such as underlying model weights, that are necessary to reproduce and independently recreate the model and that are not willingly shared with third parties or otherwise made publicly available by the owner of the model;"](CARD.png)
 
-S. 6088, the Export Controls Modernization Act, passed the House on December 21, 2026, [331 to 0](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml). Section 6 of it has the heading "BLOCKING LARGE-SCALE ADVERSARIAL DISTILLATION EFFORTS" (page [27](pages/S6088_page_27.png)). It has 24.8% of the bill's words. The words "integrated circuit", the bill's name for a chip, do not stand in it once. "Closed-source" stands in it 24 times.
+S. 6088, the Export Controls Modernization Act, passed the House on December 21, 2026, [331 to 0](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml). Section 6 of it has the heading "BLOCKING LARGE-SCALE ADVERSARIAL DISTILLATION EFFORTS" (page [27](pages/S6088_page_27.png)). It has 24.8% of the bill's words. The words "integrated circuit", the bill's name for a chip, do not stand in it once. "Closed-source" stands in it 25 times.
 
 - **The tables:** [the bill by section](tables/sections.tsv), [words in section 6](tables/words_in_section_6.tsv), [every quotation](tables/quotations.tsv), [the letter of June 17](tables/letter_of_june_17.tsv).
 - **The bill:** [the official PDF](bill/S6088_enrolled.pdf), [its text](bill/S6088_enrolled.txt), [the quoted pages as pictures](pages).
@@ -94,7 +94,7 @@ Counted without the lines at the head of each page. By words and letters section
 
 | Word | In section 6 | In the whole bill |
 | --- | --- | --- |
-| closed-source | 24 | 24 |
+| closed-source | 25 | 25 |
 | open-source | 0 | 0 |
 | integrated circuit | 0 | 107 |
 | chip | 0 | 42 |

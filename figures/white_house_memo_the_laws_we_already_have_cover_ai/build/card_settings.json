@@ -1,0 +1,68 @@
+{
+ "card": {
+  "title": [
+   "The White House on AI:",
+   "use the laws we already have"
+  ],
+  "foot": [
+   "From the Super Intelligence Force, page 2 of 18, December 2026. It also says that",
+   "agencies may add rules where they are needed, and that the Commerce Department",
+   "regulates foreign access to AI."
+  ],
+  "foot_size": 72
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "counts"
+  ],
+  "words": "words",
+  "high": 3300,
+  "counts": {
+   "table": "counts",
+   "by": "what",
+   "times": "times",
+   "rows": [
+    [
+     "pause",
+     "Times it says \"pause\""
+    ],
+    [
+     "permission",
+     "Times it says \"permission\""
+    ],
+    [
+     "laws",
+     "Laws listed for the Justice Department"
+    ]
+   ]
+  },
+  "blocks": [
+   {
+    "label": "Memo to federal agencies. SI, super intelligence, means AI:",
+    "size": 92,
+    "scale": 1,
+    "scales": {
+     "CUT_FIRST": 0.62,
+     "CUT_LAWS": 2.1
+    },
+    "cuts": [
+     "CUT_FIRST",
+     "CUT_LAWS"
+    ]
+   }
+  ],
+  "row_of": {
+   "CUT_FIRST": [
+    "quotations",
+    "Q01"
+   ],
+   "CUT_LAWS": [
+    "quotations",
+    "Q01"
+   ]
+  }
+ }
+}

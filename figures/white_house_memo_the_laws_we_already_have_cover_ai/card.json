@@ -1,0 +1,265 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [
+       1
+      ],
+      "cut": "CUT_FIRST",
+      "ground": null,
+      "marks": [],
+      "pieces": [
+       [
+        3384,
+        48,
+        5728,
+        207
+       ],
+       [
+        46,
+        212,
+        949,
+        372
+       ]
+      ],
+      "says": "The Federal Government’s approach to SI will operate",
+      "source": ""
+     },
+     {
+      "beside": [],
+      "cut": "CUT_LAWS",
+      "ground": null,
+      "marks": [
+       [
+        26,
+        45,
+        2937,
+        214
+       ]
+      ],
+      "pieces": [
+       [
+        16,
+        48,
+        862,
+        208
+       ],
+       [
+        866,
+        48,
+        1867,
+        208
+       ],
+       [
+        1872,
+        48,
+        2986,
+        208
+       ]
+      ],
+      "says": "just as it does every single day for every industry.",
+      "source": ""
+     }
+    ],
+    "label": "Memo to federal agencies. SI, super intelligence, means AI:",
+    "own": {
+     "CUT_FIRST": 0.62,
+     "CUT_LAWS": 2.1
+    },
+    "scale": 1,
+    "size": 92,
+    "then": []
+   }
+  ],
+  "counts": [
+   [
+    "Times it says “pause”",
+    0
+   ],
+   [
+    "Times it says “permission”",
+    0
+   ],
+   [
+    "Laws listed for the Justice Department",
+    50
+   ]
+  ],
+  "foot": [
+   "From the Super Intelligence Force, page 2 of 18, December 2026. It also says that",
+   "agencies may add rules where they are needed, and that the Commerce Department",
+   "regulates foreign access to AI."
+  ],
+  "foot_size": 72,
+  "high": 3300,
+  "kind": "papers",
+  "title": [
+   "The White House on AI:",
+   "use the laws we already have"
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1635,
+    230
+   ],
+   "text": "The White House on AI:"
+  },
+  {
+   "box": [
+    130,
+    264,
+    2009,
+    396
+   ],
+   "text": "use the laws we already have"
+  },
+  {
+   "box": [
+    130,
+    3118,
+    1067,
+    3185
+   ],
+   "text": "regulates foreign access to AI."
+  },
+  {
+   "box": [
+    130,
+    3024,
+    2772,
+    3092
+   ],
+   "text": "agencies may add rules where they are needed, and that the Commerce Department"
+  },
+  {
+   "box": [
+    130,
+    2930,
+    2656,
+    2998
+   ],
+   "text": "From the Super Intelligence Force, page 2 of 18, December 2026. It also says that"
+  },
+  {
+   "box": [
+    130,
+    2209,
+    1079,
+    2300
+   ],
+   "text": "Times it says “pause”"
+  },
+  {
+   "box": [
+    2739,
+    2164,
+    2870,
+    2312
+   ],
+   "text": "0"
+  },
+  {
+   "box": [
+    130,
+    2441,
+    1299,
+    2532
+   ],
+   "text": "Times it says “permission”"
+  },
+  {
+   "box": [
+    2739,
+    2396,
+    2870,
+    2544
+   ],
+   "text": "0"
+  },
+  {
+   "box": [
+    130,
+    2673,
+    1847,
+    2764
+   ],
+   "text": "Laws listed for the Justice Department"
+  },
+  {
+   "box": [
+    2609,
+    2627,
+    2870,
+    2777
+   ],
+   "text": "50"
+  },
+  {
+   "box": [
+    130,
+    529,
+    2602,
+    618
+   ],
+   "text": "Memo to federal agencies. SI, super intelligence, means AI:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    655,
+    1650,
+    793
+   ],
+   "name": "CUT_FIRST"
+  },
+  {
+   "box": [
+    1673,
+    655,
+    2300,
+    793
+   ],
+   "name": "CUT_FIRST"
+  },
+  {
+   "box": [
+    130,
+    816,
+    1974,
+    1191
+   ],
+   "name": "CUT_LAWS"
+  },
+  {
+   "box": [
+    130,
+    1214,
+    2299,
+    1589
+   ],
+   "name": "CUT_LAWS"
+  },
+  {
+   "box": [
+    130,
+    1612,
+    2536,
+    1987
+   ],
+   "name": "CUT_LAWS"
+  }
+ ],
+ "size": 1
+}

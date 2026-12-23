@@ -1,4 +1,4 @@
-# The chip rules and what they cost: the record behind thirty-two figures
+# The chip rules and what they cost: the record behind thirty-three figures
 
 Figures on the U.S. export controls on chips and chipmaking tools, China's controls on minerals, and what each side's rules did, built from public records (the Federal Register, Census Bureau and China Customs statistics, company filings, government reports, published articles), with the records, sources, build scripts and checks to rebuild each figure. `chip-rules-record` is a working name.
 
@@ -11,6 +11,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 - [llms.txt](llms.txt): a short index of this repository
 
 ## Figures
+
+### The White House on AI: use the laws we already have
+
+![One sentence of the White House memo on AI over three numbers: zero times the word pause, zero times the word permission, 50 laws listed for the Justice Department](figures/white_house_memo_the_laws_we_already_have_cover_ai/CARD.png)
+
+In December 2026 the White House sent the heads of federal agencies a memo of 18 pages on AI, which it calls SI. It says that the government's approach "will operate just as it does every single day for every industry", and it lists 50 laws for the Justice Department alone. The words "pause" and "permission" do not stand in it. The page has every quotation with its page, the laws in the order of the memo, and what cuts against the headline: agencies may consider new rules, more laws for children are possible, and export controls reach the AI models themselves.
+
+Folder: [figures/white_house_memo_the_laws_we_already_have_cover_ai/](figures/white_house_memo_the_laws_we_already_have_cover_ai/) · [LIMITS](figures/white_house_memo_the_laws_we_already_have_cover_ai/LIMITS.md)
 
 ### A quarter of the chip bill isn't about chips. It is about copying AI models, and it covers only closed ones.
 

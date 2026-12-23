@@ -51,7 +51,8 @@ six = [M['6'][i] / tot[i] for i in range(3)]; ok(all(0.245 < x < 0.255 for x in 
 ok(all(M['6'][i] == max(v[i] for v in M.values()) for i in (0, 1)) and M['4'][2] == max(v[2] for v in M.values()), 'the longest section')
 s6, al = one(sections(raw)['6']), one(sum(sections(raw).values(), []))
 for w in WD:
-    a, b = len(re.findall(w['word'], s6, re.I)), len(re.findall(w['word'], al, re.I)); ok((str(a), str(b)) == (w['in_section_6'], w['in_the_whole_bill']) and '| {} | {} | {} |'.format(w['word'], a, b) in R, 'the word ' + w['word'])
+    x = w['word'].replace('-', '-?')  # one() takes out a hyphen at the end of a line
+    a, b = len(re.findall(x, s6, re.I)), len(re.findall(x, al, re.I)); ok((str(a), str(b)) == (w['in_section_6'], w['in_the_whole_bill']) and '| {} | {} | {} |'.format(w['word'], a, b) in R, 'the word ' + w['word'])
 by = {w['word']: w for w in WD}; ok(by['integrated circuit']['in_section_6'] == '0' and int(by['integrated circuit']['in_the_whole_bill']) > 100 and 'stands in it {} times'.format(by['closed-source']['in_section_6']) in R, 'the words in the text')
 k, m = shared(raw, old); ok('{} of the words of section 6 stand in it as introduced'.format(pc(k, m)) in R, 'the older bill')
 D = (P / 'bill/House_debate_December_21.txt').read_text(encoding='utf-8'); ok('In the {:,} words of the debate'.format(len(D.split())) in R, 'the words of the debate')

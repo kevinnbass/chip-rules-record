@@ -214,6 +214,11 @@ def spec(settings, tables, pictures):
             whole, strong = sum(n for n, _ in parts), sum(n for n, s in parts if s)
             need(sum(s for _, s in parts) == 1 and Decimal("0.24") <= Decimal(strong) / whole <= Decimal("0.26") and "a quarter" in " ".join(c["title"]).lower(), "the strong part is not the quarter of the title")
             out["share"] = dict(whole=whole, part=strong, said=[curl(x) for x in q["said"]])
+        if p.get("counts"):                                                            # counted rows under the cuts, each number from its own row of a table
+            q = p["counts"]
+            own_ = {r[q["by"]]: r[q["times"]] for r in rows(tables[q["table"]])}
+            need(len(q["rows"]) <= 4 and all(own_.get(k, "").isdigit() for k, _ in q["rows"]), "a count that the table does not have")
+            out["counts"] = [[curl(said), int(own_[k])] for k, said in q["rows"]]
         if p.get("sum"):                                                               # one number over the papers, counted from its own table
             q = p["sum"]
             usd = sum(int(r[q["usd"]]) for r in rows(tables[q["table"]]) if r[q["by"]] in q["in"])
@@ -358,6 +363,8 @@ def alt(card):
             out.append(f"{card['squares']['said']}: {card['squares']['all']} squares, {card['squares']['filled']} of them filled.")
         if card.get("share"):
             out.insert(1, f"A bar of the whole bill by its words, {100 * card['share']['part'] / card['share']['whole']:.0f}% of it in color: {card['share']['said'][0]}. The rest: {card['share']['said'][1]}.")
+        if card.get("counts"):
+            out += [f"{a}: {n}." for a, n in card["counts"]]
         if card.get("tally"):
             out.append(" ".join(card["tally"]["said"]) + ": " + ", ".join(f"{n} in {w}" for n, w in zip(card["tally"]["numbers"], card["tally"]["of"])) + ".")
     elif card["kind"] == "days":
@@ -897,6 +904,17 @@ def draw(card, fonts, pictures):
                 pen.rectangle((x, y0, x + side - 1, y0 + side - 1), fill=STYLE["accent"] if n < q["filled"] else PALE)
                 marks.append(dict(name="a square", box=[x, y0, x + side, y0 + side]))
             low -= 50
+        if card.get("counts"):                                                         # a row each, a thin line over it, the number at the right edge
+            step = 232
+            low -= step * len(card["counts"]) + 20
+            for i, (a, n) in enumerate(card["counts"]):
+                y0 = low + i * step
+                pen.rectangle((MARGIN, y0, MARGIN + SPAN - 1, y0 + 2), fill=STYLE["line"])
+                what, many = _Text(a, sans(96, "bold"), SPAN - 500, "what is counted"), _Text(f"{n:,}", serif(200), 480, "a count", figures=True)
+                base = y0 + step // 2 + 66
+                what.paint(pen, lines, MARGIN, base - 30 - what.first_baseline, "ink")
+                many.paint(pen, lines, MARGIN + SPAN - round(many.width), base - many.first_baseline, "emphasis")
+            low -= 40
         if card.get("tally"):                                                          # two numbers side by side at the foot, what they count beside them
             a, b = (_Text(str(n), serif(300), 500, "a count", figures=True) for n in card["tally"]["numbers"])
             words = [_Text(x, sans(92, "bold"), 1900, "what is counted") for x in card["tally"]["said"]]

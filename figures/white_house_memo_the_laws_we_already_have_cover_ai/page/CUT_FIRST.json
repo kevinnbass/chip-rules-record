@@ -1,0 +1,39 @@
+{
+ "sha256": "83c7ccfa1f00b412510047e0ae210d12eefab0a1a8c26ee3d80ed2ecb04afdb5",
+ "document": "Super Intelligence Force, memorandum to the heads of federal agencies, December 2026, page 2",
+ "box": [
+  800,
+  3619,
+  6544,
+  3943
+ ],
+ "pad": 48,
+ "page": 2,
+ "words": "The Federal Government’s approach to SI will operate",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   3384,
+   48,
+   5728,
+   207
+  ],
+  [
+   46,
+   212,
+   949,
+   372
+  ]
+ ],
+ "row_words": [
+  "The Federal Government’s approach to",
+  "SI will operate"
+ ],
+ "address": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf",
+ "page_sha256": "b258d54363586ba11a84f0b801b551e972ae91f0783925936bdd68ca1d4a56b9",
+ "how": "Whole words of page 2, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew.",
+ "beside": [
+  1
+ ]
+}

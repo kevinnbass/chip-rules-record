@@ -1,0 +1,50 @@
+{
+ "sha256": "b4153219fd606f848979a0c695bcc9697c6c4acd907b4060ed81f9e1b0d00a16",
+ "document": "Super Intelligence Force, memorandum to the heads of federal agencies, December 2026, page 2",
+ "box": [
+  1738,
+  3783,
+  4738,
+  3943
+ ],
+ "pad": 48,
+ "page": 2,
+ "words": "just as it does every single day for every industry.",
+ "marked_words": "just as it does every single day for every industry",
+ "marks": [
+  [
+   26,
+   45,
+   2937,
+   214
+  ]
+ ],
+ "rows": [
+  [
+   16,
+   48,
+   862,
+   208
+  ],
+  [
+   866,
+   48,
+   1867,
+   208
+  ],
+  [
+   1872,
+   48,
+   2986,
+   208
+  ]
+ ],
+ "row_words": [
+  "just as it does",
+  "every single day",
+  "for every industry."
+ ],
+ "address": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf",
+ "page_sha256": "b258d54363586ba11a84f0b801b551e972ae91f0783925936bdd68ca1d4a56b9",
+ "how": "Whole words of page 2, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}
