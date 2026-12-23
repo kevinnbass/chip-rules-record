@@ -1,0 +1,7 @@
+chip	made_for	tera_operations_per_second_at_8_bits_without_sparsity	times_8	4800_or_more	source_id	note
+Nvidia H100	data center	1979.0	15832	yes	S8	the group's own example; Nvidia prints 3,958 with sparsity, half of it is counted
+GeForce RTX 5090	games	838.0	6704	yes	S5	$1,999 at the start in January 2025, after the draft
+GeForce RTX 4090	games	660.6	5285	yes	S5 and S6	$1,599 at the start in 2022, the best gaming card at the time of the draft
+Nvidia A100	data center	624.0	4992	yes	S7	the group's own example
+GeForce RTX 5080	games	450.2	3602	no	S5	below 4,800
+GeForce RTX 4080	games	389.9	3119	no	S5	below 4,800

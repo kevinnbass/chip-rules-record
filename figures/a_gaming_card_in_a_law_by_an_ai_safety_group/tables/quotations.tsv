@@ -1,0 +1,24 @@
+id	source_id	place	words
+Q1	S1	page 1	This is a draft version of the bill.
+Q2	S1	page 3	any integrated circuit covered by ECCN 3A090.b in the October 25, 2023 Advanced Computing Chips Rule (AC/S IFR), 88 FR 73458, to wit, any single integrated circuit with (1) a total processing performance of 4800 or more, or (2) a total processing performance of 1600 or more and a performance density of 5.92 or more.
+Q3	S1	page 9	shall develop and maintain an awareness of the physical locations and ownership of high-performance AI hardware
+Q4	S1	page 26	a person "transports" such a unit if they cause its location to change by at least 10 miles.
+Q5	S1	page 27	all persons who buy, sell, gift, receive, trade, or transport one or more high-performance AI hardware units must record that transaction using the form.
+Q6	S1	page 27	24 hours after the person first uses one or more of the newly acquired or transported high-performance AI hardware units
+Q7	S1	page 27	10 days after the person acquires or transports the high-performance AI hardware units.
+Q8	S1	page 27	A person who destroys or transfers a high-performance AI hardware unit must complete the form within 10 days after destroying or transferring the unit.
+Q9	S1	page 27	information about the identity of the previous owner, the identity of the new owner, the type of high-performance AI hardware, the quantity of high-performance AI chips
+Q10	S1	page 27	in the hands of persons who do not have a current frontier AI hardware permit.
+Q11	S1	page 33	shall be guilty of an infraction, and, upon conviction, shall be imprisoned for up to 5 days.
+Q12	S1	page 33	The fine for this infraction shall be no less than $5,000 or twice the total price of the high-performance AI hardware, whichever is greater.
+Q13	S1	page 39	The Administrator may spend civil and criminal penalties collected pursuant to this Act as necessary to carry out the purposes of this Act.
+Q14	S2	page 1	we hope that Congressional offices will find some or all of it useful
+Q15	S2	page 9	In practice, this means the advanced AI chips such as the A100 and H100, which retail for approximately $30,000 each.
+Q16	S2	page 11	Failing to self-report your high-performance GPUs is a criminal infraction, like running a red light. Technically you could spend a few days in jail, but unless you're a repeat offender, it usually gets handled by a fine of several hundred dollars.
+Q17	S4	-	For example, the 'TPP' threshold of 4800 can be met with 600 tera integer operations (or 2 x 300 'MacTOPS') at 8 bits or 300 tera FLOPS (or 2 x 150 'MacTOPS') at 16 bits.
+Q18	S4	-	the 'TPP' values are the values for processing of dense matrices (e.g., without sparsity).
+Q19	S9	-	is the most powerful GeForce GPU ever made
+Q20	S12	-	our products exceeding certain performance thresholds, including, but not limited to, the A100, A800, H100, H800, L4, L40, L40S RTX 4090, GB200 NVL72, and B200.
+Q21	S14	-	The Series A round was led by Jaan Tallinn, technology investor and co-founder of Skype.
+Q22	S15	-	a very modest reporting requirement for wholesalers who sell at least 100 specialized AI chips in the same quarter
+Q23	S16	-	Tracking the location of advanced AI chips is good policy

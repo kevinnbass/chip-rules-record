@@ -1,0 +1,533 @@
+{
+ "card": {
+  "bars": [
+   {
+    "chip": "Nvidia A100",
+    "n": 4992,
+    "name": "Nvidia A100",
+    "says": "for data centers"
+   },
+   {
+    "chip": "GeForce RTX 5090",
+    "n": 6704,
+    "name": "GeForce RTX 5090",
+    "says": "gaming card"
+   }
+  ],
+  "bars_head": "By the law’s own number it beats the A100, one of the group’s two examples.",
+  "facts": [
+   [
+    "10 days",
+    "to report it on a",
+    "government website"
+   ],
+   [
+    "At least $5,000",
+    "if you forgot"
+   ],
+   [
+    "Up to 5 days",
+    "in jail"
+   ]
+  ],
+  "foot": [
+   "A draft, put out in April 2024. The RTX 5090 isn’t named in it and came out later, in January 2025. The sums are ours, by",
+   "Nvidia’s own papers and the export rule that the law cites. The group’s other example, the H100, has 15,832. What people",
+   "already had didn’t have to be reported. A milder version came in 2025. The money was for general support."
+  ],
+  "foot_size": 52,
+  "gift": "GeForce RTX 5090",
+  "gift_says": "Nvidia’s best gaming card",
+  "high": 3560,
+  "kind": "present",
+  "law": [
+   "An AI safety group wrote",
+   "that law for Congress."
+  ],
+  "line": 4800,
+  "line_says": "The law starts at 4,800",
+  "money": [
+   "$538,000",
+   "to the group from Jaan Tallinn, who led Anthropic’s first funding round"
+  ],
+  "never": "It never passed.",
+  "tag": [
+   [
+    "To:",
+    "my kid"
+   ],
+   [
+    "From:",
+    "Dad"
+   ],
+   [
+    "Copy to:",
+    "the government"
+   ]
+  ],
+  "tag_size": 84,
+  "title": [
+   "You would’ve had to report your kid’s",
+   "Christmas present to the government"
+  ],
+  "title_size": 150,
+  "two": [
+   {
+    "address": "https://web.archive.org/web/20250106023856/https://assets.caip.org/caip/RAAIA%20%28April%202024%29.pdf",
+    "cut": "CUT_fine",
+    "head": "The law, page 33:",
+    "marks": [
+     [
+      3521,
+      2,
+      4648,
+      139
+     ]
+    ],
+    "rows": [
+     [
+      216,
+      0,
+      5169,
+      141
+     ],
+     [
+      0,
+      165,
+      4307,
+      308
+     ]
+    ],
+    "says": "(1) MINIMUM FINE.—The fine for this infraction shall be no less than $5,000 or twice the total price of the high-performance AI hardware, whichever is greater."
+   }
+  ],
+  "under": "",
+  "wide": {
+   "address": "https://web.archive.org/web/20250106023856/https://assets.caip.org/caip/RAAIA%20%28April%202024%29.pdf",
+   "cut": "CUT_who3",
+   "head": "The law, page 27:",
+   "marks": [
+    [
+     838,
+     168,
+     1575,
+     306
+    ]
+   ],
+   "rows": [
+    [
+     216,
+     0,
+     5168,
+     142
+    ],
+    [
+     0,
+     166,
+     5170,
+     308
+    ],
+    [
+     0,
+     331,
+     2877,
+     474
+    ]
+   ],
+   "says": "(3) Beginning 60 days after the publication described in subsection (a)(2), all persons who buy, sell, gift, receive, trade, or transport one or more high-performance AI hardware units must record that transaction using the form."
+  }
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2662,
+    266
+   ],
+   "text": "You would’ve had to report your kid’s"
+  },
+  {
+   "box": [
+    130,
+    300,
+    2724,
+    443
+   ],
+   "text": "Christmas present to the government"
+  },
+  {
+   "box": [
+    130,
+    3395,
+    2527,
+    3445
+   ],
+   "text": "already had didn’t have to be reported. A milder version came in 2025. The money was for general support."
+  },
+  {
+   "box": [
+    130,
+    3319,
+    2838,
+    3369
+   ],
+   "text": "Nvidia’s own papers and the export rule that the law cites. The group’s other example, the H100, has 15,832. What people"
+  },
+  {
+   "box": [
+    130,
+    3243,
+    2830,
+    3293
+   ],
+   "text": "A draft, put out in April 2024. The RTX 5090 isn’t named in it and came out later, in January 2025. The sums are ours, by"
+  },
+  {
+   "box": [
+    130,
+    508,
+    1277,
+    655
+   ],
+   "text": "It never passed."
+  },
+  {
+   "box": [
+    1347,
+    485,
+    2121,
+    552
+   ],
+   "text": "An AI safety group wrote"
+  },
+  {
+   "box": [
+    1347,
+    576,
+    2030,
+    644
+   ],
+   "text": "that law for Congress."
+  },
+  {
+   "box": [
+    282,
+    1303,
+    388,
+    1365
+   ],
+   "text": "To:"
+  },
+  {
+   "box": [
+    408,
+    1302,
+    662,
+    1381
+   ],
+   "text": "my kid"
+  },
+  {
+   "box": [
+    282,
+    1417,
+    489,
+    1479
+   ],
+   "text": "From:"
+  },
+  {
+   "box": [
+    509,
+    1417,
+    665,
+    1479
+   ],
+   "text": "Dad"
+  },
+  {
+   "box": [
+    282,
+    1530,
+    588,
+    1609
+   ],
+   "text": "Copy to:"
+  },
+  {
+   "box": [
+    608,
+    1531,
+    1226,
+    1610
+   ],
+   "text": "the government"
+  },
+  {
+   "box": [
+    130,
+    1693,
+    873,
+    1756
+   ],
+   "text": "GeForce RTX 5090"
+  },
+  {
+   "box": [
+    899,
+    1715,
+    1497,
+    1766
+   ],
+   "text": "Nvidia’s best gaming card"
+  },
+  {
+   "box": [
+    1710,
+    775,
+    2179,
+    903
+   ],
+   "text": "10 days"
+  },
+  {
+   "box": [
+    1710,
+    915,
+    2278,
+    994
+   ],
+   "text": "to report it on a"
+  },
+  {
+   "box": [
+    1710,
+    1017,
+    2470,
+    1097
+   ],
+   "text": "government website"
+  },
+  {
+   "box": [
+    1710,
+    1159,
+    2681,
+    1294
+   ],
+   "text": "At least $5,000"
+  },
+  {
+   "box": [
+    1710,
+    1313,
+    2156,
+    1393
+   ],
+   "text": "if you forgot"
+  },
+  {
+   "box": [
+    1710,
+    1469,
+    2482,
+    1597
+   ],
+   "text": "Up to 5 days"
+  },
+  {
+   "box": [
+    1710,
+    1609,
+    1894,
+    1688
+   ],
+   "text": "in jail"
+  },
+  {
+   "box": [
+    130,
+    1835,
+    2431,
+    1897
+   ],
+   "text": "By the law’s own number it beats the A100, one of the group’s two examples."
+  },
+  {
+   "box": [
+    1496,
+    1937,
+    2137,
+    1990
+   ],
+   "text": "The law starts at 4,800"
+  },
+  {
+   "box": [
+    130,
+    2007,
+    468,
+    2054
+   ],
+   "text": "Nvidia A100"
+  },
+  {
+   "box": [
+    130,
+    2073,
+    458,
+    2108
+   ],
+   "text": "for data centers"
+  },
+  {
+   "box": [
+    2231,
+    2030,
+    2435,
+    2097
+   ],
+   "text": "4,992"
+  },
+  {
+   "box": [
+    130,
+    2141,
+    678,
+    2188
+   ],
+   "text": "GeForce RTX 5090"
+  },
+  {
+   "box": [
+    130,
+    2207,
+    390,
+    2251
+   ],
+   "text": "gaming card"
+  },
+  {
+   "box": [
+    2634,
+    2164,
+    2835,
+    2231
+   ],
+   "text": "6,704"
+  },
+  {
+   "box": [
+    130,
+    2307,
+    602,
+    2363
+   ],
+   "text": "The law, page 27:"
+  },
+  {
+   "box": [
+    130,
+    2707,
+    609,
+    2763
+   ],
+   "text": "The law, page 33:"
+  },
+  {
+   "box": [
+    130,
+    3029,
+    612,
+    3133
+   ],
+   "text": "$538,000"
+  },
+  {
+   "box": [
+    644,
+    3067,
+    2503,
+    3126
+   ],
+   "text": "to the group from Jaan Tallinn, who led Anthropic’s first funding round"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    120,
+    661,
+    1580,
+    1511
+   ],
+   "name": "the present",
+   "under": true
+  },
+  {
+   "box": [
+    170,
+    1249,
+    1291,
+    1643
+   ],
+   "holds": [
+    "To:",
+    "my kid",
+    "From:",
+    "Dad",
+    "Copy to:",
+    "the government"
+   ],
+   "name": "the tag"
+  },
+  {
+   "box": [
+    1030,
+    2011,
+    2207,
+    2107
+   ],
+   "name": "bar Nvidia A100"
+  },
+  {
+   "box": [
+    1030,
+    2145,
+    2610,
+    2241
+   ],
+   "name": "bar GeForce RTX 5090"
+  },
+  {
+   "box": [
+    2157,
+    1927,
+    2165,
+    2271
+   ],
+   "name": "the line of the law",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2373,
+    2870,
+    2671
+   ],
+   "name": "print who3"
+  },
+  {
+   "box": [
+    130,
+    2773,
+    2870,
+    2991
+   ],
+   "name": "print fine"
+  }
+ ],
+ "size": 1
+}

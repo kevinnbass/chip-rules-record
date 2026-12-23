@@ -1,0 +1,95 @@
+{
+ "card": {
+  "title": [
+   "You would've had to report your kid's",
+   "Christmas present to the government"
+  ],
+  "under": "",
+  "foot_size": 52,
+  "foot": [
+   "A draft, put out in April 2024. The RTX 5090 isn't named in it and came out later, in January 2025. The sums are ours, by",
+   "Nvidia's own papers and the export rule that the law cites. The group's other example, the H100, has 15,832. What people",
+   "already had didn't have to be reported. A milder version came in 2025. The money was for general support."
+  ]
+ },
+ "picture": {
+  "kind": "present",
+  "table": "chips",
+  "tables": [
+   "chips",
+   "tallinns_payments"
+  ],
+  "high": 3560,
+  "title_size": 150,
+  "law": [
+   "An AI safety group wrote",
+   "that law for Congress."
+  ],
+  "never": "It never passed.",
+  "gift": "GeForce RTX 5090",
+  "gift_says": "Nvidia's best gaming card",
+  "tag_size": 84,
+  "tag": [
+   [
+    "To:",
+    "my kid"
+   ],
+   [
+    "From:",
+    "Dad"
+   ],
+   [
+    "Copy to:",
+    "the government"
+   ]
+  ],
+  "facts": [
+   [
+    "10 days",
+    "to report it on a",
+    "government website"
+   ],
+   [
+    "At least $5,000",
+    "if you forgot"
+   ],
+   [
+    "Up to 5 days",
+    "in jail"
+   ]
+  ],
+  "bars": {
+   "head": "By the law's own number it beats the A100, one of the group's two examples.",
+   "line": 4800,
+   "speed": "tera_operations_per_second_at_8_bits_without_sparsity",
+   "line_says": "The law starts at 4,800",
+   "rows": [
+    {
+     "chip": "Nvidia A100",
+     "name": "Nvidia A100",
+     "says": "for data centers"
+    },
+    {
+     "chip": "GeForce RTX 5090",
+     "name": "GeForce RTX 5090",
+     "says": "gaming card"
+    }
+   ]
+  },
+  "wide": {
+   "head": "The law, page 27:",
+   "cut": "CUT_who3"
+  },
+  "two": [
+   {
+    "head": "The law, page 33:",
+    "cut": "CUT_fine"
+   }
+  ],
+  "money": {
+   "table": "tallinns_payments",
+   "sum": "$538,000",
+   "says": "to the group from Jaan Tallinn, who led Anthropic's first funding round"
+  }
+ }
+}

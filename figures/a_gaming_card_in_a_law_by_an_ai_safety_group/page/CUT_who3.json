@@ -1,0 +1,49 @@
+{
+ "sha256": "ea5d81653b07f75e4048bfc7da28e9c05645dd693de25aba1c243143e8cf9cca",
+ "document": "Center for AI Policy, Responsible Advanced Artificial Intelligence Act of 2024, the text linked by the group's release of April 9, 2024, page 27 of the PDF",
+ "page": 27,
+ "box": [
+  1057,
+  887,
+  6227,
+  1361
+ ],
+ "words": "(3) Beginning 60 days after the publication described in subsection (a)(2), all persons who buy, sell, gift, receive, trade, or transport one or more high-performance AI hardware units must record that transaction using the form.",
+ "marked_words": "gift receive",
+ "marks": [
+  [
+   838,
+   168,
+   1575,
+   306
+  ]
+ ],
+ "rows": [
+  [
+   216,
+   0,
+   5168,
+   142
+  ],
+  [
+   0,
+   166,
+   5170,
+   308
+  ],
+  [
+   0,
+   331,
+   2877,
+   474
+  ]
+ ],
+ "row_words": [
+  "(3) Beginning 60 days after the publication described in subsection (a)(2), all persons",
+  "who buy, sell, gift, receive, trade, or transport one or more high-performance AI hardware",
+  "units must record that transaction using the form."
+ ],
+ "address": "https://web.archive.org/web/20250106023856/https://assets.caip.org/caip/RAAIA%20%28April%202024%29.pdf",
+ "page_sha256": "f23c309798d85f9dc46c71efa7240b4cecc5871a86d93f15264420459adb2060",
+ "how": "pieces of lines of the page, rendered from the PDF at 864 dots an inch, nothing set anew"
+}

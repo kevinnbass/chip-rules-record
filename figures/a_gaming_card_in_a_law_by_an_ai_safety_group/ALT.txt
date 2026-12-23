@@ -1,0 +1,13 @@
+You would’ve had to report your kid’s Christmas present to the government
+It never passed. An AI safety group wrote that law for Congress.
+A drawing: a gaming card with a ribbon and a bow, below it: GeForce RTX 5090, Nvidia’s best gaming card. On its tag: To: my kid, From: Dad, Copy to: the government.
+10 days to report it on a government website.
+At least $5,000 if you forgot.
+Up to 5 days in jail.
+By the law’s own number it beats the A100, one of the group’s two examples. The law starts at 4,800. Nvidia A100, for data centers: 4,992. GeForce RTX 5090, gaming card: 6,704.
+The law, page 27: “(3) Beginning 60 days after the publication described in subsection (a)(2), all persons who buy, sell, gift, receive, trade, or transport one or more high-performance AI hardware units must record that transaction using the form.”
+The law, page 33: “(1) MINIMUM FINE.—The fine for this infraction shall be no less than $5,000 or twice the total price of the high-performance AI hardware, whichever is greater.”
+$538,000 to the group from Jaan Tallinn, who led Anthropic’s first funding round
+A draft, put out in April 2024. The RTX 5090 isn’t named in it and came out later, in January 2025. The sums are ours, by
+Nvidia’s own papers and the export rule that the law cites. The group’s other example, the H100, has 15,832. What people
+already had didn’t have to be reported. A milder version came in 2025. The money was for general support.
