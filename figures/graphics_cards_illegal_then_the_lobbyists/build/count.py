@@ -23,17 +23,24 @@ need(f"then gave ${tot:,} to two groups that lobby Congress\n"); need(f'Seven pa
 want=[f"| {g['quarter']} | {day(g['filed'])} | [report]({g['address']}) |" for g in G]; have=[l for l in R.split('\n') if re.match(r'\| 20\d\d, ',l)]
 if want!=have or len(G)!=5 or [g['quarter'] for g in G]!=['2025, second quarter','2025, third quarter','2025, fourth quarter','2026, first quarter','2026, second quarter'] or any(g['names_the_chip_security_act']!='yes' for g in G): bad('the five reports')
 need('in the reports of five quarters in a row')
-if [s['source_id'] for s in S]!=[f'S{i}' for i in range(1,20)] or [q['id'] for q in Q]!=[f'Q{i}' for i in range(1,27)]: bad('ids of the sources or passages')
+if [s['source_id'] for s in S]!=[f'S{i}' for i in range(1,21)] or [q['id'] for q in Q]!=[f'Q{i}' for i in range(1,38)]: bad('ids of the sources or passages')
 if {g['source_id']:g['address'] for g in G}!={s['source_id']:s['address'] for s in S if s['source_id'] in ('S9','S10','S11','S12','S13')}: bad('address of a report')
 for s in S:
     if '('+s['address']+')' not in A: bad('source without a link: '+s['source_id'])
     if not re.fullmatch('[0-9a-f]{64}',s['sha256_of_the_saved_file']): bad('hash of '+s['source_id'])
-WHERE=dict(zip([f'Q{i}' for i in range(1,27)],'S2 S3 S3 S3 S3 S3 S3 S3 S4 S4 S5 S6 S6 S6 S6 S6 S7 S8 S8 S14 S15 S16 S16 S16 S6 S17'.split()))
+WHERE=dict(zip([f'Q{i}' for i in range(1,38)],'S2 S3 S3 S3 S3 S3 S3 S3 S4 S4 S5 S6 S6 S6 S6 S6 S7 S8 S8 S14 S15 S16 S16 S16 S6 S17'.split()+['S20']*11))
 if {q['id']:q['source_id'] for q in Q}!=WHERE: bad('a passage with another source')
 for q in Q:
     if q['id']!='Q1': need('"'+q['words'],A)
 PL={q['id']:q['place'] for q in Q}
+if [PL.get(f'Q{i}') for i in range(27,38)]!=['page 1']+['page 9']*3+['page 11']*2+['page 12']*5: bad('the page of a passage of the 13 pages')
 if [PL.get(k) for k in ('Q3','Q5','Q9','Q10','Q22','Q23','Q24')]!=['page 7','page 8','page 1, the host','page 6','page 15','page 16','page 21']: bad('the page of a passage')
+later=sum(num(p['usd']) for p in C if p['recipient']=='Center for AI Policy' and p['day']>'2024-04-09'); ld=[day(p['day']) for p in C if p['recipient']=='Center for AI Policy' and p['day']>'2024-04-09']
+if len(ld)!=2: bad('two payments after the model law')
+else:
+    need(f"on {ld[0].split(',')[0]} and {ld[1]}, Tallinn's list has ${later:,} more for the group, as general support."); need(f'and ${later:,} came later in that year.',X)
+for w in ('It never became law.','[In 13 pages](','- **Page 9, the chips.** Whoever buys, sells or hands on one of the largest AI chips','- **Page 11, the penalty.**','- **Pages 11 and 12, the emergency.** If the President or the head of the new office finds that AI is a major security risk','- **Page 12, how people hear of it.** Single labs would get the order by courier','The newer version, of April 2025, was milder on the chips.'): need(w)
+for w in ('**The strongest parts were for an emergency and for the largest chips.**','for 60 days, those of the President for a year','**The paper explains the model law, it is not the text of it.**','No member of Congress is known to us who put this law forward','**The order of the days says nothing about why.** The law came out on April 9, 2024','nothing here says that Tallinn read or wanted the law.'): need(w,X)
 words=[q['words'] for q in Q]+[p['purpose'] for p in P]+['pause button']
 for x in re.findall(r'"([^"\n]+)"',A+'\n'+PIC):
     if not any(x.rstrip('.') in w for w in words): bad('a passage that is in no table: '+x[:80])

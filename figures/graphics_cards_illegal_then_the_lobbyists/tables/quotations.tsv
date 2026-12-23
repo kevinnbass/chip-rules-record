@@ -25,3 +25,14 @@ Q23	S16	page 16	to be secured by a chip security mechanism that enables reliable
 Q24	S16	page 21	maintain a record of covered integrated circuit products and include in the record the location and current end-user of each such product
 Q25	S6	Hardware Monitoring	a very modest reporting requirement for wholesalers who sell at least 100 specialized AI chips in the same quarter
 Q26	S17	Executive Summary	The Center for AI Policy (CAIP) is no more.
+Q27	S20	page 1	we hope that Congressional offices will find some or all of it useful
+Q28	S20	page 9	report the transaction using a website that the Administration will set up
+Q29	S20	page 9	within 10 days, or within 24 hours of when they first use the high-performance chip, whichever comes first
+Q30	S20	page 9	the A100 and H100, which retail for approximately $30,000 each
+Q31	S20	page 11	Failing to self-report your high-performance GPUs is a criminal infraction, like running a red light. Technically you could spend a few days in jail, but unless you're a repeat offender, it usually gets handled by a fine of several hundred dollars.
+Q32	S20	page 11	either of them can declare a state of emergency, which immediately activates a suite of emergency powers
+Q33	S20	page 12	generally impose a moratorium on further AI research and development
+Q34	S20	page 12	destroy AI hardware, delete model weights, permanently cancel permits, and physically seize AI laboratories with guards to directly prevent companies from accessing their own labs. These powers last for 1 year, or longer if confirmed by Congress.
+Q35	S20	page 12	a general moratorium would be announced by television and radio
+Q36	S20	page 12	Federal district courts can overturn a declaration of emergency
+Q37	S20	page 12	People are eventually entitled to compensation for any damage caused by an emergency order

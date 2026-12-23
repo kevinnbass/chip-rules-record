@@ -24,7 +24,7 @@ Folder: [figures/a_chip_that_needs_a_message_from_china/](figures/a_chip_that_ne
 
 ![A line of time from November 2023 to May 2025: Jaan Tallinn's words on illegal graphics cards, seven payments of $3,159,000 to two groups that lobby Congress, and the pause button of one of the two](figures/graphics_cards_illegal_then_the_lobbyists/CARD.png)
 
-The words are from the show's own printed transcript, the payments from Tallinn's own list of donations. One of the two groups wrote that its model law would help the government to press a "pause button" on AI, and both came out for the Chip Security Act, which is part of the chip bill now. The bill itself is about smuggling to China, and it has no kill switch and no ban on graphics cards.
+The words are from the show's own printed transcript, the payments from Tallinn's own list of donations. One of the two groups wrote a model law of its own: every sale of the largest AI chips reported on a government website, and in an emergency a president who could "physically seize AI laboratories with guards". It never became law. The group's director wrote that such a law helps the government to press a "pause button" on AI, and both groups came out for the Chip Security Act, which is part of the chip bill now. The bill itself is about smuggling to China, and it has no kill switch and no ban on graphics cards.
 
 Folder: [figures/graphics_cards_illegal_then_the_lobbyists/](figures/graphics_cards_illegal_then_the_lobbyists/) · [LIMITS](figures/graphics_cards_illegal_then_the_lobbyists/LIMITS.md)
 
