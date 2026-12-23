@@ -16,7 +16,7 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ![Nvidia's best gaming card with a red ribbon and a gift tag that says Copy to the government, and the model law of the Center for AI Policy from April 2024: a report to the government within 10 days, a fine of at least $5,000](figures/a_gaming_card_in_a_law_by_an_ai_safety_group/CARD.png)
 
-The law is the model law of the Center for AI Policy of April 2024, 40 pages. It was a draft and never became law. It names no gaming card, but the number in it does the job: the law starts at 4,800, the A100 that the group gives as an example has 4,992, the GeForce RTX 4090 has 5,285 and the RTX 5090 6,704, all by Nvidia's own data. The page has the law's words with their pages, the group's milder guide beside them, and the sum.
+The law is the model law of the Center for AI Policy of April 2024, 40 pages. It was a draft and never became law. It names no gaming card, but the number in it does the job: the law starts at 4,800, the A100 that the group gives as an example has 4,992, the GeForce RTX 4090 has 5,285 and the RTX 5090 6,704, all by Nvidia's own data. The page has the law's words with their pages, the group's milder guide beside them, the sum, and the group's version of 2025, which starts at 100 chips a quarter.
 
 Folder: [figures/a_gaming_card_in_a_law_by_an_ai_safety_group/](figures/a_gaming_card_in_a_law_by_an_ai_safety_group/) · [LIMITS](figures/a_gaming_card_in_a_law_by_an_ai_safety_group/LIMITS.md)
 

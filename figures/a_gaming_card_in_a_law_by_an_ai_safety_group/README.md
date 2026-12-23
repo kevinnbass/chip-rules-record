@@ -49,11 +49,23 @@ Nvidia itself counts the RTX 4090 among the products above the lines of that rul
 
 [Nvidia's page](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) says that the GeForce RTX 5090 "is the most powerful GeForce GPU ever made". It came out at [$1,999](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics), the RTX 4090 at [$1,599](https://nvidianews.nvidia.com/news/nvidia-delivers-quantum-leap-in-performance-introduces-new-era-of-neural-rendering-with-geforce-rtx-40-series).
 
+## The version of 2025
+
+A year later, in April 2025, the group put out [a newer version](https://web.archive.org/web/20260110082750/https://assets.caip.org/caip/RAIA%20Full%20Text%20%28April%202025%29.pdf) of 43 pages, again with [a guide](https://web.archive.org/web/20260210051540/https://assets.caip.org/caip/RAIA%20Section-by-Section%20Explainer%20%28April%202025%29.pdf) of 13. Its director wrote of "a very modest reporting requirement for wholesalers who sell at least 100 specialized AI chips in the same quarter" ([May 7, 2025](https://www.lesswrong.com/posts/J7Ju6t6QCpgbnYx4D/please-donate-to-caip-post-1-of-7-on-ai-governance)). One gaming card would not have to be reported under it, because it begins at 100 chips a quarter. The lowest fine is ten times as high, $50,000, and the guide still speaks of several hundred dollars.
+
+| | The law of 2024 | The law of 2025 |
+|---|---|---|
+| Who reports | whoever buys, sells, gives, gets, trades or moves "one or more" of the chips (page 27) | "a person who, during the immediate previous quarter, bought, sold, gifted, received, rented, traded, destroyed, or transported at least 100 high-performance AI chips." (page 5) |
+| How often | each time (page 27) | "Within 30 days of the start of each quarter, each significant AI hardware trader must submit a report to the Administrator" (page 13) |
+| The lowest fine | "$5,000 or twice the total price", whichever is greater (page 33) | "The fine for this infraction shall be no less than $50,000 or twice the total price of the high-performance AI chips, whichever is greater." (page 35) |
+| What the guide says about it | "a fine of several hundred dollars" (page 11) | "A wholesaler who fails to self-report their high-volume trading in high-performance GPUs commits a criminal infraction, like running a red light. Technically they could spend a few days in jail, but unless they're a repeat offender, it would usually get handled by a fine of several hundred dollars." (page 11) |
+| Which chips | 4,800 or more, with paragraph 3A090.b of the export rule (page 3) | "any integrated circuit covered by ECCN 3A090.a in the October 25, 2023 Advanced Computing Chips Rule (AC/S IFR), 88 FR 73458, to wit, any single integrated circuit with (1) a total processing performance of 4800 or more, or (2) a total processing performance of 1600 or more and a performance density of 5.92 or more." (page 5) |
+
 ## Who wrote it, and who gave money
 
 The Center for AI Policy lobbied Congress. [Jaan Tallinn's own list of donations](https://jaan.online/philanthropy/donations.html) has three payments to it, $538,000 together: $250,000 on November 17, 2023, before the law came out, and $10,000 on June 5 and $278,000 on November 15, 2024, after it. The list says general support each time. [Anthropic, May 28, 2021](https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems): "The Series A round was led by Jaan Tallinn, technology investor and co-founder of Skype."
 
-In April 2025 the group put out a newer version. Its director wrote of "a very modest reporting requirement for wholesalers who sell at least 100 specialized AI chips in the same quarter" ([May 7, 2025](https://www.lesswrong.com/posts/J7Ju6t6QCpgbnYx4D/please-donate-to-caip-post-1-of-7-on-ai-governance)). On May 15, 2025 the group came out for the Chip Security Act: "Tracking the location of advanced AI chips is good policy" ([its newsletter](https://aipolicyus.substack.com/p/ai-policy-weekly-75)). A form of that act is part of [S. 6088](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf), the chip bill that both houses passed in December 2026. It is about chips that go abroad.
+On May 15, 2025 the group came out for the Chip Security Act: "Tracking the location of advanced AI chips is good policy" ([its newsletter](https://aipolicyus.substack.com/p/ai-policy-weekly-75)). A form of that act is part of [S. 6088](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf), the chip bill that both houses passed in December 2026. It is about chips that go abroad.
 
 [The page on both groups with Tallinn's money](../graphics_cards_illegal_then_the_lobbyists/) has more.
 
@@ -67,7 +79,7 @@ It counts the sums again from the tables and holds this page against them. The l
 
 ## Who read it
 
-The law, the guide and Nvidia's papers were read by Claude, an AI model made by Anthropic. This page touches the company that made its reader. So please open [the law](https://web.archive.org/web/20250106023856/https://assets.caip.org/caip/RAAIA%20%28April%202024%29.pdf) yourself, pages 3, 26, 27 and 33 are enough.
+The law, the guide and Nvidia's papers were read by Claude, an AI model made by Anthropic. Of the version of 2025 it read the parts on chips and on the fines. This page touches the company that made its reader. So please open [the law](https://web.archive.org/web/20250106023856/https://assets.caip.org/caip/RAAIA%20%28April%202024%29.pdf) yourself, pages 3, 26, 27 and 33 are enough.
 
 ## Draw the card again
 

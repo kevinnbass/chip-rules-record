@@ -22,3 +22,8 @@ Q20	S12	-	our products exceeding certain performance thresholds, including, but 
 Q21	S14	-	The Series A round was led by Jaan Tallinn, technology investor and co-founder of Skype.
 Q22	S15	-	a very modest reporting requirement for wholesalers who sell at least 100 specialized AI chips in the same quarter
 Q23	S16	-	Tracking the location of advanced AI chips is good policy
+Q24	S18	page 5	a person who, during the immediate previous quarter, bought, sold, gifted, received, rented, traded, destroyed, or transported at least 100 high-performance AI chips.
+Q25	S18	page 5	any integrated circuit covered by ECCN 3A090.a in the October 25, 2023 Advanced Computing Chips Rule (AC/S IFR), 88 FR 73458, to wit, any single integrated circuit with (1) a total processing performance of 4800 or more, or (2) a total processing performance of 1600 or more and a performance density of 5.92 or more.
+Q26	S18	page 13	Within 30 days of the start of each quarter, each significant AI hardware trader must submit a report to the Administrator
+Q27	S18	page 35	The fine for this infraction shall be no less than $50,000 or twice the total price of the high-performance AI chips, whichever is greater.
+Q28	S19	page 11	A wholesaler who fails to self-report their high-volume trading in high-performance GPUs commits a criminal infraction, like running a red light. Technically they could spend a few days in jail, but unless they're a repeat offender, it would usually get handled by a fine of several hundred dollars.

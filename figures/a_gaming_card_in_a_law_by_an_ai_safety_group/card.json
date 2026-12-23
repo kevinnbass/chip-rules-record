@@ -32,8 +32,8 @@
   ],
   "foot": [
    "A draft, put out in April 2024. The RTX 5090 isn’t named in it and came out later, in January 2025. The sums are ours, by",
-   "Nvidia’s own papers and the export rule that the law cites. The group’s other example, the H100, has 15,832. What people",
-   "already had didn’t have to be reported. A milder version came in 2025. The money was for general support."
+   "Nvidia’s papers and the export rule that the law cites. The group’s other example, the H100, has 15,832. What you already",
+   "had didn’t have to be reported. The version of 2025 began at 100 chips a quarter. The money was general support."
   ],
   "foot_size": 52,
   "gift": "GeForce RTX 5090",
@@ -160,19 +160,19 @@
    "box": [
     130,
     3395,
-    2527,
+    2697,
     3445
    ],
-   "text": "already had didn’t have to be reported. A milder version came in 2025. The money was for general support."
+   "text": "had didn’t have to be reported. The version of 2025 began at 100 chips a quarter. The money was general support."
   },
   {
    "box": [
     130,
     3319,
-    2838,
+    2837,
     3369
    ],
-   "text": "Nvidia’s own papers and the export rule that the law cites. The group’s other example, the H100, has 15,832. What people"
+   "text": "Nvidia’s papers and the export rule that the law cites. The group’s other example, the H100, has 15,832. What you already"
   },
   {
    "box": [

@@ -6,11 +6,11 @@ rows=lambda n:list(csv.DictReader(open(O/n,encoding='utf-8'),delimiter='\t',quot
 C=rows('tables/chips.tsv'); Q=rows('tables/quotations.tsv'); T=rows('tables/tallinns_payments.tsv'); S=rows('sources.tsv'); R=(O/'README.md').read_text(); X=(O/'LIMITS.md').read_text(); A=R+X; q={x['id']:x['words'] for x in Q}
 def need(w,t=R,n=1):
     if t.count(w)<n: bad('not on the page: '+w[:110])
-if [s['source_id'] for s in S]!=[f'S{i}' for i in range(1,18)]: bad('the sources')
+if [s['source_id'] for s in S]!=[f'S{i}' for i in range(1,20)]: bad('the sources')
 if any(not re.fullmatch('[0-9a-f]{64}',s['sha256_of_the_saved_file']) or not s['address'].startswith('https://') for s in S): bad('a source without its hash or address')
-if [x['id'] for x in Q]!=[f'Q{i}' for i in range(1,24)]: bad('the passages')
-if [x['source_id'] for x in Q]!='S1 S1 S1 S1 S1 S1 S1 S1 S1 S1 S1 S1 S1 S2 S2 S2 S4 S4 S9 S12 S14 S15 S16'.split(): bad('a passage with another source')
-if [x['place'] for x in Q]!=['page '+x for x in '1 3 9 26 27 27 27 27 27 27 33 33 39 1 9 11'.split()]+['-']*7: bad('a passage with another page')
+if [x['id'] for x in Q]!=[f'Q{i}' for i in range(1,29)]: bad('the passages')
+if [x['source_id'] for x in Q]!='S1 S1 S1 S1 S1 S1 S1 S1 S1 S1 S1 S1 S1 S2 S2 S2 S4 S4 S9 S12 S14 S15 S16 S18 S18 S18 S18 S19'.split(): bad('a passage with another source')
+if [x['place'] for x in Q]!=['page '+x for x in '1 3 9 26 27 27 27 27 27 27 33 33 39 1 9 11'.split()]+['-']*7+['page '+x for x in '5 5 13 35 11'.split()]: bad('a passage with another page')
 for i in q:
     need(q[i] if i in ('Q14','Q19','Q22','Q23') else q[i].rstrip('.') if i in ('Q11',) else q[i],A)
 # the line of the law is read out of the law's own words, and the example of the rule out of the rule's
@@ -22,6 +22,12 @@ for c in C:
     t=float(c['tera_operations_per_second_at_8_bits_without_sparsity']); e=round(t*int(ex[3]))
     if int(c['times_8'])!=e or c['4800_or_more']!=('yes' if e>=line else 'no'): bad('the sum of '+c['chip'])
     need(f"| {c['chip']} | {c['made_for']} | {t:,.1f} | {e:,} | {c['4800_or_more']} |")
+# the version of 2025 beside the one of 2024, out of the two laws' own words
+f24=int(re.search(r'no less than \$([\d,]+)',q['Q12'])[1].replace(',','')); f25=int(re.search(r'no less than \$([\d,]+)',q['Q27'])[1].replace(',','')); a25=int(re.search(r'at least (\d+) high-performance',q['Q24'])[1])
+if f25!=10*f24 or a25!=100 or int(re.search(r'total processing performance of (\d+) or more, or',q['Q25'])[1])!=line: bad('the two versions of the law')
+if '3A090.b' not in q['Q2'] or '3A090.a' not in q['Q25'] or any('several hundred dollars' not in q[i] for i in ('Q16','Q28')): bad('the paragraphs or the guides')
+for w in (f'it begins at {a25} chips a quarter','One gaming card would not have to be reported under it','The lowest fine is ten times as high','of 43 pages, again with','of 13. Its director wrote of','(page 5) |','(page 13) |','(page 35) |',f'"${f24:,} or twice the total price", whichever is greater (page 33)','with paragraph 3A090.b of the export rule (page 3)','| "a fine of several hundred dollars" (page 11) |','A year later, in April 2025','Of the version of 2025 it read the parts on chips and on the fines.'): need(w)
+for w in ('**Under the version of 2025 a gaming card at Christmas is out.**',f'It begins at {a25} chips a quarter.','prints the same numbers and points to paragraph 3A090.a.','in 2024 and again in 2025, is not known'): need(w,X)
 v={c['chip']:int(c['times_8']) for c in C}
 if not v['Nvidia H100']>v['GeForce RTX 5090']>v['GeForce RTX 4090']>v['Nvidia A100']>=line>v['GeForce RTX 5080']>v['GeForce RTX 4080']: bad('the order of the chips')
 tot=sum(int(t['dollars']) for t in T); late=[t for t in T if t['day']>'2024-04-09']
