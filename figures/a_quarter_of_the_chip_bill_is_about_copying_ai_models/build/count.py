@@ -3,7 +3,7 @@ import csv, hashlib, re
 from pathlib import Path
 P = Path(__file__).resolve().parents[1]
 rd = lambda n: list(csv.DictReader(open(P / n, encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE))
-Q, T, WD, J, S = rd('tables/quotations.tsv'), rd('tables/sections.tsv'), rd('tables/words_in_section_6.tsv'), rd('tables/letter_of_june_17.tsv'), {r['source_id']: r for r in rd('sources.tsv')}
+Q, T, WD, J, K, S = rd('tables/quotations.tsv'), rd('tables/sections.tsv'), rd('tables/words_in_section_6.tsv'), rd('tables/letter_of_june_17.tsv'), rd('tables/letter_of_june_10.tsv'), {r['source_id']: r for r in rd('sources.tsv')}
 R, L = [(P / n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md')]
 def ok(c, w):
     if not c: raise SystemExit('count: FAIL ' + w)
@@ -60,6 +60,11 @@ ok(not re.search(r'(?i)open[- ](source|weight|model)', D) and len(re.findall('(?
 for q in Q:
     if q['source_id'] == 'S11': ok(q['words'] in D, q['id'] + ' is not in the debate')
 ok(sum(q['source_id'] == 'S11' for q in Q) == 5 and 'Five members spoke of the copying' in R, 'five members')
+ok(len(K) == 3 and 'S. 6088 has something on all three' in R, 'the three of June 10')
+for k3 in K: ok('| ' + ' | '.join(k3.values()) + ' |' in R, 'number ' + k3['number'] + ' of June 10')
+older = re.sub(r'\s+', ' ', old); ok(not re.search('(?i)antitrust', al) and not re.search('(?i)antitrust|smuggl|integrated circuit|semiconductor', older), 'words that the bills do not have')
+ok(re.search('(?i)smuggl', one(sections(raw)['4'])) and re.search(r'(?i)remote(?:ly)? access', one(sections(raw)['2'])), 'the loopholes in sections 2 and 4')
+for x in ('Extraction Attackers List', 'Entity List', 'Sanctions'): ok(x in s6 or x.lower() in s6.lower(), x + ' in section 6'); ok(x.lower() in older.lower(), x + ' in the older bill')
 ok(len(J) == 5, 'the five of June 17')
 for j in J: ok('| {} | {} | {} |'.format(j['number_in_the_letter'], j['asked_for'], j['in_s_6088']) in R, 'number ' + j['number_in_the_letter'])
 for i, s in S.items(): ok(i == 'S1' or '](' + s['address'] + ')' in R, 'address of ' + i)

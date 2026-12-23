@@ -4,7 +4,7 @@
 
 S. 6088, the Export Controls Modernization Act, passed the House on December 21, 2026, [331 to 0](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml). Section 6 of it has the heading "BLOCKING LARGE-SCALE ADVERSARIAL DISTILLATION EFFORTS" (page [27](pages/S6088_page_27.png)). It has 24.8% of the bill's words. The words "integrated circuit", the bill's name for a chip, do not stand in it once. "Closed-source" stands in it 25 times.
 
-- **The tables:** [the bill by section](tables/sections.tsv), [words in section 6](tables/words_in_section_6.tsv), [every quotation](tables/quotations.tsv), [the letter of June 17](tables/letter_of_june_17.tsv).
+- **The tables:** [the bill by section](tables/sections.tsv), [words in section 6](tables/words_in_section_6.tsv), [every quotation](tables/quotations.tsv), [the letter of June 10](tables/letter_of_june_10.tsv), [the letter of June 17](tables/letter_of_june_17.tsv).
 - **The bill:** [the official PDF](bill/S6088_enrolled.pdf), [its text](bill/S6088_enrolled.txt), [the quoted pages as pictures](pages).
 - **The sources:** addresses and hashes in [sources.tsv](sources.tsv).
 - **What it does not show:** that any letter or any company brought section 6 into the bill. See [LIMITS.md](LIMITS.md).
@@ -18,10 +18,28 @@ Anthropic and others asked for a law of this kind. A bill in the House is older 
 | February 23 | Anthropic says that DeepSeek, Moonshot and MiniMax copied from Claude, and that "distillation attacks at this scale require a coordinated response across the AI industry, cloud providers, and policymakers" ([source](https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks)). |
 | April 15 | [H.R. 8283](https://www.govinfo.gov/content/pkg/BILLS-119hr8283ih/html/BILLS-119hr8283ih.htm) is introduced in the House, against "extracting key technical features of closed-source, American-owned artificial intelligence models". |
 | April 22 | The House Foreign Affairs Committee: "Ordered to be Reported (Amended) by the Yeas and Nays: 43 - 0." ([source](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8283.xml)) |
-| June 10 | Anthropic writes to Tim Scott and Elizabeth Warren, chairman and ranking member of the Senate Banking Committee ([source](https://www.cnbc.com/2026/06/24/anthropic-alibaba-distillation-campaign.html)). Warren is one of the seven cosponsors of S. 6088, Scott is not ([source](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml)). |
+| June 10 | Anthropic writes to Tim Scott and Elizabeth Warren, chairman and ranking member of the Senate Banking Committee ([the letter](https://web.archive.org/web/20260728030644/https://www.musicbusinessworldwide.com/files/2026/06/Anthropic-letter.pdf), [CNBC](https://www.cnbc.com/2026/06/24/anthropic-alibaba-distillation-campaign.html)). Warren is one of the seven cosponsors of S. 6088, Scott is not ([source](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml)). |
 | June 17 | 22 people write to the leaders of both houses ([source](https://www.fddaction.org/wp-content/uploads/2026/06/NDAA-AI-Export-Controls-Coalition-Letter-6.17.2026.pdf)). |
 | November | Dario Amodei of Anthropic wants "strong export controls blocking the shipment of chips and semiconductor equipment to China, blocks on remote access to datacenters by China, and strong security to protect model weights and algorithmic secrets and crack down on distillation" ([source](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)). |
 | December 20 and 21 | Section 6 passes as a part of S. 6088. |
+
+**Anthropic's letter of June 10** has three pages and is signed by its head of policy ([archived copy](https://web.archive.org/web/20260728030644/https://www.musicbusinessworldwide.com/files/2026/06/Anthropic-letter.pdf)). What it wants stands in one sentence on page 1:
+
+> Congress should advance measures that facilitate threat information sharing between US AI labs, close loopholes allowing PRC AI labs to access advanced US chips, and penalize PRC labs responsible for distillation attacks.
+
+S. 6088 has something on all three. The House bill, eight weeks older than the letter, had something on two:
+
+| Number | Asked for | In S. 6088 | In H.R. 8283 of April 15 |
+| --- | --- | --- | --- |
+| 1 | Sharing information between the labs | Half. Section 6, page 30: a channel from each company to the Commerce Department. Nothing on sharing between the companies, and the word antitrust is not in the bill | The same channel |
+| 2 | Loopholes to American chips: smuggling, data centers abroad | Section 4, pages 13 to 21, and section 2, new subsection (f), pages 3 and 4 | Nothing |
+| 3 | Penalties for the labs that copy | Section 6: a public list, page 30, and a vote on the export blacklist, page 31. The sanctions on page 32 are for dealers in accounts | A public list, a vote on the export blacklist and sanctions |
+
+Page 3 of the letter says more on each. On sharing, that it should be "both between the US government and leading frontier labs as well as between the frontier labs themselves", and: "Congress should clarify antitrust guidelines to allow AI labs to share information about tactics used by PRC AI labs that engage in distillation attacks". On the loopholes: "including through smuggling networks and by accessing data centers outside of China's borders". On the penalties: "including measures that would limit those actors' ability to use US AI models, acquire advanced US chips, and access data centers located outside China".
+
+The channel to the government stood in the House bill in April almost word for word. The Secretary of Commerce "shall establish an information sharing mechanism that allows owners of closed-source AI models to voluntarily, quickly, and confidentially share information about model extraction attacks and fraudulent account network providers" with the Department of Commerce.
+
+[Decrypt](https://decrypt.co/372130/anthropic-urges-congress-crack-down-ai-distillation-chinese-rivals) counted five things in the letter: "Anthropic urged lawmakers to expand intelligence sharing between frontier AI developers and the U.S. government, clarify antitrust rules to allow AI companies to share information about distillation attacks, strengthen export controls on advanced AI chips and compute, close loopholes that allow Chinese firms to access overseas data centers, and impose penalties on companies responsible for large-scale model extraction."
 
 **The letter of June 17** asks for five things. All five are in S. 6088:
 
@@ -34,12 +52,6 @@ Anthropic and others asked for a law of this kind. A bill in the House is older 
 | 5 | Copying of AI models | Section 6, pages 27 to 35 |
 
 On copying it says: "We support the imposition of sanctions and other penalties that make such attacks cost more than they yield." The 22 come from FDD Action, the Heritage Foundation, the Hudson Institute, Americans for Responsible Innovation and others. Anthropic is not among them.
-
-**Anthropic's letter of June 10** was not read for this page. Two reports say what it asks for, and they count differently.
-
-[Decrypt](https://decrypt.co/372130/anthropic-urges-congress-crack-down-ai-distillation-chinese-rivals): "Anthropic urged lawmakers to expand intelligence sharing between frontier AI developers and the U.S. government, clarify antitrust rules to allow AI companies to share information about distillation attacks, strengthen export controls on advanced AI chips and compute, close loopholes that allow Chinese firms to access overseas data centers, and impose penalties on companies responsible for large-scale model extraction."
-
-[Oton Technology](https://otontechnology.com/anthropic-alibaba-claude-distillation-letter-fable-block/): "to make it easier for U.S. labs to share threat data, including by clarifying antitrust rules, to close loopholes that let PRC labs reach advanced U.S. chips and overseas data centers, and to penalize labs that run industrial-scale extraction"
 
 **The older bill.** Representative Bill Huizenga, who introduced H.R. 8283, calls it one of the bills in this package (below). 46.8% of the words of section 6 stand in it as introduced, in runs of six words or more. What Amodei's essay asks for beside the rest of the bill is on [a page of its own](../two_votes_on_ai_and_what_amodei_asked_for/).
 
@@ -111,7 +123,7 @@ It finds every quotation from the bill again on its page, counts the sections an
 
 ## Who read it
 
-Claude, an AI model, read all 36 pages of the bill, H.R. 8283 and the letter of June 17 on December 22, 2026, and looked at the quoted pages of the bill as pictures. No lawyer has read this page.
+Claude, an AI model, read all 36 pages of the bill, H.R. 8283 and both letters on December 22, 2026, and looked at the quoted pages of the bill as pictures. No lawyer has read this page.
 
 ## Draw the card again
 

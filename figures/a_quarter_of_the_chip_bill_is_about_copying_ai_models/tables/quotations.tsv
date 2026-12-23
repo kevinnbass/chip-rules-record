@@ -14,8 +14,8 @@ Q12	S1	27	authorized model training practices that adhere to the terms of servic
 Q13	S3		extracting key technical features of closed-source, American-owned artificial intelligence models	page
 Q14	S4		Ordered to be Reported (Amended) by the Yeas and Nays: 43 - 0.	page
 Q15	S5		distillation attacks at this scale require a coordinated response across the AI industry, cloud providers, and policymakers	page
-Q16	S6		Anthropic urged lawmakers to expand intelligence sharing between frontier AI developers and the U.S. government, clarify antitrust rules to allow AI companies to share information about distillation attacks, strengthen export controls on advanced AI chips and compute, close loopholes that allow Chinese firms to access overseas data centers, and impose penalties on companies responsible for large-scale model extraction.	page
-Q17	S8		to make it easier for U.S. labs to share threat data, including by clarifying antitrust rules, to close loopholes that let PRC labs reach advanced U.S. chips and overseas data centers, and to penalize labs that run industrial-scale extraction	page
+Q16	S6	1	Congress should advance measures that facilitate threat information sharing between US AI labs, close loopholes allowing PRC AI labs to access advanced US chips, and penalize PRC labs responsible for distillation attacks.	page
+Q17	S8		Anthropic urged lawmakers to expand intelligence sharing between frontier AI developers and the U.S. government, clarify antitrust rules to allow AI companies to share information about distillation attacks, strengthen export controls on advanced AI chips and compute, close loopholes that allow Chinese firms to access overseas data centers, and impose penalties on companies responsible for large-scale model extraction.	page
 Q18	S9	2	We support the imposition of sanctions and other penalties that make such attacks cost more than they yield.	page
 Q19	S10		strong export controls blocking the shipment of chips and semiconductor equipment to China, blocks on remote access to datacenters by China, and strong security to protect model weights and algorithmic secrets and crack down on distillation	page
 Q20	S11		If China cannot buy our chips, rent our chips online, smuggle our chips, distill our models, or use our tools to make their own chips	page, Mr. Mast
@@ -23,3 +23,8 @@ Q21	S11		the Deterring American AI Model Theft Act will direct the Department of
 Q22	S11		China is engaged in an industrial-scale effort to copy America’s leading frontier AI models through a process known as distillation	page, Mr. Guthrie
 Q23	S11		My second bill, the BLADE Act, originally called the Deterring American AI Model Theft Act, stops systematic extraction of model weights and architecture characteristics from proprietary, closed-source U.S. models	page, Mr. Huizenga
 Q24	S11		down on large-scale theft of American AI models	page, Mr. Whitesides
+Q25	S6	3	Congress should clarify antitrust guidelines to allow AI labs to share information about tactics used by PRC AI labs that engage in distillation attacks	page
+Q26	S6	3	including through smuggling networks and by accessing data centers outside of China’s borders	page
+Q27	S6	3	including measures that would limit those actors’ ability to use US AI models, acquire advanced US chips, and access data centers located outside China	page
+Q29	S6	3	both between the US government and leading frontier labs as well as between the frontier labs themselves	page
+Q28	S3		shall establish an information sharing mechanism that allows owners of closed-source AI models to voluntarily, quickly, and confidentially share information about model extraction attacks and fraudulent account network providers	page

@@ -1,4 +1,4 @@
-# The chip rules and what they cost: the record behind thirty-three figures
+# The chip rules and what they cost: the record behind thirty-four figures
 
 Figures on the U.S. export controls on chips and chipmaking tools, China's controls on minerals, and what each side's rules did, built from public records (the Federal Register, Census Bureau and China Customs statistics, company filings, government reports, published articles), with the records, sources, build scripts and checks to rebuild each figure. `chip-rules-record` is a working name.
 
@@ -11,6 +11,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 - [llms.txt](llms.txt): a short index of this repository
 
 ## Figures
+
+### In June Anthropic asked Congress for three things. The chip bill has something on all three.
+
+![One sentence of Anthropic's letter to two senators with its three wishes marked, over three numbered rows with the pages of the chip bill, the first one says only with the government](figures/what_anthropic_asked_congress_for_and_the_chip_bill/CARD.png)
+
+On June 10, 2026 Anthropic wrote three pages to the chairman and the ranking member of the Senate Banking Committee. It asked for information sharing, for the closing of loopholes for chips, and for penalties on the Chinese labs that copy its models. S. 6088, the chip bill that Congress passed in December, has the first by half, a line from each company to the Commerce Department and nothing between the companies, and something on the other two. The page puts letter and bill side by side. It does not show that the letter brought anything in: a House bill had the list, the blacklist and the line to the government on April 15, eight weeks before it.
+
+Folder: [figures/what_anthropic_asked_congress_for_and_the_chip_bill/](figures/what_anthropic_asked_congress_for_and_the_chip_bill/) · [LIMITS](figures/what_anthropic_asked_congress_for_and_the_chip_bill/LIMITS.md)
 
 ### The White House on AI: use the laws we already have
 

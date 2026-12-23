@@ -1,0 +1,24 @@
+id	source_id	page	words	where_used
+Q01	S2	1	Congress should advance measures that facilitate threat information sharing between US AI labs, close loopholes allowing PRC AI labs to access advanced US chips, and penalize PRC labs responsible for distillation attacks.	card, post, page
+Q02	S2	1	We write ahead of the Committee’s June 11 hearing, “AI and the American Dream,” with new, confidential evidence of the largest campaign to illicitly extract Claude’s capabilities we have ever measured	post, page
+Q03	S2	1	conducted by operators affiliated with Alibaba and Alibaba Qwen, Alibaba’s AI lab. Between April 22 and June 5, 2026, this campaign generated more than 28.8 million exchanges with Claude through almost 25,000 fraudulent accounts	post, page
+Q04	S2	3	First, Congress should advance legislation that would enable deeper collaboration to combat distillation attacks, both between the US government and leading frontier labs as well as between the frontier labs themselves. Congress should clarify antitrust guidelines to allow AI labs to share information about tactics used by PRC AI labs that engage in distillation attacks, enabling more effective detection and prevention of these activities.	post, page
+Q05	S2	3	Today, PRC AI labs continue to be able to access American AI chips through illicit and evasive means, including through smuggling networks and by accessing data centers outside of China’s borders. We encourage Congress to advance legislation that would close these loopholes	post, page
+Q06	S2	3	Accordingly, Anthropic supports efforts that would leverage the US economic security toolkit to penalize PRC AI labs responsible for conducting distillation campaigns in order to deter this behavior, including measures that would limit those actors’ ability to use US AI models, acquire advanced US chips, and access data centers located outside China.	page
+Q07	S1	30	shall establish an information-sharing mechanism that allows owners of closed-source artificial intelligence models to voluntarily, quickly, and confidentially share information about model extraction attacks and fraudulent account network providers with the Department of Commerce	page
+Q08	S1	16	shall require any covered integrated circuit product that is exported, reexported, or in-country transferred to or within a foreign country to be secured by a chip security mechanism that enables reliable verification of whether the product has been illegally diverted to destinations of concern	page
+Q09	S1	3	shall publish final regulations to require a license for access on a purposeful, knowing, reckless, or negligent basis to a covered integrated circuit or restricted integrated circuit	page
+Q10	S1	3	at an aggregate compute threshold determined by the Under Secretary	page
+Q11	S1	4	access includes access through a network connection, such as through the internet or a cloud computing service	page
+Q12	S1	30	maintain a list, to be known as the “AI Model Extraction Attackers List”	post, page
+Q13	S1	31	shall make a determination, by majority vote of the Committee, with respect to whether each entity described in paragraph (2) should be added to the Entity List	page
+Q14	S1	32	any foreign person that the President determines is a foreign person identified as a fraudulent account network provider	page
+Q15	S3		shall establish an information sharing mechanism that allows owners of closed-source AI models to voluntarily, quickly, and confidentially share information about model extraction attacks and fraudulent account network providers with the Department of Commerce	page
+Q16	S3		maintain a list, to be known as the “AI Model Extraction Attackers List”	page
+Q17	S3		should be added to the Entity List maintained by the Bureau of Industry and Security	page
+Q18	S2	1	PRC AI labs tend to invest fewer resources than their US counterparts in ensuring models are deployed responsibly.	page
+Q19	S2	2	often released with weak safeguards that are easily jailbroken	page
+Q20	S6		an AI safety and research company	post, page
+Q21	S5		We’ll see, I’m looking at it now	post, page
+Q22	S5		I just got it.	post, page
+Q23	S4	2	We support the imposition of sanctions and other penalties that make such attacks cost more than they yield.	page

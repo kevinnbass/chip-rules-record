@@ -1,0 +1,5 @@
+What Anthropic asked Congress for in June
+Its letter to two senators, June 10, 2026. PRC is China. “Congress should advance measures that” “facilitate threat information sharing between US AI labs, close loopholes allowing PRC AI labs to access advanced US chips, and penalize PRC labs responsible for distillation attacks.”
+What the chip bill has on it: 1, Information sharing: Only with the government, page 30; 2, Loopholes for chips: Pages 3 and 16; 3, Penalties: Pages 30 and 31.
+The bill is S. 6088, as passed. A House bill of April 15 had the first and the third
+already. No page shows that the letter brought anything in.

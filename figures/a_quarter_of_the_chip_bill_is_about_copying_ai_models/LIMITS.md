@@ -1,7 +1,8 @@
 # Limits
 
 - **No page shows that anybody's letter caused anything.** The House bill was introduced eight weeks before Anthropic's letter of June 10. The dates show an order and not a cause.
-- **Anthropic's letter was not read for this page.** A copy is said to be on the site of Music Business Worldwide. It did not open for our programs. Its content is taken from press reports.
+- **Anthropic did not get all that it asked for.** Its letter wants the labs to share with each other and the antitrust rules cleared up for that. The bill has a channel to the government only.
+- **The letter is read in a copy.** The news site Music Business Worldwide published it, and the Internet Archive kept it on July 28, 2026. The site itself did not open for our programs.
 - **The part was not hidden.** Five members spoke of it on the floor, and its heading stands in the bill. The page says what is in it.
 - **"Nobody says open source"** is about the spoken debate of December 21 in the House. The Senate passed the bill the day before without a debate that we have read, and what members said elsewhere was not searched.
 - **It is aimed abroad.** The ones who copy have to be in, or run from, China, Russia or another country under an American arms embargo that the Commerce Department names (pages 33 and 34).

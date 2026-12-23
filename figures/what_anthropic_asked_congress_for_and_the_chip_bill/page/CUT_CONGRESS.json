@@ -1,0 +1,29 @@
+{
+ "sha256": "8758bd4e756a8520213b296557684d26fbb5c7c449aa8cc90d6e2e04de7eec11",
+ "document": "Anthropic, letter to Senators Tim Scott and Elizabeth Warren, June 10, 2026, page 1, as the Internet Archive keeps it",
+ "box": [
+  783,
+  4871,
+  3295,
+  5040
+ ],
+ "pad": 51,
+ "page": 1,
+ "words": "Congress should advance measures that",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   13,
+   51,
+   2500,
+   220
+  ]
+ ],
+ "row_words": [
+  "Congress should advance measures that"
+ ],
+ "address": "https://web.archive.org/web/20260728030644/https://www.musicbusinessworldwide.com/files/2026/06/Anthropic-letter.pdf",
+ "page_sha256": "3861b7ac81055bd161927f32b101d02cba6dc868a8ff2820b9feedd668d57113",
+ "how": "Whole words of page 1, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

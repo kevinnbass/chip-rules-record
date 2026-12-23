@@ -1,0 +1,337 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [],
+      "cut": "CUT_CONGRESS",
+      "ground": null,
+      "marks": [],
+      "pieces": [
+       [
+        13,
+        51,
+        2500,
+        220
+       ]
+      ],
+      "says": "Congress should advance measures that",
+      "source": ""
+     },
+     {
+      "beside": [],
+      "cut": "CUT_THREE",
+      "ground": null,
+      "marks": [
+       [
+        3909,
+        48,
+        6345,
+        227
+       ],
+       [
+        58,
+        242,
+        1012,
+        421
+       ],
+       [
+        4386,
+        242,
+        5471,
+        421
+       ]
+      ],
+      "pieces": [
+       [
+        2923,
+        51,
+        5151,
+        220
+       ],
+       [
+        5155,
+        51,
+        6427,
+        220
+       ],
+       [
+        53,
+        245,
+        2301,
+        414
+       ],
+       [
+        2305,
+        245,
+        4377,
+        414
+       ],
+       [
+        4381,
+        245,
+        6476,
+        414
+       ],
+       [
+        53,
+        440,
+        1276,
+        608
+       ]
+      ],
+      "says": "facilitate threat information sharing between US AI labs, close loopholes allowing PRC AI labs to access advanced US chips, and penalize PRC labs responsible for distillation attacks.",
+      "source": ""
+     }
+    ],
+    "label": "Its letter to two senators, June 10, 2026. PRC is China.",
+    "own": {
+     "CUT_CONGRESS": 0.62,
+     "CUT_THREE": 0.98
+    },
+    "scale": 1,
+    "size": 84,
+    "then": []
+   }
+  ],
+  "foot": [
+   "The bill is S. 6088, as passed. A House bill of April 15 had the first and the third",
+   "already. No page shows that the letter brought anything in."
+  ],
+  "foot_size": 72,
+  "found": {
+   "rows": [
+    {
+     "how": "half",
+     "what": "Information sharing",
+     "where": "Only with the government, page 30"
+    },
+    {
+     "how": "something",
+     "what": "Loopholes for chips",
+     "where": "Pages 3 and 16"
+    },
+    {
+     "how": "something",
+     "what": "Penalties",
+     "where": "Pages 30 and 31"
+    }
+   ],
+   "said": "What the chip bill has on it"
+  },
+  "high": 3600,
+  "kind": "papers",
+  "title": [
+   "What Anthropic asked",
+   "Congress for in June"
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1571,
+    257
+   ],
+   "text": "What Anthropic asked"
+  },
+  {
+   "box": [
+    130,
+    291,
+    1466,
+    425
+   ],
+   "text": "Congress for in June"
+  },
+  {
+   "box": [
+    130,
+    3418,
+    1944,
+    3485
+   ],
+   "text": "already. No page shows that the letter brought anything in."
+  },
+  {
+   "box": [
+    130,
+    3324,
+    2565,
+    3392
+   ],
+   "text": "The bill is S. 6088, as passed. A House bill of April 15 had the first and the third"
+  },
+  {
+   "box": [
+    130,
+    2502,
+    1240,
+    2590
+   ],
+   "text": "What the chip bill has on it"
+  },
+  {
+   "box": [
+    130,
+    2667,
+    228,
+    2776
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    290,
+    2690,
+    1196,
+    2785
+   ],
+   "text": "Information sharing"
+  },
+  {
+   "box": [
+    1407,
+    2695,
+    2870,
+    2784
+   ],
+   "text": "Only with the government, page 30"
+  },
+  {
+   "box": [
+    130,
+    2862,
+    228,
+    2975
+   ],
+   "text": "2"
+  },
+  {
+   "box": [
+    290,
+    2886,
+    1196,
+    2981
+   ],
+   "text": "Loopholes for chips"
+  },
+  {
+   "box": [
+    2247,
+    2891,
+    2870,
+    2980
+   ],
+   "text": "Pages 3 and 16"
+  },
+  {
+   "box": [
+    130,
+    3059,
+    228,
+    3170
+   ],
+   "text": "3"
+  },
+  {
+   "box": [
+    290,
+    3082,
+    715,
+    3157
+   ],
+   "text": "Penalties"
+  },
+  {
+   "box": [
+    2188,
+    3087,
+    2870,
+    3176
+   ],
+   "text": "Pages 30 and 31"
+  },
+  {
+   "box": [
+    130,
+    619,
+    2196,
+    694
+   ],
+   "text": "Its letter to two senators, June 10, 2026. PRC is China."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    730,
+    1739,
+    874
+   ],
+   "name": "CUT_CONGRESS"
+  },
+  {
+   "box": [
+    130,
+    897,
+    2380,
+    1102
+   ],
+   "name": "CUT_THREE"
+  },
+  {
+   "box": [
+    130,
+    1125,
+    1444,
+    1330
+   ],
+   "name": "CUT_THREE"
+  },
+  {
+   "box": [
+    130,
+    1353,
+    2400,
+    1558
+   ],
+   "name": "CUT_THREE"
+  },
+  {
+   "box": [
+    130,
+    1581,
+    2228,
+    1786
+   ],
+   "name": "CUT_THREE"
+  },
+  {
+   "box": [
+    130,
+    1809,
+    2250,
+    2014
+   ],
+   "name": "CUT_THREE"
+  },
+  {
+   "box": [
+    130,
+    2037,
+    1396,
+    2241
+   ],
+   "name": "CUT_THREE"
+  }
+ ],
+ "size": 1
+}

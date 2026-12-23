@@ -1,0 +1,68 @@
+{
+ "card": {
+  "title": [
+   "What Anthropic asked",
+   "Congress for in June"
+  ],
+  "foot": [
+   "The bill is S. 6088, as passed. A House bill of April 15 had the first and the third",
+   "already. No page shows that the letter brought anything in."
+  ],
+  "foot_size": 72
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "three_wishes"
+  ],
+  "words": "words",
+  "high": 3600,
+  "found": {
+   "table": "three_wishes",
+   "how": "in_s_6088",
+   "pages": "pages_on_the_card",
+   "said": "What the chip bill has on it",
+   "rows": [
+    [
+     "Information sharing",
+     "Only with the government, page 30"
+    ],
+    [
+     "Loopholes for chips",
+     "Pages 3 and 16"
+    ],
+    [
+     "Penalties",
+     "Pages 30 and 31"
+    ]
+   ]
+  },
+  "blocks": [
+   {
+    "label": "Its letter to two senators, June 10, 2026. PRC is China.",
+    "size": 84,
+    "scale": 1,
+    "scales": {
+     "CUT_CONGRESS": 0.62,
+     "CUT_THREE": 0.98
+    },
+    "cuts": [
+     "CUT_CONGRESS",
+     "CUT_THREE"
+    ]
+   }
+  ],
+  "row_of": {
+   "CUT_CONGRESS": [
+    "quotations",
+    "Q01"
+   ],
+   "CUT_THREE": [
+    "quotations",
+    "Q01"
+   ]
+  }
+ }
+}

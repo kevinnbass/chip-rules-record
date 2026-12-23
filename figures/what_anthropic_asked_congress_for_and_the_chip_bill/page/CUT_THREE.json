@@ -1,0 +1,83 @@
+{
+ "sha256": "cfb1922e4ee0eb4ac4e78f33b4830b26b027b6fa07b69670b67034688dd41382",
+ "document": "Anthropic, letter to Senators Tim Scott and Elizabeth Warren, June 10, 2026, page 1, as the Internet Archive keeps it",
+ "box": [
+  364,
+  4871,
+  6857,
+  5428
+ ],
+ "pad": 51,
+ "page": 1,
+ "words": "facilitate threat information sharing between US AI labs, close loopholes allowing PRC AI labs to access advanced US chips, and penalize PRC labs responsible for distillation attacks.",
+ "marked_words": "information sharing between US AI labs ... close loopholes ... penalize PRC labs",
+ "marks": [
+  [
+   3909,
+   48,
+   6345,
+   227
+  ],
+  [
+   58,
+   242,
+   1012,
+   421
+  ],
+  [
+   4386,
+   242,
+   5471,
+   421
+  ]
+ ],
+ "rows": [
+  [
+   2923,
+   51,
+   5151,
+   220
+  ],
+  [
+   5155,
+   51,
+   6427,
+   220
+  ],
+  [
+   53,
+   245,
+   2301,
+   414
+  ],
+  [
+   2305,
+   245,
+   4377,
+   414
+  ],
+  [
+   4381,
+   245,
+   6476,
+   414
+  ],
+  [
+   53,
+   440,
+   1276,
+   608
+  ]
+ ],
+ "row_words": [
+  "facilitate threat information sharing",
+  "between US AI labs,",
+  "close loopholes allowing PRC AI labs",
+  "to access advanced US chips, and",
+  "penalize PRC labs responsible for",
+  "distillation attacks."
+ ],
+ "address": "https://web.archive.org/web/20260728030644/https://www.musicbusinessworldwide.com/files/2026/06/Anthropic-letter.pdf",
+ "page_sha256": "3861b7ac81055bd161927f32b101d02cba6dc868a8ff2820b9feedd668d57113",
+ "how": "Whole words of page 1, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}
