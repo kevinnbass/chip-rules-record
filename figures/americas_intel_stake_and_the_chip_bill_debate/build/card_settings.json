@@ -1,0 +1,50 @@
+{
+ "card": {
+  "title": [
+   "The House voted on the chip bill.",
+   "America owns about $17.8 billion of Intel.",
+   "In the debate nobody said \"Intel\"."
+  ],
+  "under": "The debate of December 21, 2026, in the Congressional Record",
+  "foot_size": 72,
+  "foot": [
+   "About 301 million shares at the closing price, on paper.",
+   "Another 132 million were in escrow on September 26, not yet America's.",
+   "A day of 4 percent is ordinary for this stock,",
+   "and it had lost more than half since September 24."
+  ]
+ },
+ "picture": {
+  "kind": "heard",
+  "table": "nvidia_18_places",
+  "tables": [
+   "nvidia_18_places",
+   "words_in_the_debate",
+   "shares",
+   "value_of_the_stake"
+  ],
+  "counts": "words_in_the_debate",
+  "shares": "shares",
+  "sums": "value_of_the_stake",
+  "cut": "CUT_SAID",
+  "high": 3300,
+  "across": 6,
+  "said": {
+   "word": "Nvidia",
+   "head": "They said \"Nvidia\" 18 times"
+  },
+  "never": {
+   "word": "Intel",
+   "head": "They never said \"Intel\""
+  },
+  "over": "What America's own shares of Intel were worth",
+  "worth": {
+   "number": "$17.8 billion",
+   "said": "when the House voted, December 21"
+  },
+  "less": {
+   "number": "−$700 million",
+   "said": "a day later"
+  }
+ }
+}

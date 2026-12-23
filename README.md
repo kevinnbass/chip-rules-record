@@ -1,4 +1,4 @@
-# The chip rules and what they cost: the record behind thirty-four figures
+# The chip rules and what they cost: the record behind thirty-five figures
 
 Figures on the U.S. export controls on chips and chipmaking tools, China's controls on minerals, and what each side's rules did, built from public records (the Federal Register, Census Bureau and China Customs statistics, company filings, government reports, published articles), with the records, sources, build scripts and checks to rebuild each figure. `chip-rules-record` is a working name.
 
@@ -11,6 +11,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 - [llms.txt](llms.txt): a short index of this repository
 
 ## Figures
+
+### America owns at least 301 million shares of Intel, and in the House debate on the chip bill nobody brought it up
+
+![The word Nvidia at its 18 places in the House debate on the chip bill, and an empty row for Intel. Under them America's stake in Intel, about $17.8 billion when the House voted and $700 million less the next day](figures/americas_intel_stake_and_the_chip_bill_debate/CARD.png)
+
+In August 2025 the Trump administration took shares for the money that Intel had been awarded, 433 million by the contract. By Intel's report of October 30, 2026 132 million of them are still in escrow and not America's, so at least 301 million are. At the close of December 21, half an hour before the House passed S. 6088, those were worth about $17.8 billion, a day later about $702 million less. The page has the contract, the closing prices, and every place where the debate says "Nvidia", 18 times, and "Intel", never. It does not show that the bill caused the loss: a day of 4 percent is ordinary for this stock.
+
+Folder: [figures/americas_intel_stake_and_the_chip_bill_debate/](figures/americas_intel_stake_and_the_chip_bill_debate/) · [LIMITS](figures/americas_intel_stake_and_the_chip_bill_debate/LIMITS.md)
 
 ### In June Anthropic asked Congress for three things. The chip bill has something on all three.
 

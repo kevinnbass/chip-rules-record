@@ -1,0 +1,589 @@
+{
+ "card": {
+  "across": 6,
+  "foot": [
+   "About 301 million shares at the closing price, on paper.",
+   "Another 132 million were in escrow on September 26, not yet America’s.",
+   "A day of 4 percent is ordinary for this stock,",
+   "and it had lost more than half since September 24."
+  ],
+  "high": 3300,
+  "kind": "heard",
+  "less": {
+   "number": "−$700 million",
+   "said": "a day later"
+  },
+  "never": {
+   "head": "They never said “Intel”",
+   "word": "Intel"
+  },
+  "over": "What America’s own shares of Intel were worth",
+  "print": {
+   "file": "CUT_SAID",
+   "pieces": [
+    [
+     0,
+     0,
+     380,
+     105
+    ],
+    [
+     0,
+     109,
+     348,
+     214
+    ],
+    [
+     0,
+     218,
+     347,
+     323
+    ],
+    [
+     0,
+     327,
+     348,
+     432
+    ],
+    [
+     0,
+     436,
+     427,
+     541
+    ],
+    [
+     0,
+     545,
+     428,
+     650
+    ],
+    [
+     0,
+     654,
+     420,
+     759
+    ],
+    [
+     0,
+     763,
+     347,
+     867
+    ],
+    [
+     0,
+     871,
+     427,
+     975
+    ],
+    [
+     0,
+     979,
+     347,
+     1084
+    ],
+    [
+     0,
+     1088,
+     348,
+     1192
+    ],
+    [
+     0,
+     1196,
+     379,
+     1301
+    ],
+    [
+     0,
+     1305,
+     428,
+     1409
+    ],
+    [
+     0,
+     1413,
+     347,
+     1518
+    ],
+    [
+     0,
+     1522,
+     348,
+     1627
+    ],
+    [
+     0,
+     1631,
+     347,
+     1736
+    ],
+    [
+     0,
+     1740,
+     348,
+     1844
+    ],
+    [
+     0,
+     1848,
+     347,
+     1952
+    ]
+   ],
+   "words": [
+    "Nvidia,",
+    "Nvidia",
+    "Nvidia",
+    "Nvidia",
+    "Nvidia’s",
+    "Nvidia’s",
+    "NVIDIA",
+    "Nvidia",
+    "Nvidia’s",
+    "Nvidia",
+    "Nvidia",
+    "Nvidia.",
+    "Nvidia’s",
+    "Nvidia",
+    "Nvidia",
+    "Nvidia",
+    "Nvidia",
+    "Nvidia"
+   ]
+  },
+  "said": {
+   "head": "They said “Nvidia” 18 times",
+   "times": 18,
+   "word": "Nvidia"
+  },
+  "title": [
+   "The House voted on the chip bill.",
+   "America owns about $17.8 billion of Intel.",
+   "In the debate nobody said “Intel”."
+  ],
+  "under": "The debate of December 21, 2026, in the Congressional Record",
+  "worth": {
+   "number": "$17.8 billion",
+   "said": "when the House voted, December 21"
+  }
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2218,
+    257
+   ],
+   "text": "The House voted on the chip bill."
+  },
+  {
+   "box": [
+    130,
+    291,
+    2738,
+    424
+   ],
+   "text": "America owns about $17.8 billion of Intel."
+  },
+  {
+   "box": [
+    130,
+    458,
+    2241,
+    590
+   ],
+   "text": "In the debate nobody said “Intel”."
+  },
+  {
+   "box": [
+    130,
+    638,
+    2851,
+    732
+   ],
+   "text": "The debate of December 21, 2026, in the Congressional Record"
+  },
+  {
+   "box": [
+    130,
+    3117,
+    1698,
+    3185
+   ],
+   "text": "and it had lost more than half since September 24."
+  },
+  {
+   "box": [
+    130,
+    3024,
+    1483,
+    3091
+   ],
+   "text": "A day of 4 percent is ordinary for this stock,"
+  },
+  {
+   "box": [
+    130,
+    2930,
+    2353,
+    2998
+   ],
+   "text": "Another 132 million were in escrow on September 26, not yet America’s."
+  },
+  {
+   "box": [
+    130,
+    2836,
+    1822,
+    2904
+   ],
+   "text": "About 301 million shares at the closing price, on paper."
+  },
+  {
+   "box": [
+    130,
+    819,
+    1473,
+    922
+   ],
+   "text": "They said “Nvidia” 18 times"
+  },
+  {
+   "box": [
+    130,
+    1496,
+    1248,
+    1598
+   ],
+   "text": "They never said “Intel”"
+  },
+  {
+   "box": [
+    130,
+    2232,
+    2033,
+    2299
+   ],
+   "text": "What America’s own shares of Intel were worth"
+  },
+  {
+   "box": [
+    126,
+    2354,
+    1276,
+    2527
+   ],
+   "text": "$17.8 billion"
+  },
+  {
+   "box": [
+    130,
+    2559,
+    1408,
+    2629
+   ],
+   "text": "when the House voted, December 21"
+  },
+  {
+   "box": [
+    1578,
+    2354,
+    2846,
+    2527
+   ],
+   "text": "−$700 million"
+  },
+  {
+   "box": [
+    1582,
+    2560,
+    1940,
+    2634
+   ],
+   "text": "a day later"
+  }
+ ],
+ "marks": [
+  {
+   "at": [
+    161,
+    954,
+    541,
+    1059
+   ],
+   "box": [
+    130,
+    940,
+    572,
+    1074
+   ],
+   "name": "said"
+  },
+  {
+   "at": [
+    637,
+    954,
+    985,
+    1059
+   ],
+   "box": [
+    590,
+    940,
+    1032,
+    1074
+   ],
+   "name": "said"
+  },
+  {
+   "at": [
+    1096,
+    954,
+    1443,
+    1059
+   ],
+   "box": [
+    1049,
+    940,
+    1491,
+    1074
+   ],
+   "name": "said"
+  },
+  {
+   "at": [
+    1556,
+    954,
+    1904,
+    1059
+   ],
+   "box": [
+    1509,
+    940,
+    1951,
+    1074
+   ],
+   "name": "said"
+  },
+  {
+   "at": [
+    1976,
+    954,
+    2403,
+    1059
+   ],
+   "box": [
+    1969,
+    940,
+    2411,
+    1074
+   ],
+   "name": "said"
+  },
+  {
+   "at": [
+    2435,
+    954,
+    2863,
+    1059
+   ],
+   "box": [
+    2428,
+    940,
+    2870,
+    1074
+   ],
+   "name": "said"
+  },
+  {
+   "at": [
+    141,
+    1106,
+    561,
+    1211
+   ],
+   "box": [
+    130,
+    1092,
+    572,
+    1226
+   ],
+   "name": "said"
+  },
+  {
+   "at": [
+    637,
+    1107,
+    984,
+    1211
+   ],
+   "box": [
+    590,
+    1092,
+    1032,
+    1226
+   ],
+   "name": "said"
+  },
+  {
+   "at": [
+    1056,
+    1107,
+    1483,
+    1211
+   ],
+   "box": [
+    1049,
+    1092,
+    1491,
+    1226
+   ],
+   "name": "said"
+  },
+  {
+   "at": [
+    1556,
+    1106,
+    1903,
+    1211
+   ],
+   "box": [
+    1509,
+    1092,
+    1951,
+    1226
+   ],
+   "name": "said"
+  },
+  {
+   "at": [
+    2016,
+    1107,
+    2364,
+    1211
+   ],
+   "box": [
+    1969,
+    1092,
+    2411,
+    1226
+   ],
+   "name": "said"
+  },
+  {
+   "at": [
+    2459,
+    1106,
+    2838,
+    1211
+   ],
+   "box": [
+    2428,
+    1092,
+    2870,
+    1226
+   ],
+   "name": "said"
+  },
+  {
+   "at": [
+    137,
+    1259,
+    565,
+    1363
+   ],
+   "box": [
+    130,
+    1244,
+    572,
+    1378
+   ],
+   "name": "said"
+  },
+  {
+   "at": [
+    637,
+    1258,
+    984,
+    1363
+   ],
+   "box": [
+    590,
+    1244,
+    1032,
+    1378
+   ],
+   "name": "said"
+  },
+  {
+   "at": [
+    1096,
+    1258,
+    1444,
+    1363
+   ],
+   "box": [
+    1049,
+    1244,
+    1491,
+    1378
+   ],
+   "name": "said"
+  },
+  {
+   "at": [
+    1556,
+    1258,
+    1903,
+    1363
+   ],
+   "box": [
+    1509,
+    1244,
+    1951,
+    1378
+   ],
+   "name": "said"
+  },
+  {
+   "at": [
+    2016,
+    1259,
+    2364,
+    1363
+   ],
+   "box": [
+    1969,
+    1244,
+    2411,
+    1378
+   ],
+   "name": "said"
+  },
+  {
+   "at": [
+    2475,
+    1259,
+    2822,
+    1363
+   ],
+   "box": [
+    2428,
+    1244,
+    2870,
+    1378
+   ],
+   "name": "said"
+  },
+  {
+   "box": [
+    130,
+    1616,
+    2870,
+    2054
+   ],
+   "name": "never said"
+  }
+ ],
+ "size": 1
+}

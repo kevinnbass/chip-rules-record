@@ -1,0 +1,14 @@
+source_id	what	address	sha256	file
+S1	Congressional Record, December 21, 2026, House, the debate on S. 6088, pages H8129 to H8134	https://www.govinfo.gov/content/pkg/CREC-2026-12-21/pdf/CREC-2026-12-21.pdf	24450f4afda0e294160ba87ab01e7addbc01137c402aed02ad5528cd2f9436aa	
+S2	Clerk of the House, roll call 382, December 21, 2026	https://clerk.house.gov/evs/2026/roll382.xml	4780cc380d5347cdab94895bb7516e396e3bf51933435df771b1dc7e4373fe1c	data/roll382.xml
+S3	Status file of S. 6088, Government Publishing Office	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml	9bc5423a02956b2014b5837ff4bf55d2c33220297b7311b1140f856245126205	
+S4	Intel, quarterly report (10-Q) for the quarter that ended on September 26, 2026, note 4	https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm	3020b2cf04f944746bc1ef427b31c881115dda51ef177553e75fe00b91aac45c	
+S5	Warrant and Common Stock Agreement of Intel and the Department of Commerce, August 22, 2025, section 4.4	https://www.sec.gov/Archives/edgar/data/50863/000005086325000129/a08222025formex101stockand.htm	78e3fe9d01d34462c34ae25da12e6cf53b35cec90eac3024b468a27579c0fc32	
+S6	Intel, news release of August 22, 2025	https://www.sec.gov/Archives/edgar/data/50863/000005086325000129/a08222025form8-kex991.htm	31e86e6539e7f5ae3dec9ea0a822f5c97e899c4e95ccf690753b43840bc20eff	
+S7	Yahoo Finance, closing prices of Intel, June 23 to December 22, 2026, and of seven chip stocks and their index for December 21 and 22	https://finance.yahoo.com/quote/INTC/history/	85d41424fa66c4f76cf6c702b161320d30f0210d64e12a2087e60d85f0bba0d0	
+S8	CNBC, quote of Intel, last close $56.87, down 2.33	https://www.cnbc.com/quotes/INTC	7df79a92b2279019f25df6d7e1139b8bb3293217558cc10fb09258eaec0162e7	
+S9	Latin Times, December 22, 2026	https://www.latintimes.com/intel-china-crescent-island-ai-chips-603265	ce21192f01109b5fe781ed8cedd4a75fa1cca5972cd7537d30367c815b2d5149	
+S10	Stocktwits, December 22, 2026, on the interview of President Trump with the Wall Street Journal	https://finance.yahoo.com/technology/ai/articles/trump-reportedly-says-chip-export-022745305.html	708f7bb35289cdaa0533a389d929135bc17d0fbc168933b8c7bdc97a3a9b28f7	
+S11	Investing.com, December 22, 2026, on the same interview	https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html	e8d6772950ff0437618d4735b8a272a7ec2f9d36f0201ec521f02bd7b25cd429	
+S12	24/7 Wall St., December 22, 2026	https://finance.yahoo.com/markets/stocks/articles/intel-slides-6-congress-sends-150654001.html	b59df56adc07b8f0fd8d92751fea6b8b8c678b14a5ba252fff7c0981992ccb7b	
+S13	24/7 Wall St., October 30, 2026	https://247wallst.com/investing/2026/10/30/trumps-commerce-departments-intel-stake-fell-by-more-than-10-billion-in-a-day-as-stock-craters/	a72bc2a9ca315aa4235b9347dcda6865b067c2f22ebe93377673ca3e475bac6d	

@@ -1,0 +1,337 @@
+{
+ "sha256": "d1fb3cee180bd6abfd2807b9d4a56844fdfbdd4a1f5ef736c6d0f0f0741a7dd3",
+ "document": "Congressional Record, House, December 21, 2026, the debate on S. 6088",
+ "page": 63,
+ "rows": [
+  [
+   0,
+   0,
+   380,
+   105
+  ],
+  [
+   0,
+   109,
+   348,
+   214
+  ],
+  [
+   0,
+   218,
+   347,
+   323
+  ],
+  [
+   0,
+   327,
+   348,
+   432
+  ],
+  [
+   0,
+   436,
+   427,
+   541
+  ],
+  [
+   0,
+   545,
+   428,
+   650
+  ],
+  [
+   0,
+   654,
+   420,
+   759
+  ],
+  [
+   0,
+   763,
+   347,
+   867
+  ],
+  [
+   0,
+   871,
+   427,
+   975
+  ],
+  [
+   0,
+   979,
+   347,
+   1084
+  ],
+  [
+   0,
+   1088,
+   348,
+   1192
+  ],
+  [
+   0,
+   1196,
+   379,
+   1301
+  ],
+  [
+   0,
+   1305,
+   428,
+   1409
+  ],
+  [
+   0,
+   1413,
+   347,
+   1518
+  ],
+  [
+   0,
+   1522,
+   348,
+   1627
+  ],
+  [
+   0,
+   1631,
+   347,
+   1736
+  ],
+  [
+   0,
+   1740,
+   348,
+   1844
+  ],
+  [
+   0,
+   1848,
+   347,
+   1952
+  ]
+ ],
+ "places": [
+  {
+   "page": "H8129",
+   "pdf_page": 63,
+   "box": [
+    4308,
+    5827,
+    4688,
+    5932
+   ],
+   "word": "Nvidia,",
+   "words": "undermine American businesses. Whether it is Anthropic, Nvidia, OpenAI, or any other ones, I thank"
+  },
+  {
+   "page": "H8129",
+   "pdf_page": 63,
+   "box": [
+    5105,
+    6079,
+    5453,
+    6184
+   ],
+   "word": "Nvidia",
+   "words": "won’t do the job, Congress must. The Nvidia scandal highlights the ur- gent need for"
+  },
+  {
+   "page": "H8129",
+   "pdf_page": 63,
+   "box": [
+    6464,
+    6187,
+    6811,
+    6292
+   ],
+   "word": "Nvidia",
+   "words": "ur- gent need for Congress to act. Nvidia CEO Jensen Huang’s testimony to the Foreign"
+  },
+  {
+   "page": "H8129",
+   "pdf_page": 63,
+   "box": [
+    6464,
+    7226,
+    6812,
+    7331
+   ],
+   "word": "Nvidia",
+   "words": "for sale. b 1110 The administration solicited Nvidia for a donation to Trump’s ballroom, and"
+  },
+  {
+   "page": "H8129",
+   "pdf_page": 63,
+   "box": [
+    6384,
+    7658,
+    6811,
+    7763
+   ],
+   "word": "Nvidia’s",
+   "words": "the adminis- tration authorized the sale of Nvidia’s H200 chips to China. Donald Trump per-"
+  },
+  {
+   "page": "H8129",
+   "pdf_page": 63,
+   "box": [
+    5167,
+    7982,
+    5595,
+    8087
+   ],
+   "word": "Nvidia’s",
+   "words": "to skim off 25 per- cent of Nvidia’s revenue from H200 chip sales in China."
+  },
+  {
+   "page": "H8131",
+   "pdf_page": 65,
+   "box": [
+    3938,
+    3679,
+    4358,
+    3784
+   ],
+   "word": "NVIDIA",
+   "words": "ago, I began inves- tigating how advanced NVIDIA chips were reaching China illegally. Last week,"
+  },
+  {
+   "page": "H8131",
+   "pdf_page": 65,
+   "box": [
+    4340,
+    8297,
+    4687,
+    8401
+   ],
+   "word": "Nvidia",
+   "words": "best technology. Public reports show that smuggled Nvidia chips are used to advance the CCP’s"
+  },
+  {
+   "page": "H8132",
+   "pdf_page": 66,
+   "box": [
+    836,
+    8621,
+    1263,
+    8725
+   ],
+   "word": "Nvidia’s",
+   "words": "chips are the engine of that race. Nvidia’s CEO Jensen Huang had an affair with"
+  },
+  {
+   "page": "H8132",
+   "pdf_page": 66,
+   "box": [
+    2753,
+    770,
+    3100,
+    875
+   ],
+   "word": "Nvidia",
+   "words": "China. Secretary Lutnick’s response was ‘‘smuggling happens.’’ Nvidia committed $25 million to President Trump’s ballroom."
+  },
+  {
+   "page": "H8132",
+   "pdf_page": 66,
+   "box": [
+    3194,
+    1193,
+    3542,
+    1297
+   ],
+   "word": "Nvidia",
+   "words": "tration announced it would allow more advanced Nvidia chips to be sold to China. The"
+  },
+  {
+   "page": "H8132",
+   "pdf_page": 66,
+   "box": [
+    4037,
+    4008,
+    4416,
+    4113
+   ],
+   "word": "Nvidia.",
+   "words": "is at risk. Look no further than Nvidia. This month, Jensen Huang admitted to Congress:"
+  },
+  {
+   "page": "H8132",
+   "pdf_page": 66,
+   "box": [
+    4260,
+    4733,
+    4688,
+    4837
+   ],
+   "word": "Nvidia’s",
+   "words": "a $2.5 billion scheme diverting servers with Nvidia’s most powerful chips to China—includ- ing to"
+  },
+  {
+   "page": "H8132",
+   "pdf_page": 66,
+   "box": [
+    2753,
+    6302,
+    3100,
+    6407
+   ],
+   "word": "Nvidia",
+   "words": "Beijing arms itself with American sil- icon. Nvidia redesigned chips for China, lobbied to weaken"
+  },
+  {
+   "page": "H8132",
+   "pdf_page": 66,
+   "box": [
+    3408,
+    7045,
+    3756,
+    7150
+   ],
+   "word": "Nvidia",
+   "words": "BIS more than a year ago, yet Nvidia is profiting from the arsenal of our"
+  },
+  {
+   "page": "H8132",
+   "pdf_page": 66,
+   "box": [
+    4781,
+    5018,
+    5128,
+    5123
+   ],
+   "word": "Nvidia",
+   "words": "M C CAUL. The recent diversion of Nvidia Blackwell chips to China dem- onstrates that"
+  },
+  {
+   "page": "H8132",
+   "pdf_page": 66,
+   "box": [
+    5439,
+    5441,
+    5787,
+    5545
+   ],
+   "word": "Nvidia",
+   "words": "the AI arms race. It took an Nvidia scandal to wake up the American people,"
+  },
+  {
+   "page": "H8132",
+   "pdf_page": 66,
+   "box": [
+    6236,
+    8621,
+    6583,
+    8725
+   ],
+   "word": "Nvidia",
+   "words": "of self-inflicted sabotage. The recent scandals with Nvidia and its CEO show that we must"
+  }
+ ],
+ "marks": [],
+ "address": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/pdf/CREC-2026-12-21.pdf",
+ "page_sha256": "24450f4afda0e294160ba87ab01e7addbc01137c402aed02ad5528cd2f9436aa",
+ "how": "Every place of the word in the debate, cut out of the pages of the PDF at 864 dots an inch, one under the other, nothing set anew."
+}
