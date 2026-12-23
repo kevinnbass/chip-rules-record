@@ -1,0 +1,20 @@
+id	source_id	place	words
+Q1	S4	front page	Instant, irreversible hardware destruction upon tampering attempts.
+Q2	S4	front page	Designed for large-scale implementation across GPU arrays and custom hardware configurations.
+Q3	S4	front page	SquibSink is designed with comprehensive safety protocols for routine handling, installation, and transport.
+Q4	S5	abstract	This talk argues physical destruction provides stronger guarantees than other methods
+Q7	S5	table of the tests, last result	GPU pulverized
+Q8	S5	acknowledgment	The author would like to acknowledge the financial support of the Survival and Flourishing Fund, Good Forever Foundation
+Q9	S5	conclusion	It is particularly relevant in the context of emerging AI safety and governance frameworks such as FlexHEG
+Q10	S6	on Mehmet Sencan	This hardware could encode laws restricting certain usages of AI or requiring use of safety best-practices
+Q11	S6	on Mehmet Sencan	if the hardware itself could check usage against policies, and disable itself in the event of a violation
+Q12	S7	the question	You list a series of AI priorities on your website, and one of them is having a kill switch. What does that look like?
+Q13	S7	the answer	But a kill switch that's well done is more like a dead man's switch. It's something that keeps the system, the data center or whatnot, alive as long as some criteria are met.
+Q14	S8	on secure enclaves	should expect some kind of signed tokens
+Q15	S8	on secure enclaves	turn off the rest of the, rest of the graphics card or TPU
+Q16	S9	page 33	making the license requirement effectively a remote off-switch
+Q17	S9	page 35	In this sense a baseline ruleset could be thought of as a "bill of rights" that guarantees that some forms of computation are always irrevocably allowed.
+Q18	S10	third paragraph	NVIDIA GPUs do not and should not have kill switches and backdoors.
+Q19	S11	on tamper response	Atlas identified the need for tamper-response systems to protect AI hardware, and made the case to
+Q20	S12	Global Off-Switches	There is certainly a potential for off-switches to be abused by bad actors, and naturally measures would have to be taken to guard against such abuse.
+Q21	S3	third paragraph	The Series A round was led by Jaan Tallinn

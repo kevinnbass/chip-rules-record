@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### The man who led Anthropic's first funding round gave $1.2 million to a company that blows up AI chips
+
+![Four stills of the company's own video of a graphics card with a bang and a flash, the words "GPU pulverized" from its list of tests, and two payments on Jaan Tallinn's list of donations, $1,229,000 together](figures/the_ai_chip_that_blows_itself_up/CARD.png)
+
+Earendil makes a system that destroys an AI chip when somebody breaks in. Jaan Tallinn's own list of donations has two payments to it in January 2025. The page has them, seven more for locks on AI chips ($3,569,000 together), what such a chip is meant to do, Tallinn's words on a kill switch that is "more like a dead man's switch", and what Nvidia wrote on the same day. Nothing on the page says how the charge is built, and the money is Tallinn's, not Anthropic's.
+
+Folder: [figures/the_ai_chip_that_blows_itself_up/](figures/the_ai_chip_that_blows_itself_up/) · [LIMITS](figures/the_ai_chip_that_blows_itself_up/LIMITS.md)
+
 ### If President Trump vetoes the chip bill on New Year's Day, the Senate has 15 minutes on its calendar to overrule him. If he does nothing, it becomes law on January 2.
 
 ![A veto on New Year's Day leaves the Senate 15 minutes. A calendar from December 21 to January 3, ten days filled, the tenth is January 1. If he does nothing, it is law on January 2. If he vetoes it on day ten, the Senate's last planned meeting is fifteen minutes long, from 11:45 AM until this Congress ends at noon. Below, two bills that he vetoed on day ten, the defense bill of 2020 and the Epstein bill of 2026, and a housing bill that became law in July without his signature.](figures/the_chip_bill_and_the_ten_days/CARD.png)

@@ -1,0 +1,8 @@
+$1.2 million for a company that blows up AI chips
+From Jaan Tallinn, who led Anthropic’s first funding round. A small charge inside, so the chip is gone when somebody breaks in.
+4 pictures: From the company’s own video, at 1.0, 1.2, 1.5 and 1.9 seconds (earendil.ai).
+One result in the list of its tests: “GPU pulverized”
+Tallinn’s own list of donations, $1,229,000 together: 2025-01-09 SFC USD 682,000 $682k Earendil, LLC; 2025-01-09 SFC USD 547,000 $547k Earendil, LLC.
+Tallinn led Anthropic’s first funding round in May 2021. The money is Tallinn’s, not Anthropic’s. The charge is
+there for somebody who opens the chip. Earendil says that it’s safe to handle and to ship. The list gives the two
+payments as general support for two projects, Security Layers and Standards Infrastructure.

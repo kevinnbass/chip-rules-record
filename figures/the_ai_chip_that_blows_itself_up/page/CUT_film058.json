@@ -1,0 +1,10 @@
+{
+ "sha256": "41833c081daca2bf9bfbca1d8ca0f487786c78c52048d21b02bb4c004ea48db6",
+ "document": "Earendil, video on the front page",
+ "picture": 58,
+ "second": 1.9,
+ "address": "https://earendil.ai/SecureSinkLowRes.mp4",
+ "page_sha256": "5a8ac4c7c7e8c1ad75cfa38a9cd136a97b90a819e9e81dc88154b92a37b93a29",
+ "seen": "2026-12-23",
+ "how": "one whole picture of the film, taken with ffmpeg, unchanged"
+}

@@ -1,0 +1,35 @@
+{
+ "sha256": "ee676f815d7998934334c57568a4d5bb57ebd1bb741c032baf784c69e0825847",
+ "document": "Jaan Tallinn's list of donations",
+ "box": [
+  110,
+  98,
+  3142,
+  191
+ ],
+ "words": "2025-01-09 SFC USD 682,000 $682k Earendil, LLC",
+ "marked_words": "Earendil, LLC",
+ "marks": [
+  [
+   2452,
+   2,
+   3004,
+   90
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3032,
+   93
+  ]
+ ],
+ "row_words": [
+  "2025-01-09 SFC USD 682,000 $682k Earendil, LLC"
+ ],
+ "address": "https://jaan.online/philanthropy/donations.html",
+ "page_sha256": "7f501a54576d66b8cd4366fb72a88122153b8617972890aa9bb15fdfb8bef30a",
+ "seen": "2026-12-23T13:32:02Z",
+ "how": "one row of the table"
+}

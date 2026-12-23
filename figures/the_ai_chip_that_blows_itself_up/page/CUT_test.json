@@ -1,0 +1,35 @@
+{
+ "sha256": "93b1bb039cc0e0416e7f3370723f91a2dea4ed2352cc648e89c799d77b490baa",
+ "document": "Security BSides Las Vegas, August 5, 2025",
+ "box": [
+  135,
+  154,
+  985,
+  259
+ ],
+ "words": "GPU pulverized",
+ "marked_words": "GPU pulverized",
+ "marks": [
+  [
+   33,
+   2,
+   816,
+   102
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   850,
+   105
+  ]
+ ],
+ "row_words": [
+  "GPU pulverized"
+ ],
+ "address": "https://pretalx.com/security-bsides-las-vegas-2025/talk/NV9MUC/",
+ "page_sha256": "a33f3d464952e1d0f1ff918b3ffff85ef49117703181d5f8ae98a8932c4d2f15",
+ "seen": "2026-12-23T13:34:43Z",
+ "how": "one cell of the table of the tests"
+}

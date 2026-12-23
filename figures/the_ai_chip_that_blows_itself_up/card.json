@@ -1,0 +1,284 @@
+{
+ "card": {
+  "cell": {
+   "address": "https://pretalx.com/security-bsides-las-vegas-2025/talk/NV9MUC/",
+   "cut": "CUT_test",
+   "label": [
+    "One result in the list",
+    "of its tests:"
+   ],
+   "marks": [
+    [
+     33,
+     2,
+     816,
+     102
+    ]
+   ],
+   "rows": [
+    [
+     0,
+     0,
+     850,
+     105
+    ]
+   ],
+   "says": "GPU pulverized"
+  },
+  "film": "From the company’s own video, at 1.0, 1.2, 1.5 and 1.9 seconds (earendil.ai)",
+  "foot": [
+   "Tallinn led Anthropic’s first funding round in May 2021. The money is Tallinn’s, not Anthropic’s. The charge is",
+   "there for somebody who opens the chip. Earendil says that it’s safe to handle and to ship. The list gives the two",
+   "payments as general support for two projects, Security Layers and Standards Infrastructure."
+  ],
+  "foot_size": 56,
+  "high": 3620,
+  "kind": "blast",
+  "list": {
+   "label": "Tallinn’s own list of donations, $1,229,000 together:",
+   "lines": [
+    {
+     "address": "https://jaan.online/philanthropy/donations.html",
+     "cut": "CUT_don682",
+     "marks": [
+      [
+       2452,
+       2,
+       3004,
+       90
+      ]
+     ],
+     "rows": [
+      [
+       0,
+       0,
+       3032,
+       93
+      ]
+     ],
+     "says": "2025-01-09 SFC USD 682,000 $682k Earendil, LLC"
+    },
+    {
+     "address": "https://jaan.online/philanthropy/donations.html",
+     "cut": "CUT_don547",
+     "marks": [
+      [
+       2452,
+       2,
+       3004,
+       90
+      ]
+     ],
+     "rows": [
+      [
+       0,
+       0,
+       3032,
+       93
+      ]
+     ],
+     "says": "2025-01-09 SFC USD 547,000 $547k Earendil, LLC"
+    }
+   ]
+  },
+  "stills": [
+   {
+    "address": "https://earendil.ai/SecureSinkLowRes.mp4",
+    "cut": "CUT_film031",
+    "second": 1.0
+   },
+   {
+    "address": "https://earendil.ai/SecureSinkLowRes.mp4",
+    "cut": "CUT_film037",
+    "second": 1.2
+   },
+   {
+    "address": "https://earendil.ai/SecureSinkLowRes.mp4",
+    "cut": "CUT_film046",
+    "second": 1.5
+   },
+   {
+    "address": "https://earendil.ai/SecureSinkLowRes.mp4",
+    "cut": "CUT_film058",
+    "second": 1.9
+   }
+  ],
+  "title": [
+   "$1.2 million for a company",
+   "that blows up AI chips"
+  ],
+  "title_size": 180,
+  "under": "",
+  "under_": [
+   "From Jaan Tallinn, who led Anthropic’s first funding round.",
+   "A small charge inside, so the chip is gone when somebody breaks in."
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2279,
+    313
+   ],
+   "text": "$1.2 million for a company"
+  },
+  {
+   "box": [
+    130,
+    347,
+    1955,
+    516
+   ],
+   "text": "that blows up AI chips"
+  },
+  {
+   "box": [
+    130,
+    3451,
+    2348,
+    3505
+   ],
+   "text": "payments as general support for two projects, Security Layers and Standards Infrastructure."
+  },
+  {
+   "box": [
+    130,
+    3371,
+    2804,
+    3425
+   ],
+   "text": "there for somebody who opens the chip. Earendil says that it’s safe to handle and to ship. The list gives the two"
+  },
+  {
+   "box": [
+    130,
+    3291,
+    2709,
+    3345
+   ],
+   "text": "Tallinn led Anthropic’s first funding round in May 2021. The money is Tallinn’s, not Anthropic’s. The charge is"
+  },
+  {
+   "box": [
+    130,
+    569,
+    2022,
+    640
+   ],
+   "text": "From Jaan Tallinn, who led Anthropic’s first funding round."
+  },
+  {
+   "box": [
+    130,
+    669,
+    2384,
+    740
+   ],
+   "text": "A small charge inside, so the chip is gone when somebody breaks in."
+  },
+  {
+   "box": [
+    130,
+    2364,
+    2042,
+    2422
+   ],
+   "text": "From the company’s own video, at 1.0, 1.2, 1.5 and 1.9 seconds (earendil.ai)"
+  },
+  {
+   "box": [
+    130,
+    2521,
+    825,
+    2578
+   ],
+   "text": "One result in the list"
+  },
+  {
+   "box": [
+    130,
+    2619,
+    517,
+    2675
+   ],
+   "text": "of its tests:"
+  },
+  {
+   "box": [
+    130,
+    2766,
+    1919,
+    2845
+   ],
+   "text": "Tallinn’s own list of donations, $1,229,000 together:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    780,
+    1488,
+    1545
+   ],
+   "name": "picture 1"
+  },
+  {
+   "box": [
+    1512,
+    780,
+    2870,
+    1545
+   ],
+   "name": "picture 2"
+  },
+  {
+   "box": [
+    130,
+    1569,
+    1488,
+    2334
+   ],
+   "name": "picture 3"
+  },
+  {
+   "box": [
+    1512,
+    1569,
+    2870,
+    2334
+   ],
+   "name": "picture 4"
+  },
+  {
+   "box": [
+    1512,
+    2502,
+    2870,
+    2695
+   ],
+   "name": "the cell"
+  },
+  {
+   "box": [
+    130,
+    2869,
+    2870,
+    2983
+   ],
+   "name": "line 1 of the list"
+  },
+  {
+   "box": [
+    130,
+    2991,
+    2870,
+    3105
+   ],
+   "name": "line 2 of the list"
+  }
+ ],
+ "size": 1
+}
