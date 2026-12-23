@@ -1,0 +1,62 @@
+{
+ "card": {
+  "title": [
+   "After a deal, America's new AI chips",
+   "would need a “continue” from China,",
+   "and China's one from America"
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "It's a plan and no law, for new data centers, and only after a deal. It goes both ways, today's chips have no such",
+   "switch, and no bill in Congress asks for this plan. The group doesn't ask for new export controls, it wants the old",
+   "ones enforced or repealed. Daniel Kokotajlo, who runs it, calls it “the least bad plan” they know of."
+  ]
+ },
+ "picture": {
+  "kind": "both_ways",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3300,
+  "title_size": 160,
+  "said_under": [
+   "That's the plan of the group behind AI 2027, published in July 2026"
+  ],
+  "word": "“continue”",
+  "sends": "has to send",
+  "colors": {
+   "China": "#b04130",
+   "America": "#275a82"
+  },
+  "wires": [
+   {
+    "from": "China",
+    "owner": "America",
+    "says": [
+     "America's new chips",
+     "in Mongolia"
+    ]
+   },
+   {
+    "from": "America",
+    "owner": "China",
+    "says": [
+     "China's new chips",
+     "in Canada"
+    ]
+   }
+  ],
+  "prints": [
+   {
+    "head": "When the messages stop, in the plan's own story:",
+    "cut": "CUT_chips"
+   },
+   {
+    "head": "To prepare for it, what America should do “as soon as possible”:",
+    "cut": "CUT_controls"
+   }
+  ]
+ }
+}

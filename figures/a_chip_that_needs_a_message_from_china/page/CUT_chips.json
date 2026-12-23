@@ -1,0 +1,71 @@
+{
+ "sha256": "dacde04c2451c35778691a6f48f328829e5acd64e8db0bf60417b048cfed6be2",
+ "document": "AI Futures Project, AI 2040: Plan A, chapter 2034, Deal Dissolution",
+ "box": [
+  62,
+  79,
+  4379,
+  889
+ ],
+ "words": "So the datacenters get destroyed. Fast. The chips in the new transparent training datacenters were designed to require regular messages of “continue” from each of the great powers in the Consortium. Now that Plan A has broken down, these chips become bricks.",
+ "marked_words": [
+  "regular messages of “continue”",
+  "these chips become bricks."
+ ],
+ "marks": [
+  [
+   2720,
+   218,
+   3892,
+   367
+  ],
+  [
+   7,
+   435,
+   701,
+   583
+  ],
+  [
+   1821,
+   658,
+   3402,
+   807
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4317,
+   154
+  ],
+  [
+   0,
+   216,
+   3929,
+   370
+  ],
+  [
+   0,
+   433,
+   4094,
+   586
+  ],
+  [
+   0,
+   656,
+   3448,
+   810
+  ]
+ ],
+ "row_words": [
+  "So the datacenters get destroyed. Fast. The chips in the new transparent",
+  "training datacenters were designed to require regular messages of",
+  "“continue” from each of the great powers in the Consortium. Now",
+  "that Plan A has broken down, these chips become bricks."
+ ],
+ "address": "https://ai-2040.com/",
+ "page_sha256": "e66a119f0818cb8c44613b3e997419eca76319e9bf8371788d7d4f8ef4154be9",
+ "seen": "2026-12-23T15:01:59Z",
+ "how": "pieces of the plan's own page, its saved bytes in a browser with the site's own scripts, Plan A and the timeline opened as a reader does, nothing set anew"
+}

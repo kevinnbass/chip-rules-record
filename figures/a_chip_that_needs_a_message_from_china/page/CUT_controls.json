@@ -1,0 +1,62 @@
+{
+ "sha256": "6d03e92a147ed43a3da76aee8d38b9d6ca2467e33053f8134dd5ee5b24a2fc0b",
+ "document": "AI Futures Project, AI 2040, summary of Plan A",
+ "box": [
+  61,
+  80,
+  3614,
+  886
+ ],
+ "words": "Enforce export controls: Existing US export controls are poorly enforced; a third of Chinese compute is acquired via smuggling. Smuggled chips make agreements like Plan A more difficult to enforce because they are hard to trace.",
+ "marked_words": "Smuggled chips make agreements like Plan A more difficult to enforce because they are hard to trace.",
+ "marks": [
+  [
+   911,
+   440,
+   3505,
+   589
+  ],
+  [
+   7,
+   656,
+   3469,
+   803
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3474,
+   152
+  ],
+  [
+   0,
+   214,
+   3404,
+   368
+  ],
+  [
+   0,
+   438,
+   3553,
+   592
+  ],
+  [
+   0,
+   654,
+   3517,
+   806
+  ]
+ ],
+ "row_words": [
+  "Enforce export controls: Existing US export controls are",
+  "poorly enforced; a third of Chinese compute is acquired",
+  "via smuggling. Smuggled chips make agreements like Plan",
+  "A more difficult to enforce because they are hard to trace."
+ ],
+ "address": "https://ai-2040.com/summary",
+ "page_sha256": "b4634c263ae7977ffc11240ea20b5ae0db27deb3dba89ec58fe5abc71738cf7b",
+ "seen": "2026-12-23T15:01:19Z",
+ "how": "pieces of the saved page, the site's own type, nothing set anew"
+}

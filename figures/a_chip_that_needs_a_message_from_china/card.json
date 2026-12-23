@@ -1,0 +1,436 @@
+{
+ "card": {
+  "colors": {
+   "America": "#275a82",
+   "China": "#b04130"
+  },
+  "foot": [
+   "It’s a plan and no law, for new data centers, and only after a deal. It goes both ways, today’s chips have no such",
+   "switch, and no bill in Congress asks for this plan. The group doesn’t ask for new export controls, it wants the old",
+   "ones enforced or repealed. Daniel Kokotajlo, who runs it, calls it “the least bad plan” they know of."
+  ],
+  "foot_size": 56,
+  "high": 3300,
+  "kind": "both_ways",
+  "prints": [
+   {
+    "address": "https://ai-2040.com/",
+    "cut": "CUT_chips",
+    "head": "When the messages stop, in the plan’s own story:",
+    "marks": [
+     [
+      2720,
+      218,
+      3892,
+      367
+     ],
+     [
+      7,
+      435,
+      701,
+      583
+     ],
+     [
+      1821,
+      658,
+      3402,
+      807
+     ]
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      4317,
+      154
+     ],
+     [
+      0,
+      216,
+      3929,
+      370
+     ],
+     [
+      0,
+      433,
+      4094,
+      586
+     ],
+     [
+      0,
+      656,
+      3448,
+      810
+     ]
+    ],
+    "says": "So the datacenters get destroyed. Fast. The chips in the new transparent training datacenters were designed to require regular messages of “continue” from each of the great powers in the Consortium. Now that Plan A has broken down, these chips become bricks."
+   },
+   {
+    "address": "https://ai-2040.com/summary",
+    "cut": "CUT_controls",
+    "head": "To prepare for it, what America should do “as soon as possible”:",
+    "marks": [
+     [
+      911,
+      440,
+      3505,
+      589
+     ],
+     [
+      7,
+      656,
+      3469,
+      803
+     ]
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      3474,
+      152
+     ],
+     [
+      0,
+      214,
+      3404,
+      368
+     ],
+     [
+      0,
+      438,
+      3553,
+      592
+     ],
+     [
+      0,
+      654,
+      3517,
+      806
+     ]
+    ],
+    "says": "Enforce export controls: Existing US export controls are poorly enforced; a third of Chinese compute is acquired via smuggling. Smuggled chips make agreements like Plan A more difficult to enforce because they are hard to trace."
+   }
+  ],
+  "sends": "has to send",
+  "title": [
+   "After a deal, America’s new AI chips",
+   "would need a “continue” from China,",
+   "and China’s one from America"
+  ],
+  "title_size": 160,
+  "under": "",
+  "under_": [
+   "That’s the plan of the group behind AI 2027, published in July 2026"
+  ],
+  "wires": [
+   {
+    "from": "China",
+    "owner": "America",
+    "says": [
+     "America’s new chips",
+     "in Mongolia"
+    ]
+   },
+   {
+    "from": "America",
+    "owner": "China",
+    "says": [
+     "China’s new chips",
+     "in Canada"
+    ]
+   }
+  ],
+  "word": "“continue”"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2739,
+    276
+   ],
+   "text": "After a deal, America’s new AI chips"
+  },
+  {
+   "box": [
+    130,
+    310,
+    2810,
+    453
+   ],
+   "text": "would need a “continue” from China,"
+  },
+  {
+   "box": [
+    130,
+    487,
+    2332,
+    608
+   ],
+   "text": "and China’s one from America"
+  },
+  {
+   "box": [
+    130,
+    3131,
+    2469,
+    3185
+   ],
+   "text": "ones enforced or repealed. Daniel Kokotajlo, who runs it, calls it “the least bad plan” they know of."
+  },
+  {
+   "box": [
+    130,
+    3051,
+    2820,
+    3105
+   ],
+   "text": "switch, and no bill in Congress asks for this plan. The group doesn’t ask for new export controls, it wants the old"
+  },
+  {
+   "box": [
+    130,
+    2971,
+    2799,
+    3025
+   ],
+   "text": "It’s a plan and no law, for new data centers, and only after a deal. It goes both ways, today’s chips have no such"
+  },
+  {
+   "box": [
+    130,
+    674,
+    2327,
+    746
+   ],
+   "text": "That’s the plan of the group behind AI 2027, published in July 2026"
+  },
+  {
+   "box": [
+    130,
+    880,
+    475,
+    977
+   ],
+   "text": "China"
+  },
+  {
+   "box": [
+    130,
+    1011,
+    461,
+    1060
+   ],
+   "text": "has to send"
+  },
+  {
+   "box": [
+    921,
+    919,
+    1329,
+    982
+   ],
+   "text": "“continue”"
+  },
+  {
+   "box": [
+    2090,
+    896,
+    2750,
+    961
+   ],
+   "text": "America’s new chips"
+  },
+  {
+   "box": [
+    2090,
+    984,
+    2440,
+    1049
+   ],
+   "text": "in Mongolia"
+  },
+  {
+   "box": [
+    130,
+    1210,
+    629,
+    1307
+   ],
+   "text": "America"
+  },
+  {
+   "box": [
+    130,
+    1341,
+    461,
+    1390
+   ],
+   "text": "has to send"
+  },
+  {
+   "box": [
+    921,
+    1249,
+    1329,
+    1312
+   ],
+   "text": "“continue”"
+  },
+  {
+   "box": [
+    2090,
+    1226,
+    2666,
+    1291
+   ],
+   "text": "China’s new chips"
+  },
+  {
+   "box": [
+    2090,
+    1313,
+    2397,
+    1366
+   ],
+   "text": "in Canada"
+  },
+  {
+   "box": [
+    130,
+    1504,
+    1619,
+    1566
+   ],
+   "text": "When the messages stop, in the plan’s own story:"
+  },
+  {
+   "box": [
+    130,
+    2116,
+    2047,
+    2178
+   ],
+   "text": "To prepare for it, what America should do “as soon as possible”:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    877,
+    881,
+    1373,
+    1029
+   ],
+   "holds": [
+    "“continue”"
+   ],
+   "name": "word 1"
+  },
+  {
+   "box": [
+    730,
+    949,
+    869,
+    961
+   ],
+   "name": "wire 1"
+  },
+  {
+   "box": [
+    1381,
+    913,
+    1560,
+    998
+   ],
+   "name": "arrow 1"
+  },
+  {
+   "box": [
+    1596,
+    856,
+    1794,
+    1054
+   ],
+   "name": "chip 1 1"
+  },
+  {
+   "box": [
+    1832,
+    856,
+    2030,
+    1054
+   ],
+   "name": "chip 1 2"
+  },
+  {
+   "box": [
+    877,
+    1211,
+    1373,
+    1359
+   ],
+   "holds": [
+    "“continue”"
+   ],
+   "name": "word 2"
+  },
+  {
+   "box": [
+    730,
+    1279,
+    869,
+    1291
+   ],
+   "name": "wire 2"
+  },
+  {
+   "box": [
+    1381,
+    1243,
+    1560,
+    1328
+   ],
+   "name": "arrow 2"
+  },
+  {
+   "box": [
+    1596,
+    1186,
+    1794,
+    1384
+   ],
+   "name": "chip 2 1"
+  },
+  {
+   "box": [
+    1832,
+    1186,
+    2030,
+    1384
+   ],
+   "name": "chip 2 2"
+  },
+  {
+   "box": [
+    130,
+    1586,
+    2870,
+    2058
+   ],
+   "name": "print chips"
+  },
+  {
+   "box": [
+    130,
+    2198,
+    2870,
+    2750
+   ],
+   "name": "print controls"
+  }
+ ],
+ "size": 1
+}

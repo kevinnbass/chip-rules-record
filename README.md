@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### In the plan of the group behind AI 2027 America's new AI chips stop working without a regular message from China, and China's without one from America
+
+![After a deal, America's new AI chips would need a continue from China, and China's one from America: two rows, one for each direction, and below them two prints from the plan's own pages, the chips that become bricks and the export controls to enforce](figures/a_chip_that_needs_a_message_from_china/CARD.png)
+
+The words are from the plan itself, AI 2040: Plan A of July 2026, and from the transcript of a podcast with the head of the group. It is a plan for after a deal between the two governments and no bill. Most of the money of the group comes from one big donor without a name and from a fund whose lists have $3,845,000 of Jaan Tallinn's money for it. Tallinn led Anthropic's first funding round.
+
+Folder: [figures/a_chip_that_needs_a_message_from_china/](figures/a_chip_that_needs_a_message_from_china/) · [LIMITS](figures/a_chip_that_needs_a_message_from_china/LIMITS.md)
+
 ### The man who led Anthropic's first funding round said that governments could make powerful graphics cards illegal, then gave $3,159,000 to two groups that lobby Congress
 
 ![A line of time from November 2023 to May 2025: Jaan Tallinn's words on illegal graphics cards, seven payments of $3,159,000 to two groups that lobby Congress, and the pause button of one of the two](figures/graphics_cards_illegal_then_the_lobbyists/CARD.png)
