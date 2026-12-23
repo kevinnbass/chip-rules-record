@@ -1,4 +1,4 @@
-# The chip rules and what they cost: the record behind thirty-one figures
+# The chip rules and what they cost: the record behind thirty-two figures
 
 Figures on the U.S. export controls on chips and chipmaking tools, China's controls on minerals, and what each side's rules did, built from public records (the Federal Register, Census Bureau and China Customs statistics, company filings, government reports, published articles), with the records, sources, build scripts and checks to rebuild each figure. `chip-rules-record` is a working name.
 
@@ -11,6 +11,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 - [llms.txt](llms.txt): a short index of this repository
 
 ## Figures
+
+### A quarter of the chip bill isn't about chips. It is about copying AI models, and it covers only closed ones.
+
+![A bar of the whole bill counted by words, a quarter of it on copying AI models, over the bill's own definition of a closed-source model](figures/a_quarter_of_the_chip_bill_is_about_copying_ai_models/CARD.png)
+
+Section 6 of S. 6088, the chip bill that the House passed on December 21, 2026, has 24.8% of its words. It is about the copying of AI models, and it protects a model only when its key parts are "not willingly shared with third parties or otherwise made publicly available by the owner of the model". The page has the dates of 2026, a bill in the House in April, Anthropic's letter to two senators in June, a letter of 22 other people a week later, the vote in December, and the floor debate, in which the words "open source" do not stand. It does not show that anybody's letter brought the section into the bill.
+
+Folder: [figures/a_quarter_of_the_chip_bill_is_about_copying_ai_models/](figures/a_quarter_of_the_chip_bill_is_about_copying_ai_models/) · [LIMITS](figures/a_quarter_of_the_chip_bill_is_about_copying_ai_models/LIMITS.md)
 
 ### The chip bill's own rules leave out the chips in Iran's drones
 

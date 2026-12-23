@@ -1,0 +1,376 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [
+       3
+      ],
+      "cut": "CUT_TERM",
+      "ground": null,
+      "marks": [],
+      "pieces": [
+       [
+        252,
+        34,
+        3655,
+        149
+       ],
+       [
+        12,
+        154,
+        3655,
+        269
+       ],
+       [
+        12,
+        274,
+        3655,
+        389
+       ],
+       [
+        12,
+        396,
+        306,
+        509
+       ],
+       [
+        492,
+        514,
+        3655,
+        629
+       ],
+       [
+        252,
+        634,
+        3655,
+        749
+       ],
+       [
+        252,
+        754,
+        3402,
+        869
+       ]
+      ],
+      "says": "(2) CLOSED-SOURCE ARTIFICIAL INTELLIGENCE MODEL.—The term “closed-source artificial intelligence model” means any artificial intelligence model with all of the following characteristics: (A) Proprietary key technical information, such as underlying model weights, that are necessary to reproduce and independently recreate the model and that are",
+      "source": ""
+     },
+     {
+      "beside": [
+       1,
+       4
+      ],
+      "cut": "CUT_OPEN",
+      "ground": null,
+      "marks": [
+       [
+        3194,
+        34,
+        3388,
+        152
+       ],
+       [
+        39,
+        154,
+        3389,
+        272
+       ],
+       [
+        39,
+        274,
+        2288,
+        394
+       ]
+      ],
+      "pieces": [
+       [
+        3186,
+        34,
+        3415,
+        149
+       ],
+       [
+        31,
+        154,
+        1266,
+        269
+       ],
+       [
+        1275,
+        154,
+        2763,
+        269
+       ],
+       [
+        2772,
+        154,
+        3416,
+        269
+       ],
+       [
+        31,
+        274,
+        829,
+        389
+       ],
+       [
+        832,
+        274,
+        2343,
+        389
+       ]
+      ],
+      "says": "not willingly shared with third parties or otherwise made publicly available by the owner of the model;",
+      "source": ""
+     }
+    ],
+    "label": "It is about copying AI models, and it protects only closed ones",
+    "own": {
+     "CUT_OPEN": 1.75,
+     "CUT_TERM": 0.62
+    },
+    "scale": 1,
+    "size": 84,
+    "then": []
+   }
+  ],
+  "foot": [
+   "S. 6088, section 6, page 33, as passed on December 21, 2026. Two more conditions",
+   "follow, (B) and (C). A House bill on copying is from April 2026, and Anthropic wrote",
+   "to two senators about it in June."
+  ],
+  "foot_size": 72,
+  "high": 3600,
+  "kind": "papers",
+  "share": {
+   "part": 3436,
+   "said": [
+    "Copying AI models",
+    "The rest of the bill, counted by words"
+   ],
+   "whole": 13849
+  },
+  "title": [
+   "A quarter of the chip bill",
+   "isn’t about chips"
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1669,
+    257
+   ],
+   "text": "A quarter of the chip bill"
+  },
+  {
+   "box": [
+    130,
+    291,
+    1187,
+    423
+   ],
+   "text": "isn’t about chips"
+  },
+  {
+   "box": [
+    130,
+    3432,
+    1127,
+    3485
+   ],
+   "text": "to two senators about it in June."
+  },
+  {
+   "box": [
+    130,
+    3332,
+    2685,
+    3406
+   ],
+   "text": "follow, (B) and (C). A House bill on copying is from April 2026, and Anthropic wrote"
+  },
+  {
+   "box": [
+    130,
+    3238,
+    2747,
+    3306
+   ],
+   "text": "S. 6088, section 6, page 33, as passed on December 21, 2026. Two more conditions"
+  },
+  {
+   "box": [
+    130,
+    662,
+    743,
+    730
+   ],
+   "text": "Copying AI models"
+  },
+  {
+   "box": [
+    810,
+    662,
+    1962,
+    729
+   ],
+   "text": "The rest of the bill, counted by words"
+  },
+  {
+   "box": [
+    130,
+    978,
+    2504,
+    1058
+   ],
+   "text": "It is about copying AI models, and it protects only closed ones"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    513,
+    802,
+    632
+   ],
+   "name": "the part"
+  },
+  {
+   "box": [
+    810,
+    513,
+    2869,
+    632
+   ],
+   "name": "the rest"
+  },
+  {
+   "box": [
+    130,
+    1094,
+    2307,
+    1204
+   ],
+   "name": "CUT_TERM"
+  },
+  {
+   "box": [
+    130,
+    1227,
+    2456,
+    1337
+   ],
+   "name": "CUT_TERM"
+  },
+  {
+   "box": [
+    130,
+    1360,
+    2456,
+    1470
+   ],
+   "name": "CUT_TERM"
+  },
+  {
+   "box": [
+    2479,
+    1360,
+    2728,
+    1469
+   ],
+   "name": "CUT_TERM"
+  },
+  {
+   "box": [
+    130,
+    1493,
+    2158,
+    1603
+   ],
+   "name": "CUT_TERM"
+  },
+  {
+   "box": [
+    130,
+    1626,
+    2307,
+    1736
+   ],
+   "name": "CUT_TERM"
+  },
+  {
+   "box": [
+    130,
+    1759,
+    2150,
+    1869
+   ],
+   "name": "CUT_TERM"
+  },
+  {
+   "box": [
+    130,
+    1892,
+    598,
+    2132
+   ],
+   "name": "CUT_OPEN"
+  },
+  {
+   "box": [
+    621,
+    1892,
+    2849,
+    2132
+   ],
+   "name": "CUT_OPEN"
+  },
+  {
+   "box": [
+    130,
+    2155,
+    2801,
+    2395
+   ],
+   "name": "CUT_OPEN"
+  },
+  {
+   "box": [
+    130,
+    2418,
+    1324,
+    2658
+   ],
+   "name": "CUT_OPEN"
+  },
+  {
+   "box": [
+    1347,
+    2418,
+    2810,
+    2658
+   ],
+   "name": "CUT_OPEN"
+  },
+  {
+   "box": [
+    130,
+    2681,
+    2841,
+    2921
+   ],
+   "name": "CUT_OPEN"
+  }
+ ],
+ "size": 1
+}

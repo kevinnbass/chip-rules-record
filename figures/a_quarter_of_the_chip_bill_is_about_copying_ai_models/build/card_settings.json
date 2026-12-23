@@ -1,0 +1,59 @@
+{
+ "card": {
+  "title": [
+   "A quarter of the chip bill",
+   "isn't about chips"
+  ],
+  "foot": [
+   "S. 6088, section 6, page 33, as passed on December 21, 2026. Two more conditions",
+   "follow, (B) and (C). A House bill on copying is from April 2026, and Anthropic wrote",
+   "to two senators about it in June."
+  ],
+  "foot_size": 72
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "sections"
+  ],
+  "words": "words",
+  "high": 3600,
+  "share": {
+   "table": "sections",
+   "by": "section",
+   "is": "6",
+   "words": "words",
+   "said": [
+    "Copying AI models",
+    "The rest of the bill, counted by words"
+   ]
+  },
+  "blocks": [
+   {
+    "label": "It is about copying AI models, and it protects only closed ones",
+    "size": 84,
+    "scale": 1,
+    "scales": {
+     "CUT_TERM": 0.62,
+     "CUT_OPEN": 1.75
+    },
+    "cuts": [
+     "CUT_TERM",
+     "CUT_OPEN"
+    ]
+   }
+  ],
+  "row_of": {
+   "CUT_TERM": [
+    "quotations",
+    "Q01"
+   ],
+   "CUT_OPEN": [
+    "quotations",
+    "Q01"
+   ]
+  }
+ }
+}

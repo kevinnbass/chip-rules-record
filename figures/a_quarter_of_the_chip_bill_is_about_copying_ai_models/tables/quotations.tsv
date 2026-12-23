@@ -1,0 +1,25 @@
+id	source_id	page	words	where_used
+Q01	S1	33	(2) CLOSED-SOURCE ARTIFICIAL INTELLIGENCE MODEL.—The term “closed-source artificial intelligence model” means any artificial intelligence model with all of the following characteristics: (A) Proprietary key technical information, such as underlying model weights, that are necessary to reproduce and independently recreate the model and that are not willingly shared with third parties or otherwise made publicly available by the owner of the model; (B) Access and use governed by terms of service or contractual agreements that are established by the owner of the model; and (C) Access that is provided via an application program interface or another consumer-facing, owner-controlled interface without enabling third parties to obtain, modify, or host the closed-source artificial intelligence model on their own data servers or other technology unless specifically authorized by the owner of the model.	card, page
+Q02	S1	27	BLOCKING LARGE-SCALE ADVERSARIAL DISTILLATION EFFORTS	page
+Q03	S1	34	the unauthorized, industrial-scale extracting of the capabilities of a closed-source artificial intelligence model to replicate, develop, train, or improve another artificial intelligence model	page
+Q04	S1	29	the President shall consult with owners of closed-source artificial intelligence models that have been the targets or victims of model extraction attacks	page
+Q05	S1	30	shall establish an information-sharing mechanism that allows owners of closed-source artificial intelligence models to voluntarily, quickly, and confidentially share information about model extraction attacks and fraudulent account network providers with the Department of Commerce	page
+Q06	S1	30	maintain a list, to be known as the “AI Model Extraction Attackers List”	page
+Q07	S1	31	Any confidential information provided to the President by the owner of a closed-source artificial intelligence model shall be exempt from disclosure under section 552(b)(3) of title 5, United States Code (commonly referred to as the “Freedom of Information Act”), unless the owner expressly consents to the disclosure.	page
+Q08	S1	31	with respect to whether each entity described in paragraph (2) should be added to the Entity List	page
+Q09	S1	32	a foreign person identified as a fraudulent account network provider	page
+Q10	S1	34	means any foreign person that	page
+Q11	S1	35	academic research, cybersecurity testing (including independent benchmarking, safety, and security research), or evaluations of artificial intelligence model capabilities	limits
+Q12	S1	27	authorized model training practices that adhere to the terms of service or are otherwise consistent with contractual terms set by the owners of closed-source artificial intelligence models are a legitimate research method	limits
+Q13	S3		extracting key technical features of closed-source, American-owned artificial intelligence models	page
+Q14	S4		Ordered to be Reported (Amended) by the Yeas and Nays: 43 - 0.	page
+Q15	S5		distillation attacks at this scale require a coordinated response across the AI industry, cloud providers, and policymakers	page
+Q16	S6		Anthropic urged lawmakers to expand intelligence sharing between frontier AI developers and the U.S. government, clarify antitrust rules to allow AI companies to share information about distillation attacks, strengthen export controls on advanced AI chips and compute, close loopholes that allow Chinese firms to access overseas data centers, and impose penalties on companies responsible for large-scale model extraction.	page
+Q17	S8		to make it easier for U.S. labs to share threat data, including by clarifying antitrust rules, to close loopholes that let PRC labs reach advanced U.S. chips and overseas data centers, and to penalize labs that run industrial-scale extraction	page
+Q18	S9	2	We support the imposition of sanctions and other penalties that make such attacks cost more than they yield.	page
+Q19	S10		strong export controls blocking the shipment of chips and semiconductor equipment to China, blocks on remote access to datacenters by China, and strong security to protect model weights and algorithmic secrets and crack down on distillation	page
+Q20	S11		If China cannot buy our chips, rent our chips online, smuggle our chips, distill our models, or use our tools to make their own chips	page, Mr. Mast
+Q21	S11		the Deterring American AI Model Theft Act will direct the Department of Commerce to address China’s industrial-scale AI distillation attacks against America’s labs	page, Mr. Meeks
+Q22	S11		China is engaged in an industrial-scale effort to copy America’s leading frontier AI models through a process known as distillation	page, Mr. Guthrie
+Q23	S11		My second bill, the BLADE Act, originally called the Deterring American AI Model Theft Act, stops systematic extraction of model weights and architecture characteristics from proprietary, closed-source U.S. models	page, Mr. Huizenga
+Q24	S11		down on large-scale theft of American AI models	page, Mr. Whitesides

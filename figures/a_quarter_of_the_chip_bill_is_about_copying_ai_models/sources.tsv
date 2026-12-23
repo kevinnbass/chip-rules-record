@@ -1,0 +1,12 @@
+source_id	what	address	sha256
+S1	S. 6088, Export Controls Modernization Act of 2026, enrolled, the text both houses passed, 36 pages	https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf	3208ea0aa99ed0724ed432de73f2ebeaebae62a6f3b8cc55af510b235e719e9d
+S2	S. 6088, official status file, as opened on December 22, 2026	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml	9bc5423a02956b2014b5837ff4bf55d2c33220297b7311b1140f856245126205
+S3	H.R. 8283, Deterring American AI Model Theft Act of 2026, as introduced on April 15, 2026	https://www.govinfo.gov/content/pkg/BILLS-119hr8283ih/html/BILLS-119hr8283ih.htm	f0d58fe7582a5b3c3c126333a9092c29b89ff095b26f19485b884b70d9c1f6c6
+S4	H.R. 8283, official status file, as opened on December 22, 2026	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8283.xml	647e7f0f9bdfd4ae2bdef6d68ab64404a8ac4a088b441fa26e47e1572abf356e
+S5	Anthropic, Detecting and preventing distillation attacks, February 23, 2026	https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks	e26a9f04d294216759b0184dc073fb3e0cc4f0cad83effb86878a7919ce5e8fa
+S6	Decrypt, on Anthropic's letter of June 10, 2026	https://decrypt.co/372130/anthropic-urges-congress-crack-down-ai-distillation-chinese-rivals	93a3ca30d3479af6067215735e1a66cb0ea29db23e5ce21e1b7c5ee051dd7ef8
+S7	CNBC, on Anthropic's letter, June 24, 2026	https://www.cnbc.com/2026/06/24/anthropic-alibaba-distillation-campaign.html	a202429758145832fd5814b056278c974275ac271355a3bd2aa377c097c731cc
+S8	Oton Technology, on Anthropic's letter, as opened on December 22, 2026	https://otontechnology.com/anthropic-alibaba-claude-distillation-letter-fable-block/	403a0c0335d7535b03d19f9f2a6499c3a9873ec2efb7333750c8139f43108838
+S9	Letter of 22 people to the leaders of both houses, June 17, 2026, published by FDD Action	https://www.fddaction.org/wp-content/uploads/2026/06/NDAA-AI-Export-Controls-Coalition-Letter-6.17.2026.pdf	334a4be7b4a66985f15f062ab33b0e196a95e1e45ffcc737bc0521c8b85b35d9
+S10	Dario Amodei, We Must Pace the Frontier, Part 2, November 2026	https://darioamodei.com/post/we-must-pace-the-frontier-part-2	e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222
+S11	Congressional Record, December 21, 2026, House, the debate on S. 6088, pages H8129 to H8132	https://www.govinfo.gov/content/pkg/CREC-2026-12-21/pdf/CREC-2026-12-21.pdf	24450f4afda0e294160ba87ab01e7addbc01137c402aed02ad5528cd2f9436aa

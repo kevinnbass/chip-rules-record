@@ -1,0 +1,87 @@
+{
+ "sha256": "638a804559acd94fa2988de27f1f2672e8824b56c6af0fb12e9d21d76266712f",
+ "document": "S. 6088, as passed by both houses, enrolled bill, page 33",
+ "box": [
+  2832,
+  6879,
+  6259,
+  7234
+ ],
+ "pad": 34,
+ "page": 33,
+ "words": "not willingly shared with third parties or otherwise made publicly available by the owner of the model;",
+ "marked_words": "not willingly shared with third parties or otherwise made pub- licly available by the owner of the model",
+ "marks": [
+  [
+   3194,
+   34,
+   3388,
+   152
+  ],
+  [
+   39,
+   154,
+   3389,
+   272
+  ],
+  [
+   39,
+   274,
+   2288,
+   394
+  ]
+ ],
+ "rows": [
+  [
+   3186,
+   34,
+   3415,
+   149
+  ],
+  [
+   31,
+   154,
+   1266,
+   269
+  ],
+  [
+   1275,
+   154,
+   2763,
+   269
+  ],
+  [
+   2772,
+   154,
+   3416,
+   269
+  ],
+  [
+   31,
+   274,
+   829,
+   389
+  ],
+  [
+   832,
+   274,
+   2343,
+   389
+  ]
+ ],
+ "row_words": [
+  "not",
+  "willingly shared with",
+  "third parties or otherwise",
+  "made pub-",
+  "licly available",
+  "by the owner of the model;"
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf",
+ "page_sha256": "3208ea0aa99ed0724ed432de73f2ebeaebae62a6f3b8cc55af510b235e719e9d",
+ "how": "Whole words of page 33, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew.",
+ "beside": [
+  1,
+  4
+ ]
+}

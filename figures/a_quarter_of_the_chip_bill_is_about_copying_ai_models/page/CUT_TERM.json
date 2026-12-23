@@ -1,0 +1,74 @@
+{
+ "sha256": "3ef600bd6de26de627a6da3e5a271cb96a6243d5539c8c0a78742b788d77cc21",
+ "document": "S. 6088, as passed by both houses, enrolled bill, page 33",
+ "box": [
+  2592,
+  6159,
+  6258,
+  6994
+ ],
+ "pad": 34,
+ "page": 33,
+ "words": "(2) CLOSED-SOURCE ARTIFICIAL INTELLIGENCE MODEL.—The term “closed-source artificial intelligence model” means any artificial intelligence model with all of the following characteristics: (A) Proprietary key technical information, such as underlying model weights, that are necessary to reproduce and independently recreate the model and that are",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   252,
+   34,
+   3655,
+   149
+  ],
+  [
+   12,
+   154,
+   3655,
+   269
+  ],
+  [
+   12,
+   274,
+   3655,
+   389
+  ],
+  [
+   12,
+   396,
+   306,
+   509
+  ],
+  [
+   492,
+   514,
+   3655,
+   629
+  ],
+  [
+   252,
+   634,
+   3655,
+   749
+  ],
+  [
+   252,
+   754,
+   3402,
+   869
+  ]
+ ],
+ "row_words": [
+  "(2) CLOSED-SOURCE ARTIFICIAL INTELLIGENCE MODEL.—The",
+  "term “closed-source artificial intelligence model” means any",
+  "artificial intelligence model with all of the following characteris-",
+  "tics:",
+  "(A) Proprietary key technical information, such as",
+  "underlying model weights, that are necessary to reproduce",
+  "and independently recreate the model and that are"
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf",
+ "page_sha256": "3208ea0aa99ed0724ed432de73f2ebeaebae62a6f3b8cc55af510b235e719e9d",
+ "how": "Whole words of page 33, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew.",
+ "beside": [
+  3
+ ]
+}
