@@ -84,3 +84,5 @@ python3 -IB build/draw_card.py
 ```
 
 It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. Two prints and two numbers. The first print is one whole sentence of [the declaration](pages/dkt_6_2_declaration_of_sarah_heck_march_9_2026.pdf), paragraph 6, page 3, lines 8 to 11. It begins in the middle of a line, so its first words stand on the right. The second is the title of [the printed bill](https://www.govinfo.gov/content/pkg/BILLS-119s3150is/pdf/BILLS-119s3150is.pdf), page 1. The yellow is ours. Address and hash are in the `.json` beside each cut. The two numbers are counted in [the whole bill](bills/s3150_as_introduced.txt).
+
+Corrected on Dec. 24, 2026: two tables of the page named the printed pages of Anthropic's prospectus one too high, 38 for 37 and so on. The sentences, the sums and the card are as they were.
