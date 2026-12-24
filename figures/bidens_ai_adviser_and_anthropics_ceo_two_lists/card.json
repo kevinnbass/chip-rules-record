@@ -1,0 +1,559 @@
+{
+ "card": {
+  "count": "Four of the five are on both lists",
+  "foot": [
+   "Buchanan’s list is of December 15, 2026, from the show’s own transcript, Amodei’s of November 30. Many",
+   "people outside of Anthropic want these laws, too, and a ban is more than a speed limit. Buchanan says in the",
+   "same interview that Anthropic is “a company that I advise”. Nothing here shows that one of them has the list",
+   "from the other. President Trump can veto any of these laws."
+  ],
+  "foot_size": 58,
+  "high": 3190,
+  "joined": [
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    5,
+    5
+   ]
+  ],
+  "kind": "twolists",
+  "paper": {
+   "address": "https://writing.yaschamounk.com/p/ben-buchanan",
+   "cut": "CUT_five",
+   "label": "What number five is for, in Buchanan’s words",
+   "marks": [
+    [
+     1237,
+     442,
+     2783,
+     573
+    ],
+    [
+     50,
+     658,
+     712,
+     788
+    ]
+   ],
+   "rows": [
+    [
+     557,
+     0,
+     2948,
+     135
+    ],
+    [
+     42,
+     216,
+     2762,
+     351
+    ],
+    [
+     43,
+     440,
+     2835,
+     576
+    ],
+    [
+     44,
+     656,
+     2960,
+     791
+    ]
+   ],
+   "says": "A fifth one is I’d be in support of some kind of mechanism to “pace the frontier,” as it’s called, basically to force the companies to slow down so that we have more time to adjust."
+  },
+  "sides": [
+   {
+    "about": "Biden’s AI adviser, advises Anthropic now",
+    "color": "#141413",
+    "name": "Ben Buchanan",
+    "paired": [
+     true,
+     true,
+     false,
+     true,
+     true
+    ],
+    "words": [
+     [
+      "mandatory",
+      "pre-deployment testing"
+     ],
+     [
+      "embedded evaluators",
+      "in the companies"
+     ],
+     [
+      "cybersecurity standards"
+     ],
+     [
+      "ban full recursive",
+      "self-improvement"
+     ],
+     [
+      "“pace the frontier”"
+     ]
+    ]
+   },
+   {
+    "about": "The head of Anthropic",
+    "color": "#c96442",
+    "name": "Dario Amodei",
+    "paired": [
+     false,
+     true,
+     true,
+     true,
+     true
+    ],
+    "words": [
+     [
+      "risk assessment",
+      "requirements"
+     ],
+     [
+      "testing and auditing"
+     ],
+     [
+      "embedded evaluators"
+     ],
+     [
+      "speed limits to prevent full",
+      "recursive self-improvement"
+     ],
+     [
+      "pacing the frontier of AI"
+     ]
+    ]
+   }
+  ],
+  "title": [
+   "Biden’s AI adviser and Anthropic’s CEO",
+   "want the same four AI laws"
+  ],
+  "title_size": 134,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2517,
+    251
+   ],
+   "text": "Biden’s AI adviser and Anthropic’s CEO"
+  },
+  {
+   "box": [
+    130,
+    285,
+    1796,
+    385
+   ],
+   "text": "want the same four AI laws"
+  },
+  {
+   "box": [
+    130,
+    3020,
+    1618,
+    3075
+   ],
+   "text": "from the other. President Trump can veto any of these laws."
+  },
+  {
+   "box": [
+    130,
+    2939,
+    2819,
+    2994
+   ],
+   "text": "same interview that Anthropic is “a company that I advise”. Nothing here shows that one of them has the list"
+  },
+  {
+   "box": [
+    130,
+    2858,
+    2845,
+    2913
+   ],
+   "text": "people outside of Anthropic want these laws, too, and a ban is more than a speed limit. Buchanan says in the"
+  },
+  {
+   "box": [
+    130,
+    2776,
+    2768,
+    2832
+   ],
+   "text": "Buchanan’s list is of December 15, 2026, from the show’s own transcript, Amodei’s of November 30. Many"
+  },
+  {
+   "box": [
+    130,
+    467,
+    912,
+    553
+   ],
+   "text": "Ben Buchanan"
+  },
+  {
+   "box": [
+    130,
+    591,
+    1234,
+    650
+   ],
+   "text": "Biden’s AI adviser, advises Anthropic now"
+  },
+  {
+   "box": [
+    1680,
+    467,
+    2428,
+    554
+   ],
+   "text": "Dario Amodei"
+  },
+  {
+   "box": [
+    1680,
+    591,
+    2280,
+    650
+   ],
+   "text": "The head of Anthropic"
+  },
+  {
+   "box": [
+    276,
+    705,
+    594,
+    769
+   ],
+   "text": "mandatory"
+  },
+  {
+   "box": [
+    276,
+    785,
+    969,
+    849
+   ],
+   "text": "pre-deployment testing"
+  },
+  {
+   "box": [
+    276,
+    901,
+    916,
+    952
+   ],
+   "text": "embedded evaluators"
+  },
+  {
+   "box": [
+    276,
+    981,
+    780,
+    1045
+   ],
+   "text": "in the companies"
+  },
+  {
+   "box": [
+    276,
+    1137,
+    988,
+    1201
+   ],
+   "text": "cybersecurity standards"
+  },
+  {
+   "box": [
+    276,
+    1293,
+    776,
+    1344
+   ],
+   "text": "ban full recursive"
+  },
+  {
+   "box": [
+    276,
+    1373,
+    795,
+    1437
+   ],
+   "text": "self-improvement"
+  },
+  {
+   "box": [
+    276,
+    1529,
+    808,
+    1593
+   ],
+   "text": "“pace the frontier”"
+  },
+  {
+   "box": [
+    1826,
+    705,
+    2298,
+    756
+   ],
+   "text": "risk assessment"
+  },
+  {
+   "box": [
+    1826,
+    785,
+    2215,
+    849
+   ],
+   "text": "requirements"
+  },
+  {
+   "box": [
+    1826,
+    941,
+    2408,
+    1005
+   ],
+   "text": "testing and auditing"
+  },
+  {
+   "box": [
+    1826,
+    1137,
+    2466,
+    1188
+   ],
+   "text": "embedded evaluators"
+  },
+  {
+   "box": [
+    1826,
+    1293,
+    2596,
+    1357
+   ],
+   "text": "speed limits to prevent full"
+  },
+  {
+   "box": [
+    1826,
+    1373,
+    2631,
+    1437
+   ],
+   "text": "recursive self-improvement"
+  },
+  {
+   "box": [
+    1826,
+    1529,
+    2517,
+    1593
+   ],
+   "text": "pacing the frontier of AI"
+  },
+  {
+   "box": [
+    130,
+    1693,
+    1201,
+    1748
+   ],
+   "text": "Four of the five are on both lists"
+  },
+  {
+   "box": [
+    130,
+    1835,
+    1649,
+    1900
+   ],
+   "text": "What number five is for, in Buchanan’s words"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    993,
+    754,
+    1676,
+    984
+   ],
+   "name": "line from 1 to 2"
+  },
+  {
+   "box": [
+    940,
+    950,
+    1676,
+    1180
+   ],
+   "name": "line from 2 to 3"
+  },
+  {
+   "box": [
+    819,
+    1342,
+    1676,
+    1376
+   ],
+   "name": "line from 4 to 4"
+  },
+  {
+   "box": [
+    832,
+    1538,
+    1676,
+    1572
+   ],
+   "name": "line from 5 to 5"
+  },
+  {
+   "box": [
+    130,
+    715,
+    242,
+    827
+   ],
+   "name": "Ben Buchanan 1"
+  },
+  {
+   "box": [
+    130,
+    911,
+    242,
+    1023
+   ],
+   "name": "Ben Buchanan 2"
+  },
+  {
+   "box": [
+    130,
+    1107,
+    242,
+    1219
+   ],
+   "name": "Ben Buchanan 3"
+  },
+  {
+   "box": [
+    130,
+    1303,
+    242,
+    1415
+   ],
+   "name": "Ben Buchanan 4"
+  },
+  {
+   "box": [
+    130,
+    1499,
+    242,
+    1611
+   ],
+   "name": "Ben Buchanan 5"
+  },
+  {
+   "box": [
+    1680,
+    715,
+    1792,
+    827
+   ],
+   "name": "Dario Amodei 1"
+  },
+  {
+   "box": [
+    1680,
+    911,
+    1792,
+    1023
+   ],
+   "name": "Dario Amodei 2"
+  },
+  {
+   "box": [
+    1680,
+    1107,
+    1792,
+    1219
+   ],
+   "name": "Dario Amodei 3"
+  },
+  {
+   "box": [
+    1680,
+    1303,
+    1792,
+    1415
+   ],
+   "name": "Dario Amodei 4"
+  },
+  {
+   "box": [
+    1680,
+    1499,
+    1792,
+    1611
+   ],
+   "name": "Dario Amodei 5"
+  },
+  {
+   "box": [
+    130,
+    1929,
+    2362,
+    2081
+   ],
+   "name": "line 1 of CUT_five"
+  },
+  {
+   "box": [
+    130,
+    2089,
+    2662,
+    2241
+   ],
+   "name": "line 2 of CUT_five"
+  },
+  {
+   "box": [
+    130,
+    2249,
+    2728,
+    2401
+   ],
+   "name": "line 3 of CUT_five"
+  },
+  {
+   "box": [
+    130,
+    2409,
+    2841,
+    2561
+   ],
+   "name": "line 4 of CUT_five"
+  }
+ ],
+ "size": 1
+}

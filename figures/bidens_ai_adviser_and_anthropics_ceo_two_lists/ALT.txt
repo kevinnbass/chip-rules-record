@@ -1,0 +1,9 @@
+Biden’s AI adviser and Anthropic’s CEO want the same four AI laws
+Ben Buchanan, Biden’s AI adviser, advises Anthropic now: 1. mandatory pre-deployment testing. 2. embedded evaluators in the companies. 3. cybersecurity standards. 4. ban full recursive self-improvement. 5. “pace the frontier”
+Dario Amodei, The head of Anthropic: 1. risk assessment requirements. 2. testing and auditing. 3. embedded evaluators. 4. speed limits to prevent full recursive self-improvement. 5. pacing the frontier of AI.
+Four of the five are on both lists: 1 with 2, 2 with 3, 4 with 4, 5 with 5.
+What number five is for, in Buchanan’s words “A fifth one is I’d be in support of some kind of mechanism to “pace the frontier,” as it’s called, basically to force the companies to slow down so that we have more time to adjust.”
+Buchanan’s list is of December 15, 2026, from the show’s own transcript, Amodei’s of November 30. Many
+people outside of Anthropic want these laws, too, and a ban is more than a speed limit. Buchanan says in the
+same interview that Anthropic is “a company that I advise”. Nothing here shows that one of them has the list
+from the other. President Trump can veto any of these laws.

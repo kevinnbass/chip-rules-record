@@ -1,0 +1,62 @@
+{
+ "sha256": "971db68d046a55ad17d0819133108adfad9a9e95c71368b14c82836ec955ff21",
+ "document": "The Good Fight, Ben Buchanan on AI and National Security, December 15, 2026, the show's transcript",
+ "box": [
+  18,
+  3780,
+  2978,
+  4571
+ ],
+ "words": "A fifth one is I’d be in support of some kind of mechanism to “pace the frontier,” as it’s called, basically to force the companies to slow down so that we have more time to adjust.",
+ "marked_words": "to force the companies to slow down",
+ "marks": [
+  [
+   1237,
+   442,
+   2783,
+   573
+  ],
+  [
+   50,
+   658,
+   712,
+   788
+  ]
+ ],
+ "rows": [
+  [
+   557,
+   0,
+   2948,
+   135
+  ],
+  [
+   42,
+   216,
+   2762,
+   351
+  ],
+  [
+   43,
+   440,
+   2835,
+   576
+  ],
+  [
+   44,
+   656,
+   2960,
+   791
+  ]
+ ],
+ "row_words": [
+  "A fifth one is I’d be in support of some",
+  "kind of mechanism to “pace the frontier,” as",
+  "it’s called, basically to force the companies to",
+  "slow down so that we have more time to adjust."
+ ],
+ "address": "https://writing.yaschamounk.com/p/ben-buchanan",
+ "page_sha256": "79e5e820b60ac9e6e3c7355b42eb6a7aba0b7d1e9d7df15d8a97c2dee0e049c5",
+ "seen": "2026-12-23T12:27:44Z",
+ "how": "one sentence, whole, at the page's own line breaks"
+}

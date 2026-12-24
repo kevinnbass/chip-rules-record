@@ -1,0 +1,115 @@
+{
+ "card": {
+  "title": [
+   "Biden's AI adviser and Anthropic's CEO",
+   "want the same four AI laws"
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "Buchanan's list is of December 15, 2026, from the show's own transcript, Amodei's of November 30. Many",
+   "people outside of Anthropic want these laws, too, and a ban is more than a speed limit. Buchanan says in the",
+   "same interview that Anthropic is “a company that I advise”. Nothing here shows that one of them has the list",
+   "from the other. President Trump can veto any of these laws."
+  ]
+ },
+ "picture": {
+  "kind": "twolists",
+  "table": "the_two_lists",
+  "tables": [
+   "the_two_lists",
+   "quotations"
+  ],
+  "high": 3190,
+  "title_size": 134,
+  "sides": [
+   {
+    "by": "buchanan",
+    "name": "Ben Buchanan",
+    "about": "Biden's AI adviser, advises Anthropic now",
+    "color": "#141413",
+    "words": [
+     {
+      "row": "B1",
+      "lines": [
+       "mandatory",
+       "pre-deployment testing"
+      ]
+     },
+     {
+      "row": "B2",
+      "lines": [
+       "embedded evaluators",
+       "in the companies"
+      ]
+     },
+     {
+      "row": "B3",
+      "lines": [
+       "cybersecurity standards"
+      ]
+     },
+     {
+      "row": "B4",
+      "lines": [
+       "ban full recursive",
+       "self-improvement"
+      ]
+     },
+     {
+      "row": "B5",
+      "lines": [
+       "“pace the frontier”"
+      ]
+     }
+    ]
+   },
+   {
+    "by": "amodei",
+    "name": "Dario Amodei",
+    "about": "The head of Anthropic",
+    "color": "#c96442",
+    "words": [
+     {
+      "row": "A0",
+      "lines": [
+       "risk assessment",
+       "requirements"
+      ]
+     },
+     {
+      "row": "A0",
+      "lines": [
+       "testing and auditing"
+      ]
+     },
+     {
+      "row": "A0",
+      "lines": [
+       "embedded evaluators"
+      ]
+     },
+     {
+      "row": "A0",
+      "lines": [
+       "speed limits to prevent full",
+       "recursive self-improvement"
+      ]
+     },
+     {
+      "row": "A0",
+      "lines": [
+       "pacing the frontier of AI"
+      ]
+     }
+    ]
+   }
+  ],
+  "count": "Four of the five are on both lists",
+  "print": {
+   "cut": "CUT_five",
+   "row": "B5",
+   "label": "What number five is for, in Buchanan's words"
+  }
+ }
+}

@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### Biden's AI adviser wants five AI laws from the new Democratic Congress. Four of them are on the list of Anthropic's CEO, too
+
+![Two numbered lists side by side, Ben Buchanan's five AI laws and Dario Amodei's five principles, with four lines that join them](figures/bidens_ai_adviser_and_anthropics_ceo_two_lists/CARD.png)
+
+Ben Buchanan was President Biden's special adviser for AI and advises Anthropic now. In an interview of December 15, 2026 Buchanan counts off five laws for the new Congress. On November 30 Dario Amodei had published a paper with five principles for AI laws. Four of the five are about the same thing. The page has both lists word for word, what is left over on each, and what the two say about the chip controls.
+
+Folder: [figures/bidens_ai_adviser_and_anthropics_ceo_two_lists/](figures/bidens_ai_adviser_and_anthropics_ceo_two_lists/) · [LIMITS](figures/bidens_ai_adviser_and_anthropics_ceo_two_lists/LIMITS.md)
+
 ### In the House debate on the chip bill smuggling comes up 17 times. Jensen Huang's plan against it, given to a House committee eleven days earlier, doesn't come up once
 
 ![Two numbers from the House debate on the chip bill, December 21, 2026: smuggling 17 times, Jensen Huang's plan against it zero times](figures/the_house_debate_and_the_plan_nobody_mentioned/CARD.png)
