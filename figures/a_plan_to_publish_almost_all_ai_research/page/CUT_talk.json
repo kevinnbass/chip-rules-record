@@ -1,0 +1,152 @@
+{
+ "sha256": "c5f93049526b7d114555c2a5ac6edaab8dc1d12a804dc074996771e00dc70bd6",
+ "box": null,
+ "document": "Palisade Research Podcast, Daniel Kokotajlo, August 26, 2026, the show's own transcript",
+ "words": "Daniel: I mean, this is a horse-trading thing. The transparency is a gift to China, to some extent. Right now, China depends on spying to get the algorithmic secrets and the training processes and so forth from the United States — and on leaks. This would just be giving it to them — because we’re giving the whole internet [the research], they don’t even have to bother with the spying anymore. Which is nice for them.",
+ "marked_words": "The transparency is a gift to China, to some extent. ... they don’t even have to bother with the spying anymore. Which is nice for them.",
+ "marks": [
+  [
+   2896,
+   0,
+   3156,
+   162
+  ],
+  [
+   5,
+   202,
+   3092,
+   364
+  ],
+  [
+   5,
+   1212,
+   3732,
+   1374
+  ],
+  [
+   5,
+   1414,
+   1530,
+   1576
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3163,
+   162
+  ],
+  [
+   0,
+   202,
+   3802,
+   364
+  ],
+  [
+   0,
+   404,
+   3681,
+   566
+  ],
+  [
+   0,
+   606,
+   3700,
+   768
+  ],
+  [
+   0,
+   808,
+   3823,
+   970
+  ],
+  [
+   0,
+   1010,
+   3766,
+   1172
+  ],
+  [
+   0,
+   1212,
+   3739,
+   1374
+  ],
+  [
+   0,
+   1414,
+   1537,
+   1576
+  ]
+ ],
+ "row_words": [
+  "Daniel: I mean, this is a horse-trading thing. The",
+  "transparency is a gift to China, to some extent. Right now,",
+  "China depends on spying to get the algorithmic secrets",
+  "and the training processes and so forth from the United",
+  "States — and on leaks. This would just be giving it to them",
+  "— because we’re giving the whole internet [the research],",
+  "they don’t even have to bother with the spying anymore.",
+  "Which is nice for them."
+ ],
+ "places": [
+  [
+   66,
+   101,
+   3229,
+   250
+  ],
+  [
+   66,
+   341,
+   3868,
+   490
+  ],
+  [
+   66,
+   589,
+   3747,
+   738
+  ],
+  [
+   66,
+   829,
+   3766,
+   978
+  ],
+  [
+   66,
+   1077,
+   3889,
+   1226
+  ],
+  [
+   66,
+   1312,
+   3832,
+   1474
+  ],
+  [
+   66,
+   1565,
+   3805,
+   1714
+  ],
+  [
+   66,
+   1813,
+   1603,
+   1930
+  ]
+ ],
+ "address": "https://palisaderesearch.org/blog/palisade-podcast-daniel-kokotajlo",
+ "page_sha256": "2cb97cac6da0cb9c89e836f271a0810eae2cd5ddf9f6021d916eb828eb934e7a",
+ "how": "whole lines as the page shows them in a narrow window, blank paper under a line without a g or y, nothing set anew",
+ "seen": "2026-12-24T10:11:29Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

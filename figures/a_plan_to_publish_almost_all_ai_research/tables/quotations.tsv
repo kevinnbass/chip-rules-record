@@ -1,0 +1,24 @@
+id	source_id	who	words
+Q1	S2	the plan's summary	Total research transparency: Make almost all AI research fully visible to the public.
+Q2	S3	the plan's supplement	Third, we give an in depth explanation of our favorite proposal, “total research transparency”. In this proposal, almost all algorithmic secrets, experiments, and training runs would be visible to the public immediately.
+Q3	S3	the plan's supplement	In practice, this means that almost all algorithms are immediately revealed to the public.
+Q4	S3	the plan's supplement	Overall, we think that poor regulation is more concerning than covert projects, and so we recommend Total Research Transparency.
+Q5	S3	the plan's supplement	The US and Chinese governments, with their respective auditors and monitoring devices, ensure that each tech company’s datacenters on the campus create logs of their activities that go to the internal opaque database and the internal transparent database.
+Q6	S4	the plan's questions and answers	Q: Isn’t Total Research Transparency bad because it leaks algorithmic secrets to China and other AI companies?
+Q7	S4	the plan's questions and answers	Because AI algorithms will have already leaked to competing nations, the costs of full transparency here are relatively low compared to the enormous benefits.
+Q8	S5	the plan, appendix F	Plan A is not that crazy, but it's close: the algorithms are mandated to be open source, and while the weights aren't (in fact the weights are banned from being OS), access to the weights is mandated to be open; members of the public can do evaluations (including fine-tuning!) on frontier models just like employees can (under conditions of total transparency, that is, so they can’t turn around and use the model for actual work).
+Q9	S5	the plan, appendix F	However, we recommend against publicly releasing frontier model weights.
+Q10	S5	the plan, appendix F	We think that open algorithms plus open access gets most of the benefit of mandating open-weights, without the cost that bad actors can strip off the guardrails and build bioweapons.
+Q11	S7	the show's host, Jeffrey	To the whole internet. Publicly.
+Q12	S7	Daniel Kokotajlo	That’s a bit of a radical proposal, but we think it’s best, for reasons we can get into.
+Q13	S7	Daniel Kokotajlo	The transparency is a gift to China, to some extent. Right now, China depends on spying to get the algorithmic secrets and the training processes and so forth from the United States — and on leaks. This would just be giving it to them — because we’re giving the whole internet [the research], they don’t even have to bother with the spying anymore. Which is nice for them.
+Q14	S7	Daniel Kokotajlo	I mean — personally, I think they’re probably being pretty successful with their spying anyway, so it’s probably less of a big deal than you’d think. But it’s still a concession to China. And so, as part of a realistic deal, there’d have to be some negotiations and horse-trading — maybe the US would demand some other concession from China in return for this one.
+Q15	S7	Daniel Kokotajlo	In our scenario — when they’re regulating the chip supply chains in their respective countries — they basically agree to do it in such a way that the US maintains its compute advantage, and China doesn’t overtake the US in compute. So that was the concession from China to the US.
+Q16	S7	Daniel Kokotajlo	If that’s too crazy for you, then you could do some more filtered transparency thing, where there’s a system of independent auditors that look at all that activity and judge what’s going on.
+Q17	S2	the plan's summary	Enforce export controls: Existing US export controls are poorly enforced; a third of Chinese compute is acquired via smuggling. Smuggled chips make agreements like Plan A more difficult to enforce because they are hard to trace.
+Q18	S1	the plan	We have major reservations about introducing new export controls because they exacerbate the US/China race, but given the existence of export controls, we should obviously enforce them.
+Q19	S1	the plan	Plan A is primarily a recommendation, not a prediction.
+Q20	S6	the group on itself	Our funding comes primarily from the Survival and Flourishing Fund and a major individual donor, along with other smaller charitable donations and grants.
+Q21	S11	Anthropic, May 28, 2021	The Series A round was led by Jaan Tallinn, technology investor and co-founder of Skype.
+Q22	S3	the plan's supplement	Total research transparency basically kills this threat.
+Q23	S1	the plan	We recommend an international deal to avoid a dangerous race to superintelligence.

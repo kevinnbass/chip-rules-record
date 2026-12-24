@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### The group behind AI 2027 wants almost all AI research put on the internet. Its head calls that "a gift to China, to some extent"
+
+![China wouldn't have to spy anymore: one sentence of the plan AI 2040 and one answer of Daniel Kokotajlo on a podcast, both cut from the original pages](figures/a_plan_to_publish_almost_all_ai_research/CARD.png)
+
+The plan is AI 2040: Plan A of July 2026, and the group recommends it to American policymakers. The page has the plan's own words, what goes out to everybody and what stays locked up, the talk of August 26, 2026 with Daniel Kokotajlo, and first of all what speaks against a big reading: it is one side of a deal, China would have to open up, too, and everybody could check what an AI is trained for. It is a plan and no bill.
+
+Folder: [figures/a_plan_to_publish_almost_all_ai_research/](figures/a_plan_to_publish_almost_all_ai_research/) · [LIMITS](figures/a_plan_to_publish_almost_all_ai_research/LIMITS.md)
+
 ### Biden's AI adviser wants five AI laws from the new Democratic Congress. Four of them are on the list of Anthropic's CEO, too
 
 ![Two numbered lists side by side, Ben Buchanan's five AI laws and Dario Amodei's five principles, with four lines that join them](figures/bidens_ai_adviser_and_anthropics_ceo_two_lists/CARD.png)

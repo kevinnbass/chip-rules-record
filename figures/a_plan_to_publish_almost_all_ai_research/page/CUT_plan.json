@@ -1,0 +1,56 @@
+{
+ "sha256": "3f2a0826ddf5b4b6e902939178d95c42a3b97a57f17d8ae35e9ac5e5cd155a99",
+ "box": null,
+ "document": "AI 2040, summary of Plan A, its core principles",
+ "words": "Total research transparency: Make almost all AI research fully visible to the public.",
+ "marked_words": "fully visible to the public.",
+ "marks": [
+  [
+   900,
+   203,
+   2437,
+   366
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2541,
+   163
+  ],
+  [
+   0,
+   203,
+   2444,
+   366
+  ]
+ ],
+ "row_words": [
+  "Total research transparency: Make almost",
+  "all AI research fully visible to the public."
+ ],
+ "places": [
+  [
+   64,
+   74,
+   2605,
+   237
+  ],
+  [
+   64,
+   290,
+   2508,
+   453
+  ]
+ ],
+ "address": "https://ai-2040.com/summary",
+ "page_sha256": "b4634c263ae7977ffc11240ea20b5ae0db27deb3dba89ec58fe5abc71738cf7b",
+ "how": "whole lines as the page shows them in a narrow window, blank paper under a line without a g or y, nothing set anew",
+ "seen": "2026-12-24T10:11:29Z",
+ "paper": [
+  255,
+  255,
+  248
+ ]
+}

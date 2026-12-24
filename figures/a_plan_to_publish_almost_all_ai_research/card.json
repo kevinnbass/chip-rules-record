@@ -1,0 +1,266 @@
+{
+ "card": {
+  "foot": [
+   "It’s a plan, not a bill. China would have to give something for it, and America",
+   "would keep its lead in computers. The reason for it: everybody could check what",
+   "an AI is trained for. Kokotajlo thinks that China’s spies probably succeed",
+   "anyway. Sources: ai-2040.com, palisaderesearch.org."
+  ],
+  "high": 3230,
+  "kind": "arrow",
+  "papers": [
+   {
+    "after": [],
+    "after_size": 66,
+    "cuts": [
+     {
+      "cut": "CUT_plan",
+      "marks": [
+       [
+        900,
+        203,
+        2437,
+        366
+       ]
+      ],
+      "rows": [
+       [
+        0,
+        0,
+        2541,
+        163
+       ],
+       [
+        0,
+        203,
+        2444,
+        366
+       ]
+      ],
+      "size": 1.0,
+      "words": "Total research transparency: Make almost all AI research fully visible to the public."
+     }
+    ],
+    "label": [
+     "AI 2040, a plan by the people behind AI 2027:"
+    ],
+    "label_size": 80,
+    "middle": false
+   },
+   {
+    "after": [
+     "In return China would open up, too.",
+     "Out to everybody: the research. China, too.",
+     "Not for download: the finished AI."
+    ],
+    "after_size": 96,
+    "cuts": [
+     {
+      "cut": "CUT_talk",
+      "marks": [
+       [
+        2896,
+        0,
+        3156,
+        162
+       ],
+       [
+        5,
+        202,
+        3092,
+        364
+       ],
+       [
+        5,
+        1212,
+        3732,
+        1374
+       ],
+       [
+        5,
+        1414,
+        1530,
+        1576
+       ]
+      ],
+      "rows": [
+       [
+        0,
+        0,
+        3163,
+        162
+       ],
+       [
+        0,
+        202,
+        3802,
+        364
+       ],
+       [
+        0,
+        404,
+        3681,
+        566
+       ],
+       [
+        0,
+        606,
+        3700,
+        768
+       ],
+       [
+        0,
+        808,
+        3823,
+        970
+       ],
+       [
+        0,
+        1010,
+        3766,
+        1172
+       ],
+       [
+        0,
+        1212,
+        3739,
+        1374
+       ],
+       [
+        0,
+        1414,
+        1537,
+        1576
+       ]
+      ],
+      "size": 0.69,
+      "words": "Daniel: I mean, this is a horse-trading thing. The transparency is a gift to China, to some extent. Right now, China depends on spying to get the algorithmic secrets and the training processes and so forth from the United States — and on leaks. This would just be giving it to them — because we’re giving the whole internet [the research], they don’t even have to bother with the spying anymore. Which is nice for them."
+     }
+    ],
+    "label": [
+     "Daniel Kokotajlo, head of the group, August 26, 2026:"
+    ],
+    "label_size": 80,
+    "middle": false
+   }
+  ],
+  "title": [
+   "China wouldn’t have to spy anymore."
+  ],
+  "title_size": 172,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2862,
+    279
+   ],
+   "text": "China wouldn’t have to spy anymore."
+  },
+  {
+   "box": [
+    130,
+    3047,
+    1790,
+    3115
+   ],
+   "text": "anyway. Sources: ai-2040.com, palisaderesearch.org."
+  },
+  {
+   "box": [
+    130,
+    2953,
+    2349,
+    3021
+   ],
+   "text": "an AI is trained for. Kokotajlo thinks that China’s spies probably succeed"
+  },
+  {
+   "box": [
+    130,
+    2860,
+    2630,
+    2927
+   ],
+   "text": "would keep its lead in computers. The reason for it: everybody could check what"
+  },
+  {
+   "box": [
+    130,
+    2766,
+    2463,
+    2834
+   ],
+   "text": "It’s a plan, not a bill. China would have to give something for it, and America"
+  },
+  {
+   "box": [
+    130,
+    383,
+    1788,
+    458
+   ],
+   "text": "AI 2040, a plan by the people behind AI 2027:"
+  },
+  {
+   "box": [
+    130,
+    1008,
+    2080,
+    1084
+   ],
+   "text": "Daniel Kokotajlo, head of the group, August 26, 2026:"
+  },
+  {
+   "box": [
+    130,
+    2252,
+    1664,
+    2344
+   ],
+   "text": "In return China would open up, too."
+  },
+  {
+   "box": [
+    130,
+    2370,
+    2010,
+    2462
+   ],
+   "text": "Out to everybody: the research. China, too."
+  },
+  {
+   "box": [
+    130,
+    2488,
+    1599,
+    2560
+   ],
+   "text": "Not for download: the finished AI."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    494,
+    2870,
+    920
+   ],
+   "name": "the print CUT_plan"
+  },
+  {
+   "box": [
+    130,
+    1120,
+    2870,
+    2188
+   ],
+   "name": "the print CUT_talk"
+  }
+ ],
+ "size": 1
+}
