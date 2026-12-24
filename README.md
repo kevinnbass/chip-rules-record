@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### The chip bill passed the Senate with 53 words from one senator. None of them says what's in it. The bill has almost 14,000
+
+![The chip bill passed the Senate with 53 words. Two prints of the Congressional Record of December 19, 2026 with both requests of one senator, and four rows of blocks, one block a word: a memorial for Thomas Paine 76, the name of a veterans clinic 59, the 85th birthday of the Civil Air Patrol 55, the chip bill 53](figures/the_chip_bill_passed_the_senate_with_53_words/CARD.png)
+
+S. 6088 came into the Senate and passed it in one sitting, the one of December 19, 2026. The page has every word that was said for it, counted out of the Congressional Record, eight other measures that the same senator asked for that night, what other senators said before they asked for theirs, and what is in the bill, section by section. All of these words are procedure, that's how the Senate passes a bill when nobody objects.
+
+Folder: [figures/the_chip_bill_passed_the_senate_with_53_words/](figures/the_chip_bill_passed_the_senate_with_53_words/) · [LIMITS](figures/the_chip_bill_passed_the_senate_with_53_words/LIMITS.md)
+
 ### Anthropic swore to a federal court that the GAIN Act is a safety bill. The word "safety" isn't in it. It puts American buyers first in line for Nvidia's chips
 
 ![The sentence of the oath with the words bipartisan safety bills marked, the title of the GAIN AI Act with the words United States persons have priority in acquiring those chips marked, and how often two words stand in the whole bill: safety 0, priority 3](figures/the_safety_bill_without_the_word_safety/CARD.png)

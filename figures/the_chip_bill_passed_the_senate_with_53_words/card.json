@@ -1,0 +1,280 @@
+{
+ "card": {
+  "bars_line": "One senator asked for all four in the same sitting. One block is one word:",
+  "foot": [
+   "All of these words are procedure. That’s how the Senate passes a bill when nobody",
+   "objects, and any senator can object. A bill on gloves took 53, too. The clerk read",
+   "the chip bill’s title. No senator explained the bill in that sitting. Source:",
+   "Congressional Record of December 19, 2026, pages S6839 to S6853."
+  ],
+  "high": 3240,
+  "kind": "spokenbars",
+  "line": "Here are all 53, counted from “Mr. President” on:",
+  "prints": [
+   {
+    "cut": "CUT_first",
+    "words": "Mr. CURTIS. Mr. President, I ask unanimous consent that the Senate proceed to the immediate consideration of S. 6088, which is at the desk."
+   },
+   {
+    "cut": "CUT_second",
+    "words": "Mr. CURTIS. Mr. President, I ask unanimous consent that the bill be considered read a third time and passed and that the motion to reconsider be considered made and laid upon the table."
+   }
+  ],
+  "size": 0.41,
+  "spoken": [
+   {
+    "label": "A memorial for Thomas Paine",
+    "ours": false,
+    "words": 76
+   },
+   {
+    "label": "The name of a veterans clinic",
+    "ours": false,
+    "words": 59
+   },
+   {
+    "label": "The 85th birthday of the Civil Air Patrol",
+    "ours": false,
+    "words": 55
+   },
+   {
+    "label": "The chip bill",
+    "ours": true,
+    "words": 53
+   }
+  ],
+  "title": [
+   "The chip bill passed the Senate",
+   "with 53 words. None of them",
+   "says what’s in it."
+  ],
+  "title_size": 186,
+  "under": "",
+  "under_bars": "The chip bill itself has almost 14,000 words."
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2794,
+    301
+   ],
+   "text": "The chip bill passed the Senate"
+  },
+  {
+   "box": [
+    130,
+    335,
+    2586,
+    475
+   ],
+   "text": "with 53 words. None of them"
+  },
+  {
+   "box": [
+    130,
+    543,
+    1522,
+    718
+   ],
+   "text": "says what’s in it."
+  },
+  {
+   "box": [
+    130,
+    3057,
+    2308,
+    3125
+   ],
+   "text": "Congressional Record of December 19, 2026, pages S6839 to S6853."
+  },
+  {
+   "box": [
+    130,
+    2963,
+    2262,
+    3031
+   ],
+   "text": "the chip bill’s title. No senator explained the bill in that sitting. Source:"
+  },
+  {
+   "box": [
+    130,
+    2869,
+    2607,
+    2937
+   ],
+   "text": "objects, and any senator can object. A bill on gloves took 53, too. The clerk read"
+  },
+  {
+   "box": [
+    130,
+    2775,
+    2708,
+    2843
+   ],
+   "text": "All of these words are procedure. That’s how the Senate passes a bill when nobody"
+  },
+  {
+   "box": [
+    130,
+    798,
+    1718,
+    861
+   ],
+   "text": "Here are all 53, counted from “Mr. President” on:"
+  },
+  {
+   "box": [
+    130,
+    1467,
+    2502,
+    1534
+   ],
+   "text": "One senator asked for all four in the same sitting. One block is one word:"
+  },
+  {
+   "box": [
+    130,
+    1576,
+    1100,
+    1632
+   ],
+   "text": "A memorial for Thomas Paine"
+  },
+  {
+   "box": [
+    2438,
+    1648,
+    2608,
+    1749
+   ],
+   "text": "76"
+  },
+  {
+   "box": [
+    130,
+    1812,
+    1094,
+    1868
+   ],
+   "text": "The name of a veterans clinic"
+  },
+  {
+   "box": [
+    1928,
+    1888,
+    2098,
+    1987
+   ],
+   "text": "59"
+  },
+  {
+   "box": [
+    130,
+    2047,
+    1403,
+    2118
+   ],
+   "text": "The 85th birthday of the Civil Air Patrol"
+  },
+  {
+   "box": [
+    1808,
+    2124,
+    1978,
+    2221
+   ],
+   "text": "55"
+  },
+  {
+   "box": [
+    130,
+    2280,
+    572,
+    2355
+   ],
+   "text": "The chip bill"
+  },
+  {
+   "box": [
+    1748,
+    2340,
+    1970,
+    2467
+   ],
+   "text": "53"
+  },
+  {
+   "box": [
+    130,
+    2530,
+    1732,
+    2605
+   ],
+   "text": "The chip bill itself has almost 14,000 words."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    880,
+    1470,
+    1371
+   ],
+   "name": "the print 1"
+  },
+  {
+   "box": [
+    1530,
+    880,
+    2870,
+    1371
+   ],
+   "name": "the print 2"
+  },
+  {
+   "box": [
+    130,
+    1665,
+    2404,
+    1745
+   ],
+   "name": "the bar 76",
+   "words": 76
+  },
+  {
+   "box": [
+    130,
+    1901,
+    1894,
+    1981
+   ],
+   "name": "the bar 59",
+   "words": 59
+  },
+  {
+   "box": [
+    130,
+    2137,
+    1774,
+    2217
+   ],
+   "name": "the bar 55",
+   "words": 55
+  },
+  {
+   "box": [
+    130,
+    2373,
+    1714,
+    2453
+   ],
+   "name": "the bar 53",
+   "words": 53
+  }
+ ],
+ "size": 1
+}

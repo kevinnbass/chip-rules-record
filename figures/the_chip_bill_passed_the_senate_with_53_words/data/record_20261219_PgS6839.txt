@@ -1,0 +1,351 @@
+Congressional Record, Volume 172 Issue 195 (Saturday, December 19, 2026)
+
+
+[Congressional Record Volume 172, Number 195 (Saturday, December 19, 2026)]
+[Senate]
+[Pages S6839-S6840]
+From the Congressional Record Online through the Government Publishing Office [www.gpo.gov]
+
+
+
+
+                       AMERICAN GLOVE ACT OF 2026
+
+  Mr. CURTIS. Mr. President, I ask unanimous consent that the Senate 
+proceed to the immediate consideration of S. 8, which is at the desk.
+  The PRESIDING OFFICER. The clerk will report the bill by title.
+  The assistant senior legislative clerk read as follows:
+
+       A bill (S. 8) to ensure that nitrile glove procurements 
+     comply with the requirements of the Make PPE in America Act, 
+     and for other purposes.
+
+  There being no objection, the Senate proceeded to consider the bill.
+  Mr. CURTIS. Mr. President, I ask unanimous consent that the bill be 
+considered read a third time and passed, and that the motion to 
+reconsider be considered made and laid upon the table.
+  The PRESIDING OFFICER. Without objection, it is so ordered.
+  The bill (S. 8) was ordered to be engrossed for a third reading, was 
+read the third time, and passed, as follows:
+
+                                  S. 8
+
+       Be it enacted by the Senate and House of Representatives of 
+     the United States of America in Congress assembled,
+
+     SECTION 1. SHORT TITLE.
+
+       This Act may be cited as the ``American Glove Act of 
+     2026''.
+
+     SEC. 2. DEFINITIONS.
+
+       In this Act:
+       (1) Abilityone program.--The term ``AbilityOne Program'' 
+     means the program carried out under chapter 85 of title 41, 
+     United States Code, administered by the Committee for 
+     Purchase From People Who Are Blind or Severely Disabled, 
+     operating at the U.S. AbilityOne Commission.
+       (2) Appropriate congressional committees.--The term 
+     ``appropriate congressional committees'' means the Committee 
+     on Homeland Security and Governmental Affairs of the Senate 
+     and the Committee on Oversight and Government Reform of the 
+     House of Representatives.
+       (3) Covered agency.--The term ``covered agency'' means the 
+     following:
+       (A) The Department of State.
+       (B) The Department of the Treasury.
+       (C) The Department of Justice.
+       (D) The Department of the Interior.
+       (E) The Department of Agriculture.
+       (F) The Department of Commerce.
+       (G) The Department of Labor.
+       (H) The Department of Health and Human Services.
+       (I) The Department of Housing and Urban Development.
+       (J) The Department of Transportation.
+       (K) The Department of Energy.
+       (L) The Department of Education.
+       (M) The Department of Veterans Affairs.
+       (N) The Department of Homeland Security.
+       (4) Covered nitrile glove.--The term ``covered nitrile 
+     glove'' means a nitrile examination glove, or other non-
+     surgical nitrile glove procured by the Federal Government for 
+     medical, public health, emergency response, homeland 
+     security, laboratory, biodefense, or other protective use.
+       (5) Covered procurement vehicle.--The term ``covered 
+     procurement vehicle'' means any contract, order, blanket 
+     purchase agreement, indefinite delivery/indefinite quantity 
+     contract, governmentwide acquisition contract, prime vendor 
+     arrangement, distribution arrangement, Procurement List 
+     designation, authorized distributor arrangement, or other 
+     acquisition mechanism used by a covered agency to procure 
+     covered nitrile gloves through or in coordination with the 
+     AbilityOne Program.
+       (6) Manufacture.--The term ``manufacture''--
+       (A) means performing the principal production processes 
+     necessary to produce covered nitrile gloves as the end item 
+     procured by the Federal Government, including forming, 
+     dipping, curing, finishing, testing, and packaging such 
+     gloves; and
+       (B) does not include activities performed by AbilityOne 
+     contractors consisting primarily of verification testing, 
+     sale, brokerage, distribution, warehousing, order 
+     fulfillment, relabeling, repackaging, boxing, kitting, 
+     invoicing, shipping, inspection, or other administrative or 
+     logistical handling of gloves manufactured by another entity.
+       (7) Qualified domestic manufacturer.--The term ``qualified 
+     domestic manufacturer'' means an entity that--
+       (A) is majority-owned and controlled by United States 
+     persons;
+       (B) is not owned, controlled, or subject to significant 
+     influence, directly or indirectly, by a foreign entity of 
+     concern (as that term is defined in section 40207(a)(5) of 
+     the Infrastructure Investment and Jobs Act (42 U.S.C. 
+     18741(a)(5)), including through subsidiaries, affiliates, 
+     joint ventures, financing arrangements, licensing 
+     arrangements, or contractual arrangements; and
+       (C) has the demonstrated capacity to manufacture covered 
+     nitrile gloves in the United States.
+       (8) United states person.--The term ``United States 
+     person'' means--
+       (A) any United States citizen or alien admitted for 
+     permanent residence in the United States; and
+       (B) any entity organized under the laws of the United 
+     States over which control is not exercised or exercisable 
+     by--
+       (i) a foreign national other than an alien admitted for 
+     permanent residence in the United States;
+       (ii) a foreign government; or
+       (iii) a foreign entity.
+
+     SEC. 3. APPLICATION OF MAKE PPE IN AMERICA ACT TO ABILITYONE-
+                   BASED NITRILE GLOVE PROCUREMENTS.
+
+       (a) In General.--If a covered agency procures covered 
+     nitrile gloves through a covered procurement vehicle, the 
+     agency shall ensure that such vehicle is structured to comply 
+     with the domestic sourcing and long-term contracting 
+     requirements contained in section 70953 of the Make PPE in 
+     America Act (subtitle C of title IX of division G of Public 
+     Law 117-58; 135 Stat. 1313).
+       (b) Exclusive Domestic Manufacturing Requirement.--Covered 
+     nitrile gloves furnished under a covered procurement vehicle 
+     shall be manufactured exclusively by qualified domestic 
+     manufacturers.
+       (c) No Avoidance Through Intermediary Contracting.--A 
+     covered agency may not treat the use of an AbilityOne 
+     contract, central nonprofit agency arrangement, authorized 
+     distributor arrangement, prime vendor arrangement, or other 
+     intermediary contract structure as satisfying the long-term 
+     contracting purposes of the Make PPE in America Act (subtitle 
+     C of title IX of division G of Public Law 117-58).
+       (d) Abilityone Mandatory Source.--
+       (1) In general.--A covered agency shall procure covered 
+     nitrile gloves that are manufactured in the United States by 
+     a qualified domestic manufacturer through the AbilityOne 
+     Program, and the AbilityOne Program shall be the mandatory 
+     source for such procurements, consistent with chapter 85 of 
+     title 41, United States Code.
+       (2) Procurement list.--The Committee for Purchase From 
+     People Who Are Blind or Severely Disabled shall take such 
+     actions as are necessary to ensure that covered nitrile 
+     gloves meeting the requirements of this Act are available to 
+     covered agencies through the Procurement List.
+       (3) Preservation of mandatory procurement requirements.--
+     Notwithstanding any other provision of this Act, in the event 
+     of a conflict between this Act and the mandatory procurement 
+     requirements established under chapter 85 of title 41, United 
+     States Code (commonly known as the ``Javits-Wagner-O'Day 
+     Act''), the mandatory procurement requirements of the Javits-
+     Wagner O'Day Act shall prevail. Nothing in this Act shall be 
+     construed to create an additional exception to the mandatory 
+     procurement requirements of the Javits-Wagner-O'Day Act or to 
+     authorize procurement outside the AbilityOne Program that 
+     would not otherwise be permitted under applicable law.
+       (e) Nonavailability Waiver.--
+       (1) In general.--The head of a covered agency may waive the 
+     requirements of this section with respect to a specific 
+     procurement if the head of the covered agency determines in 
+     writing, after conducting market research, that covered 
+     nitrile gloves manufactured in the United States by a 
+     qualified domestic manufacturer are not available in 
+     sufficient and reasonably available commercial quantities and 
+     of a satisfactory quality to meet the requirements of the 
+     covered agency.
+       (2) Requirements.--Any waiver issued under this subsection 
+     shall be--
+       (A) limited to the minimum quantity and duration necessary 
+     to meet the immediate requirement of the covered agency; and
+       (B) published on a publicly accessible website of the 
+     covered agency not later than 15 days after the date on which 
+     the waiver is issued.
+       (f) Manufacturer Continuity Requirement.--
+       (1) In general.--A covered procurement vehicle shall 
+     continue to source covered nitrile gloves from a qualified 
+     domestic manufacturer unless--
+       (A) the covered agency determines that the manufacturer has 
+     materially failed to perform; or
+       (B) another exception applies as provided by Federal 
+     procurement law, including under sections 3025.7102-2 and 
+     3025.7102-3 of title 48, Code of Federal Regulations, under 
+     the Federal Acquisition Regulation, or pursuant to a domestic 
+     nonavailability determination.
+       (2) Written modification requirement.--Any substitution of 
+     the qualified domestic manufacturer pursuant to paragraph (1) 
+     shall require documentation in the contract file.
+       (g) Self-attestation Requirement.--A qualified domestic 
+     manufacturer entering into a covered procurement vehicle 
+     pursuant to this section shall provide the head of the 
+     covered contracting agency a certification, under penalty of 
+     perjury pursuant to section 1746 of title 28, United States 
+     Code, that the manufacturer meets the requirements of a 
+     qualified domestic manufacturer for purposes of section 2(7). 
+     The covered agency shall keep each such certification on file 
+     and provide a copy of the certification to the
+
+[[Page S6840]]
+
+     Committee for Purchase From People Who Are Blind or Severely 
+     Disabled.
+
+     SEC. 4. OWNERSHIP AND CONTROL REQUIREMENT.
+
+       (a) In General.--A manufacturer may not qualify as a 
+     qualified domestic manufacturer under this Act unless the 
+     manufacturer is majority-owned and controlled by United 
+     States persons. For purposes of this subsection, a 
+     manufacturer is majority-owned and controlled by United 
+     States persons only if, on the date the contracting 
+     determination is being made, one or more United States 
+     persons, on aggregate, are the beneficial owners, directly or 
+     indirectly, of at least 51 percent or more of either the 
+     capital interest or the profits of the qualified domestic 
+     manufacturer.
+       (b) Foreign Influence Prohibition.--A manufacturer may not 
+     qualify as a qualified domestic manufacturer if the 
+     manufacturer is owned, controlled, or subject to significant 
+     influence, directly or indirectly, by a foreign entity of 
+     concern, including through--
+       (1) a parent company, subsidiary, affiliate, or holding 
+     company;
+       (2) a joint venture or partnership;
+       (3) a contractual arrangement that gives a foreign entity 
+     effective control over production, pricing, supply, 
+     intellectual property, or operations;
+       (4) a financing arrangement that creates material foreign 
+     influence over the manufacturer;
+       (5) a technology licensing arrangement that creates 
+     material dependence on a foreign entity of concern; or
+       (6) any other arrangement determined by the head of the 
+     covered agency to present a supply chain, national security, 
+     or domestic manufacturing risk.
+
+     SEC. 5. CERTIFICATION AND ENFORCEMENT.
+
+       (1) In general.--For each covered procurement vehicle, the 
+     covered agency shall make and retain in the contract file a 
+     written certification that the vehicle is structured to 
+     comply with this Act, including that covered nitrile gloves 
+     are manufactured in the United States by qualified domestic 
+     manufacturers.
+       (2) Noncompliance.--If a covered agency determines that a 
+     covered procurement vehicle is not in compliance with this 
+     Act, the agency shall take appropriate corrective action 
+     under applicable Federal procurement law.
+       (3) Rule of construction.--Nothing in this section shall be 
+     construed as imposing a separate statutory certification 
+     obligation on the AbilityOne Program, a qualified nonprofit 
+     agency, a central nonprofit agency, an authorized 
+     distributor, a prime contractor, or a qualified domestic 
+     manufacturer.
+
+     SEC. 6. IMPLEMENTATION.
+
+       The head of each covered agency shall implement this Act 
+     through existing procurement authorities and shall ensure 
+     that any covered procurement vehicle in effect on or after 
+     the effective date of this Act, including any vehicle 
+     previously entered into, accepted, awarded, expanded, or made 
+     available for use by another Federal agency, complies with 
+     this Act.
+
+     SEC. 7. RULES OF CONSTRUCTION.
+
+       (a) Procurement Sourcing.--
+       (1) Abilityone preserved.--Nothing in this Act shall be 
+     construed to modify, amend, supersede, or otherwise affect 
+     the requirements, authorities, or procurement priorities 
+     established under chapter 85 of title 41, United States Code 
+     (commonly known as the ``Javits-Wagner-O'Day Act''), 
+     including prohibiting the use of the AbilityOne Program for 
+     the procurement of covered nitrile gloves.
+       (2) No displacement required.--Nothing in this Act shall be 
+     construed to require a covered agency to remove covered 
+     nitrile gloves from the Procurement List or to terminate an 
+     AbilityOne arrangement solely because the covered nitrile 
+     gloves are supplied through a qualified domestic 
+     manufacturer.
+       (3) Domestic manufacturing protected.--Nothing in chapter 
+     85 of title 41, United States Code, or any regulation, 
+     contract, Procurement List designation, or distribution 
+     arrangement under that chapter shall be construed to permit a 
+     covered agency to avoid the domestic sourcing, ownership and 
+     control, certification, enforcement, or other requirements of 
+     this Act.
+       (4) Existing inventories.--Nothing in this Act shall apply 
+     to, or restrict the use, distribution, or depletion of, 
+     stocks or inventories of covered nitrile gloves purchased or 
+     acquired by or on behalf of a covered agency prior to the 
+     effective date described in section 10.
+       (b) Other Rules of Construction.--Nothing in this Act shall 
+     be construed--
+       (1) to invalidate, repeal, modify, or otherwise affect the 
+     contracting goals, set-asides, or preferences applicable to 
+     small business concerns under the Small Business Act (15 
+     U.S.C. 631 et seq.) or section 8127 of title 38, United 
+     States Code;
+       (2) to affect the ability of the Committee for Purchase 
+     From People Who Are Blind or Severely Disabled to carry out 
+     its duties and exercise its powers with respect to the 
+     AbilityOne Program, including the oversight of central 
+     nonprofit agencies and contractors under section 8503 of 
+     title 41, United States Code;
+       (3) to require AbilityOne participating nonprofit agency, 
+     central nonprofit agency, authorized AbilityOne distributor, 
+     or prime contractor to incur an unfunded obligation for any 
+     fiscal year for which funds have yet been appropriated and 
+     obligated; or
+       (4) to require the termination, cancellation, or re-
+     competition of an existing covered procurement vehicle or 
+     settlement agreement entered into prior to the effective date 
+     of this Act.
+
+     SEC. 8. REPORTING REQUIREMENT.
+
+       (a) In General.--Not later than 210 days after the date of 
+     the enactment of this Act, and annually thereafter, the head 
+     of each covered agency shall submit to the appropriate 
+     congressional committees a report on the procurement of 
+     covered nitrile gloves by the covered agency.
+       (b) Elements.--Each report required under subsection (a) 
+     shall include--
+       (1) the identity of each manufacturer that manufactured 
+     covered nitrile gloves procured under a contract or order 
+     during the preceding 365-day period (or, in the case of the 
+     initial report, since the date of the enactment of this Act) 
+     and during the fiscal year to date; and
+       (2) a comparison of the volume and value of such 
+     procurements during the applicable period to the forecasted 
+     demand levels of the covered agency.
+
+     SEC. 9. INTERNATIONAL AGREEMENTS.
+
+       This Act shall be applied in a manner consistent with 
+     United States obligations under international agreements.
+
+     SEC. 10. EFFECTIVE DATE.
+
+       This Act shall take effect on the date that is 180 days 
+     after the date of the enactment of this Act.
+
+                          ____________________

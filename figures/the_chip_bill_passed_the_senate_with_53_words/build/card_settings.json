@@ -1,0 +1,41 @@
+{
+ "card": {
+  "title": [
+   "The chip bill passed the Senate",
+   "with 53 words. None of them",
+   "says what's in it."
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "All of these words are procedure. That's how the Senate passes a bill when nobody",
+   "objects, and any senator can object. A bill on gloves took 53, too. The clerk read",
+   "the chip bill's title. No senator explained the bill in that sitting. Source:",
+   "Congressional Record of December 19, 2026, pages S6839 to S6853."
+  ]
+ },
+ "picture": {
+  "kind": "spokenbars",
+  "table": "the_words",
+  "tables": [
+   "the_words"
+  ],
+  "high": 3240,
+  "title_size": 186,
+  "line": "Here are all 53, counted from \"Mr. President\" on:",
+  "prints": [
+   "CUT_first",
+   "CUT_second"
+  ],
+  "size": 0.41,
+  "bars_line": "One senator asked for all four in the same sitting. One block is one word:",
+  "ours": "the chip bill",
+  "labels": {
+   "Thomas Paine memorial": "A memorial for Thomas Paine",
+   "veterans clinic": "The name of a veterans clinic",
+   "Civil Air Patrol": "The 85th birthday of the Civil Air Patrol",
+   "the chip bill": "The chip bill"
+  },
+  "under_bars": "The chip bill itself has almost 14,000 words."
+ }
+}

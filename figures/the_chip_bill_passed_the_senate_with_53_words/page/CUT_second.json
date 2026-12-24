@@ -1,0 +1,102 @@
+{
+ "sha256": "7f3998309eaa2dbd717d440802b436700e60312ce243f9236f01672e87c0fd08",
+ "box": null,
+ "document": "Congressional Record, December 19, 2026, page S6844",
+ "words": "Mr. CURTIS. Mr. President, I ask unanimous consent that the bill be considered read a third time and passed and that the motion to reconsider be considered made and laid upon the table.",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   144,
+   0,
+   3056,
+   137
+  ],
+  [
+   0,
+   177,
+   3056,
+   314
+  ],
+  [
+   0,
+   354,
+   3056,
+   491
+  ],
+  [
+   0,
+   531,
+   3056,
+   668
+  ],
+  [
+   0,
+   708,
+   3057,
+   845
+  ],
+  [
+   0,
+   885,
+   467,
+   1022
+  ]
+ ],
+ "row_words": [
+  "Mr. CURTIS. Mr. President, I ask",
+  "unanimous consent that the bill be",
+  "considered read a third time and passed",
+  "and that the motion to reconsider be",
+  "considered made and laid upon the",
+  "table."
+ ],
+ "places": [
+  [
+   938,
+   9665,
+   3850,
+   9802
+  ],
+  [
+   794,
+   9823,
+   3850,
+   9960
+  ],
+  [
+   794,
+   9982,
+   3850,
+   10119
+  ],
+  [
+   794,
+   10140,
+   3850,
+   10277
+  ],
+  [
+   794,
+   10298,
+   3851,
+   10435
+  ],
+  [
+   794,
+   10457,
+   1261,
+   10594
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/pdf/CREC-2026-12-19-senate.pdf",
+ "page_sha256": "9fa8b67dc13032b7df23bdb7d909236bf3440666eedd12bb3ddbbec2511a74fa",
+ "how": "whole words of whole lines of the PDF, each at its place in the line, rendered at 1296 dots an inch, nothing set anew",
+ "page": 80,
+ "left_out_after": null,
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

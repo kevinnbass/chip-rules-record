@@ -1,0 +1,76 @@
+{
+ "sha256": "651dc2746e019b1be4664bcd39d86774239dbce27e9d5ec987eea1de87cab940",
+ "box": null,
+ "document": "Congressional Record, December 19, 2026, page S6844",
+ "words": "Mr. CURTIS. Mr. President, I ask unanimous consent that the Senate proceed to the immediate consideration of S. 6088, which is at the desk.",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   144,
+   0,
+   3056,
+   136
+  ],
+  [
+   0,
+   176,
+   3056,
+   312
+  ],
+  [
+   0,
+   352,
+   3057,
+   488
+  ],
+  [
+   0,
+   528,
+   2833,
+   664
+  ]
+ ],
+ "row_words": [
+  "Mr. CURTIS. Mr. President, I ask",
+  "unanimous consent that the Senate",
+  "proceed to the immediate consider-",
+  "ation of S. 6088, which is at the desk."
+ ],
+ "places": [
+  [
+   938,
+   7361,
+   3850,
+   7497
+  ],
+  [
+   794,
+   7519,
+   3850,
+   7655
+  ],
+  [
+   794,
+   7678,
+   3851,
+   7814
+  ],
+  [
+   794,
+   7836,
+   3627,
+   7972
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/pdf/CREC-2026-12-19-senate.pdf",
+ "page_sha256": "9fa8b67dc13032b7df23bdb7d909236bf3440666eedd12bb3ddbbec2511a74fa",
+ "how": "whole words of whole lines of the PDF, each at its place in the line, rendered at 1296 dots an inch, nothing set anew",
+ "page": 80,
+ "left_out_after": null,
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
