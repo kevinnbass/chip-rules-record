@@ -1,0 +1,5 @@
+bill	file	source_id	safety	risk	model	priority
+S. 3150, the Senate	bills/s3150_as_introduced.txt	S4	0	0	0	3
+H.R. 5885, the House	bills/hr5885_as_introduced.txt	S5	0	0	0	3
+S. 2296, the part that the Senate passed	bills/s2296_as_passed_by_the_senate_gain_part.txt	S6	0	0	0	1
+H.R. 2385, CREATE AI Act	bills/hr2385_create_ai_act_as_introduced.txt	S7	4	2	2	1

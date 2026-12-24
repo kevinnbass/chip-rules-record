@@ -1,0 +1,22 @@
+id	source_id	place	words
+Q1	S1	paragraph 6, page 3 of the file	Anthropic has also actively engaged with bipartisan legislative efforts on Capitol Hill, including advocacy in support of the CREATE AI Act of 2025 and the GAIN Act of 2025—both bipartisan safety bills that align with the company's policy priorities.
+Q2	S1	paragraph 6, page 3 of the file	Importantly, in developing its relationship with the government, Anthropic has strived to build a reputation as a nonpartisan advocate dedicated to building a safer AI ecosystem.
+Q3	S1	paragraph 6, its end	Anthropic invests in and undertakes this public policy work because it is committed to AI safety and the policies that underpin it.
+Q4	S1	paragraph 7, page 3 of the file	Anthropic has also been committed to developing its AI systems to advance U.S. national security interests
+Q5	S3	paragraph 140, page 35 of the file	And it has backed the CREATE AI Act of 2025 and the GAIN Act of 2025—bipartisan safety bills that align with the company's policy priorities.
+Q6	S4	the title of the bill	To require entities seeking a license to export advanced artificial intelligence chips to countries of concern to certify that United States persons have priority in acquiring those chips.
+Q7	S4	section 1758A(c)(1)(A)	United States persons had a right of first refusal for the covered circuit or product
+Q8	S4	section 1758A(c)(1)(A)(ii)	provided not fewer than 15 business days for a United States person to inquire and request to purchase the covered circuit or product
+Q9	S6	section 6082, Sense of Congress	the demand for advanced artificial intelligence chips far exceeds the supply, and United States persons are forced to wait many months, if not longer, to acquire the latest chips
+Q10	S7	the title of the bill	To establish the National Artificial Intelligence Research Resource, and for other purposes.
+Q11	S8	the lobbying issues, two times	H.R.5885 - GAIN AI Act of 2025; all provisions
+Q12	S11	on the report of The Wall Street Journal	is also backed by AI startup Anthropic, the report said
+Q13	S12	first paragraph	Anthropic is scaling its rapidly-growing Claude AI model on Microsoft Azure, powered by NVIDIA
+Q14	S12	first paragraph	Anthropic has committed to purchase $30 billion of Azure compute capacity and to contract additional compute capacity up to one gigawatt.
+Q15	S13	page 38	These competitors can outbid us for scarce compute, secure priority allocations from chip manufacturers and CSPs, and make long-term capital commitments that we cannot match.
+Q16	S13	page 41	we have not always been able to obtain sufficient quantities of chips on a timely basis
+Q17	S14	page 11	The democratic lead in AI is supported by US labs' access to the most advanced chips and frontier capabilities. To protect that access, we have argued for tighter export controls on AI chips
+Q18	S15	Senator Jim Banks	The GAIN AI Act makes sure we use American-made technology to strengthen our own economy and security before sending it to adversaries overseas.
+Q19	S16	Senator Elizabeth Warren	Today, the Senate acted to make sure American customers — including small businesses and startups — aren't forced to wait in line behind China's tech giants when purchasing the latest AI chips.
+Q20	S17	Nvidia, in a statement	In trying to solve a problem that does not exist, the proposed bill would restrict competition worldwide in any industry that uses mainstream computing chips.
+Q21	S18	a certificate for an export license	would not result in any delay in fulfilling any existing or new orders of covered integrated circuits from customers in the United States

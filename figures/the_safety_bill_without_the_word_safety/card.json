@@ -1,0 +1,225 @@
+{
+ "card": {
+  "count_line": "How often a word stands in the whole bill:",
+  "foot": [
+   "Nothing here says that the oath is false. “Safety” is the signer’s judgment, and",
+   "the other bill in the sentence, on computers for research, has the word four",
+   "times. The bill isn’t law. All American buyers would be first in line, Anthropic’s",
+   "rivals, too. Sources: S. 3150 of November 6, 2025, and Anthropic v. U.S.",
+   "Department of War, Document 6-2."
+  ],
+  "high": 3570,
+  "kind": "zero",
+  "numbers": [
+   {
+    "times": 0,
+    "word": "safety"
+   },
+   {
+    "times": 3,
+    "word": "priority"
+   }
+  ],
+  "papers": [
+   {
+    "cut": "CUT_oath",
+    "marks": [
+     [
+      5779,
+      606,
+      7654,
+      813
+     ]
+    ],
+    "over": "Its Head of Policy, under penalty of perjury, in March 2026:",
+    "size": 0.307,
+    "words": "Anthropic has also actively engaged with bipartisan legislative efforts on Capitol Hill, including advocacy in support of the CREATE AI Act of 2025 and the GAIN Act of 2025—both bipartisan safety bills that align with the company’s policy priorities."
+   },
+   {
+    "cut": "CUT_title",
+    "marks": [
+     [
+      4185,
+      258,
+      6514,
+      446
+     ],
+     [
+      398,
+      516,
+      3098,
+      704
+     ]
+    ],
+    "over": "One of the two is the GAIN AI Act. This is its title:",
+    "size": 0.402,
+    "words": "To require entities seeking a license to export advanced artificial intelligence chips to countries of concern to certify that United States persons have priority in acquiring those chips."
+   }
+  ],
+  "title": [
+   "Anthropic swore to a court",
+   "that this is a safety bill.",
+   "The word “safety” isn’t in it."
+  ],
+  "title_size": 184,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2388,
+    298
+   ],
+   "text": "Anthropic swore to a court"
+  },
+  {
+   "box": [
+    130,
+    332,
+    2063,
+    505
+   ],
+   "text": "that this is a safety bill."
+  },
+  {
+   "box": [
+    130,
+    539,
+    2455,
+    712
+   ],
+   "text": "The word “safety” isn’t in it."
+  },
+  {
+   "box": [
+    130,
+    3387,
+    1228,
+    3455
+   ],
+   "text": "Department of War, Document 6-2."
+  },
+  {
+   "box": [
+    130,
+    3293,
+    2343,
+    3361
+   ],
+   "text": "rivals, too. Sources: S. 3150 of November 6, 2025, and Anthropic v. U.S."
+  },
+  {
+   "box": [
+    130,
+    3200,
+    2490,
+    3267
+   ],
+   "text": "times. The bill isn’t law. All American buyers would be first in line, Anthropic’s"
+  },
+  {
+   "box": [
+    130,
+    3107,
+    2447,
+    3174
+   ],
+   "text": "the other bill in the sentence, on computers for research, has the word four"
+  },
+  {
+   "box": [
+    130,
+    3013,
+    2530,
+    3081
+   ],
+   "text": "Nothing here says that the oath is false. “Safety” is the signer’s judgment, and"
+  },
+  {
+   "box": [
+    130,
+    797,
+    2158,
+    867
+   ],
+   "text": "Its Head of Policy, under penalty of perjury, in March 2026:"
+  },
+  {
+   "box": [
+    130,
+    1434,
+    1812,
+    1491
+   ],
+   "text": "One of the two is the GAIN AI Act. This is its title:"
+  },
+  {
+   "box": [
+    130,
+    2011,
+    1576,
+    2067
+   ],
+   "text": "How often a word stands in the whole bill:"
+  },
+  {
+   "box": [
+    130,
+    2529,
+    631,
+    2653
+   ],
+   "text": "“safety”"
+  },
+  {
+   "box": [
+    701,
+    2160,
+    1119,
+    2634
+   ],
+   "text": "0"
+  },
+  {
+   "box": [
+    1500,
+    2529,
+    2064,
+    2653
+   ],
+   "text": "“priority”"
+  },
+  {
+   "box": [
+    2134,
+    2160,
+    2552,
+    2634
+   ],
+   "text": "3"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    896,
+    2870,
+    1339
+   ],
+   "name": "the print CUT_oath"
+  },
+  {
+   "box": [
+    130,
+    1533,
+    2870,
+    1916
+   ],
+   "name": "the print CUT_title"
+  }
+ ],
+ "size": 1
+}

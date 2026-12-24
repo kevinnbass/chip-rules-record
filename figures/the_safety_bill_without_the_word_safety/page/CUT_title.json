@@ -1,0 +1,75 @@
+{
+ "sha256": "f73a41117a9a979e0ae78423e06da7692520c9cfdc5ac15ac64de0fbc66bfded",
+ "box": null,
+ "document": "S. 3150, 119th Congress, as introduced in the Senate on November 6, 2025, page 1, the title",
+ "words": "To require entities seeking a license to export advanced artificial intelligence chips to countries of concern to certify that United States persons have priority in acquiring those chips.",
+ "marked_words": "United States persons have priority in acquiring those chips.",
+ "marks": [
+  [
+   4185,
+   258,
+   6514,
+   446
+  ],
+  [
+   398,
+   516,
+   3098,
+   704
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   6516,
+   188
+  ],
+  [
+   396,
+   258,
+   6516,
+   446
+  ],
+  [
+   396,
+   516,
+   3101,
+   704
+  ]
+ ],
+ "row_words": [
+  "To require entities seeking a license to export advanced artificial intelligence",
+  "chips to countries of concern to certify that United States persons have",
+  "priority in acquiring those chips."
+ ],
+ "places": [
+  [
+   2252,
+   3170,
+   8768,
+   3358
+  ],
+  [
+   2648,
+   3404,
+   8768,
+   3592
+  ],
+  [
+   2648,
+   3638,
+   5353,
+   3826
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s3150is/pdf/BILLS-119s3150is.pdf",
+ "page_sha256": "f07fec1cf52d7a1ce4dd442dd39b39ab7905c58b5cc18167823bf91aa415e583",
+ "how": "whole words of whole lines of the PDF, each at its place in the line, rendered at 1296 dots an inch, nothing set anew",
+ "page": 1,
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

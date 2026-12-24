@@ -1,0 +1,82 @@
+{
+ "sha256": "b4de92865bee8317eaf4f2c6222e43a5562626e6de171768164ab8c923093550",
+ "box": null,
+ "document": "Declaration of Sarah Heck, March 9, 2026, Document 6-2, page 3 of 8, lines 8 to 11",
+ "words": "Anthropic has also actively engaged with bipartisan legislative efforts on Capitol Hill, including advocacy in support of the CREATE AI Act of 2025 and the GAIN Act of 2025—both bipartisan safety bills that align with the company’s policy priorities.",
+ "marked_words": "bipartisan safety bills",
+ "marks": [
+  [
+   5779,
+   606,
+   7654,
+   813
+  ]
+ ],
+ "rows": [
+  [
+   6263,
+   0,
+   7916,
+   207
+  ],
+  [
+   0,
+   303,
+   8464,
+   510
+  ],
+  [
+   0,
+   606,
+   8519,
+   813
+  ],
+  [
+   0,
+   909,
+   3217,
+   1116
+  ]
+ ],
+ "row_words": [
+  "Anthropic has also",
+  "actively engaged with bipartisan legislative efforts on Capitol Hill, including advocacy in support",
+  "of the CREATE AI Act of 2025 and the GAIN Act of 2025—both bipartisan safety bills that align",
+  "with the company’s policy priorities."
+ ],
+ "places": [
+  [
+   7964,
+   4366,
+   9617,
+   4573
+  ],
+  [
+   1701,
+   4798,
+   10165,
+   5005
+  ],
+  [
+   1701,
+   5230,
+   10220,
+   5437
+  ],
+  [
+   1701,
+   5662,
+   4918,
+   5869
+  ]
+ ],
+ "address": "https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.6.2.pdf",
+ "page_sha256": "509fc5ae1c592cac2f6b7fb830e921100067cf8dd2eac50814121f52ae0111da",
+ "how": "whole words of whole lines of the PDF, each at its place in the line, rendered at 1296 dots an inch, nothing set anew",
+ "page": 3,
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

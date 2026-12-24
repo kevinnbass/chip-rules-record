@@ -1,0 +1,46 @@
+{
+ "card": {
+  "title": [
+   "Anthropic swore to a court",
+   "that this is a safety bill.",
+   "The word \"safety\" isn't in it."
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "Nothing here says that the oath is false. \"Safety\" is the signer's judgment, and",
+   "the other bill in the sentence, on computers for research, has the word four",
+   "times. The bill isn't law. All American buyers would be first in line, Anthropic's",
+   "rivals, too. Sources: S. 3150 of November 6, 2025, and Anthropic v. U.S.",
+   "Department of War, Document 6-2."
+  ]
+ },
+ "picture": {
+  "kind": "zero",
+  "table": "words_in_the_bills",
+  "tables": [
+   "words_in_the_bills"
+  ],
+  "high": 3570,
+  "title_size": 184,
+  "row": "bill",
+  "bill": "S. 3150, the Senate",
+  "words": [
+   "safety",
+   "priority"
+  ],
+  "papers": [
+   {
+    "over": "Its Head of Policy, under penalty of perjury, in March 2026:",
+    "cut": "CUT_oath",
+    "size": 0.307
+   },
+   {
+    "over": "One of the two is the GAIN AI Act. This is its title:",
+    "cut": "CUT_title",
+    "size": 0.402
+   }
+  ],
+  "count_line": "How often a word stands in the whole bill:"
+ }
+}

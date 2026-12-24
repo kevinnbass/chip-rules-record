@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### Anthropic swore to a federal court that the GAIN Act is a safety bill. The word "safety" isn't in it. It puts American buyers first in line for Nvidia's chips
+
+![The sentence of the oath with the words bipartisan safety bills marked, the title of the GAIN AI Act with the words United States persons have priority in acquiring those chips marked, and how often two words stand in the whole bill: safety 0, priority 3](figures/the_safety_bill_without_the_word_safety/CARD.png)
+
+The GAIN AI Act of 2025 is about the sale of AI chips to China and other countries of concern: American buyers get the first chance at them. In March 2026 Anthropic's Head of Policy named it under oath as one of two "bipartisan safety bills". The page has the sworn sentence, the whole bill to search yourself, the days on which Anthropic lobbied on it and bought computing "powered by NVIDIA", and how the company talks about chips to its investors. Nothing on the page says that the oath is false: "safety" is a wide word, and Anthropic backs chip controls openly.
+
+Folder: [figures/the_safety_bill_without_the_word_safety/](figures/the_safety_bill_without_the_word_safety/) · [LIMITS](figures/the_safety_bill_without_the_word_safety/LIMITS.md)
+
 ### The group behind AI 2027 wants almost all AI research put on the internet. Its head calls that "a gift to China, to some extent"
 
 ![China wouldn't have to spy anymore: one sentence of the plan AI 2040 and one answer of Daniel Kokotajlo on a podcast, both cut from the original pages](figures/a_plan_to_publish_almost_all_ai_research/CARD.png)
