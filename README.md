@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### In the House debate on the chip bill smuggling comes up 17 times. Jensen Huang's plan against it, given to a House committee eleven days earlier, doesn't come up once
+
+![Two numbers from the House debate on the chip bill, December 21, 2026: smuggling 17 times, Jensen Huang's plan against it zero times](figures/the_house_debate_and_the_plan_nobody_mentioned/CARD.png)
+
+On December 10, 2026 Jensen Huang gave the House Intelligence Committee a written statement with a plan for regional cloud companies: Nvidia keeps owning the newest machines, inspects them and checks where they are. Eleven days later the House debated the chip bill for 40 minutes. The page has the whole debate with a count by speaker, the statement's sentences, and the bill's own tracking rules.
+
+Folder: [figures/the_house_debate_and_the_plan_nobody_mentioned/](figures/the_house_debate_and_the_plan_nobody_mentioned/) · [LIMITS](figures/the_house_debate_and_the_plan_nobody_mentioned/LIMITS.md)
+
 ### The man who led Anthropic's first funding round gave $1.2 million to a company that blows up AI chips
 
 ![Four stills of the company's own video of a graphics card with a bang and a flash, the words "GPU pulverized" from its list of tests, and two payments on Jaan Tallinn's list of donations, $1,229,000 together](figures/the_ai_chip_that_blows_itself_up/CARD.png)

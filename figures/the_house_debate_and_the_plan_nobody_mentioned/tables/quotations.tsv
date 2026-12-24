@@ -1,0 +1,17 @@
+id	source_id	place	words
+Q1	S2	what changes	For regional cloud providers, we plan to adopt an end-to-end compliance business model for delivering NVIDIA AI infrastructure.
+Q2	S2	who owns the machines	NVIDIA will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it.
+Q3	S2	how it is checked	The framework will include performing periodic physical inspections and deploying NVIDIA Fleet Intelligence designed to verify GPU identity and location.
+Q4	S2	who may use them	Cloud providers will be required to disclose end users to NVIDIA and obtain any required U.S. Department of Commerce licenses before providing access.
+Q5	S2	on Megaspeed	A cloud provider cannot resell systems it does not own.
+Q6	S2	from when	Starting immediately, and in coordination with the U.S. government, we plan to offer Vera Rubin to regional cloud providers only under this framework.
+Q7	S2	on the supply chain	The supply chain for chips and computers is vast and complex. That complexity explains how diversion happens. It does not excuse it.
+Q8	S2	before the plan	But compliance alone is not enough.
+Q9	S1	Raja Krishnamoorthi	It also includes the Chip Security Act, which I co-led with Bill Foster to require tracking safeguards against chip smuggling.
+Q10	S1	Keith Self	hid behind the supply chain it called too complicated to police.
+Q11	S1	Gregory Meeks	Nvidia CEO Jensen Huang's testimony to the Foreign Affairs Committee and others in Congress exposed his company's serious compliance failures.
+Q12	S1	Bill Huizenga	requiring the development of a chip security mechanism that gives visibility to the location of those exported chips.
+Q13	S1	Brian Mast	These export controls make sure that China can't buy the best chips, that they can't steal or smuggle them
+Q14	S5	page 13	periodic on-site audits or inventories
+Q15	S5	page 14	ping-based location verification
+Q16	S2	what for	to stop diversion and better protect our national security

@@ -1,0 +1,64 @@
+{
+ "card": {
+  "title": [
+   "The House debate",
+   "on the chip bill"
+  ],
+  "under": "December 21, 2026",
+  "foot_size": 66,
+  "foot": [
+   "The plan is Nvidia's own promise, for regional cloud companies only. The bill has rules of",
+   "its own against smuggling. Counted in the Congressional Record, pages H8129 to H8134.",
+   "Huang's statement as printed by GSM Global."
+  ]
+ },
+ "picture": {
+  "kind": "zero",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "two_numbers",
+   "by_member",
+   "smuggling_in_the_debate"
+  ],
+  "high": 3560,
+  "title_size": 184,
+  "two": [
+   {
+    "word": [
+     "smuggling"
+    ],
+    "row": "smuggling in the debate",
+    "times": "times",
+    "color": "ink"
+   },
+   {
+    "word": [
+     "Huang's plan",
+     "against it"
+    ],
+    "row": "Huang's plan in the debate",
+    "times": "times",
+    "color": "emphasis"
+   }
+  ],
+  "prints": [
+   {
+    "cut": "CUT_own",
+    "row": "Q5",
+    "color": "emphasis",
+    "who": [
+     "Nvidia's Jensen Huang to a House committee, December 10, 2026:"
+    ]
+   },
+   {
+    "cut": "CUT_self",
+    "row": "Q10",
+    "color": "ink",
+    "who": [
+     "Rep. Keith Self of Texas on Nvidia, December 21, 2026:"
+    ]
+   }
+  ]
+ }
+}

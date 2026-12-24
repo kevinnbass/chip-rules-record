@@ -1,0 +1,48 @@
+{
+ "sha256": "8ee8263448a52f8a615b91fc196f3c94feddba96bc7af240a4de5a99dca46ef4",
+ "document": "Statement of Jensen Huang to the House Intelligence Committee, December 10, 2026, as printed by GSM Global",
+ "box": [
+  66,
+  571,
+  2533,
+  932
+ ],
+ "words": "A cloud provider cannot resell systems it does not own.",
+ "marked_words": "cannot resell systems it does not own.",
+ "marks": [
+  [
+   1692,
+   2,
+   2433,
+   118
+  ],
+  [
+   6,
+   242,
+   1422,
+   358
+  ]
+ ],
+ "rows": [
+  [
+   734,
+   0,
+   2467,
+   121
+  ],
+  [
+   0,
+   240,
+   1431,
+   361
+  ]
+ ],
+ "row_words": [
+  "A cloud provider cannot resell",
+  "systems it does not own."
+ ],
+ "address": "https://gsmglobalnews.com/article/d20261210-huangintel2.html",
+ "page_sha256": "c746365bd0c3c05afdd20d755ffd7dd4c411b6e0f0c316635c657fe06226cdf4",
+ "seen": "2026-12-24T03:07:46Z",
+ "how": "pieces of two lines of the saved page in its own type, the browser's window 368 dots wide, nothing set anew"
+}

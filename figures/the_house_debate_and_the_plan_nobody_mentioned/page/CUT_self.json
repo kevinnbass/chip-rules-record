@@ -1,0 +1,42 @@
+{
+ "sha256": "93707458a9441f48a7b19a93fda8eee60ef9f388fd752e6ddbe83aae90832426",
+ "document": "Congressional Record, December 21, 2026, page H8132, page 66 of the PDF",
+ "page": 66,
+ "box": [
+  2654,
+  6628,
+  4690,
+  6818
+ ],
+ "words": "hid behind the supply chain it called too complicated to police.",
+ "marked_words": "too complicated to police",
+ "marks": [
+  [
+   462,
+   107,
+   1800,
+   188
+  ]
+ ],
+ "rows": [
+  [
+   585,
+   0,
+   2036,
+   85
+  ],
+  [
+   0,
+   105,
+   1808,
+   190
+  ]
+ ],
+ "row_words": [
+  "hid behind the supply chain",
+  "it called too complicated to police."
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/pdf/CREC-2026-12-21.pdf",
+ "page_sha256": "24450f4afda0e294160ba87ab01e7addbc01137c402aed02ad5528cd2f9436aa",
+ "how": "pieces of lines of the page, rendered from the PDF at 864 dots an inch, nothing set anew"
+}
