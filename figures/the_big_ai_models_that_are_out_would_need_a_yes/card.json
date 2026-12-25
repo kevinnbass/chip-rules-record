@@ -1,0 +1,237 @@
+{
+ "card": {
+  "above": [],
+  "below": [
+   {
+    "cut": "CUT_bill",
+    "marks": [
+     [
+      1226,
+      411,
+      2485,
+      522
+     ],
+     [
+      5,
+      548,
+      2060,
+      659
+     ]
+    ],
+    "over": "Section 9(h)(3) of the bill, S. 5856, page 83:",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "wide": 1960,
+    "words": "(3) CONTINUED DEPLOYMENT AFTER TRANSI- TION.—Upon expiration of the period described in paragraph (1)(A), an artificial intelligence model de- scribed in paragraph (1) may remain deployed only if the Director has made the determination required under subsection (f) that the artificial intelligence model may be deployed."
+   }
+  ],
+  "foot": [
+   "They’d get 180 days at most, once the rules start. One person decides, a Director",
+   "picked by the Secretary of Commerce, and a no needs reasons. The company can go",
+   "to court. It’s Senator Adam Schiff’s bill of December 3, 2026, and it ends with that",
+   "Congress on January 3, 2027."
+  ],
+  "from_": 1500,
+  "high": 2491,
+  "kind": "twocols",
+  "rows": [
+   {
+    "fill": "#efece3",
+    "ink": "ink",
+    "left": "The government says yes",
+    "right": "It stays."
+   },
+   {
+    "fill": "#efece3",
+    "ink": "ink",
+    "left": "The government says no",
+    "right": "It has to go."
+   },
+   {
+    "fill": "#141413",
+    "ink": "#ffffff",
+    "left": "The government doesn’t answer",
+    "right": "It has to go."
+   }
+  ],
+  "title": [
+   "Under this bill the biggest AI models that are out today",
+   "would have to ask if they can stay. No answer is a no."
+  ],
+  "title_size": 100,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2621,
+    220
+   ],
+   "text": "Under this bill the biggest AI models that are out today"
+  },
+  {
+   "box": [
+    130,
+    254,
+    2540,
+    349
+   ],
+   "text": "would have to ask if they can stay. No answer is a no."
+  },
+  {
+   "box": [
+    130,
+    2308,
+    1061,
+    2376
+   ],
+   "text": "Congress on January 3, 2027."
+  },
+  {
+   "box": [
+    130,
+    2219,
+    2646,
+    2282
+   ],
+   "text": "to court. It’s Senator Adam Schiff’s bill of December 3, 2026, and it ends with that"
+  },
+  {
+   "box": [
+    130,
+    2125,
+    2790,
+    2193
+   ],
+   "text": "picked by the Secretary of Commerce, and a no needs reasons. The company can go"
+  },
+  {
+   "box": [
+    130,
+    2031,
+    2642,
+    2099
+   ],
+   "text": "They’d get 180 days at most, once the rules start. One person decides, a Director"
+  },
+  {
+   "box": [
+    170,
+    485,
+    1065,
+    556
+   ],
+   "text": "The government says yes"
+  },
+  {
+   "box": [
+    1630,
+    463,
+    2111,
+    586
+   ],
+   "text": "It stays."
+  },
+  {
+   "box": [
+    170,
+    681,
+    1031,
+    752
+   ],
+   "text": "The government says no"
+  },
+  {
+   "box": [
+    1630,
+    655,
+    2342,
+    782
+   ],
+   "text": "It has to go."
+  },
+  {
+   "box": [
+    170,
+    876,
+    1300,
+    948
+   ],
+   "text": "The government doesn’t answer"
+  },
+  {
+   "box": [
+    1630,
+    851,
+    2342,
+    978
+   ],
+   "text": "It has to go."
+  },
+  {
+   "box": [
+    130,
+    1039,
+    1352,
+    1100
+   ],
+   "text": "Section 9(h)(3) of the bill, S. 5856, page 83:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    423,
+    2870,
+    603
+   ],
+   "holds": [
+    "The government says yes",
+    "It stays."
+   ],
+   "name": "row 0"
+  },
+  {
+   "box": [
+    130,
+    619,
+    2870,
+    799
+   ],
+   "holds": [
+    "The government says no",
+    "It has to go."
+   ],
+   "name": "row 1"
+  },
+  {
+   "box": [
+    130,
+    815,
+    2870,
+    995
+   ],
+   "holds": [
+    "The government doesn’t answer",
+    "It has to go."
+   ],
+   "name": "row 2"
+  },
+  {
+   "box": [
+    130,
+    1115,
+    2870,
+    1909
+   ],
+   "name": "the print CUT_bill"
+  }
+ ],
+ "size": 1
+}

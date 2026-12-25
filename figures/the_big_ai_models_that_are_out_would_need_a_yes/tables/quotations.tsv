@@ -1,0 +1,30 @@
+id	source_id	who	page	words
+Q1	S1	the bill, 9(h)(1)(A)	82	may remain deployed until the earlier of— (i) the date that is 180 days after the applicability date; or (ii) the date on which the Director issues a written determination
+Q2	S1	the bill, 9(h)(3)	83	Upon expiration of the period described in paragraph (1)(A), an artificial intelligence model described in paragraph (1) may remain deployed only if the Director has made the determination required under subsection (f) that the artificial intelligence model may be deployed.
+Q3	S1	the bill, 9(f)(1)	79	The Director shall issue a written determination not later than 30 days after receiving a report of an evaluation
+Q4	S1	the bill, 9(a)	75	a covered developer may not deploy an artificial intelligence model until an independent evaluation of the artificial intelligence model has been completed and the Director has approved the deployment
+Q5	S1	the bill, 9(a)	75	the later of the date that is 180 days after the date of enactment of this Act or the date on which the Director publishes the criteria and procedures
+Q6	S1	the bill, 9(a)(2)	75	deployment of the artificial intelligence model may materially increase risk of severe harm.
+Q7	S1	the bill, 3(a)(1)	20	headed by a Director appointed by the Secretary of Commerce.
+Q8	S1	the bill, 2(11)	9-10	the capabilities of an artificial intelligence model, or the model weights of an artificial intelligence model available in interstate or foreign commerce to a third party
+Q9	S1	the bill, 11(c)(1)	96	a civil penalty of not more than $1,000,000 per violation, which the Attorney General may recover in a civil action
+Q10	S1	the bill, 11(c)(2)	96-97	each day during which the violation continues shall constitute a separate violation.
+Q11	S1	the bill, 9(c)(4)(A)	78	Not later than 90 days after the date on which a request is made
+Q12	S1	the bill, 9(f)(2)(B)	80	the material technical and factual basis for the determination
+Q13	S1	the bill, 9(f)(5)	81	shall be based solely on— (A) the applicable Federal statutory and regulatory safety requirements
+Q14	S1	the bill, 9(g)(3)	82	An adverse final determination under paragraph (2) shall be subject to judicial review in the United States Court of Appeals
+Q15	S1	the bill, 8(a)(1)	64	Each frontier developer shall be subject to continuous embedded monitoring by the assigned monitor for the frontier developer throughout frontier development activity.
+Q16	S1	the bill, 4(a)	25	shall promulgate minimum safety and security standards applicable to frontier developers and frontier development activity.
+Q17	S3	Schiff's press release	-	require federal government approval when the most advanced systems are released to the public
+Q18	S4	Schiff's summary	3	Models already deployed may remain available for up to 180 days while they are evaluated.
+Q19	S3	Schiff's press release	-	is endorsed by Americans for Responsible Innovation (ARI) and Encode AI.
+Q20	S3	Adam Schiff	-	In recent months, we have seen the flashing warning signs, as rogue AI agents have hacked companies, banks, and government systems.
+Q21	S3	Schiff's press release	-	the Director may order a developer to halt training or recall a deployed model
+Q22	S5	Dario Amodei	-	The government should have the ability to block both commercial model releases and internal frontier training/deployments if they present an unacceptable risk to the public
+Q23	S5	Dario Amodei	-	All frontier AI companies should be required to grant roughly employee-like access to embedded evaluators
+Q24	S5	Dario Amodei	-	legislation could direct a qualified agency (such as CAISSI) to implement a set of capability thresholds and safety/security requirements, and block the training or deployment of models which don’t meet these requirements.
+Q25	S5	Dario Amodei	-	a well-defined administrative process to avoid arbitrary, secretive judgement calls
+Q26	S6	CTOL Digital	-	Existing deployments get no permanent grandfathering.
+Q27	S7	Dario Amodei	-	closing an important loophole where, e.g., Opus 5.5 would not have been subject to regulation.
+Q28	S8	Anthropic	-	a court order to restrict the development, internal use, or deployment of the affected models
+Q29	S9	The AI Cynic	-	much of the language comes from position papers written by the Public First Action 501(c) nonprofit that is mostly funded by Anthropic

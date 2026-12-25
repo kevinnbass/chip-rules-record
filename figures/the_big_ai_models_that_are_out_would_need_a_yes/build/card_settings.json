@@ -1,0 +1,51 @@
+{
+ "card": {
+  "title": [
+   "Under this bill the biggest AI models that are out today",
+   "would have to ask if they can stay. No answer is a no."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "They'd get 180 days at most, once the rules start. One person decides, a Director",
+   "picked by the Secretary of Commerce, and a no needs reasons. The company can go",
+   "to court. It's Senator Adam Schiff's bill of December 3, 2026, and it ends with that",
+   "Congress on January 3, 2027."
+  ]
+ },
+ "picture": {
+  "kind": "twocols",
+  "table": "the_answers",
+  "tables": [
+   "the_answers"
+  ],
+  "high": 2491,
+  "title_size": 100,
+  "many": 3,
+  "left": "answer",
+  "right": "the_model",
+  "fills": [
+   [
+    "#efece3",
+    "ink"
+   ],
+   [
+    "#efece3",
+    "ink"
+   ],
+   [
+    "#141413",
+    "#ffffff"
+   ]
+  ],
+  "above": [],
+  "below": [
+   {
+    "over": "Section 9(h)(3) of the bill, S. 5856, page 83:",
+    "cut": "CUT_bill",
+    "wide": 1960
+   }
+  ],
+  "from": 1500
+ }
+}

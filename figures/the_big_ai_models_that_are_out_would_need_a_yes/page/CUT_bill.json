@@ -1,0 +1,127 @@
+{
+ "sha256": "e3db24728fd2304f2382be979c65837259603d8b4af679b25e1ce8f21d7ceecb",
+ "box": null,
+ "document": "S. 5856, 119th Congress, as introduced on December 3, 2026, page 83, section 9(h)(3)",
+ "words": "(3) CONTINUED DEPLOYMENT AFTER TRANSI- TION.—Upon expiration of the period described in paragraph (1)(A), an artificial intelligence model de- scribed in paragraph (1) may remain deployed only if the Director has made the determination required under subsection (f) that the artificial intelligence model may be deployed.",
+ "marked_words": "may remain deployed only if the Director has made the determination",
+ "marks": [
+  [
+   1226,
+   411,
+   2485,
+   522
+  ],
+  [
+   5,
+   548,
+   2060,
+   659
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2266,
+   111
+  ],
+  [
+   0,
+   137,
+   2490,
+   248
+  ],
+  [
+   0,
+   274,
+   2490,
+   385
+  ],
+  [
+   0,
+   411,
+   2490,
+   522
+  ],
+  [
+   0,
+   548,
+   2490,
+   659
+  ],
+  [
+   0,
+   685,
+   2491,
+   796
+  ],
+  [
+   0,
+   822,
+   1124,
+   933
+  ]
+ ],
+ "row_words": [
+  "(3) CONTINUED DEPLOYMENT AFTER TRANSI-",
+  "TION.—Upon expiration of the period described in",
+  "paragraph (1)(A), an artificial intelligence model de-",
+  "scribed in paragraph (1) may remain deployed only",
+  "if the Director has made the determination required",
+  "under subsection (f) that the artificial intelligence",
+  "model may be deployed."
+ ],
+ "places": [
+  [
+   290,
+   31,
+   2556,
+   142
+  ],
+  [
+   66,
+   239,
+   2556,
+   350
+  ],
+  [
+   66,
+   447,
+   2556,
+   558
+  ],
+  [
+   66,
+   655,
+   2556,
+   766
+  ],
+  [
+   66,
+   863,
+   2556,
+   974
+  ],
+  [
+   66,
+   1071,
+   2557,
+   1182
+  ],
+  [
+   66,
+   1279,
+   1190,
+   1390
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s5856is/pdf/BILLS-119s5856is.pdf",
+ "page_sha256": "65092f4b0bb20126574ee2e6e8948289e9c2f71b2d3914d8567a7335a94bd27c",
+ "how": "as pdftoppm draws page 83 of the saved PDF, seven whole lines, without the line numbers in the margin",
+ "seen": "2026-12-25T06:19:11Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

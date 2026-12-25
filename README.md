@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### Under a Senate bill, the big AI models that are out today would have to ask the government if they can stay. If there's no yes after at most 180 days, they'd have to go
+
+![Three rows: the government says yes, it stays; the government says no, it has to go; the government doesn't answer, it has to go; and below them section 9(h)(3) of the bill with the words may remain deployed only if the Director has made the determination marked](figures/the_big_ai_models_that_are_out_would_need_a_yes/CARD.png)
+
+Section 9 of S. 5856, the MONITOR Act by Senator Adam Schiff, step by step with the printed pages: what happens to a model when the government says yes, when it says no and when it doesn't answer, who decides, what a violation costs, and what Schiff's release and summary say about it. Next to it stand the five things that Anthropic's CEO asked for three days before. The bill ends with the 119th Congress on January 3, 2027.
+
+Folder: [figures/the_big_ai_models_that_are_out_would_need_a_yes/](figures/the_big_ai_models_that_are_out_would_need_a_yes/) · [LIMITS](figures/the_big_ai_models_that_are_out_would_need_a_yes/LIMITS.md)
+
 ### The chip bill passed the Senate with 53 words from one senator. None of them says what's in it. The bill has almost 14,000
 
 ![The chip bill passed the Senate with 53 words. Two prints of the Congressional Record of December 19, 2026 with both requests of one senator, and four rows of blocks, one block a word: a memorial for Thomas Paine 76, the name of a veterans clinic 59, the 85th birthday of the Civil Air Patrol 55, the chip bill 53](figures/the_chip_bill_passed_the_senate_with_53_words/CARD.png)
