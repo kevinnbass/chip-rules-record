@@ -1,0 +1,101 @@
+{
+ "sha256": "192a0417f6dcf25a4e39d0189c754f99b7180b806c6e3ceb69af8e7af58b9fa5",
+ "box": null,
+ "document": "Dario Amodei, Machines of Loving Grace, October 2024",
+ "words": "a coalition of democracies seeks to gain a clear advantage (even just a temporary one) on powerful AI by securing its supply chain, scaling quickly, and blocking or delaying adversaries’ access to key resources like chips and semiconductor equipment.",
+ "marked_words": "blocking or delaying adversaries’ access to key resources like chips",
+ "marks": [
+  [
+   5,
+   462,
+   3168,
+   590
+  ],
+  [
+   5,
+   616,
+   291,
+   744
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1373,
+   128
+  ],
+  [
+   0,
+   154,
+   3207,
+   282
+  ],
+  [
+   0,
+   308,
+   3192,
+   436
+  ],
+  [
+   0,
+   462,
+   3173,
+   590
+  ],
+  [
+   0,
+   616,
+   1903,
+   744
+  ]
+ ],
+ "row_words": [
+  "a coalition of democracies",
+  "seeks to gain a clear advantage (even just a temporary one) on",
+  "powerful AI by securing its supply chain, scaling quickly, and",
+  "blocking or delaying adversaries’ access to key resources like",
+  "chips and semiconductor equipment."
+ ],
+ "places": [
+  [
+   2077,
+   47,
+   3450,
+   175
+  ],
+  [
+   50,
+   191,
+   3257,
+   319
+  ],
+  [
+   50,
+   335,
+   3242,
+   463
+  ],
+  [
+   50,
+   479,
+   3223,
+   607
+  ],
+  [
+   50,
+   623,
+   1953,
+   751
+  ]
+ ],
+ "address": "https://darioamodei.com/essay/machines-of-loving-grace",
+ "page_sha256": "851e06b58bbed1156fad5ebc3fd1f90bfbd0672b5414453914079b4d8a85afd0",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:14:37Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,8 @@
+The CEO of Anthropic wrote down a plan. Keep the chips from the rivals, then use AI to get “robust military superiority (the stick).”
+Dario Amodei, the CEO of Anthropic, October 2024. First the lead, in his essay on what AI could do for the world: a coalition of democracies seeks to gain a clear advantage (even just a temporary one) on powerful AI by securing its supply chain, scaling quickly, and blocking or delaying adversaries’ access to key resources like chips and semiconductor equipment.
+Then the stick and the carrot, his next sentence: This coalition would on one hand use AI to achieve robust military superiority (the stick) while at the same time offering to distribute the benefits of powerful AI (the carrot) to a wider and wider group of countries in exchange for supporting the coalition’s strategy to promote democracy
+Dario Amodei, July 27, 2026. His primary concern, that authoritarian governments build stronger AI than the US and: use them to achieve permanent military superiority or perpetrate incredibly deep repression of their own people.
+Joe Carlsmith of Anthropic, March 19, 2026. One of his main worries is power in one place, above all with: AI-powered forms of military dominance centralized in one country or coalition, even a democratic one.
+Amodei called it his “current guess at the best way to do this.” In January 2026 he
+wrote that democracies need limits, too. Carlsmith writes only for himself, and he
+doesn’t say whose plan he means.

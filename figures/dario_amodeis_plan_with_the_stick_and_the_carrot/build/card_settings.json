@@ -1,0 +1,71 @@
+{
+ "card": {
+  "title": [
+   "The CEO of Anthropic wrote down a plan. Keep the",
+   "chips from the rivals, then use AI to get \"robust",
+   "military superiority (the stick).\""
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Amodei called it his \"current guess at the best way to do this.\" In January 2026 he",
+   "wrote that democracies need limits, too. Carlsmith writes only for himself, and he",
+   "doesn't say whose plan he means."
+  ]
+ },
+ "picture": {
+  "kind": "stackedprints",
+  "table": "what_they_wrote",
+  "tables": [
+   "what_they_wrote"
+  ],
+  "high": 3590,
+  "title_size": 96,
+  "sheets": [
+   {
+    "day": "October 2024",
+    "over": "Dario Amodei, the CEO of Anthropic, October 2024",
+    "more": "First the lead, in his essay on what AI could do for the world",
+    "line": true,
+    "color": "#dd9474",
+    "print": [
+     "CUT_chips",
+     0.7
+    ]
+   },
+   {
+    "day": "October 2024",
+    "over": "",
+    "more": "Then the stick and the carrot, his next sentence",
+    "line": false,
+    "color": "#dd9474",
+    "print": [
+     "CUT_stick",
+     0.7
+    ]
+   },
+   {
+    "day": "July 27, 2026",
+    "over": "Dario Amodei, July 27, 2026",
+    "more": "His primary concern, that authoritarian governments build stronger AI than the US and",
+    "line": true,
+    "color": "#dd9474",
+    "print": [
+     "CUT_july",
+     0.7
+    ]
+   },
+   {
+    "day": "March 19, 2026",
+    "over": "Joe Carlsmith of Anthropic, March 19, 2026",
+    "more": "One of his main worries is power in one place, above all with",
+    "line": true,
+    "color": "#dd9474",
+    "print": [
+     "CUT_even",
+     0.7
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "sha256": "66ee5d3ab3eb416955d44106d4880e8f73ccdc982e94096b75b1dc84ed6857e9",
+ "box": null,
+ "document": "Dario Amodei, post on open-weights models, July 27, 2026",
+ "words": "use them to achieve permanent military superiority or perpetrate incredibly deep repression of their own people.",
+ "marked_words": "achieve permanent military superiority",
+ "marks": [
+  [
+   5,
+   154,
+   2008,
+   282
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   616,
+   128
+  ],
+  [
+   0,
+   154,
+   2695,
+   282
+  ],
+  [
+   0,
+   308,
+   2440,
+   436
+  ]
+ ],
+ "row_words": [
+  "use them to",
+  "achieve permanent military superiority or perpetrate",
+  "incredibly deep repression of their own people."
+ ],
+ "places": [
+  [
+   2174,
+   51,
+   2790,
+   179
+  ],
+  [
+   66,
+   195,
+   2761,
+   323
+  ],
+  [
+   66,
+   339,
+   2506,
+   467
+  ]
+ ],
+ "address": "https://www.anthropic.com/news/position-open-weights-models",
+ "page_sha256": "eb3776b3f5a0caaf2e577e880d11aa4f716f1d04ed3e82c32a08fab50c65fb71",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:20:15Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

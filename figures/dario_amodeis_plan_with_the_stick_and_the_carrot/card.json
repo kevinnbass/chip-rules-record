@@ -1,0 +1,305 @@
+{
+ "card": {
+  "foot": [
+   "Amodei called it his “current guess at the best way to do this.” In January 2026 he",
+   "wrote that democracies need limits, too. Carlsmith writes only for himself, and he",
+   "doesn’t say whose plan he means."
+  ],
+  "high": 3590,
+  "kind": "stackedprints",
+  "sheets": [
+   {
+    "color": "#dd9474",
+    "cut": "CUT_chips",
+    "line": true,
+    "marks": [
+     [
+      5,
+      462,
+      3168,
+      590
+     ],
+     [
+      5,
+      616,
+      291,
+      744
+     ]
+    ],
+    "more": "First the lead, in his essay on what AI could do for the world",
+    "over": "Dario Amodei, the CEO of Anthropic, October 2024",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.7,
+    "words": "a coalition of democracies seeks to gain a clear advantage (even just a temporary one) on powerful AI by securing its supply chain, scaling quickly, and blocking or delaying adversaries’ access to key resources like chips and semiconductor equipment."
+   },
+   {
+    "color": "#dd9474",
+    "cut": "CUT_stick",
+    "line": false,
+    "marks": [
+     [
+      1754,
+      0,
+      2100,
+      128
+     ],
+     [
+      5,
+      154,
+      2467,
+      282
+     ]
+    ],
+    "more": "Then the stick and the carrot, his next sentence",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.7,
+    "words": "This coalition would on one hand use AI to achieve robust military superiority (the stick) while at the same time offering to distribute the benefits of powerful AI (the carrot) to a wider and wider group of countries in exchange for supporting the coalition’s strategy to promote democracy"
+   },
+   {
+    "color": "#dd9474",
+    "cut": "CUT_july",
+    "line": true,
+    "marks": [
+     [
+      5,
+      154,
+      2008,
+      282
+     ]
+    ],
+    "more": "His primary concern, that authoritarian governments build stronger AI than the US and",
+    "over": "Dario Amodei, July 27, 2026",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.7,
+    "words": "use them to achieve permanent military superiority or perpetrate incredibly deep repression of their own people."
+   },
+   {
+    "color": "#dd9474",
+    "cut": "CUT_even",
+    "line": true,
+    "marks": [
+     [
+      655,
+      316,
+      1851,
+      448
+     ]
+    ],
+    "more": "One of his main worries is power in one place, above all with",
+    "over": "Joe Carlsmith of Anthropic, March 19, 2026",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.7,
+    "words": "AI-powered forms of military dominance centralized in one country or coalition, even a democratic one."
+   }
+  ],
+  "title": [
+   "The CEO of Anthropic wrote down a plan. Keep the",
+   "chips from the rivals, then use AI to get “robust",
+   "military superiority (the stick).”"
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2360,
+    217
+   ],
+   "text": "The CEO of Anthropic wrote down a plan. Keep the"
+  },
+  {
+   "box": [
+    130,
+    251,
+    2196,
+    342
+   ],
+   "text": "chips from the rivals, then use AI to get “robust"
+  },
+  {
+   "box": [
+    130,
+    376,
+    1493,
+    470
+   ],
+   "text": "military superiority (the stick).”"
+  },
+  {
+   "box": [
+    130,
+    3408,
+    1195,
+    3475
+   ],
+   "text": "doesn’t say whose plan he means."
+  },
+  {
+   "box": [
+    130,
+    3314,
+    2629,
+    3382
+   ],
+   "text": "wrote that democracies need limits, too. Carlsmith writes only for himself, and he"
+  },
+  {
+   "box": [
+    130,
+    3220,
+    2666,
+    3288
+   ],
+   "text": "Amodei called it his “current guess at the best way to do this.” In January 2026 he"
+  },
+  {
+   "box": [
+    130,
+    572,
+    1580,
+    631
+   ],
+   "text": "Dario Amodei, the CEO of Anthropic, October 2024"
+  },
+  {
+   "box": [
+    130,
+    645,
+    1409,
+    692
+   ],
+   "text": "First the lead, in his essay on what AI could do for the world"
+  },
+  {
+   "box": [
+    130,
+    1332,
+    1158,
+    1376
+   ],
+   "text": "Then the stick and the carrot, his next sentence"
+  },
+  {
+   "box": [
+    130,
+    2038,
+    922,
+    2097
+   ],
+   "text": "Dario Amodei, July 27, 2026"
+  },
+  {
+   "box": [
+    130,
+    2110,
+    1987,
+    2158
+   ],
+   "text": "His primary concern, that authoritarian governments build stronger AI than the US and"
+  },
+  {
+   "box": [
+    130,
+    2601,
+    1362,
+    2660
+   ],
+   "text": "Joe Carlsmith of Anthropic, March 19, 2026"
+  },
+  {
+   "box": [
+    130,
+    2673,
+    1424,
+    2721
+   ],
+   "text": "One of his main worries is power in one place, above all with"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    534,
+    2870,
+    540
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    706,
+    2870,
+    1283
+   ],
+   "name": "the print CUT_chips"
+  },
+  {
+   "box": [
+    130,
+    1393,
+    2870,
+    1970
+   ],
+   "name": "the print CUT_stick"
+  },
+  {
+   "box": [
+    130,
+    2000,
+    2870,
+    2006
+   ],
+   "name": "the line 3"
+  },
+  {
+   "box": [
+    130,
+    2172,
+    2870,
+    2533
+   ],
+   "name": "the print CUT_july"
+  },
+  {
+   "box": [
+    130,
+    2563,
+    2870,
+    2569
+   ],
+   "name": "the line 4"
+  },
+  {
+   "box": [
+    130,
+    2735,
+    2870,
+    3105
+   ],
+   "name": "the print CUT_even"
+  }
+ ],
+ "size": 1
+}

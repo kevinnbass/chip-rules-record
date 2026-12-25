@@ -1,0 +1,101 @@
+{
+ "sha256": "8c41eaff11d5540a2f44ba7b1a001caa41e328369506baca7e88487a37e50f26",
+ "box": null,
+ "document": "Dario Amodei, Machines of Loving Grace, October 2024",
+ "words": "This coalition would on one hand use AI to achieve robust military superiority (the stick) while at the same time offering to distribute the benefits of powerful AI (the carrot) to a wider and wider group of countries in exchange for supporting the coalition’s strategy to promote democracy",
+ "marked_words": "use AI to achieve robust military superiority (the stick)",
+ "marks": [
+  [
+   1754,
+   0,
+   2100,
+   128
+  ],
+  [
+   5,
+   154,
+   2467,
+   282
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2105,
+   128
+  ],
+  [
+   0,
+   154,
+   3396,
+   282
+  ],
+  [
+   0,
+   308,
+   3496,
+   436
+  ],
+  [
+   0,
+   462,
+   3513,
+   590
+  ],
+  [
+   0,
+   616,
+   2180,
+   744
+  ]
+ ],
+ "row_words": [
+  "This coalition would on one hand use AI",
+  "to achieve robust military superiority (the stick) while at the same",
+  "time offering to distribute the benefits of powerful AI (the carrot) to",
+  "a wider and wider group of countries in exchange for supporting the",
+  "coalition’s strategy to promote democracy"
+ ],
+ "places": [
+  [
+   1438,
+   47,
+   3543,
+   175
+  ],
+  [
+   50,
+   191,
+   3446,
+   319
+  ],
+  [
+   50,
+   335,
+   3546,
+   463
+  ],
+  [
+   50,
+   479,
+   3563,
+   607
+  ],
+  [
+   50,
+   623,
+   2230,
+   751
+  ]
+ ],
+ "address": "https://darioamodei.com/essay/machines-of-loving-grace",
+ "page_sha256": "851e06b58bbed1156fad5ebc3fd1f90bfbd0672b5414453914079b4d8a85afd0",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:20:36Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

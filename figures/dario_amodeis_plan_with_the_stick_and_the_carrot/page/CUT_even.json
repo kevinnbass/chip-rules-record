@@ -1,0 +1,69 @@
+{
+ "sha256": "b3a28c49105c7f091462577b264eb5b5ec84c11de2ec151cbcb4295165f32336",
+ "box": null,
+ "document": "Joe Carlsmith, On restraining AI development for the sake of safety, March 19, 2026",
+ "words": "AI-powered forms of military dominance centralized in one country or coalition, even a democratic one.",
+ "marked_words": "even a democratic one.",
+ "marks": [
+  [
+   655,
+   316,
+   1851,
+   448
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   975,
+   132
+  ],
+  [
+   0,
+   158,
+   2528,
+   290
+  ],
+  [
+   0,
+   316,
+   1856,
+   448
+  ]
+ ],
+ "row_words": [
+  "AI-powered forms",
+  "of military dominance centralized in one country",
+  "or coalition, even a democratic one."
+ ],
+ "places": [
+  [
+   1612,
+   47,
+   2587,
+   179
+  ],
+  [
+   66,
+   252,
+   2594,
+   384
+  ],
+  [
+   66,
+   457,
+   1922,
+   589
+  ]
+ ],
+ "address": "https://joecarlsmith.com/2026/03/19/on-restraining-ai-development-for-the-sake-of-safety",
+ "page_sha256": "2eeb24dab7099015629ecede6a0ab3e3d750baaec046a8c984123448407900b0",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:14:47Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
