@@ -1,0 +1,69 @@
+{
+ "sha256": "751651cec3973174d978239591891d168c12d49e74d655fdb4eb5a2a63954914",
+ "box": null,
+ "document": "Punchbowl News Tech, Ben Brody, Wiener teases AI pacing proposal, in the second picture of Scott Wiener's post on Bluesky, December 23, 2026",
+ "words": "“We need to slow this the hell down so that the safety standards and the safety research can catch up,” Wiener said.",
+ "marked_words": "slow this the hell down",
+ "marks": [
+  [
+   1205,
+   0,
+   3217,
+   184
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3498,
+   184
+  ],
+  [
+   0,
+   220,
+   3530,
+   414
+  ],
+  [
+   0,
+   440,
+   3250,
+   634
+  ]
+ ],
+ "row_words": [
+  "“We need to slow this the hell down so",
+  "that the safety standards and the safety",
+  "research can catch up,” Wiener said."
+ ],
+ "places": [
+  [
+   46,
+   0,
+   3544,
+   184
+  ],
+  [
+   34,
+   266,
+   3564,
+   460
+  ],
+  [
+   46,
+   506,
+   3296,
+   700
+  ]
+ ],
+ "address": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pfna7vcb3qt73bkmbv7op4xu/bafkreidnupj4zxczzh66hlwxd5ezusqgvnj6akepktorup6xupju7vttk4",
+ "page_sha256": "d26c2ae029b8d9ea71ed519e271f6ca70de02570a7de138c1ab628bd57f8b7ec",
+ "how": "out of the picture as posted, one whole sentence",
+ "seen": "2026-12-25T09:20:07Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

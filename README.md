@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### In 2024 Scott Wiener said that AI companies wouldn't need "any form of permission from the government" under his California bill. In December 2026 he announced a bill with "a stringent compute cap"
+
+![The title says, In 2024 Scott Wiener said his California bill wouldn't make AI companies ask the government for permission. Now he wants a speed limit for AI. On the left, his California bill of 2024, "No need to ask", and under it a print of Wiener's statement of June 25, 2024 with "any form of permission from the government" marked in yellow. On the right, his plan for Congress of 2026, "A speed limit", and under it two prints of the Punchbowl News story that he posted himself, with "slow this the hell down" and "issue a rule limiting how fast AI capabilities may grow" in yellow. The small print says that those are two bills, that the new one isn't out yet, and that the old one wasn't soft](figures/scott_wiener_in_2024_and_his_cap_on_ai_in_2026/CARD.png)
+
+Wiener's statement of June 25, 2024 on SB 1047, what that bill had in it at the time, his post of December 23, 2026 with the story on the new bill, and his plan of May 2026, side by side with the sentences around them.
+
+Folder: [figures/scott_wiener_in_2024_and_his_cap_on_ai_in_2026/](figures/scott_wiener_in_2024_and_his_cap_on_ai_in_2026/) · [LIMITS](figures/scott_wiener_in_2024_and_his_cap_on_ai_in_2026/LIMITS.md)
+
 ### Under a bill by Bernie Sanders, "recklessly" having the wrong AI could get you up to 20 years in prison. In 2015 he said that "a criminal record destroys lives"
 
 ![The title says, Under a bill by Bernie Sanders, having the wrong AI could get you up to 20 years in prison. Two bars on one scale. The short one is for having marijuana the first time under federal law in 2015, up to 1 year. The long one is for "recklessly" having the wrong AI under his bill of 2026, up to 20 years. Below them are three prints with yellow marks: two sentences of his from the Senate on October 29, 2015, the second one is "A criminal record destroys lives." Then section 9(a) of the bill, which bans to "acquire, possess" such an AI, and section 13(b) with "recklessly" and "not more than 20 years." The small print says that 20 years is the most, that the bill names no AI of today, and that it hasn't left committee](figures/having_the_wrong_ai_up_to_20_years_in_prison/CARD.png)

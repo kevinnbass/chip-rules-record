@@ -1,0 +1,20 @@
+id	source_id	who	page	words
+Q1	S1	Wiener	-	It doesn't require licensing or any form of permission from the government to train or release a model.
+Q2	S1	Wiener	-	The bill *does* require a safety evaluation for the largest models — evaluations that the large labs have already committed to performing — and common-sense safeguards to reduce the risk of catastrophic harm.
+Q3	S2	the committee	1	The bill creates a Division of Frontier Models in the Government Operations Agency to oversee this process.
+Q4	S2	the committee	1	developers would be required to perform risk assessments on their models, subject to third party auditing, before using or releasing them.
+Q5	S2	the committee	4	Implement the capability to enact a full shutdown.
+Q6	S2	the committee	5	if there is an unreasonable risk that the covered model or covered model derivative can cause or enable a critical harm.
+Q7	S2	the committee	2	This bill does not create a state-sponsored licensing regime for AI; it does not ban the creation and use of AI above a certain compute threshold
+Q8	S3	his office	-	Remove the proposed new state regulatory body
+Q9	S5	his plan	2	Create a federal regulatory body to oversee AI safety and security
+Q10	S5	his plan	2	If labs repeatedly and willfully violate established safety standards, courts should have injunctive authority to stop development until the labs come into compliance.
+Q11	S5	his plan	2	Those safety standards should be backed by steep fines for labs that fail to follow safety standards.
+Q12	S8	Mission Local	-	won the race to replace Nancy Pelosi
+Q13	S6	his office	-	called on leading AI companies to establish an independently verified agreement to pace the development of increasingly powerful models until safety research catches up.
+Q14	S6	his office	-	beginning with California's Senate Bill 53 in 2025 authored by Senator Wiener.
+Q15	S7	Wiener	-	Last week I joined with other leading AI-focused state legislators to call on the AI labs to slow the pace of development until research on AI safety, alignment, and transparency can catch up.
+Q16	S7	Wiener	-	These systems are advancing alarmingly quickly
+Q17	S7	Wiener	-	We were called every name in the book — decels, Luddites, alarmists — and were told not to worry because these were 'science fiction risks.'
+Q18	S9	Gizmodo	-	the decels want AI development to slow down for the sake of humanity.
+Q19	S10	Wiener	-	We have no time to lose when it comes to getting ahead of severe AI risk. We're working on an aggressive legislative proposal to slow down frontier AI development with a stringent compute cap so safety can catch up. LFG.

@@ -1,0 +1,53 @@
+{
+ "card": {
+  "title": [
+   "In 2024 Scott Wiener said his California bill wouldn't make",
+   "AI companies ask the government for permission.",
+   "Now he wants a speed limit for AI."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Those are two bills, one for a state and one for the whole country. The new one isn't out",
+   "yet, and the story doesn't mention a license. The old one wasn't soft: in June 2024 it",
+   "had a new state office, safety tests and a kill switch in it. But it didn't have a limit on",
+   "computer power. Wiener says that AI is moving alarmingly fast now."
+  ]
+ },
+ "picture": {
+  "kind": "sides",
+  "table": "the_two_bills",
+  "tables": [
+   "the_two_bills"
+  ],
+  "high": 2375,
+  "title_size": 100,
+  "sides": [
+   {
+    "color": "#a29c8e",
+    "prints": [
+     {
+      "over": "Wiener, June 25, 2024:",
+      "cut": "CUT_2024",
+      "wide": 1276
+     }
+    ]
+   },
+   {
+    "color": "#3b4a5e",
+    "prints": [
+     {
+      "over": "Wiener in Punchbowl News, December 2026:",
+      "cut": "CUT_hell",
+      "wide": 1276
+     },
+     {
+      "over": "The same story, which he posted himself:",
+      "cut": "CUT_office",
+      "wide": 1276
+     }
+    ]
+   }
+  ]
+ }
+}

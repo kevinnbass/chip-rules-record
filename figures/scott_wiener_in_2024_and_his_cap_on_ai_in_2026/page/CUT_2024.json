@@ -1,0 +1,153 @@
+{
+ "sha256": "05c7706151da2aacbedfdb0141ac3b8cf6941fa504b772e449eb153df8fda2bf",
+ "box": null,
+ "document": "Scott Wiener's office, Senator Wiener's Statement on Pushback to AI Bill, June 25, 2024",
+ "words": "It doesn’t require licensing or any form of permission from the government to train or release a model. The bill *does* require a safety evaluation for the largest models — evaluations that the large labs have already committed to performing — and common-sense safeguards to reduce the risk of catastrophic harm.",
+ "marked_words": "any form of permission from the government",
+ "marks": [
+  [
+   778,
+   164,
+   2610,
+   302
+  ],
+  [
+   5,
+   328,
+   1070,
+   466
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1116,
+   138
+  ],
+  [
+   0,
+   164,
+   2615,
+   302
+  ],
+  [
+   0,
+   328,
+   2326,
+   466
+  ],
+  [
+   0,
+   492,
+   2411,
+   630
+  ],
+  [
+   0,
+   656,
+   2295,
+   794
+  ],
+  [
+   0,
+   820,
+   2295,
+   958
+  ],
+  [
+   0,
+   984,
+   2619,
+   1122
+  ],
+  [
+   0,
+   1148,
+   2664,
+   1286
+  ],
+  [
+   0,
+   1312,
+   1646,
+   1450
+  ]
+ ],
+ "row_words": [
+  "It doesn’t require",
+  "licensing or any form of permission from",
+  "the government to train or release a",
+  "model. The bill *does* require a safety",
+  "evaluation for the largest models —",
+  "evaluations that the large labs have",
+  "already committed to performing — and",
+  "common-sense safeguards to reduce the",
+  "risk of catastrophic harm."
+ ],
+ "places": [
+  [
+   1630,
+   56,
+   2746,
+   194
+  ],
+  [
+   66,
+   239,
+   2681,
+   377
+  ],
+  [
+   66,
+   422,
+   2392,
+   560
+  ],
+  [
+   66,
+   604,
+   2477,
+   742
+  ],
+  [
+   66,
+   787,
+   2361,
+   925
+  ],
+  [
+   66,
+   970,
+   2361,
+   1108
+  ],
+  [
+   66,
+   1152,
+   2685,
+   1290
+  ],
+  [
+   66,
+   1335,
+   2730,
+   1473
+  ],
+  [
+   66,
+   1518,
+   1712,
+   1656
+  ]
+ ],
+ "address": "https://sd11.senate.ca.gov/news/senator-wieners-statement-pushback-ai-bill",
+ "page_sha256": "e714559a83d8548e36bf68ba0a7394309fdeae939097dd3bda930c4ac6697353",
+ "how": "as a browser shows the saved page, two whole sentences, what stands in front of them in the first line is left out",
+ "seen": "2026-12-25T09:20:44Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

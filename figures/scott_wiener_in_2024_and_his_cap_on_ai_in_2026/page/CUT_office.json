@@ -1,0 +1,107 @@
+{
+ "sha256": "8bcf2af75b6f869b8240d340398551b60d7c4a2aaa5cd4edb2ca5d51b83bc150",
+ "box": null,
+ "document": "Punchbowl News Tech, Ben Brody, Wiener teases AI pacing proposal, in the second picture of Scott Wiener's post on Bluesky, December 23, 2026",
+ "words": "The proposal would then set up an office at the Energy Department. After 18 months, this office would issue a rule limiting how fast AI capabilities may grow.",
+ "marked_words": "issue a rule limiting how fast AI capabilities may grow.",
+ "marks": [
+  [
+   2253,
+   446,
+   3277,
+   643
+  ],
+  [
+   5,
+   669,
+   3153,
+   866
+  ],
+  [
+   5,
+   892,
+   465,
+   1089
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3174,
+   197
+  ],
+  [
+   0,
+   223,
+   3650,
+   420
+  ],
+  [
+   0,
+   446,
+   3282,
+   643
+  ],
+  [
+   0,
+   669,
+   3158,
+   866
+  ],
+  [
+   0,
+   892,
+   470,
+   1089
+  ]
+ ],
+ "row_words": [
+  "The proposal would then set up an",
+  "office at the Energy Department. After 18",
+  "months, this office would issue a rule",
+  "limiting how fast AI capabilities may",
+  "grow."
+ ],
+ "places": [
+  [
+   34,
+   22,
+   3208,
+   219
+  ],
+  [
+   34,
+   266,
+   3684,
+   463
+  ],
+  [
+   42,
+   490,
+   3324,
+   687
+  ],
+  [
+   42,
+   746,
+   3200,
+   943
+  ],
+  [
+   34,
+   986,
+   504,
+   1183
+  ]
+ ],
+ "address": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pfna7vcb3qt73bkmbv7op4xu/bafkreidnupj4zxczzh66hlwxd5ezusqgvnj6akepktorup6xupju7vttk4",
+ "page_sha256": "d26c2ae029b8d9ea71ed519e271f6ca70de02570a7de138c1ab628bd57f8b7ec",
+ "how": "out of the picture as posted, two whole sentences, what stands behind them in the last line is left out",
+ "seen": "2026-12-25T09:20:07Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

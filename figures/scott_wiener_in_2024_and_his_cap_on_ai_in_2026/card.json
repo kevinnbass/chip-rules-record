@@ -1,0 +1,277 @@
+{
+ "card": {
+  "foot": [
+   "Those are two bills, one for a state and one for the whole country. The new one isn’t out",
+   "yet, and the story doesn’t mention a license. The old one wasn’t soft: in June 2024 it",
+   "had a new state office, safety tests and a kill switch in it. But it didn’t have a limit on",
+   "computer power. Wiener says that AI is moving alarmingly fast now."
+  ],
+  "high": 2375,
+  "kind": "sides",
+  "sides": [
+   {
+    "answer": "No need to ask.",
+    "color": "#a29c8e",
+    "prints": [
+     {
+      "cut": "CUT_2024",
+      "end": null,
+      "hole": 0,
+      "marks": [
+       [
+        778,
+        164,
+        2610,
+        302
+       ],
+       [
+        5,
+        328,
+        1070,
+        466
+       ]
+      ],
+      "over": "Wiener, June 25, 2024:",
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "wide": 1276,
+      "words": "It doesn’t require licensing or any form of permission from the government to train or release a model. The bill *does* require a safety evaluation for the largest models — evaluations that the large labs have already committed to performing — and common-sense safeguards to reduce the risk of catastrophic harm."
+     }
+    ],
+    "what": "His California bill, 2024"
+   },
+   {
+    "answer": "A speed limit.",
+    "color": "#3b4a5e",
+    "prints": [
+     {
+      "cut": "CUT_hell",
+      "end": null,
+      "hole": 0,
+      "marks": [
+       [
+        1205,
+        0,
+        3217,
+        184
+       ]
+      ],
+      "over": "Wiener in Punchbowl News, December 2026:",
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "wide": 1276,
+      "words": "“We need to slow this the hell down so that the safety standards and the safety research can catch up,” Wiener said."
+     },
+     {
+      "cut": "CUT_office",
+      "end": null,
+      "hole": 0,
+      "marks": [
+       [
+        2253,
+        446,
+        3277,
+        643
+       ],
+       [
+        5,
+        669,
+        3153,
+        866
+       ],
+       [
+        5,
+        892,
+        465,
+        1089
+       ]
+      ],
+      "over": "The same story, which he posted himself:",
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "wide": 1276,
+      "words": "The proposal would then set up an office at the Energy Department. After 18 months, this office would issue a rule limiting how fast AI capabilities may grow."
+     }
+    ],
+    "what": "His plan for Congress, 2026"
+   }
+  ],
+  "title": [
+   "In 2024 Scott Wiener said his California bill wouldn’t make",
+   "AI companies ask the government for permission.",
+   "Now he wants a speed limit for AI."
+  ],
+  "title_size": 100,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2796,
+    200
+   ],
+   "text": "In 2024 Scott Wiener said his California bill wouldn’t make"
+  },
+  {
+   "box": [
+    130,
+    234,
+    2409,
+    329
+   ],
+   "text": "AI companies ask the government for permission."
+  },
+  {
+   "box": [
+    130,
+    363,
+    1681,
+    458
+   ],
+   "text": "Now he wants a speed limit for AI."
+  },
+  {
+   "box": [
+    130,
+    2193,
+    2221,
+    2260
+   ],
+   "text": "computer power. Wiener says that AI is moving alarmingly fast now."
+  },
+  {
+   "box": [
+    130,
+    2100,
+    2701,
+    2167
+   ],
+   "text": "had a new state office, safety tests and a kill switch in it. But it didn’t have a limit on"
+  },
+  {
+   "box": [
+    130,
+    2006,
+    2738,
+    2074
+   ],
+   "text": "yet, and the story doesn’t mention a license. The old one wasn’t soft: in June 2024 it"
+  },
+  {
+   "box": [
+    130,
+    1913,
+    2845,
+    1980
+   ],
+   "text": "Those are two bills, one for a state and one for the whole country. The new one isn’t out"
+  },
+  {
+   "box": [
+    130,
+    585,
+    939,
+    652
+   ],
+   "text": "His California bill, 2024"
+  },
+  {
+   "box": [
+    130,
+    695,
+    1356,
+    825
+   ],
+   "text": "No need to ask."
+  },
+  {
+   "box": [
+    130,
+    885,
+    741,
+    937
+   ],
+   "text": "Wiener, June 25, 2024:"
+  },
+  {
+   "box": [
+    1530,
+    585,
+    2501,
+    656
+   ],
+   "text": "His plan for Congress, 2026"
+  },
+  {
+   "box": [
+    1528,
+    695,
+    2635,
+    859
+   ],
+   "text": "A speed limit."
+  },
+  {
+   "box": [
+    1530,
+    885,
+    2732,
+    937
+   ],
+   "text": "Wiener in Punchbowl News, December 2026:"
+  },
+  {
+   "box": [
+    1530,
+    1286,
+    2630,
+    1341
+   ],
+   "text": "The same story, which he posted himself:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    954,
+    1470,
+    1709
+   ],
+   "holds": [],
+   "name": "the print CUT_2024"
+  },
+  {
+   "box": [
+    1530,
+    954,
+    2870,
+    1243
+   ],
+   "holds": [],
+   "name": "the print CUT_hell"
+  },
+  {
+   "box": [
+    1530,
+    1355,
+    2870,
+    1796
+   ],
+   "holds": [],
+   "name": "the print CUT_office"
+  }
+ ],
+ "size": 1
+}
