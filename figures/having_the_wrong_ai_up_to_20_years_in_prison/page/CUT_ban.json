@@ -1,0 +1,133 @@
+{
+ "sha256": "e914501c110d9e309900da7b06a17586809937b7eec6705813728f06b45620f9",
+ "box": null,
+ "document": "S. 5493, Ban Artificial Superintelligence Act of 2026, September 23, 2026, section 9(a)",
+ "words": "(a) Prohibition on Artificial Superintelligence.--No person may develop, deploy (either internally or externally), acquire, possess, fund, import, or transfer artificial superintelligence or artificial intelligence systems that display one or more superintelligence precursor characteristics, including any elements sufficient to reconstruct the artificial superintelligence or artificial intelligence system's capabilities.",
+ "marked_words": "acquire, possess, one or more superintelligence precursor characteristics,",
+ "marks": [
+  [
+   3198,
+   139,
+   4279,
+   252
+  ],
+  [
+   2134,
+   417,
+   3966,
+   530
+  ],
+  [
+   5,
+   556,
+   1649,
+   669
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3971,
+   113
+  ],
+  [
+   0,
+   139,
+   4284,
+   252
+  ],
+  [
+   0,
+   278,
+   4284,
+   391
+  ],
+  [
+   0,
+   417,
+   3971,
+   530
+  ],
+  [
+   0,
+   556,
+   3971,
+   669
+  ],
+  [
+   0,
+   695,
+   4472,
+   808
+  ],
+  [
+   0,
+   834,
+   1404,
+   947
+  ]
+ ],
+ "row_words": [
+  "(a) Prohibition on Artificial Superintelligence.--No person may",
+  "develop, deploy (either internally or externally), acquire, possess,",
+  "fund, import, or transfer artificial superintelligence or artificial",
+  "intelligence systems that display one or more superintelligence",
+  "precursor characteristics, including any elements sufficient to",
+  "reconstruct the artificial superintelligence or artificial intelligence",
+  "system's capabilities."
+ ],
+ "places": [
+  [
+   300,
+   43,
+   4271,
+   156
+  ],
+  [
+   50,
+   163,
+   4334,
+   276
+  ],
+  [
+   50,
+   283,
+   4334,
+   396
+  ],
+  [
+   50,
+   403,
+   4021,
+   516
+  ],
+  [
+   50,
+   523,
+   4021,
+   636
+  ],
+  [
+   50,
+   643,
+   4522,
+   756
+  ],
+  [
+   50,
+   763,
+   1454,
+   876
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s5493is/html/BILLS-119s5493is.htm",
+ "page_sha256": "b648b313f1874d503b1c9170909057ddc2ea2c36a1c9bc4fb7873e657efc8f01",
+ "how": "as a browser shows the saved page, the whole paragraph with its heading",
+ "seen": "2026-12-25T09:17:03Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

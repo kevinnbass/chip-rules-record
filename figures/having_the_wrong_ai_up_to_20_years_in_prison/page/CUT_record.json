@@ -1,0 +1,88 @@
+{
+ "sha256": "97289ffdd7ad87db45bd5d5e3af6e7f7780a07ae438bc6456e5ecdb7ba347d2b",
+ "box": null,
+ "document": "Congressional Record, Senate, October 29, 2015, page S7620, page 20 of the PDF",
+ "words": "A criminal record stays with a person for his or her entire life until the day he or she dies. A criminal record destroys lives.",
+ "marked_words": "A criminal record destroys lives.",
+ "marks": [
+  [
+   955,
+   184,
+   1365,
+   250
+  ],
+  [
+   5,
+   276,
+   743,
+   342
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1063,
+   66
+  ],
+  [
+   0,
+   92,
+   1371,
+   158
+  ],
+  [
+   0,
+   184,
+   1370,
+   250
+  ],
+  [
+   0,
+   276,
+   748,
+   342
+  ]
+ ],
+ "row_words": [
+  "A criminal record stays with a",
+  "person for his or her entire life until",
+  "the day he or she dies. A criminal",
+  "record destroys lives."
+ ],
+ "places": [
+  [
+   373,
+   34,
+   1436,
+   100
+  ],
+  [
+   66,
+   106,
+   1437,
+   172
+  ],
+  [
+   66,
+   177,
+   1436,
+   243
+  ],
+  [
+   66,
+   248,
+   814,
+   314
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/CREC-2015-10-29/pdf/CREC-2015-10-29-senate.pdf",
+ "page_sha256": "bc2eb961de88a0148136054238768b3cc8d1d38e7f62adc7d3176ca32ccfbf79",
+ "how": "as pdftoppm draws page 20 of the saved PDF, two whole sentences, the word in front of them in the first line is left out",
+ "seen": "2026-12-25T09:07:31Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### Under a bill by Bernie Sanders, "recklessly" having the wrong AI could get you up to 20 years in prison. In 2015 he said that "a criminal record destroys lives"
+
+![The title says, Under a bill by Bernie Sanders, having the wrong AI could get you up to 20 years in prison. Two bars on one scale. The short one is for having marijuana the first time under federal law in 2015, up to 1 year. The long one is for "recklessly" having the wrong AI under his bill of 2026, up to 20 years. Below them are three prints with yellow marks: two sentences of his from the Senate on October 29, 2015, the second one is "A criminal record destroys lives." Then section 9(a) of the bill, which bans to "acquire, possess" such an AI, and section 13(b) with "recklessly" and "not more than 20 years." The small print says that 20 years is the most, that the bill names no AI of today, and that it hasn't left committee](figures/having_the_wrong_ai_up_to_20_years_in_prison/CARD.png)
+
+Sections 3, 9 and 13 of S. 5493 step by step: which AI is banned, what "possess" covers, who gets up to 20 years, who loses the right to work in AI for ten, and what the bill doesn't say. Next to it stands the speech of 2015 in the Congressional Record with the sentences around it. The bill ends with the 119th Congress on January 3, 2027.
+
+Folder: [figures/having_the_wrong_ai_up_to_20_years_in_prison/](figures/having_the_wrong_ai_up_to_20_years_in_prison/) · [LIMITS](figures/having_the_wrong_ai_up_to_20_years_in_prison/LIMITS.md)
+
 ### Four plans to stop dangerous AI, and they're very different. But all four come to the same question: where are the chips?
 
 ![Four plans on the left, up to life in prison, a Chinese inspector in American data centers, a world agency keeps the superhuman AI, one lab for the whole world, and lines from all four to one black box: Where are the chips? Below them the printed sentences of the four plans with the words on chips marked](figures/four_plans_to_stop_dangerous_ai_and_where_the_chips_are/CARD.png)

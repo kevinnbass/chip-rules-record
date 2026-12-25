@@ -1,0 +1,66 @@
+{
+ "card": {
+  "title": [
+   "Under a bill by Bernie Sanders, having the wrong AI",
+   "could get you up to 20 years in prison."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "20 years is the most, and the bill doesn't name any AI of today. \"Recklessly\" usually",
+   "means that you knew there was a serious risk and went ahead. In 2015 he spoke of",
+   "\"relatively minor crimes.\" His office compares the 20 years to the penalties for illegally",
+   "developing nuclear weapons. At licensed companies only the bosses would face prison.",
+   "The bill hasn't left committee."
+  ]
+ },
+ "picture": {
+  "kind": "barprints",
+  "table": "the_two_maximums",
+  "tables": [
+   "the_two_maximums"
+  ],
+  "name": "for_what",
+  "number": "most_years",
+  "high": 3580,
+  "title_size": 100,
+  "span": 1840,
+  "bars": [
+   {
+    "row": "having marijuana, first time",
+    "over": "Having marijuana the first time, federal law in 2015",
+    "says": "Up to 1 year",
+    "fill": "#a29c8e"
+   },
+   {
+    "row": "\"recklessly\" having the banned AI",
+    "over": "\"Recklessly\" having the wrong AI, his bill of 2026",
+    "says": "Up to 20 years",
+    "fill": "#3b4a5e"
+   }
+  ],
+  "prints": [
+   [
+    {
+     "over": "Sanders in the Senate, October 29, 2015, on arrests for marijuana",
+     "cut": "CUT_record",
+     "wide": 2150
+    }
+   ],
+   [
+    {
+     "over": "His AI bill, section 9: no superintelligence, and no AI with even one ability from a list",
+     "cut": "CUT_ban",
+     "wide": 2593
+    }
+   ],
+   [
+    {
+     "over": "Section 13: the penalty. A \"rogue actor\" is anybody who isn't with a licensed company",
+     "cut": "CUT_prison",
+     "wide": 2375
+    }
+   ]
+  ]
+ }
+}
