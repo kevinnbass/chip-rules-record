@@ -1,0 +1,62 @@
+{
+ "sha256": "5da94f162c4d22d54db04cc7ffc82af737582beec3ab8a1a4077400bbc827e83",
+ "box": null,
+ "document": "The Long Game, September 17, 2026, the show's own transcript",
+ "words": "I do think your lay-down was a quite faithful reflection of probably where the main line of thinking is in China right now,",
+ "marked_words": "a quite faithful reflection of probably where the main line of thinking is in China right now,",
+ "marks": [
+  [
+   1936,
+   0,
+   3609,
+   147
+  ],
+  [
+   5,
+   173,
+   3820,
+   320
+  ]
+ ],
+ "rows": [
+  [
+   150,
+   0,
+   3614,
+   147
+  ],
+  [
+   0,
+   173,
+   3825,
+   320
+  ]
+ ],
+ "row_words": [
+  "I do think your lay-down was a quite faithful reflection of",
+  "probably where the main line of thinking is in China right now,"
+ ],
+ "places": [
+  [
+   1060,
+   75,
+   4524,
+   222
+  ],
+  [
+   66,
+   293,
+   3891,
+   440
+  ]
+ ],
+ "address": "https://thelonggame.substack.com/p/transcript-us-intelligence-under",
+ "page_sha256": "8ac843559e7fbb421d008edb450c653cf6c28da2dfad90dc7976345096bad4cb",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its first and last line is left out",
+ "seen": "2026-12-25T11:35:24Z",
+ "paper": [
+  255,
+  253,
+  238
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "sha256": "b8120e3e4a4ac861aa07d80f967959000bbca0ef07e9b748ddacd1fd4a94031a",
+ "box": null,
+ "document": "The Long Game, September 17, 2026, the show's own transcript",
+ "words": "If you’re behind and the guy in front’s willing to slow down, you should very seriously think about letting them, but in a way where you are really getting something out of it, in this case, I think relief from a potential squeeze on export controls that might otherwise be forthcoming.",
+ "marked_words": "the guy in front’s willing to slow down, seriously think about letting them,",
+ "marks": [
+  [
+   1245,
+   0,
+   2282,
+   151
+  ],
+  [
+   5,
+   177,
+   1305,
+   328
+  ],
+  [
+   5,
+   354,
+   2098,
+   505
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2287,
+   151
+  ],
+  [
+   0,
+   177,
+   2280,
+   328
+  ],
+  [
+   0,
+   354,
+   2103,
+   505
+  ],
+  [
+   0,
+   531,
+   1986,
+   682
+  ],
+  [
+   0,
+   708,
+   2090,
+   859
+  ],
+  [
+   0,
+   885,
+   2110,
+   1036
+  ],
+  [
+   0,
+   1062,
+   2300,
+   1213
+  ],
+  [
+   0,
+   1239,
+   1607,
+   1390
+  ]
+ ],
+ "row_words": [
+  "If you’re behind and the guy in front’s",
+  "willing to slow down, you should very",
+  "seriously think about letting them,",
+  "but in a way where you are really",
+  "getting something out of it, in this",
+  "case, I think relief from a potential",
+  "squeeze on export controls that might",
+  "otherwise be forthcoming."
+ ],
+ "places": [
+  [
+   66,
+   74,
+   2353,
+   225
+  ],
+  [
+   66,
+   292,
+   2346,
+   443
+  ],
+  [
+   66,
+   509,
+   2169,
+   660
+  ],
+  [
+   66,
+   727,
+   2052,
+   878
+  ],
+  [
+   66,
+   944,
+   2156,
+   1095
+  ],
+  [
+   66,
+   1162,
+   2176,
+   1313
+  ],
+  [
+   66,
+   1380,
+   2366,
+   1531
+  ],
+  [
+   66,
+   1597,
+   1673,
+   1748
+  ]
+ ],
+ "address": "https://thelonggame.substack.com/p/transcript-us-intelligence-under",
+ "page_sha256": "8ac843559e7fbb421d008edb450c653cf6c28da2dfad90dc7976345096bad4cb",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its first and last line is left out",
+ "seen": "2026-12-25T11:35:22Z",
+ "paper": [
+  255,
+  253,
+  238
+ ]
+}

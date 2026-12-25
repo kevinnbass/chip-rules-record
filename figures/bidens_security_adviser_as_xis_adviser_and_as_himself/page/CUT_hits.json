@@ -1,0 +1,75 @@
+{
+ "sha256": "74e3da65ce51781237ab9ae82e50548215dfc22f5d228553cf001adce49c6853",
+ "box": null,
+ "document": "The Long Game, September 17, 2026, the show's own transcript",
+ "words": "that hits America where it hurts because it’s in the lead at the frontier,",
+ "marked_words": "hits America where it hurts",
+ "marks": [
+  [
+   430,
+   0,
+   1221,
+   140
+  ],
+  [
+   5,
+   166,
+   863,
+   306
+  ]
+ ],
+ "rows": [
+  [
+   150,
+   0,
+   1226,
+   140
+  ],
+  [
+   0,
+   166,
+   1745,
+   306
+  ],
+  [
+   0,
+   332,
+   1403,
+   472
+  ]
+ ],
+ "row_words": [
+  "that hits America",
+  "where it hurts because it’s in",
+  "the lead at the frontier,"
+ ],
+ "places": [
+  [
+   740,
+   74,
+   1816,
+   214
+  ],
+  [
+   66,
+   292,
+   1811,
+   432
+  ],
+  [
+   66,
+   509,
+   1469,
+   649
+  ]
+ ],
+ "address": "https://thelonggame.substack.com/p/transcript-us-intelligence-under",
+ "page_sha256": "8ac843559e7fbb421d008edb450c653cf6c28da2dfad90dc7976345096bad4cb",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its first and last line is left out",
+ "seen": "2026-12-25T11:36:30Z",
+ "paper": [
+  255,
+  253,
+  238
+ ]
+}

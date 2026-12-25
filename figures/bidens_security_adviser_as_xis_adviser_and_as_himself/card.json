@@ -1,0 +1,688 @@
+{
+ "card": {
+  "below": [
+   {
+    "cut": "CUT_sit",
+    "end": null,
+    "hole": 60,
+    "marks": [
+     [
+      1255,
+      0,
+      4218,
+      147
+     ],
+     [
+      5,
+      173,
+      1922,
+      320
+     ]
+    ],
+    "over": "The other adviser in the game, Jon Finer, was against a deal:",
+    "paper": [
+     255,
+     253,
+     238
+    ],
+    "size": 0.56,
+    "words": "[...] my advice will be, “Sit back and allow the United States to continue to impose constraints on itself.”"
+   },
+   {
+    "cut": "CUT_word",
+    "end": [
+     2156,
+     157
+    ],
+    "hole": 60,
+    "marks": [
+     [
+      1936,
+      0,
+      3609,
+      147
+     ],
+     [
+      5,
+      173,
+      3820,
+      320
+     ]
+    ],
+    "over": "Sullivan on that speech, after the game, as himself:",
+    "paper": [
+     255,
+     253,
+     238
+    ],
+    "size": 0.56,
+    "words": "[...] I do think your lay-down was a quite faithful reflection of probably where the main line of thinking is in China right now, [...]"
+   }
+  ],
+  "foot": [
+   "It was a game, and he told his listeners so. He argued there for a deal that also binds",
+   "China. In October he said that a slowdown buys time to write rules and lock down the AI",
+   "companies, and that it’d slow China a bit, too. The podcast is from its own transcript, his",
+   "London sentence from the film."
+  ],
+  "gap": [
+   "about seven months, probably more,",
+   "he said in London"
+  ],
+  "heads": [
+   [
+    "Jake Sullivan, playing Xi’s adviser",
+    "September 17, 2026, a game on his own podcast"
+   ],
+   [
+    "Jake Sullivan, as himself",
+    "October 8, 2026, on a stage in London"
+   ]
+  ],
+  "high": 3681,
+  "kind": "tworoles",
+  "prints": [
+   {
+    "cut": "CUT_let",
+    "end": null,
+    "hole": 0,
+    "marks": [
+     [
+      1245,
+      0,
+      2282,
+      151
+     ],
+     [
+      5,
+      177,
+      1305,
+      328
+     ],
+     [
+      5,
+      354,
+      2098,
+      505
+     ]
+    ],
+    "over": "What should China do?",
+    "paper": [
+     255,
+     253,
+     238
+    ],
+    "size": 0.54,
+    "words": "If you’re behind and the guy in front’s willing to slow down, you should very seriously think about letting them, but in a way where you are really getting something out of it, in this case, I think relief from a potential squeeze on export controls that might otherwise be forthcoming."
+   },
+   {
+    "cut": "CUT_hits",
+    "end": [
+     772,
+     238
+    ],
+    "hole": 58,
+    "marks": [
+     [
+      430,
+      0,
+      1221,
+      140
+     ],
+     [
+      5,
+      166,
+      863,
+      306
+     ]
+    ],
+    "over": "What does a slowdown do?",
+    "paper": [
+     255,
+     253,
+     238
+    ],
+    "size": 0.54,
+    "words": "[...] that hits America where it hurts because it’s in the lead at the frontier, [...]"
+   }
+  ],
+  "spoken": [
+   [
+    [
+     "“I would say the United",
+     0
+    ]
+   ],
+   [
+    [
+     "States, ",
+     0
+    ],
+    [
+     "even without an",
+     1
+    ]
+   ],
+   [
+    [
+     "agreement with China,",
+     1
+    ]
+   ],
+   [
+    [
+     "should be taking steps",
+     0
+    ]
+   ],
+   [
+    [
+     "to ",
+     0
+    ],
+    [
+     "impose a degree of",
+     1
+    ]
+   ],
+   [
+    [
+     "slowdown, ",
+     1
+    ],
+    [
+     "to buy some",
+     0
+    ]
+   ],
+   [
+    [
+     "time to figure out the",
+     0
+    ]
+   ],
+   [
+    [
+     "best way to regulate",
+     0
+    ]
+   ],
+   [
+    [
+     "this unilaterally.”",
+     0
+    ]
+   ]
+  ],
+  "title": [
+   "Playing Xi’s adviser, Biden’s security adviser said to let",
+   "America slow down on AI. Three weeks later, as himself,",
+   "he said that America should do it."
+  ],
+  "title_size": 98,
+  "track": [
+   [
+    "“behind”",
+    "China"
+   ],
+   [
+    "“the guy in front”",
+    "America"
+   ]
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2562,
+    219
+   ],
+   "text": "Playing Xi’s adviser, Biden’s security adviser said to let"
+  },
+  {
+   "box": [
+    130,
+    253,
+    2632,
+    341
+   ],
+   "text": "America slow down on AI. Three weeks later, as himself,"
+  },
+  {
+   "box": [
+    130,
+    375,
+    1628,
+    449
+   ],
+   "text": "he said that America should do it."
+  },
+  {
+   "box": [
+    130,
+    3513,
+    1100,
+    3566
+   ],
+   "text": "London sentence from the film."
+  },
+  {
+   "box": [
+    130,
+    3419,
+    2848,
+    3487
+   ],
+   "text": "companies, and that it’d slow China a bit, too. The podcast is from its own transcript, his"
+  },
+  {
+   "box": [
+    130,
+    3325,
+    2856,
+    3393
+   ],
+   "text": "China. In October he said that a slowdown buys time to write rules and lock down the AI"
+  },
+  {
+   "box": [
+    130,
+    3232,
+    2740,
+    3299
+   ],
+   "text": "It was a game, and he told his listeners so. He argued there for a deal that also binds"
+  },
+  {
+   "box": [
+    279,
+    529,
+    761,
+    616
+   ],
+   "text": "“behind”"
+  },
+  {
+   "box": [
+    1600,
+    500,
+    2859,
+    648
+   ],
+   "text": "“the guy in front”"
+  },
+  {
+   "box": [
+    428,
+    755,
+    611,
+    806
+   ],
+   "text": "China"
+  },
+  {
+   "box": [
+    2096,
+    755,
+    2362,
+    806
+   ],
+   "text": "America"
+  },
+  {
+   "box": [
+    948,
+    737,
+    1801,
+    788
+   ],
+   "text": "about seven months, probably more,"
+  },
+  {
+   "box": [
+    1169,
+    801,
+    1582,
+    842
+   ],
+   "text": "he said in London"
+  },
+  {
+   "box": [
+    162,
+    931,
+    1203,
+    995
+   ],
+   "text": "Jake Sullivan, playing Xi’s adviser"
+  },
+  {
+   "box": [
+    1562,
+    931,
+    2323,
+    991
+   ],
+   "text": "Jake Sullivan, as himself"
+  },
+  {
+   "box": [
+    130,
+    1052,
+    1261,
+    1104
+   ],
+   "text": "September 17, 2026, a game on his own podcast"
+  },
+  {
+   "box": [
+    130,
+    1140,
+    729,
+    1182
+   ],
+   "text": "What should China do?"
+  },
+  {
+   "box": [
+    130,
+    2047,
+    837,
+    2089
+   ],
+   "text": "What does a slowdown do?"
+  },
+  {
+   "box": [
+    164,
+    2160,
+    229,
+    2208
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    934,
+    2340,
+    999,
+    2388
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    1562,
+    1052,
+    2463,
+    1104
+   ],
+   "text": "October 8, 2026, on a stage in London"
+  },
+  {
+   "box": [
+    1564,
+    1153,
+    2832,
+    1265
+   ],
+   "text": "“I would say the United"
+  },
+  {
+   "box": [
+    1564,
+    1294,
+    1931,
+    1399
+   ],
+   "text": "States,"
+  },
+  {
+   "box": [
+    1954,
+    1294,
+    2832,
+    1382
+   ],
+   "text": "even without an"
+  },
+  {
+   "box": [
+    1564,
+    1435,
+    2805,
+    1548
+   ],
+   "text": "agreement with China,"
+  },
+  {
+   "box": [
+    1564,
+    1577,
+    2773,
+    1690
+   ],
+   "text": "should be taking steps"
+  },
+  {
+   "box": [
+    1564,
+    1733,
+    1679,
+    1806
+   ],
+   "text": "to"
+  },
+  {
+   "box": [
+    1704,
+    1718,
+    2722,
+    1831
+   ],
+   "text": "impose a degree of"
+  },
+  {
+   "box": [
+    1564,
+    1859,
+    2145,
+    1964
+   ],
+   "text": "slowdown,"
+  },
+  {
+   "box": [
+    2168,
+    1860,
+    2822,
+    1971
+   ],
+   "text": "to buy some"
+  },
+  {
+   "box": [
+    1564,
+    2001,
+    2715,
+    2114
+   ],
+   "text": "time to figure out the"
+  },
+  {
+   "box": [
+    1563,
+    2142,
+    2649,
+    2255
+   ],
+   "text": "best way to regulate"
+  },
+  {
+   "box": [
+    1564,
+    2283,
+    2495,
+    2395
+   ],
+   "text": "this unilaterally.”"
+  },
+  {
+   "box": [
+    130,
+    2476,
+    1669,
+    2529
+   ],
+   "text": "The other adviser in the game, Jon Finer, was against a deal:"
+  },
+  {
+   "box": [
+    164,
+    2591,
+    229,
+    2639
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    2811,
+    1431,
+    2864
+   ],
+   "text": "Sullivan on that speech, after the game, as himself:"
+  },
+  {
+   "box": [
+    164,
+    2926,
+    229,
+    2974
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    2318,
+    3023,
+    2383,
+    3071
+   ],
+   "text": "[...]"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    661,
+    2870,
+    725
+   ],
+   "name": "the track",
+   "under": true
+  },
+  {
+   "box": [
+    484,
+    657,
+    557,
+    730
+   ],
+   "name": "the runner China",
+   "under": true
+  },
+  {
+   "box": [
+    2194,
+    657,
+    2267,
+    730
+   ],
+   "name": "the runner America",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    893,
+    1470,
+    1023
+   ],
+   "name": "the head 0",
+   "under": true
+  },
+  {
+   "box": [
+    1530,
+    893,
+    2870,
+    1023
+   ],
+   "name": "the head 1",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1205,
+    1470,
+    2016
+   ],
+   "holds": [],
+   "name": "the print CUT_let"
+  },
+  {
+   "box": [
+    130,
+    2112,
+    1470,
+    2427
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_hits"
+  },
+  {
+   "box": [
+    1530,
+    1023,
+    2870,
+    2427
+   ],
+   "name": "the spoken sentence",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2541,
+    2870,
+    2780
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_sit"
+  },
+  {
+   "box": [
+    130,
+    2876,
+    2870,
+    3115
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_word"
+  }
+ ],
+ "size": 1
+}

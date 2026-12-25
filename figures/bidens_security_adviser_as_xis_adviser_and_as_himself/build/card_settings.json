@@ -1,0 +1,160 @@
+{
+ "card": {
+  "title": [
+   "Playing Xi's adviser, Biden's security adviser said to let",
+   "America slow down on AI. Three weeks later, as himself,",
+   "he said that America should do it."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "It was a game, and he told his listeners so. He argued there for a deal that also binds",
+   "China. In October he said that a slowdown buys time to write rules and lock down the AI",
+   "companies, and that it'd slow China a bit, too. The podcast is from its own transcript, his",
+   "London sentence from the film."
+  ]
+ },
+ "picture": {
+  "kind": "tworoles",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3681,
+  "title_size": 98,
+  "track": [
+   [
+    "\"behind\"",
+    "China"
+   ],
+   [
+    "\"the guy in front\"",
+    "America"
+   ]
+  ],
+  "gap": [
+   "about seven months, probably more,",
+   "he said in London"
+  ],
+  "heads": [
+   [
+    "Jake Sullivan, playing Xi's adviser",
+    "September 17, 2026, a game on his own podcast"
+   ],
+   [
+    "Jake Sullivan, as himself",
+    "October 8, 2026, on a stage in London"
+   ]
+  ],
+  "prints": [
+   {
+    "cut": "CUT_let",
+    "id": "Q13",
+    "over": "What should China do?",
+    "size": 0.54
+   },
+   {
+    "cut": "CUT_hits",
+    "id": "Q7",
+    "over": "What does a slowdown do?",
+    "size": 0.54,
+    "hole": 58,
+    "end": [
+     772,
+     238
+    ]
+   }
+  ],
+  "spoken": {
+   "id": "Q17",
+   "lines": [
+    [
+     [
+      "I would say the United",
+      0
+     ]
+    ],
+    [
+     [
+      "States, ",
+      0
+     ],
+     [
+      "even without an",
+      1
+     ]
+    ],
+    [
+     [
+      "agreement with China,",
+      1
+     ]
+    ],
+    [
+     [
+      "should be taking steps",
+      0
+     ]
+    ],
+    [
+     [
+      "to ",
+      0
+     ],
+     [
+      "impose a degree of",
+      1
+     ]
+    ],
+    [
+     [
+      "slowdown, ",
+      1
+     ],
+     [
+      "to buy some",
+      0
+     ]
+    ],
+    [
+     [
+      "time to figure out the",
+      0
+     ]
+    ],
+    [
+     [
+      "best way to regulate",
+      0
+     ]
+    ],
+    [
+     [
+      "this unilaterally.",
+      0
+     ]
+    ]
+   ]
+  },
+  "below": [
+   {
+    "cut": "CUT_sit",
+    "id": "Q11",
+    "over": "The other adviser in the game, Jon Finer, was against a deal:",
+    "size": 0.56,
+    "hole": 60
+   },
+   {
+    "cut": "CUT_word",
+    "id": "Q14",
+    "over": "Sullivan on that speech, after the game, as himself:",
+    "size": 0.56,
+    "hole": 60,
+    "end": [
+     2156,
+     157
+    ]
+   }
+  ]
+ }
+}

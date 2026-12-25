@@ -1,0 +1,62 @@
+{
+ "sha256": "065dd78a0d42a6ca65e9a53adecc1a4a3cb98d648f87c95a778a0b5fec5462fe",
+ "box": null,
+ "document": "The Long Game, September 17, 2026, the show's own transcript",
+ "words": "my advice will be, “Sit back and allow the United States to continue to impose constraints on itself.”",
+ "marked_words": "“Sit back and allow the United States to continue to impose constraints on itself.”",
+ "marks": [
+  [
+   1255,
+   0,
+   4218,
+   147
+  ],
+  [
+   5,
+   173,
+   1922,
+   320
+  ]
+ ],
+ "rows": [
+  [
+   150,
+   0,
+   4223,
+   147
+  ],
+  [
+   0,
+   173,
+   1927,
+   320
+  ]
+ ],
+ "row_words": [
+  "my advice will be, “Sit back and allow the United States to continue",
+  "to impose constraints on itself.”"
+ ],
+ "places": [
+  [
+   289,
+   74,
+   4362,
+   221
+  ],
+  [
+   66,
+   292,
+   1993,
+   439
+  ]
+ ],
+ "address": "https://thelonggame.substack.com/p/transcript-us-intelligence-under",
+ "page_sha256": "8ac843559e7fbb421d008edb450c653cf6c28da2dfad90dc7976345096bad4cb",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its first and last line is left out",
+ "seen": "2026-12-25T11:38:52Z",
+ "paper": [
+  255,
+  253,
+  238
+ ]
+}
