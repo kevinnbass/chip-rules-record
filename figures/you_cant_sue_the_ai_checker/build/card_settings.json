@@ -1,0 +1,46 @@
+{
+ "card": {
+  "title": [
+   "Under this bill, if an AI kills more than 50 people,",
+   "you couldn't sue the ones who checked it."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The only way around it is \"willful misconduct,\" and only when somebody is dead or",
+   "badly hurt. The shield is for the checkers. You could still sue the AI company. A new",
+   "draft for 2027 has a smaller shield. The bill is H.R. 9925 of July 2026."
+  ]
+ },
+ "picture": {
+  "kind": "samewords",
+  "table": "the_count",
+  "tables": [
+   "the_count"
+  ],
+  "high": 1958,
+  "title_size": 100,
+  "bar": "{same} of the {all} words in this part of the bill stand in the vaccine law, in the same order.",
+  "prints": [
+   {
+    "over": [
+     "The law behind the",
+     "covid vaccine shield:"
+    ],
+    "cuts": [
+     "CUT_law"
+    ]
+   },
+   {
+    "over": [
+     "The House bill on AI",
+     "(an \"IVO\" is a checker):"
+    ],
+    "cuts": [
+     "CUT_bill",
+     "CUT_bill2"
+    ]
+   }
+  ]
+ }
+}

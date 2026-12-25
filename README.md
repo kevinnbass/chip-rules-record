@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### Under a House bill, if an AI kills more than 50 people, you couldn't sue the ones who checked it. Almost two out of three words of that part stand in the law behind the covid vaccine shield
+
+![Two passages side by side with the same 29 words marked, on the left the law behind the covid vaccine shield, on the right the House bill on AI, and below them a bar: 221 of the 340 words in this part of the bill stand in the vaccine law, in the same order](figures/you_cant_sue_the_ai_checker/CARD.png)
+
+Section 5(q) of H.R. 9925, the FRONTIER Act of July 2026, beside 42 U.S.C. 247d-6d, six pairs of sentences with the same words marked, and a count that you can run again: 221 of 340 words, in the same order. The page also has the one way around the shield, what the sponsor's own summary says about it (nothing), Anthropic's own draft, the smaller shield in the new draft of December 2026, and why somebody could want one. The shield is for the checkers. You could still sue the AI company.
+
+Folder: [figures/you_cant_sue_the_ai_checker/](figures/you_cant_sue_the_ai_checker/) · [LIMITS](figures/you_cant_sue_the_ai_checker/LIMITS.md)
+
 ### Under a Senate bill, the big AI models that are out today would have to ask the government if they can stay. If there's no yes after at most 180 days, they'd have to go
 
 ![Three rows: the government says yes, it stays; the government says no, it has to go; the government doesn't answer, it has to go; and below them section 9(h)(3) of the bill with the words may remain deployed only if the Director has made the determination marked](figures/the_big_ai_models_that_are_out_would_need_a_yes/CARD.png)

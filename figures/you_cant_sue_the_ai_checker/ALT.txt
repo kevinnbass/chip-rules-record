@@ -1,0 +1,7 @@
+Under this bill, if an AI kills more than 50 people, you couldn’t sue the ones who checked it.
+The law behind the covid vaccine shield: Subject to the other provisions of this sec- tion, a covered person shall be immune from suit and liability under Federal and State law with respect to all claims for loss caused by, arising out of, relating to, or resulting from the administration to or the use by an indi- vidual of a covered countermeasure if a dec- laration under subsection (b) has been issued with respect to such countermeasure.
+The House bill on AI (an “IVO” is a checker): (1) IN GENERAL.—An IVO shall be immune from suit and liability under Federal and State law with respect to all claims for loss caused by, arising out of, relating to, or resulting from the materializa- tion of a catastrophic risk of a frontier model as- sessed by the IVO if the IVO was licensed by the Under Secretary under this section at the time of the assessment.
+221 of the 340 words in this part of the bill stand in the vaccine law, in the same order.
+The only way around it is “willful misconduct,” and only when somebody is dead or
+badly hurt. The shield is for the checkers. You could still sue the AI company. A new
+draft for 2027 has a smaller shield. The bill is H.R. 9925 of July 2026.

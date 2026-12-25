@@ -1,0 +1,126 @@
+{
+ "sha256": "8901da49bf0a3f6af2d642d7d1db31faf0ee19ef07ad7dfb37045281c4cf9f5c",
+ "box": null,
+ "document": "H.R. 9925, 119th Congress, as introduced on July 23, 2026, section 5(q)(1), page 50",
+ "words": "(1) IN GENERAL.—An IVO shall be immune from suit and liability under Federal and State law with respect to all claims for loss caused by, arising out of, relating to, or resulting from the materializa- tion of a catastrophic risk of a frontier model as- sessed by the IVO if the IVO was licensed by the",
+ "marked_words": "shall be immune from suit and liability under Federal and State law with respect to all claims for loss caused by, arising out of, relating to, or resulting from",
+ "marks": [
+  [
+   1427,
+   0,
+   2261,
+   111
+  ],
+  [
+   5,
+   137,
+   2485,
+   248
+  ],
+  [
+   5,
+   274,
+   2485,
+   385
+  ],
+  [
+   5,
+   411,
+   1716,
+   522
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2266,
+   111
+  ],
+  [
+   0,
+   137,
+   2490,
+   248
+  ],
+  [
+   0,
+   274,
+   2490,
+   385
+  ],
+  [
+   0,
+   411,
+   2490,
+   522
+  ],
+  [
+   0,
+   548,
+   2490,
+   659
+  ],
+  [
+   0,
+   685,
+   2491,
+   796
+  ]
+ ],
+ "row_words": [
+  "(1) IN GENERAL.—An IVO shall be immune",
+  "from suit and liability under Federal and State law",
+  "with respect to all claims for loss caused by, arising",
+  "out of, relating to, or resulting from the materializa-",
+  "tion of a catastrophic risk of a frontier model as-",
+  "sessed by the IVO if the IVO was licensed by the"
+ ],
+ "places": [
+  [
+   290,
+   31,
+   2556,
+   142
+  ],
+  [
+   66,
+   239,
+   2556,
+   350
+  ],
+  [
+   66,
+   447,
+   2556,
+   558
+  ],
+  [
+   66,
+   655,
+   2556,
+   766
+  ],
+  [
+   66,
+   863,
+   2556,
+   974
+  ],
+  [
+   66,
+   1071,
+   2557,
+   1182
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/pdf/BILLS-119hr9925ih.pdf",
+ "page_sha256": "e7e3979ade64ed862cb8d8af9ebbb006da522cf2e2f073704f0e8e2383189eed",
+ "how": "as pdftoppm draws the saved PDF, whole lines, without the line numbers in the margin",
+ "seen": "2026-12-25T06:43:32Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

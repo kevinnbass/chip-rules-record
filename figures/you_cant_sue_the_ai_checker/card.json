@@ -1,0 +1,246 @@
+{
+ "card": {
+  "bar": "221 of the 340 words in this part of the bill stand in the vaccine law, in the same order.",
+  "count": [
+   221,
+   340
+  ],
+  "foot": [
+   "The only way around it is “willful misconduct,” and only when somebody is dead or",
+   "badly hurt. The shield is for the checkers. You could still sue the AI company. A new",
+   "draft for 2027 has a smaller shield. The bill is H.R. 9925 of July 2026."
+  ],
+  "high": 1958,
+  "kind": "samewords",
+  "prints": [
+   {
+    "cuts": [
+     {
+      "cut": "CUT_law",
+      "marks": [
+       [
+        819,
+        92,
+        1614,
+        158
+       ],
+       [
+        5,
+        184,
+        1614,
+        250
+       ],
+       [
+        5,
+        276,
+        1614,
+        342
+       ],
+       [
+        5,
+        368,
+        1613,
+        434
+       ]
+      ],
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "words": "Subject to the other provisions of this sec- tion, a covered person shall be immune from suit and liability under Federal and State law with respect to all claims for loss caused by, arising out of, relating to, or resulting from the administration to or the use by an indi- vidual of a covered countermeasure if a dec- laration under subsection (b) has been issued with respect to such countermeasure."
+     }
+    ],
+    "over": [
+     "The law behind the",
+     "covid vaccine shield:"
+    ]
+   },
+   {
+    "cuts": [
+     {
+      "cut": "CUT_bill",
+      "marks": [
+       [
+        1427,
+        0,
+        2261,
+        111
+       ],
+       [
+        5,
+        137,
+        2485,
+        248
+       ],
+       [
+        5,
+        274,
+        2485,
+        385
+       ],
+       [
+        5,
+        411,
+        1716,
+        522
+       ]
+      ],
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "words": "(1) IN GENERAL.—An IVO shall be immune from suit and liability under Federal and State law with respect to all claims for loss caused by, arising out of, relating to, or resulting from the materializa- tion of a catastrophic risk of a frontier model as- sessed by the IVO if the IVO was licensed by the"
+     },
+     {
+      "cut": "CUT_bill2",
+      "marks": [],
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "words": "Under Secretary under this section at the time of the assessment."
+     }
+    ],
+    "over": [
+     "The House bill on AI",
+     "(an “IVO” is a checker):"
+    ]
+   }
+  ],
+  "title": [
+   "Under this bill, if an AI kills more than 50 people,",
+   "you couldn’t sue the ones who checked it."
+  ],
+  "title_size": 100,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2319,
+    220
+   ],
+   "text": "Under this bill, if an AI kills more than 50 people,"
+  },
+  {
+   "box": [
+    130,
+    254,
+    2046,
+    349
+   ],
+   "text": "you couldn’t sue the ones who checked it."
+  },
+  {
+   "box": [
+    130,
+    1775,
+    2263,
+    1843
+   ],
+   "text": "draft for 2027 has a smaller shield. The bill is H.R. 9925 of July 2026."
+  },
+  {
+   "box": [
+    130,
+    1682,
+    2716,
+    1749
+   ],
+   "text": "badly hurt. The shield is for the checkers. You could still sue the AI company. A new"
+  },
+  {
+   "box": [
+    130,
+    1589,
+    2688,
+    1656
+   ],
+   "text": "The only way around it is “willful misconduct,” and only when somebody is dead or"
+  },
+  {
+   "box": [
+    130,
+    430,
+    794,
+    486
+   ],
+   "text": "The law behind the"
+  },
+  {
+   "box": [
+    130,
+    522,
+    855,
+    578
+   ],
+   "text": "covid vaccine shield:"
+  },
+  {
+   "box": [
+    1524,
+    430,
+    2214,
+    486
+   ],
+   "text": "The House bill on AI"
+  },
+  {
+   "box": [
+    1524,
+    519,
+    2320,
+    588
+   ],
+   "text": "(an “IVO” is a checker):"
+  },
+  {
+   "box": [
+    166,
+    1410,
+    2744,
+    1472
+   ],
+   "text": "221 of the 340 words in this part of the bill stand in the vaccine law, in the same order."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    619,
+    1476,
+    1318
+   ],
+   "name": "the print CUT_law"
+  },
+  {
+   "box": [
+    1524,
+    619,
+    2870,
+    1318
+   ],
+   "name": "the print CUT_bill"
+  },
+  {
+   "box": [
+    130,
+    1374,
+    2870,
+    1494
+   ],
+   "holds": [
+    "221 of the 340 words in this part of the bill stand in the vaccine law, in the same order."
+   ],
+   "name": "the bar",
+   "part": 1781
+  }
+ ],
+ "size": 1
+}

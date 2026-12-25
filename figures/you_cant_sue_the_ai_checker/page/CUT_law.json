@@ -1,0 +1,165 @@
+{
+ "sha256": "680b0174ef0f7151caad3ab115c0bc8e7e8a6108139c8b8bb8f315b5783a03dc",
+ "box": null,
+ "document": "United States Code, title 42, section 247d-6d(a)(1), edition of 2024, page 1 of the PDF",
+ "words": "Subject to the other provisions of this sec- tion, a covered person shall be immune from suit and liability under Federal and State law with respect to all claims for loss caused by, arising out of, relating to, or resulting from the administration to or the use by an indi- vidual of a covered countermeasure if a dec- laration under subsection (b) has been issued with respect to such countermeasure.",
+ "marked_words": "shall be immune from suit and liability under Federal and State law with respect to all claims for loss caused by, arising out of, relating to, or resulting from",
+ "marks": [
+  [
+   819,
+   92,
+   1614,
+   158
+  ],
+  [
+   5,
+   184,
+   1614,
+   250
+  ],
+  [
+   5,
+   276,
+   1614,
+   342
+  ],
+  [
+   5,
+   368,
+   1613,
+   434
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1554,
+   66
+  ],
+  [
+   0,
+   92,
+   1619,
+   158
+  ],
+  [
+   0,
+   184,
+   1619,
+   250
+  ],
+  [
+   0,
+   276,
+   1619,
+   342
+  ],
+  [
+   0,
+   368,
+   1618,
+   434
+  ],
+  [
+   0,
+   460,
+   1618,
+   526
+  ],
+  [
+   0,
+   552,
+   1618,
+   618
+  ],
+  [
+   0,
+   644,
+   1618,
+   710
+  ],
+  [
+   0,
+   736,
+   1297,
+   802
+  ]
+ ],
+ "row_words": [
+  "Subject to the other provisions of this sec-",
+  "tion, a covered person shall be immune from",
+  "suit and liability under Federal and State law",
+  "with respect to all claims for loss caused by,",
+  "arising out of, relating to, or resulting from",
+  "the administration to or the use by an indi-",
+  "vidual of a covered countermeasure if a dec-",
+  "laration under subsection (b) has been issued",
+  "with respect to such countermeasure."
+ ],
+ "places": [
+  [
+   130,
+   36,
+   1684,
+   102
+  ],
+  [
+   66,
+   108,
+   1685,
+   174
+  ],
+  [
+   66,
+   180,
+   1685,
+   246
+  ],
+  [
+   66,
+   252,
+   1685,
+   318
+  ],
+  [
+   66,
+   324,
+   1684,
+   390
+  ],
+  [
+   66,
+   396,
+   1684,
+   462
+  ],
+  [
+   66,
+   468,
+   1684,
+   534
+  ],
+  [
+   66,
+   540,
+   1684,
+   606
+  ],
+  [
+   66,
+   612,
+   1363,
+   678
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap6A-subchapII-partB-sec247d-6d.pdf",
+ "page_sha256": "89bee0089cfb1ff4eb7f63d053402ce0506bfb05516d45a726a1d0b62bb2cff2",
+ "how": "as pdftoppm draws the saved PDF, nine whole lines",
+ "seen": "2026-12-25T06:43:35Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "sha256": "0f7f888ab7758e64536f55e5b46696162b7db01cce6479dbc6cd0431430fee98",
+ "box": null,
+ "document": "H.R. 9925, 119th Congress, as introduced on July 23, 2026, section 5(q)(1), page 51",
+ "words": "Under Secretary under this section at the time of the assessment.",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   2490,
+   111
+  ],
+  [
+   0,
+   137,
+   746,
+   248
+  ]
+ ],
+ "row_words": [
+  "Under Secretary under this section at the time of",
+  "the assessment."
+ ],
+ "places": [
+  [
+   66,
+   32,
+   2556,
+   143
+  ],
+  [
+   66,
+   240,
+   812,
+   351
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/pdf/BILLS-119hr9925ih.pdf",
+ "page_sha256": "e7e3979ade64ed862cb8d8af9ebbb006da522cf2e2f073704f0e8e2383189eed",
+ "how": "as pdftoppm draws the saved PDF, whole lines, without the line numbers in the margin",
+ "seen": "2026-12-25T06:43:31Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
