@@ -1,0 +1,43 @@
+{
+ "sha256": "12b429cbaaa8726843962c6a268faa8a3987e6081c6796189a6653b45bdb73d6",
+ "box": null,
+ "document": "Ted Lieu, statement on the Apple court order, February 17, 2016",
+ "words": "Where does this kind of coercion stop?",
+ "marked_words": "Where does this kind of coercion stop?",
+ "marks": [
+  [
+   5,
+   0,
+   2864,
+   157
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2869,
+   157
+  ]
+ ],
+ "row_words": [
+  "Where does this kind of coercion stop?"
+ ],
+ "places": [
+  [
+   66,
+   59,
+   2935,
+   216
+  ]
+ ],
+ "address": "https://lieu.house.gov/media-center/press-releases/congressman-lieu-statement-apple-court-order",
+ "page_sha256": "09c9c1fd86011c5b3377c2822aad459ebb97ae6a845a17777fa1c0caf2903aa4",
+ "how": "the words of the saved page as a browser shows them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:05:23Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,9 @@
+When the FBI wanted into an iPhone, Ted Lieu asked where the coercion stops. Now by his own bill the biggest AI companies would have to be able to lock out any user that Homeland Security names as a risk.
+Congressman Ted Lieu asked, February 17, 2016, on the order that Apple help the FBI: Where does this kind of coercion stop?
+2016. He asked what could come next. The same statement of February 17, 2016: Can the government force Amazon to write software that identifies who might be suspicious based on the books they ordered?
+2026. His own bill, the AI Kill Switch Act. H.R. 9917 of July 23, 2026. “The Secretary” is the one of Homeland Security: Suspend access to such technology with respect to an account, user, or use pattern identified by such covered entity or the Secretary as posing a risk of any of the following: ``(I) A covered incident. ``(II) A violation of law or the terms of service of such technology.
+The company has to be able to: 1 Stop the AI from answering. 2 Cut off its users. 3 Lock out a single user. 4 Shut it down.
+It isn’t the same case. 2016 was about the lock on everybody’s phone. Under the bill
+Homeland Security can order a lockout only after an incident, and it has to fit the
+incident. By December 12 the bill hadn’t been voted on. Lieu says about off switches:
+“Your iPhone has one: if it’s stolen, you can erase it remotely.”

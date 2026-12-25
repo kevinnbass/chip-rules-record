@@ -1,0 +1,62 @@
+{
+ "sha256": "f5f40c593bd74f3fc40cc581c53894573a87d532fd3a8309fd99c95d7f2d069e",
+ "box": null,
+ "document": "Ted Lieu, statement on the Apple court order, February 17, 2016",
+ "words": "Can the government force Amazon to write software that identifies who might be suspicious based on the books they ordered?",
+ "marked_words": "identifies who might be suspicious",
+ "marks": [
+  [
+   4195,
+   0,
+   5245,
+   161
+  ],
+  [
+   5,
+   187,
+   1490,
+   348
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   5250,
+   161
+  ],
+  [
+   0,
+   187,
+   4014,
+   348
+  ]
+ ],
+ "row_words": [
+  "Can the government force Amazon to write software that identifies who",
+  "might be suspicious based on the books they ordered?"
+ ],
+ "places": [
+  [
+   66,
+   59,
+   5316,
+   220
+  ],
+  [
+   66,
+   285,
+   4080,
+   446
+  ]
+ ],
+ "address": "https://lieu.house.gov/media-center/press-releases/congressman-lieu-statement-apple-court-order",
+ "page_sha256": "09c9c1fd86011c5b3377c2822aad459ebb97ae6a845a17777fa1c0caf2903aa4",
+ "how": "the words of the saved page as a browser shows them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:05:23Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "sha256": "f1f865e74a508942e2330c9d838d5b1c8b48fe9950484e0454243fc28109ff45",
+ "box": null,
+ "document": "H.R. 9917, AI Kill Switch Act, as introduced on July 23, 2026",
+ "words": "Suspend access to such technology with respect to an account, user, or use pattern identified by such covered entity or the Secretary as posing a risk of any of the following: ``(I) A covered incident. ``(II) A violation of law or the terms of service of such technology.",
+ "marked_words": "account, user, the Secretary as posing a risk A violation of law or the terms of service",
+ "marks": [
+  [
+   1194,
+   143,
+   2087,
+   260
+  ],
+  [
+   5,
+   429,
+   1899,
+   546
+  ],
+  [
+   443,
+   858,
+   2025,
+   975
+  ],
+  [
+   5,
+   1001,
+   1023,
+   1118
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2092,
+   117
+  ],
+  [
+   0,
+   143,
+   2530,
+   260
+  ],
+  [
+   0,
+   286,
+   2781,
+   403
+  ],
+  [
+   0,
+   429,
+   2781,
+   546
+  ],
+  [
+   0,
+   572,
+   652,
+   689
+  ],
+  [
+   0,
+   715,
+   1592,
+   832
+  ],
+  [
+   0,
+   858,
+   2030,
+   975
+  ],
+  [
+   0,
+   1001,
+   2280,
+   1118
+  ]
+ ],
+ "row_words": [
+  "Suspend access to such technology",
+  "with respect to an account, user, or use",
+  "pattern identified by such covered entity or",
+  "the Secretary as posing a risk of any of the",
+  "following:",
+  "``(I) A covered incident.",
+  "``(II) A violation of law or the",
+  "terms of service of such technology."
+ ],
+ "places": [
+  [
+   2304,
+   39,
+   4396,
+   156
+  ],
+  [
+   1553,
+   159,
+   4083,
+   276
+  ],
+  [
+   1553,
+   279,
+   4334,
+   396
+  ],
+  [
+   1553,
+   399,
+   4334,
+   516
+  ],
+  [
+   1553,
+   519,
+   2205,
+   636
+  ],
+  [
+   2304,
+   639,
+   3896,
+   756
+  ],
+  [
+   2304,
+   759,
+   4334,
+   876
+  ],
+  [
+   2054,
+   879,
+   4334,
+   996
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm",
+ "page_sha256": "13e2d3b88b73df59647b61857d8e78d30ae5ec2afeb8c0d2766eea00e0b44f4e",
+ "how": "the words of the saved page as a browser shows them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:11:09Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

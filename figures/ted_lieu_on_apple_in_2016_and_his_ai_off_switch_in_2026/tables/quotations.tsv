@@ -1,0 +1,23 @@
+id	source_id	who	page	words
+Q1	S1	Ted Lieu	-	I have several deep concerns, however, about the unprecedented court order that forces Apple to create software it does not have in order to provide a "back door" way to weaken its smartphone encryption system.
+Q2	S1	Ted Lieu	-	This FBI court order, by compelling a private sector company to write new software, is essentially making that company an arm of law-enforcement.
+Q3	S1	Ted Lieu	-	This court order also begs the question: Where does this kind of coercion stop?
+Q4	S1	Ted Lieu	-	Can the government force Facebook to create software that provides analytic data on who is likely to be a criminal? Can the government force Google to provide the names of all people who searched for the term ISIL? Can the government force Amazon to write software that identifies who might be suspicious based on the books they ordered?
+Q5	S3	Ted Lieu	-	Addressing the delicate balance of the national security interests of strong encryption, safety, privacy and civil liberties should be done by the American people in the people's house, Congress, not through an unelected judge's interpretation of an 18th century law.
+Q6	S4	Ted Lieu	-	The entire episode underscores the need for the executive branch to use extraordinary restraint when it comes to exerting extraordinary powers.
+Q7	S6	H.R. 9917	-	Stop inference of a covered technology of such covered entity.
+Q8	S6	H.R. 9917	-	Terminate user access to such technology.
+Q9	S6	H.R. 9917	-	Suspend access to such technology with respect to an account, user, or use pattern identified by such covered entity or the Secretary as posing a risk of any of the following: (I) A covered incident. (II) A violation of law or the terms of service of such technology.
+Q10	S6	H.R. 9917	-	Shut down such technology.
+Q11	S6	H.R. 9917	-	If the Secretary, acting through the Director and in consultation with the Secretary of Commerce and the Director of National Intelligence, determines that a covered incident has occurred, the Secretary may order the covered entity at issue to take action proportionate to the nature and immediacy of such incident, which may include any of the actions described in subsection (b)(1)(A).
+Q12	S6	H.R. 9917	-	but such petition does not stay such order.
+Q13	S6	H.R. 9917	-	A covered entity for which there is an order under paragraph (1) may request review of such order in the United States Court of Appeals for the District of Columbia Circuit on petition filed not later than 60 days after such order.
+Q14	S6	H.R. 9917	-	The extent to which such operator or user, as the case may be, might be affected by such order.
+Q15	S6	H.R. 9917	-	a civil penalty of not more than $20,000,000 for each day on which such violation occurs.
+Q16	S6	H.R. 9917	-	pursues outside of red-teaming or other structured testing a goal that is not a goal intended by the developer or operator of such technology
+Q17	S6	H.R. 9917	-	not later than 90 days after the date of the enactment of this section and annually thereafter, the Secretary, acting through the Director, shall update by rule the definitions for the terms `covered entity' and `covered technology' in this section.
+Q18	S8	Ted Lieu	-	Kill switches are not exotic.
+Q19	S8	Ted Lieu	-	Your iPhone has one: if it's stolen, you can erase it remotely.
+Q20	S8	Ted Lieu	-	And when a product turns dangerous after it reaches the public, the government doesn't shrug. The FDA orders contaminated food off the shelves.
+Q21	S9	Nathaniel Moran and Ted Lieu	-	Our bill directs the DHS Secretary to require developers of these frontier systems to build in ways for humans to intervene: to slow a model down, cut off user access, roll it back, or, in a true emergency, completely shut it off.
+Q22	S9	Nathaniel Moran and Ted Lieu	-	It's the lightest of government touches, and one that more than 86% of all Americans agree should happen, regardless of party affiliation.
