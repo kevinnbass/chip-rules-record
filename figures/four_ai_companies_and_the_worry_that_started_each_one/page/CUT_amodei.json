@@ -1,0 +1,68 @@
+{
+ "sha256": "5eff00ff82a1c0e0cb6fc0ba80043ae96a3773995e2b1f6880282e30418aa1bc",
+ "box": null,
+ "document": "Council on Foreign Relations, talk with Dario Amodei, March 10, 2025",
+ "words": "we didn’t feel that the leadership there was taking these things seriously. And so we decided to go off and do this on our own.",
+ "marked_words": "taking these things seriously. do this on our own.",
+ "marks": [
+  [
+   2495,
+   0,
+   3126,
+   128
+  ],
+  [
+   5,
+   154,
+   852,
+   282
+  ],
+  [
+   2557,
+   154,
+   3566,
+   282
+  ]
+ ],
+ "rows": [
+  [
+   260,
+   0,
+   3131,
+   128
+  ],
+  [
+   0,
+   154,
+   3571,
+   282
+  ]
+ ],
+ "row_words": [
+  "we didn’t feel that the leadership there was taking these",
+  "things seriously. And so we decided to go off and do this on our own."
+ ],
+ "places": [
+  [
+   761,
+   47,
+   3632,
+   175
+  ],
+  [
+   50,
+   191,
+   3621,
+   319
+  ]
+ ],
+ "address": "https://www.cfr.org/event/ceo-speaker-series-dario-amodei-anthropic",
+ "page_sha256": "e6291313c4cb1a0e29d9c96b270c31175839ecff3f7e9f17daed070bfd28e7d1",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T15:07:21Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

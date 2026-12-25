@@ -1,0 +1,11 @@
+Every few years somebody gets so worried about AI that they start an AI company.
+2010, DeepMind. Shane Legg, June 17, 2011, on the risks from AI: It’s my number 1 risk for this century. sold to Google, in January 2014.
+2015, OpenAI. Sam Altman to Elon Musk, May 25, 2015: If it’s going to happen anyway, it seems like it would be good for someone other than Google to do it first. $852 billion, in March 2026.
+2021, Anthropic. Dario Amodei, March 10, 2025, on leaving OpenAI: [...] we didn’t feel that the leadership there was taking these things seriously. And so we decided to go off and do this on our own. about $2 trillion, in December 2026.
+2024, Safe Superintelligence. Its website, December 25, 2026: We plan to advance capabilities as fast as possible while making sure our safety always remains ahead. $32 billion, in April 2025, no product by October 2026.
+Nearly the same reason, eleven years after Altman’s email. Anthropic about itself, in its constitution for Claude, copy of November 25, 2026: [...] it’s a calculated bet on our part—if powerful AI is coming regardless, Anthropic believes it’s better to have safety-focused labs at the frontier than to cede that ground to developers less focused on safety
+Who leaves Anthropic to build the safe one?
+They all gave other reasons, too, and they may be right: if AI comes anyway, it matters
+who builds it. These four have a paper with the worry in it, there are more. The sums
+aren’t alike. OpenAI’s and Safe Superintelligence’s are what investors agreed on,
+Anthropic’s is from the stock market.

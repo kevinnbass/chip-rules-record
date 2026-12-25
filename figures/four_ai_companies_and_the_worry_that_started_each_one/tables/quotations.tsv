@@ -1,0 +1,20 @@
+id	source_id	who	page	words
+Q1	S1	the interviewer	-	What existential risk (human extinction type event) is currently most likely to have the greatest negative impact on your personal long-term goals, under the condition that nothing is done to mitigate the risk?
+Q2	S1	Shane Legg	-	It's my number 1 risk for this century, with an engineered biological pathogen coming a close second (though I know little about the latter).
+Q3	S3	Sam Altman	-	Been thinking a lot about whether it's possible to stop humanity from developing AI.
+Q4	S3	Sam Altman	-	I think the answer is almost definitely not.
+Q5	S3	Sam Altman	-	If it's going to happen anyway, it seems like it would be good for someone other than Google to do it first.
+Q6	S4	OpenAI	-	OpenAI is a non-profit artificial intelligence research company. Our goal is to advance digital intelligence in the way that is most likely to benefit humanity as a whole, unconstrained by a need to generate financial return.
+Q7	S4	OpenAI	-	OpenAI's research director is Ilya Sutskever
+Q8	S5	Attorney General of Delaware	-	After engagement and prompting by Jennings and her colleague, California AG Rob Bonta, OpenAI announced earlier this year that it would instead create a separate public benefit corporation (PBC) within the nonprofit corporation (NFP).
+Q9	S7	Dario Amodei	-	in, you know, absolutely the right way
+Q10	S7	Dario Amodei	-	But for a number of reasons, which I won't get into in detail, we didn't feel that the leadership there was taking these things seriously. And so we decided to go off and do this on our own.
+Q11	S9	CompaniesMarketCap	-	Market cap: $2.099 Trillion USD
+Q12	S10	NeoTeo	-	MarketWatch reported an approximately $2.1 trillion market capitalization at the December 18, 2026 close
+Q13	S12	Safe Superintelligence	-	We have started the world's first straight-shot SSI lab, with one goal and one product: a safe superintelligence.
+Q14	S12	Safe Superintelligence	-	We approach safety and capabilities in tandem, as technical problems to be solved through revolutionary engineering and scientific breakthroughs. We plan to advance capabilities as fast as possible while making sure our safety always remains ahead.
+Q15	S12	Safe Superintelligence	-	This way, we can scale in peace.
+Q16	S13	AI Magazine	-	Safe Superintelligence has never released a model, a product or a paper. Investors have still valued it at US$32bn, and in July 2026 NVIDIA joined them.
+Q17	S14	Anthropic	-	we believe that AI might be one of the most world-altering and potentially dangerous technologies in human history, yet we are developing this very technology ourselves. We don't think this is a contradiction; rather, it's a calculated bet on our part—if powerful AI is coming regardless, Anthropic believes it's better to have safety-focused labs at the frontier than to cede that ground to developers less focused on safety
+Q18	S15	Dario Amodei	-	We must slow the pace at which we improve the capabilities of AI models.
+Q19	S8	Anthropic	241	Our goal is to foster a race to the top in which AI developers compete on the safety and security of their systems, rather than rushing to release increasingly powerful models without adequate safeguards.

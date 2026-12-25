@@ -1,0 +1,16 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	LessWrong, "Q&A with Shane Legg on risks from AI", June 17, 2011	https://www.lesswrong.com/posts/No5JpRCHzBrWA4jmS/q-and-a-with-shane-legg-on-risks-from-ai	lw_legg.html	2026-12-25	10adaf128f0905d2500b2599814e4724c0563ea23e739f1fc27db087628dff8b
+S2	Wikipedia, Google DeepMind	https://en.wikipedia.org/wiki/Google_DeepMind	wiki_deepmind.html	2026-12-25	c83c5ea057a0e21822f3be36d21d88b33d7b3a69d34f2e2c249567b49211edf0
+S3	LessWrong, "OpenAI Email Archives (from Musk v. Altman and OpenAI blog)"	https://www.lesswrong.com/posts/5jjk4CDnj9tA7ugxr/openai-email-archives-from-musk-v-altman-and-openai-blog	lw_emails.html	2026-12-25	ae63c09c7f8d462de18ee89a3d2b6d8008e4e2f65753334b45bb327b44ed5818
+S4	OpenAI, "Introducing OpenAI", December 11, 2015	https://openai.com/index/introducing-openai/	openai_2015.html	2026-11-24	b7fd1f6bc76fa271350e0687eb2d0d21d4610db4e200b007b65ddd62fc62f252
+S5	Attorney General of Delaware, October 28, 2025, on OpenAI	https://news.delaware.gov/2025/10/28/ag-jennings-completes-review-of-openai-recapitalization/	delaware_ag_openai.html	2026-11-17	e78091678af4b7969b86c667866595f2c5f8e824860005470b5ae48117088e4a
+S6	The Next Web, March 31, 2026, on OpenAI	https://thenextweb.com/news/openai-122-billion-round-852-billion-valuation-retail-investors	tnw_852.html	2026-12-25	444dfa75ccfe7f246bb94c1b29be6797f498a8a82bc608c4efcaea776accf8ef
+S7	Council on Foreign Relations, talk with Dario Amodei, March 10, 2025	https://www.cfr.org/event/ceo-speaker-series-dario-amodei-anthropic	cfr.html	2026-12-25	e6291313c4cb1a0e29d9c96b270c31175839ecff3f7e9f17daed070bfd28e7d1
+S8	Anthropic, prospectus of November 18, 2026 (Form 424B4)	https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm	prospectus_424b4.html	2026-12-25	8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696
+S9	CompaniesMarketCap, Anthropic, December 2026	https://companiesmarketcap.com/anthropic/marketcap/	cmc.html	2026-12-25	1151a22003b7153f405b2da7ddff7582de3c1445b71bd360e03a39d36ef497b4
+S10	NeoTeo, on Anthropic at the close of December 18, 2026	https://www.neoteo.com/en/anthropic-valuation-21-trillion-reported-at-the-december-18-close	neoteo.html	2026-12-25	c24803a03462b5c28f2d950671852f462203f13135707b45f1d2c7c20240e3f9
+S11	Wikipedia, Safe Superintelligence Inc.	https://en.wikipedia.org/wiki/Safe_Superintelligence_Inc.	wiki_ssi.html	2026-12-25	01357eab8ae3dbe8d45d18e0ae249a3ebef6c8cfb789180960960edf223a20ce
+S12	Safe Superintelligence, front page	https://ssi.inc	ssi_today.html	2026-12-25	ab73ac62e538050ffd1acb427a03f4c0dce59780b3cc44f0ecb2dab611361750
+S13	AI Magazine, October 21, 2026, on Safe Superintelligence	https://aimagazine.com/news/safe-superintelligence-sutskever-nvidia-and-a-us-32bn-ai-b	aimag_ssi.html	2026-12-25	606ae3a479dfcecb36aa53c30618260a09b0ef07f5ce47cca266206dde06b162
+S14	Anthropic, Claude's constitution	https://www.anthropic.com/constitution	anthropic_constitution_20261125.html	2026-11-25	9ace0311edf0c16cc281042a198dcdd8512d4418c91aeb48facd90d1c588412a
+S15	Dario Amodei, "We Must Pace the Frontier", September 12, 2026	https://darioamodei.com/post/we-must-pace-the-frontier	d_pace1.html	2026-12-25	346a14ea12a7eedc79251aac8fdfb131f912fe3000607698ab2ca58cdcff48eb

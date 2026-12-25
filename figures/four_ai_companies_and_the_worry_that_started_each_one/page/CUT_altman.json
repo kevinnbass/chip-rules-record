@@ -1,0 +1,62 @@
+{
+ "sha256": "cd888b1f4eec130f99770083032449f7ccc4897abec66dbc908799ffa6b865d8",
+ "box": null,
+ "document": "LessWrong, OpenAI Email Archives, Sam Altman to Elon Musk, May 25, 2015",
+ "words": "If it's going to happen anyway, it seems like it would be good for someone other than Google to do it first.",
+ "marked_words": "If it's going to happen anyway, someone other than Google",
+ "marks": [
+  [
+   5,
+   0,
+   1808,
+   145
+  ],
+  [
+   712,
+   171,
+   2332,
+   316
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3094,
+   145
+  ],
+  [
+   0,
+   171,
+   3093,
+   316
+  ]
+ ],
+ "row_words": [
+  "If it's going to happen anyway, it seems like it would",
+  "be good for someone other than Google to do it first."
+ ],
+ "places": [
+  [
+   50,
+   62,
+   3144,
+   207
+  ],
+  [
+   50,
+   270,
+   3143,
+   415
+  ]
+ ],
+ "address": "https://www.lesswrong.com/posts/5jjk4CDnj9tA7ugxr/openai-email-archives-from-musk-v-altman-and-openai-blog",
+ "page_sha256": "ae63c09c7f8d462de18ee89a3d2b6d8008e4e2f65753334b45bb327b44ed5818",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T15:04:54Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

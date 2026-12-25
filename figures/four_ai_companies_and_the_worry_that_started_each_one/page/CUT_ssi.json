@@ -1,0 +1,62 @@
+{
+ "sha256": "93d9a8ee832dc4920e718ef943e58fb7c1fa1fc99bc7ab607ebca2bbe1931832",
+ "box": null,
+ "document": "Safe Superintelligence, front page, copy of December 25, 2026",
+ "words": "We plan to advance capabilities as fast as possible while making sure our safety always remains ahead.",
+ "marked_words": "as fast as possible",
+ "marks": [
+  [
+   1654,
+   0,
+   1994,
+   128
+  ],
+  [
+   5,
+   154,
+   579,
+   282
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1999,
+   128
+  ],
+  [
+   0,
+   154,
+   3289,
+   282
+  ]
+ ],
+ "row_words": [
+  "We plan to advance capabilities as fast",
+  "as possible while making sure our safety always remains ahead."
+ ],
+ "places": [
+  [
+   1345,
+   49,
+   3344,
+   177
+  ],
+  [
+   50,
+   193,
+   3339,
+   321
+  ]
+ ],
+ "address": "https://ssi.inc",
+ "page_sha256": "ab73ac62e538050ffd1acb427a03f4c0dce59780b3cc44f0ecb2dab611361750",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T15:05:00Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

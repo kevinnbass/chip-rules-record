@@ -1,0 +1,81 @@
+{
+ "sha256": "d844391eb10ea256886ac1ed2c5328387a75bcfdfeb486854bff0390c6f271bf",
+ "box": null,
+ "document": "Anthropic, Claude's constitution, copy of November 25, 2026",
+ "words": "it’s a calculated bet on our part— if powerful AI is coming regardless, Anthropic believes it’s better to have safety-focused labs at the frontier than to cede that ground to developers less focused on safety",
+ "marked_words": "if powerful AI is coming regardless, safety-focused labs at the frontier",
+ "marks": [
+  [
+   535,
+   154,
+   2399,
+   282
+  ],
+  [
+   4327,
+   154,
+   5090,
+   282
+  ],
+  [
+   5,
+   308,
+   956,
+   436
+  ]
+ ],
+ "rows": [
+  [
+   280,
+   0,
+   1450,
+   128
+  ],
+  [
+   0,
+   154,
+   5095,
+   282
+  ],
+  [
+   0,
+   308,
+   4099,
+   436
+  ]
+ ],
+ "row_words": [
+  "it’s a calculated bet on",
+  "our part— if powerful AI is coming regardless, Anthropic believes it’s better to have safety-focused",
+  "labs at the frontier than to cede that ground to developers less focused on safety"
+ ],
+ "places": [
+  [
+   3990,
+   52,
+   5160,
+   180
+  ],
+  [
+   50,
+   196,
+   5145,
+   324
+  ],
+  [
+   50,
+   340,
+   4149,
+   468
+  ]
+ ],
+ "address": "https://www.anthropic.com/constitution",
+ "page_sha256": "9ace0311edf0c16cc281042a198dcdd8512d4418c91aeb48facd90d1c588412a",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T15:07:22Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

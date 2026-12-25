@@ -1,0 +1,43 @@
+{
+ "sha256": "64d10c8312b0d07511efe71431651054d86c3356019a4ea4630978a8ef1982b1",
+ "box": null,
+ "document": "LessWrong, Q&A with Shane Legg on risks from AI, June 17, 2011",
+ "words": "It's my number 1 risk for this century,",
+ "marked_words": "number 1 risk",
+ "marks": [
+  [
+   436,
+   0,
+   1260,
+   145
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2217,
+   145
+  ]
+ ],
+ "row_words": [
+  "It's my number 1 risk for this century,"
+ ],
+ "places": [
+  [
+   1098,
+   59,
+   3315,
+   204
+  ]
+ ],
+ "address": "https://www.lesswrong.com/posts/No5JpRCHzBrWA4jmS/q-and-a-with-shane-legg-on-risks-from-ai",
+ "page_sha256": "10adaf128f0905d2500b2599814e4724c0563ea23e739f1fc27db087628dff8b",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T15:04:54Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

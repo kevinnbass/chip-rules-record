@@ -1,0 +1,83 @@
+{
+ "card": {
+  "title": [
+   "Every few years somebody gets so worried about AI",
+   "that they start an AI company."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "They all gave other reasons, too, and they may be right: if AI comes anyway, it matters",
+   "who builds it. These four have a paper with the worry in it, there are more. The sums",
+   "aren't alike. OpenAI's and Safe Superintelligence's are what investors agreed on,",
+   "Anthropic's is from the stock market."
+  ]
+ },
+ "picture": {
+  "kind": "stepsandreason",
+  "table": "the_steps",
+  "tables": [
+   "the_steps"
+  ],
+  "high": 3480,
+  "title_size": 96,
+  "steps": [
+   {
+    "year": "2010",
+    "name": "DeepMind",
+    "who": "Shane Legg, June 17, 2011, on the risks from AI",
+    "print": [
+     "CUT_legg",
+     0.66
+    ],
+    "big": "sold to Google",
+    "when": "in January 2014",
+    "small": "in January 2014"
+   },
+   {
+    "year": "2015",
+    "name": "OpenAI",
+    "who": "Sam Altman to Elon Musk, May 25, 2015",
+    "print": [
+     "CUT_altman",
+     0.66
+    ],
+    "big": "$852 billion",
+    "when": "March 31, 2026",
+    "small": "in March 2026"
+   },
+   {
+    "year": "2021",
+    "name": "Anthropic",
+    "who": "Dario Amodei, March 10, 2025, on leaving OpenAI",
+    "inside": true,
+    "print": [
+     "CUT_amodei",
+     0.63
+    ],
+    "big": "about $2 trillion",
+    "when": "in December 2026",
+    "small": "in December 2026"
+   },
+   {
+    "year": "2024",
+    "name": "Safe Superintelligence",
+    "who": "Its website, December 25, 2026",
+    "print": [
+     "CUT_ssi",
+     0.68
+    ],
+    "big": "$32 billion",
+    "when": "in April 2025",
+    "small": "in April 2025, no product by October 2026"
+   }
+  ],
+  "over": "Nearly the same reason, eleven years after Altman's email",
+  "more": "Anthropic about itself, in its constitution for Claude, copy of November 25, 2026",
+  "today": [
+   "CUT_today",
+   0.52
+  ],
+  "last": "Who leaves Anthropic to build the safe one?"
+ }
+}

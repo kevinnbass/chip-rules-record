@@ -1,0 +1,562 @@
+{
+ "card": {
+  "foot": [
+   "They all gave other reasons, too, and they may be right: if AI comes anyway, it matters",
+   "who builds it. These four have a paper with the worry in it, there are more. The sums",
+   "aren’t alike. OpenAI’s and Safe Superintelligence’s are what investors agreed on,",
+   "Anthropic’s is from the stock market."
+  ],
+  "high": 3480,
+  "kind": "stepsandreason",
+  "last": "Who leaves Anthropic to build the safe one?",
+  "more": "Anthropic about itself, in its constitution for Claude, copy of November 25, 2026",
+  "over": "Nearly the same reason, eleven years after Altman’s email",
+  "steps": [
+   {
+    "big": "sold to Google",
+    "cut": "CUT_legg",
+    "inside": "",
+    "marks": [
+     [
+      436,
+      0,
+      1260,
+      145
+     ]
+    ],
+    "name": "DeepMind",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.66,
+    "small": "in January 2014",
+    "who": "Shane Legg, June 17, 2011, on the risks from AI",
+    "words": "It’s my number 1 risk for this century,",
+    "year": "2010"
+   },
+   {
+    "big": "$852 billion",
+    "cut": "CUT_altman",
+    "inside": "",
+    "marks": [
+     [
+      5,
+      0,
+      1808,
+      145
+     ],
+     [
+      712,
+      171,
+      2332,
+      316
+     ]
+    ],
+    "name": "OpenAI",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.66,
+    "small": "in March 2026",
+    "who": "Sam Altman to Elon Musk, May 25, 2015",
+    "words": "If it’s going to happen anyway, it seems like it would be good for someone other than Google to do it first.",
+    "year": "2015"
+   },
+   {
+    "big": "about $2 trillion",
+    "cut": "CUT_amodei",
+    "inside": "[...]",
+    "marks": [
+     [
+      2495,
+      0,
+      3126,
+      128
+     ],
+     [
+      5,
+      154,
+      852,
+      282
+     ],
+     [
+      2557,
+      154,
+      3566,
+      282
+     ]
+    ],
+    "name": "Anthropic",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.63,
+    "small": "in December 2026",
+    "who": "Dario Amodei, March 10, 2025, on leaving OpenAI",
+    "words": "we didn’t feel that the leadership there was taking these things seriously. And so we decided to go off and do this on our own.",
+    "year": "2021"
+   },
+   {
+    "big": "$32 billion",
+    "cut": "CUT_ssi",
+    "inside": "",
+    "marks": [
+     [
+      1654,
+      0,
+      1994,
+      128
+     ],
+     [
+      5,
+      154,
+      579,
+      282
+     ]
+    ],
+    "name": "Safe Superintelligence",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.68,
+    "small": "in April 2025, no product by October 2026",
+    "who": "Its website, December 25, 2026",
+    "words": "We plan to advance capabilities as fast as possible while making sure our safety always remains ahead.",
+    "year": "2024"
+   }
+  ],
+  "title": [
+   "Every few years somebody gets so worried about AI",
+   "that they start an AI company."
+  ],
+  "title_size": 96,
+  "today": {
+   "cut": "CUT_today",
+   "marks": [
+    [
+     535,
+     154,
+     2399,
+     282
+    ],
+    [
+     4327,
+     154,
+     5090,
+     282
+    ],
+    [
+     5,
+     308,
+     956,
+     436
+    ]
+   ],
+   "paper": [
+    255,
+    255,
+    255
+   ],
+   "size": 0.52,
+   "words": "it’s a calculated bet on our part—if powerful AI is coming regardless, Anthropic believes it’s better to have safety-focused labs at the frontier than to cede that ground to developers less focused on safety"
+  },
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2422,
+    216
+   ],
+   "text": "Every few years somebody gets so worried about AI"
+  },
+  {
+   "box": [
+    130,
+    250,
+    1455,
+    340
+   ],
+   "text": "that they start an AI company."
+  },
+  {
+   "box": [
+    130,
+    3298,
+    1260,
+    3365
+   ],
+   "text": "Anthropic’s is from the stock market."
+  },
+  {
+   "box": [
+    130,
+    3204,
+    2602,
+    3272
+   ],
+   "text": "aren’t alike. OpenAI’s and Safe Superintelligence’s are what investors agreed on,"
+  },
+  {
+   "box": [
+    130,
+    3111,
+    2736,
+    3178
+   ],
+   "text": "who builds it. These four have a paper with the worry in it, there are more. The sums"
+  },
+  {
+   "box": [
+    130,
+    3018,
+    2789,
+    3085
+   ],
+   "text": "They all gave other reasons, too, and they may be right: if AI comes anyway, it matters"
+  },
+  {
+   "box": [
+    130,
+    432,
+    475,
+    531
+   ],
+   "text": "2010"
+  },
+  {
+   "box": [
+    530,
+    445,
+    1021,
+    538
+   ],
+   "text": "DeepMind"
+  },
+  {
+   "box": [
+    530,
+    546,
+    1533,
+    594
+   ],
+   "text": "Shane Legg, June 17, 2011, on the risks from AI"
+  },
+  {
+   "box": [
+    2219,
+    445,
+    2870,
+    539
+   ],
+   "text": "sold to Google"
+  },
+  {
+   "box": [
+    2524,
+    546,
+    2870,
+    594
+   ],
+   "text": "in January 2014"
+  },
+  {
+   "box": [
+    130,
+    817,
+    475,
+    917
+   ],
+   "text": "2015"
+  },
+  {
+   "box": [
+    530,
+    833,
+    894,
+    924
+   ],
+   "text": "OpenAI"
+  },
+  {
+   "box": [
+    530,
+    932,
+    1402,
+    980
+   ],
+   "text": "Sam Altman to Elon Musk, May 25, 2015"
+  },
+  {
+   "box": [
+    2301,
+    823,
+    2870,
+    912
+   ],
+   "text": "$852 billion"
+  },
+  {
+   "box": [
+    2554,
+    932,
+    2870,
+    971
+   ],
+   "text": "in March 2026"
+  },
+  {
+   "box": [
+    130,
+    1317,
+    475,
+    1416
+   ],
+   "text": "2021"
+  },
+  {
+   "box": [
+    529,
+    1330,
+    1007,
+    1423
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    530,
+    1431,
+    1604,
+    1479
+   ],
+   "text": "Dario Amodei, March 10, 2025, on leaving OpenAI"
+  },
+  {
+   "box": [
+    2109,
+    1322,
+    2870,
+    1411
+   ],
+   "text": "about $2 trillion"
+  },
+  {
+   "box": [
+    2464,
+    1431,
+    2870,
+    1470
+   ],
+   "text": "in December 2026"
+  },
+  {
+   "box": [
+    574,
+    1560,
+    634,
+    1603
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    1785,
+    475,
+    1884
+   ],
+   "text": "2024"
+  },
+  {
+   "box": [
+    530,
+    1797,
+    1554,
+    1892
+   ],
+   "text": "Safe Superintelligence"
+  },
+  {
+   "box": [
+    530,
+    1899,
+    1220,
+    1944
+   ],
+   "text": "Its website, December 25, 2026"
+  },
+  {
+   "box": [
+    2364,
+    1790,
+    2870,
+    1879
+   ],
+   "text": "$32 billion"
+  },
+  {
+   "box": [
+    1952,
+    1899,
+    2870,
+    1947
+   ],
+   "text": "in April 2025, no product by October 2026"
+  },
+  {
+   "box": [
+    130,
+    2281,
+    1768,
+    2340
+   ],
+   "text": "Nearly the same reason, eleven years after Altman’s email"
+  },
+  {
+   "box": [
+    130,
+    2357,
+    1850,
+    2405
+   ],
+   "text": "Anthropic about itself, in its constitution for Claude, copy of November 25, 2026"
+  },
+  {
+   "box": [
+    174,
+    2472,
+    234,
+    2515
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    128,
+    2780,
+    2470,
+    2889
+   ],
+   "text": "Who leaves Anthropic to build the safe one?"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    404,
+    2870,
+    410
+   ],
+   "name": "the line 2010"
+  },
+  {
+   "box": [
+    530,
+    608,
+    2870,
+    756
+   ],
+   "name": "the print CUT_legg"
+  },
+  {
+   "box": [
+    130,
+    790,
+    2870,
+    796
+   ],
+   "name": "the line 2015"
+  },
+  {
+   "box": [
+    530,
+    994,
+    2870,
+    1255
+   ],
+   "name": "the print CUT_altman"
+  },
+  {
+   "box": [
+    130,
+    1289,
+    2870,
+    1295
+   ],
+   "name": "the line 2021"
+  },
+  {
+   "box": [
+    530,
+    1493,
+    2870,
+    1723
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_amodei"
+  },
+  {
+   "box": [
+    130,
+    1757,
+    2870,
+    1763
+   ],
+   "name": "the line 2024"
+  },
+  {
+   "box": [
+    530,
+    1961,
+    2870,
+    2205
+   ],
+   "name": "the print CUT_ssi"
+  },
+  {
+   "box": [
+    130,
+    2239,
+    2870,
+    2245
+   ],
+   "name": "the line of today"
+  },
+  {
+   "box": [
+    130,
+    2419,
+    2870,
+    2698
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_today"
+  },
+  {
+   "box": [
+    130,
+    2732,
+    2870,
+    2738
+   ],
+   "name": "the last line"
+  }
+ ],
+ "size": 1
+}
