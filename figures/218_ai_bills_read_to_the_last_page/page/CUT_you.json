@@ -1,0 +1,108 @@
+{
+ "sha256": "51518ed03808748da7c855e6fbe41e2410a4dacf6baee8d76a19078e00df0b15",
+ "box": null,
+ "document": "S. 2937, AI LEAD Act, section 302(a), page 18",
+ "words": "(a) STANDING IN FOR THE DEVELOPER.—If the de- veloper is not a party to a liability action because the de- veloper is not subject to the court’s jurisdiction, is insol- vent, or cannot otherwise be made to answer for the harm, the deployer may be held liable to the same extent that the developer would have been liable under section 101.",
+ "marked_words": "the deployer may be held liable to the same extent that",
+ "marks": [
+  [
+   5,
+   548,
+   2710,
+   659
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2490,
+   111
+  ],
+  [
+   0,
+   137,
+   2714,
+   248
+  ],
+  [
+   0,
+   274,
+   2714,
+   385
+  ],
+  [
+   0,
+   411,
+   2715,
+   522
+  ],
+  [
+   0,
+   548,
+   2715,
+   659
+  ],
+  [
+   0,
+   685,
+   2714,
+   796
+  ]
+ ],
+ "row_words": [
+  "(a) STANDING IN FOR THE DEVELOPER.—If the de-",
+  "veloper is not a party to a liability action because the de-",
+  "veloper is not subject to the court’s jurisdiction, is insol-",
+  "vent, or cannot otherwise be made to answer for the harm,",
+  "the deployer may be held liable to the same extent that",
+  "the developer would have been liable under section 101."
+ ],
+ "places": [
+  [
+   290,
+   31,
+   2780,
+   142
+  ],
+  [
+   66,
+   239,
+   2780,
+   350
+  ],
+  [
+   66,
+   447,
+   2780,
+   558
+  ],
+  [
+   66,
+   655,
+   2781,
+   766
+  ],
+  [
+   66,
+   863,
+   2781,
+   974
+  ],
+  [
+   66,
+   1071,
+   2780,
+   1182
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s2937is/pdf/BILLS-119s2937is.pdf",
+ "page_sha256": "444b95efa6f723f2287d3af52326dbc43a76da14b9f61a1f8e3e87a508c7041d",
+ "how": "as pdftoppm draws page 18 of the saved PDF, the whole paragraph, only the numbers of the lines are left out",
+ "seen": "2026-12-25T09:58:50Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

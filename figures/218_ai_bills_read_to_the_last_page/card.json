@@ -1,0 +1,983 @@
+{
+ "card": {
+  "foot": [
+   "These are seven of the 218, picked because they matter to somebody who only uses AI.",
+   "Six of them put duties or penalties on the company, too. Five have names from both",
+   "parties. None is a law, and on January 3 they all end with this Congress. The lines are",
+   "our short version. The exact words are on the page behind this card."
+  ],
+  "heads": [
+   "You",
+   "The AI company"
+  ],
+  "high": 3500,
+  "kind": "yourbill",
+  "legend": [
+   "could hit them",
+   "protects them",
+   "leaves them out"
+  ],
+  "prints": [
+   {
+    "cut": "CUT_you",
+    "marks": [
+     [
+      5,
+      548,
+      2710,
+      659
+     ]
+    ],
+    "over": "S. 2937, page 18. Use an AI, and you’re a deployer.",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "wide": 1240,
+    "words": "(a) STANDING IN FOR THE DEVELOPER.—If the de- veloper is not a party to a liability action because the de- veloper is not subject to the court’s jurisdiction, is insol- vent, or cannot otherwise be made to answer for the harm, the deployer may be held liable to the same extent that the developer would have been liable under section 101."
+   },
+   {
+    "cut": "CUT_company",
+    "marks": [
+     [
+      1593,
+      274,
+      2710,
+      385
+     ],
+     [
+      5,
+      548,
+      1613,
+      659
+     ]
+    ],
+    "over": "H.R. 8516, page 14. An entity can be a company.",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "wide": 1240,
+    "words": "‘‘(e) LIMITATION.—Information shared by an entity with, or provided to, the Director for the purpose of the activities described in this section may not be used by any Federal, State, local, or Tribal department or agency to regulate the activity of such entity."
+   }
+  ],
+  "rows": [
+   {
+    "bill": "S. 2937",
+    "name": [
+     "AI LEAD Act"
+    ],
+    "sides": [
+     {
+      "lines": [
+       "You used a faulty AI, it hurt somebody,",
+       "its maker is broke? They could sue you."
+      ],
+      "tone": "cost"
+     },
+     {
+      "lines": [
+       "It’s liable first, as long as it can pay."
+      ],
+      "tone": "cost"
+     }
+    ]
+   },
+   {
+    "bill": "H.R. 9619",
+    "name": [
+     "People-First Chatbot",
+     "Act"
+    ],
+    "sides": [
+     {
+      "lines": [
+       "Your chatbot hurts a user? The user",
+       "could sue you, even if you were careful."
+      ],
+      "tone": "cost"
+     },
+     {
+      "lines": [
+       "The same goes for its own chatbots."
+      ],
+      "tone": "cost"
+     }
+    ]
+   },
+   {
+    "bill": "H.R. 9917",
+    "name": [
+     "AI Kill Switch Act"
+    ],
+    "sides": [
+     {
+      "lines": [
+       "Homeland Security names your",
+       "account? The company must be able to",
+       "cut you off."
+      ],
+      "tone": "cost"
+     },
+     {
+      "lines": [
+       "Up to $20 million a day if it breaks an",
+       "order, but it could go to court."
+      ],
+      "tone": "cost"
+     }
+    ]
+   },
+   {
+    "bill": "S. 5493",
+    "name": [
+     "Ban Artificial",
+     "Superintelligence Act of",
+     "2026"
+    ],
+    "sides": [
+     {
+      "lines": [
+       "Up to 20 years in prison for recklessly",
+       "having a banned AI."
+      ],
+      "tone": "cost"
+     },
+     {
+      "lines": [
+       "The same for its bosses. An engineer is",
+       "out of the business for 10 years."
+      ],
+      "tone": "cost"
+     }
+    ]
+   },
+   {
+    "bill": "H.R. 8516",
+    "name": [
+     "American Leadership in",
+     "AI Act"
+    ],
+    "sides": [
+     null,
+     {
+      "lines": [
+       "What it tells the government’s testers",
+       "couldn’t be used to regulate it."
+      ],
+      "tone": "shield"
+     }
+    ]
+   },
+   {
+    "bill": "H.R. 9477",
+    "name": [
+     "AI Incident Reporting",
+     "Act"
+    ],
+    "sides": [
+     {
+      "lines": [
+       "The company’s report could name you",
+       "as a suspect."
+      ],
+      "tone": "cost"
+     },
+     {
+      "lines": [
+       "In court that report couldn’t be used",
+       "against it, with a few exceptions."
+      ],
+      "tone": "shield"
+     }
+    ]
+   },
+   {
+    "bill": "S. 4915",
+    "name": [
+     "AI Labeling Act of 2026"
+    ],
+    "sides": [
+     {
+      "lines": [
+       "Somebody makes money with an AI",
+       "video of you without its label? You",
+       "aren’t on the bill’s list of who could sue."
+      ],
+      "tone": "out"
+     },
+     {
+      "lines": [
+       "It’s on the list, if it’s harmed."
+      ],
+      "tone": "shield"
+     }
+    ]
+   }
+  ],
+  "title": [
+   "I had 218 AI bills in Congress read to the last page.",
+   "In some of them the AI company gets protected.",
+   "In others you could get the bill."
+  ],
+  "title_size": 92,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2235,
+    214
+   ],
+   "text": "I had 218 AI bills in Congress read to the last page."
+  },
+  {
+   "box": [
+    130,
+    248,
+    2160,
+    336
+   ],
+   "text": "In some of them the AI company gets protected."
+  },
+  {
+   "box": [
+    130,
+    370,
+    1419,
+    459
+   ],
+   "text": "In others you could get the bill."
+  },
+  {
+   "box": [
+    130,
+    3318,
+    2244,
+    3385
+   ],
+   "text": "our short version. The exact words are on the page behind this card."
+  },
+  {
+   "box": [
+    130,
+    3224,
+    2771,
+    3292
+   ],
+   "text": "parties. None is a law, and on January 3 they all end with this Congress. The lines are"
+  },
+  {
+   "box": [
+    130,
+    3130,
+    2726,
+    3198
+   ],
+   "text": "Six of them put duties or penalties on the company, too. Five have names from both"
+  },
+  {
+   "box": [
+    130,
+    3036,
+    2856,
+    3104
+   ],
+   "text": "These are seven of the 218, picked because they matter to somebody who only uses AI."
+  },
+  {
+   "box": [
+    202,
+    534,
+    549,
+    576
+   ],
+   "text": "could hit them"
+  },
+  {
+   "box": [
+    711,
+    534,
+    1050,
+    587
+   ],
+   "text": "protects them"
+  },
+  {
+   "box": [
+    1212,
+    534,
+    1598,
+    576
+   ],
+   "text": "leaves them out"
+  },
+  {
+   "box": [
+    649,
+    620,
+    842,
+    697
+   ],
+   "text": "You"
+  },
+  {
+   "box": [
+    1770,
+    615,
+    2594,
+    719
+   ],
+   "text": "The AI company"
+  },
+  {
+   "box": [
+    130,
+    751,
+    338,
+    796
+   ],
+   "text": "S. 2937"
+  },
+  {
+   "box": [
+    130,
+    821,
+    385,
+    856
+   ],
+   "text": "AI LEAD Act"
+  },
+  {
+   "box": [
+    676,
+    770,
+    1692,
+    825
+   ],
+   "text": "You used a faulty AI, it hurt somebody,"
+  },
+  {
+   "box": [
+    676,
+    840,
+    1719,
+    895
+   ],
+   "text": "its maker is broke? They could sue you."
+  },
+  {
+   "box": [
+    1796,
+    805,
+    2717,
+    860
+   ],
+   "text": "It’s liable first, as long as it can pay."
+  },
+  {
+   "box": [
+    130,
+    961,
+    387,
+    1006
+   ],
+   "text": "H.R. 9619"
+  },
+  {
+   "box": [
+    130,
+    1031,
+    565,
+    1075
+   ],
+   "text": "People-First Chatbot"
+  },
+  {
+   "box": [
+    130,
+    1086,
+    200,
+    1121
+   ],
+   "text": "Act"
+  },
+  {
+   "box": [
+    676,
+    983,
+    1627,
+    1027
+   ],
+   "text": "Your chatbot hurts a user? The user"
+  },
+  {
+   "box": [
+    676,
+    1053,
+    1717,
+    1108
+   ],
+   "text": "could sue you, even if you were careful."
+  },
+  {
+   "box": [
+    1796,
+    1018,
+    2759,
+    1073
+   ],
+   "text": "The same goes for its own chatbots."
+  },
+  {
+   "box": [
+    130,
+    1177,
+    383,
+    1222
+   ],
+   "text": "H.R. 9917"
+  },
+  {
+   "box": [
+    130,
+    1247,
+    481,
+    1282
+   ],
+   "text": "AI Kill Switch Act"
+  },
+  {
+   "box": [
+    676,
+    1196,
+    1514,
+    1251
+   ],
+   "text": "Homeland Security names your"
+  },
+  {
+   "box": [
+    676,
+    1266,
+    1728,
+    1321
+   ],
+   "text": "account? The company must be able to"
+  },
+  {
+   "box": [
+    676,
+    1336,
+    970,
+    1391
+   ],
+   "text": "cut you off."
+  },
+  {
+   "box": [
+    1796,
+    1224,
+    2775,
+    1286
+   ],
+   "text": "Up to $20 million a day if it breaks an"
+  },
+  {
+   "box": [
+    1796,
+    1301,
+    2578,
+    1356
+   ],
+   "text": "order, but it could go to court."
+  },
+  {
+   "box": [
+    130,
+    1457,
+    344,
+    1502
+   ],
+   "text": "S. 5493"
+  },
+  {
+   "box": [
+    130,
+    1527,
+    390,
+    1562
+   ],
+   "text": "Ban Artificial"
+  },
+  {
+   "box": [
+    130,
+    1582,
+    626,
+    1626
+   ],
+   "text": "Superintelligence Act of"
+  },
+  {
+   "box": [
+    130,
+    1637,
+    241,
+    1672
+   ],
+   "text": "2026"
+  },
+  {
+   "box": [
+    676,
+    1507,
+    1676,
+    1562
+   ],
+   "text": "Up to 20 years in prison for recklessly"
+  },
+  {
+   "box": [
+    676,
+    1577,
+    1198,
+    1632
+   ],
+   "text": "having a banned AI."
+  },
+  {
+   "box": [
+    1796,
+    1507,
+    2833,
+    1562
+   ],
+   "text": "The same for its bosses. An engineer is"
+  },
+  {
+   "box": [
+    1796,
+    1577,
+    2638,
+    1632
+   ],
+   "text": "out of the business for 10 years."
+  },
+  {
+   "box": [
+    130,
+    1729,
+    385,
+    1774
+   ],
+   "text": "H.R. 8516"
+  },
+  {
+   "box": [
+    130,
+    1799,
+    620,
+    1843
+   ],
+   "text": "American Leadership in"
+  },
+  {
+   "box": [
+    130,
+    1854,
+    255,
+    1889
+   ],
+   "text": "AI Act"
+  },
+  {
+   "box": [
+    1796,
+    1751,
+    2789,
+    1806
+   ],
+   "text": "What it tells the government’s testers"
+  },
+  {
+   "box": [
+    1796,
+    1821,
+    2597,
+    1876
+   ],
+   "text": "couldn’t be used to regulate it."
+  },
+  {
+   "box": [
+    130,
+    1945,
+    393,
+    1990
+   ],
+   "text": "H.R. 9477"
+  },
+  {
+   "box": [
+    130,
+    2015,
+    566,
+    2059
+   ],
+   "text": "AI Incident Reporting"
+  },
+  {
+   "box": [
+    130,
+    2070,
+    200,
+    2105
+   ],
+   "text": "Act"
+  },
+  {
+   "box": [
+    676,
+    1967,
+    1694,
+    2022
+   ],
+   "text": "The company’s report could name you"
+  },
+  {
+   "box": [
+    676,
+    2041,
+    1024,
+    2092
+   ],
+   "text": "as a suspect."
+  },
+  {
+   "box": [
+    1796,
+    1967,
+    2750,
+    2022
+   ],
+   "text": "In court that report couldn’t be used"
+  },
+  {
+   "box": [
+    1796,
+    2037,
+    2659,
+    2092
+   ],
+   "text": "against it, with a few exceptions."
+  },
+  {
+   "box": [
+    130,
+    2161,
+    331,
+    2206
+   ],
+   "text": "S. 4915"
+  },
+  {
+   "box": [
+    130,
+    2231,
+    620,
+    2275
+   ],
+   "text": "AI Labeling Act of 2026"
+  },
+  {
+   "box": [
+    676,
+    2180,
+    1628,
+    2235
+   ],
+   "text": "Somebody makes money with an AI"
+  },
+  {
+   "box": [
+    676,
+    2250,
+    1583,
+    2305
+   ],
+   "text": "video of you without its label? You"
+  },
+  {
+   "box": [
+    676,
+    2320,
+    1708,
+    2364
+   ],
+   "text": "aren’t on the bill’s list of who could sue."
+  },
+  {
+   "box": [
+    1796,
+    2250,
+    2525,
+    2302
+   ],
+   "text": "It’s on the list, if it’s harmed."
+  },
+  {
+   "box": [
+    130,
+    2457,
+    1343,
+    2508
+   ],
+   "text": "S. 2937, page 18. Use an AI, and you’re a deployer."
+  },
+  {
+   "box": [
+    1530,
+    2457,
+    2696,
+    2508
+   ],
+   "text": "H.R. 8516, page 14. An entity can be a company."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    529,
+    182,
+    581
+   ],
+   "holds": [],
+   "name": "the key cost"
+  },
+  {
+   "box": [
+    639,
+    529,
+    691,
+    581
+   ],
+   "holds": [],
+   "name": "the key shield"
+  },
+  {
+   "box": [
+    1140,
+    529,
+    1192,
+    581
+   ],
+   "holds": [],
+   "name": "the key out"
+  },
+  {
+   "box": [
+    650,
+    733,
+    1750,
+    925
+   ],
+   "holds": [
+    "You used a faulty AI, it hurt somebody,",
+    "its maker is broke? They could sue you."
+   ],
+   "name": "S. 2937 side 1"
+  },
+  {
+   "box": [
+    1770,
+    733,
+    2870,
+    925
+   ],
+   "holds": [
+    "It’s liable first, as long as it can pay."
+   ],
+   "name": "S. 2937 side 2"
+  },
+  {
+   "box": [
+    650,
+    943,
+    1750,
+    1141
+   ],
+   "holds": [
+    "Your chatbot hurts a user? The user",
+    "could sue you, even if you were careful."
+   ],
+   "name": "H.R. 9619 side 1"
+  },
+  {
+   "box": [
+    1770,
+    943,
+    2870,
+    1141
+   ],
+   "holds": [
+    "The same goes for its own chatbots."
+   ],
+   "name": "H.R. 9619 side 2"
+  },
+  {
+   "box": [
+    650,
+    1159,
+    1750,
+    1421
+   ],
+   "holds": [
+    "Homeland Security names your",
+    "account? The company must be able to",
+    "cut you off."
+   ],
+   "name": "H.R. 9917 side 1"
+  },
+  {
+   "box": [
+    1770,
+    1159,
+    2870,
+    1421
+   ],
+   "holds": [
+    "Up to $20 million a day if it breaks an",
+    "order, but it could go to court."
+   ],
+   "name": "H.R. 9917 side 2"
+  },
+  {
+   "box": [
+    650,
+    1439,
+    1750,
+    1693
+   ],
+   "holds": [
+    "Up to 20 years in prison for recklessly",
+    "having a banned AI."
+   ],
+   "name": "S. 5493 side 1"
+  },
+  {
+   "box": [
+    1770,
+    1439,
+    2870,
+    1693
+   ],
+   "holds": [
+    "The same for its bosses. An engineer is",
+    "out of the business for 10 years."
+   ],
+   "name": "S. 5493 side 2"
+  },
+  {
+   "box": [
+    650,
+    1807,
+    711,
+    1813
+   ],
+   "holds": [],
+   "name": "H.R. 8516 side 1"
+  },
+  {
+   "box": [
+    1770,
+    1711,
+    2870,
+    1909
+   ],
+   "holds": [
+    "What it tells the government’s testers",
+    "couldn’t be used to regulate it."
+   ],
+   "name": "H.R. 8516 side 2"
+  },
+  {
+   "box": [
+    650,
+    1927,
+    1750,
+    2125
+   ],
+   "holds": [
+    "The company’s report could name you",
+    "as a suspect."
+   ],
+   "name": "H.R. 9477 side 1"
+  },
+  {
+   "box": [
+    1770,
+    1927,
+    2870,
+    2125
+   ],
+   "holds": [
+    "In court that report couldn’t be used",
+    "against it, with a few exceptions."
+   ],
+   "name": "H.R. 9477 side 2"
+  },
+  {
+   "box": [
+    650,
+    2143,
+    1750,
+    2405
+   ],
+   "holds": [
+    "Somebody makes money with an AI",
+    "video of you without its label? You",
+    "aren’t on the bill’s list of who could sue."
+   ],
+   "name": "S. 4915 side 1"
+  },
+  {
+   "box": [
+    1770,
+    2143,
+    2870,
+    2405
+   ],
+   "holds": [
+    "It’s on the list, if it’s harmed."
+   ],
+   "name": "S. 4915 side 2"
+  },
+  {
+   "box": [
+    130,
+    2521,
+    1470,
+    2933
+   ],
+   "holds": [],
+   "name": "the print CUT_you"
+  },
+  {
+   "box": [
+    1530,
+    2521,
+    2870,
+    2933
+   ],
+   "holds": [],
+   "name": "the print CUT_company"
+  }
+ ],
+ "size": 1
+}

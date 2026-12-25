@@ -1,0 +1,208 @@
+{
+ "card": {
+  "title": [
+   "I had 218 AI bills in Congress read to the last page.",
+   "In some of them the AI company gets protected.",
+   "In others you could get the bill."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "These are seven of the 218, picked because they matter to somebody who only uses AI.",
+   "Six of them put duties or penalties on the company, too. Five have names from both",
+   "parties. None is a law, and on January 3 they all end with this Congress. The lines are",
+   "our short version. The exact words are on the page behind this card."
+  ]
+ },
+ "picture": {
+  "kind": "yourbill",
+  "table": "the_seven_bills",
+  "tables": [
+   "the_seven_bills"
+  ],
+  "high": 3500,
+  "title_size": 92,
+  "heads": [
+   "You",
+   "The AI company"
+  ],
+  "legend": [
+   "could hit them",
+   "protects them",
+   "leaves them out"
+  ],
+  "rows": [
+   {
+    "bill": "S. 2937",
+    "name": "AI LEAD Act",
+    "name_lines": [
+     "AI LEAD Act"
+    ],
+    "sides": [
+     {
+      "tone": "cost",
+      "lines": [
+       "You used a faulty AI, it hurt somebody,",
+       "its maker is broke? They could sue you."
+      ]
+     },
+     {
+      "tone": "cost",
+      "lines": [
+       "It's liable first, as long as it can pay."
+      ]
+     }
+    ]
+   },
+   {
+    "bill": "H.R. 9619",
+    "name": "People-First Chatbot Act",
+    "name_lines": [
+     "People-First Chatbot",
+     "Act"
+    ],
+    "sides": [
+     {
+      "tone": "cost",
+      "lines": [
+       "Your chatbot hurts a user? The user",
+       "could sue you, even if you were careful."
+      ]
+     },
+     {
+      "tone": "cost",
+      "lines": [
+       "The same goes for its own chatbots."
+      ]
+     }
+    ]
+   },
+   {
+    "bill": "H.R. 9917",
+    "name": "AI Kill Switch Act",
+    "name_lines": [
+     "AI Kill Switch Act"
+    ],
+    "sides": [
+     {
+      "tone": "cost",
+      "lines": [
+       "Homeland Security names your",
+       "account? The company must be able to",
+       "cut you off."
+      ]
+     },
+     {
+      "tone": "cost",
+      "lines": [
+       "Up to $20 million a day if it breaks an",
+       "order, but it could go to court."
+      ]
+     }
+    ]
+   },
+   {
+    "bill": "S. 5493",
+    "name": "Ban Artificial Superintelligence Act of 2026",
+    "name_lines": [
+     "Ban Artificial",
+     "Superintelligence Act of",
+     "2026"
+    ],
+    "sides": [
+     {
+      "tone": "cost",
+      "lines": [
+       "Up to 20 years in prison for recklessly",
+       "having a banned AI."
+      ]
+     },
+     {
+      "tone": "cost",
+      "lines": [
+       "The same for its bosses. An engineer is",
+       "out of the business for 10 years."
+      ]
+     }
+    ]
+   },
+   {
+    "bill": "H.R. 8516",
+    "name": "American Leadership in AI Act",
+    "name_lines": [
+     "American Leadership in",
+     "AI Act"
+    ],
+    "sides": [
+     null,
+     {
+      "tone": "shield",
+      "lines": [
+       "What it tells the government's testers",
+       "couldn't be used to regulate it."
+      ]
+     }
+    ]
+   },
+   {
+    "bill": "H.R. 9477",
+    "name": "AI Incident Reporting Act",
+    "name_lines": [
+     "AI Incident Reporting",
+     "Act"
+    ],
+    "sides": [
+     {
+      "tone": "cost",
+      "lines": [
+       "The company's report could name you",
+       "as a suspect."
+      ]
+     },
+     {
+      "tone": "shield",
+      "lines": [
+       "In court that report couldn't be used",
+       "against it, with a few exceptions."
+      ]
+     }
+    ]
+   },
+   {
+    "bill": "S. 4915",
+    "name": "AI Labeling Act of 2026",
+    "name_lines": [
+     "AI Labeling Act of 2026"
+    ],
+    "sides": [
+     {
+      "tone": "out",
+      "lines": [
+       "Somebody makes money with an AI",
+       "video of you without its label? You",
+       "aren't on the bill's list of who could sue."
+      ]
+     },
+     {
+      "tone": "shield",
+      "lines": [
+       "It's on the list, if it's harmed."
+      ]
+     }
+    ]
+   }
+  ],
+  "prints": [
+   {
+    "over": "S. 2937, page 18. Use an AI, and you're a deployer.",
+    "cut": "CUT_you",
+    "wide": 1240
+   },
+   {
+    "over": "H.R. 8516, page 14. An entity can be a company.",
+    "cut": "CUT_company",
+    "wide": 1240
+   }
+  ]
+ }
+}

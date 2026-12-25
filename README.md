@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### 218 AI bills in Congress, read to the last page. In some of them the AI company gets protected. In others you could get the bill
+
+![The title says, I had 218 AI bills in Congress read to the last page. In some of them the AI company gets protected. In others you could get the bill. Below it is a table with two columns, You and The AI company, and a line for each of seven bills. Dark could hit that side, light protects it, an empty frame leaves it out. S. 2937, H.R. 9619, H.R. 9917 and S. 5493 are dark on both sides. H.R. 9477 is dark for you and light for the company. H.R. 8516 is light for the company. S. 4915 leaves you out and has the company on its list of who could sue. Under the table are two prints with yellow marks, page 18 of S. 2937 and page 14 of H.R. 8516. The small print says that these are seven of the 218, that six of them put duties or penalties on the company, too, that none is a law, and that on January 3 they all end with this Congress](figures/218_ai_bills_read_to_the_last_page/CARD.png)
+
+Seven bills with the section, the page and the exact words, the list of all 218 with how they were chosen, and what speaks for them: none is a law, most are hard on the companies, too, and all of them ended with the Congress on January 3.
+
+Folder: [figures/218_ai_bills_read_to_the_last_page/](figures/218_ai_bills_read_to_the_last_page/) · [LIMITS](figures/218_ai_bills_read_to_the_last_page/LIMITS.md)
+
 ### An AI safety group wrote a draft treaty for America and China. Under it a Chinese inspector in an American data center would have to sign before a mid-sized AI can be trained there
 
 ![The title says, Under an AI safety group's draft treaty, a Chinese inspector could stop an American company from training a mid-sized AI in an American data center. Below it are three columns. Small AI is allowed, up to what 16 of Nvidia's H100 chips can do in about a week. Mid-sized AI needs two signatures, with an empty line for an American inspector and one for a Chinese inspector. Bigger AI is banned, from 100 times as much computing on, shown by a small and a large square. Under them are two prints with yellow marks, page 23 of the draft treaty with "Either may withhold approval or require modifications." and the group's one-page memo with "Medium-scale training must be overseen." The small print says that it's MIRI's draft in the version of May 2026, that the authors say the political will isn't there yet, that it works both ways, that today's AI could stay, and that exceptions from the ban are possible](figures/a_chinese_inspector_in_an_american_data_center/CARD.png)

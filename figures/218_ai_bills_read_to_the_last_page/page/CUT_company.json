@@ -1,0 +1,101 @@
+{
+ "sha256": "9f1616286e8d5186bea825c47dcc51369265a7ff09b06f97084ec6168713a4f8",
+ "box": null,
+ "document": "H.R. 8516, American Leadership in AI Act, section 101(b), as 5304(e), page 14",
+ "words": "‘‘(e) LIMITATION.—Information shared by an entity with, or provided to, the Director for the purpose of the activities described in this section may not be used by any Federal, State, local, or Tribal department or agency to regulate the activity of such entity.",
+ "marked_words": "may not be used by any regulate the activity of such entity.",
+ "marks": [
+  [
+   1593,
+   274,
+   2710,
+   385
+  ],
+  [
+   5,
+   548,
+   1613,
+   659
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2491,
+   111
+  ],
+  [
+   0,
+   137,
+   2715,
+   248
+  ],
+  [
+   0,
+   274,
+   2715,
+   385
+  ],
+  [
+   0,
+   411,
+   2714,
+   522
+  ],
+  [
+   0,
+   548,
+   1618,
+   659
+  ]
+ ],
+ "row_words": [
+  "‘‘(e) LIMITATION.—Information shared by an entity",
+  "with, or provided to, the Director for the purpose of the",
+  "activities described in this section may not be used by any",
+  "Federal, State, local, or Tribal department or agency to",
+  "regulate the activity of such entity."
+ ],
+ "places": [
+  [
+   290,
+   31,
+   2781,
+   142
+  ],
+  [
+   66,
+   239,
+   2781,
+   350
+  ],
+  [
+   66,
+   447,
+   2781,
+   558
+  ],
+  [
+   66,
+   655,
+   2780,
+   766
+  ],
+  [
+   66,
+   863,
+   1684,
+   974
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119hr8516ih/pdf/BILLS-119hr8516ih.pdf",
+ "page_sha256": "b3ad1d897274da3d50798d9d0c1bc8397499addb8a2004e8b176c94cfbf2422c",
+ "how": "as pdftoppm draws page 14 of the saved PDF, the whole paragraph, only the numbers of the lines are left out",
+ "seen": "2026-12-25T09:58:36Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

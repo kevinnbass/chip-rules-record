@@ -1,0 +1,15 @@
+I had 218 AI bills in Congress read to the last page. In some of them the AI company gets protected. In others you could get the bill.
+Dark: could hit them. Light: protects them. Empty: leaves them out.
+S. 2937, AI LEAD Act. You: You used a faulty AI, it hurt somebody, its maker is broke? They could sue you. The AI company: It’s liable first, as long as it can pay.
+H.R. 9619, People-First Chatbot Act. You: Your chatbot hurts a user? The user could sue you, even if you were careful. The AI company: The same goes for its own chatbots.
+H.R. 9917, AI Kill Switch Act. You: Homeland Security names your account? The company must be able to cut you off. The AI company: Up to $20 million a day if it breaks an order, but it could go to court.
+S. 5493, Ban Artificial Superintelligence Act of 2026. You: Up to 20 years in prison for recklessly having a banned AI. The AI company: The same for its bosses. An engineer is out of the business for 10 years.
+H.R. 8516, American Leadership in AI Act. The AI company: What it tells the government’s testers couldn’t be used to regulate it.
+H.R. 9477, AI Incident Reporting Act. You: The company’s report could name you as a suspect. The AI company: In court that report couldn’t be used against it, with a few exceptions.
+S. 4915, AI Labeling Act of 2026. You: Somebody makes money with an AI video of you without its label? You aren’t on the bill’s list of who could sue. The AI company: It’s on the list, if it’s harmed.
+S. 2937, page 18. Use an AI, and you’re a deployer.: (a) STANDING IN FOR THE DEVELOPER.—If the de- veloper is not a party to a liability action because the de- veloper is not subject to the court’s jurisdiction, is insol- vent, or cannot otherwise be made to answer for the harm, the deployer may be held liable to the same extent that the developer would have been liable under section 101.
+H.R. 8516, page 14. An entity can be a company.: ‘‘(e) LIMITATION.—Information shared by an entity with, or provided to, the Director for the purpose of the activities described in this section may not be used by any Federal, State, local, or Tribal department or agency to regulate the activity of such entity.
+These are seven of the 218, picked because they matter to somebody who only uses AI.
+Six of them put duties or penalties on the company, too. Five have names from both
+parties. None is a law, and on January 3 they all end with this Congress. The lines are
+our short version. The exact words are on the page behind this card.
