@@ -1,0 +1,43 @@
+{
+ "card": {
+  "title": [
+   "In 2001 Joe Biden voted to scrap the speed limit for",
+   "computers that we sell to China. It had caught a Mac.",
+   "In 2022, as president, he put a new one on AI chips."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The law wasn't a ban, the seller had to ask first, for about 50 countries. The bill of 2001",
+   "kept other controls, both parties voted for it, President Bush was for it, and it never",
+   "became law. Today's limits count in another way. An AI chip isn't a Mac, and China is",
+   "stronger today."
+  ]
+ },
+ "picture": {
+  "kind": "runaway",
+  "table": "the_numbers",
+  "tables": [
+   "the_numbers"
+  ],
+  "high": 2552,
+  "title_size": 98,
+  "heads": [
+   "The speed limit for computers",
+   "Sept. 6, 2001. The Senate votes 85 to 14 to throw the number out of the law:"
+  ],
+  "unit": "in millions of operations a second",
+  "marked": "A Mac,",
+  "size": 0.62,
+  "prints": [
+   "CUT_biden",
+   "CUT_clinton",
+   "CUT_schumer"
+  ],
+  "band": [
+   "October 2022. Joe Biden is president.",
+   "A new speed limit, for AI chips",
+   "Chuck Schumer in September 2026: keeping the best AI chips from China is the \"best tool we have\""
+  ]
+ }
+}

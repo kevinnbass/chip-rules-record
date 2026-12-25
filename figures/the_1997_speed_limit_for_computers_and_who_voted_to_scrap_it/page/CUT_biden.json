@@ -1,0 +1,43 @@
+{
+ "sha256": "ff31ccaf61ec9541bba6f0d19649fa62638682476d4d01dffc00ad01ab8c191c",
+ "box": null,
+ "document": "Senate, vote 275 of the 107th Congress, September 6, 2001, the line of Biden",
+ "words": "Biden (D-DE), Yea",
+ "marked_words": "(D-DE), Yea",
+ "marks": [
+  [
+   343,
+   0,
+   1013,
+   126
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1018,
+   126
+  ]
+ ],
+ "row_words": [
+  "Biden (D-DE), Yea"
+ ],
+ "places": [
+  [
+   50,
+   54,
+   1068,
+   180
+  ]
+ ],
+ "address": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1071/vote_107_1_00275.htm",
+ "page_sha256": "765b8579f1c3acb489a267f751e90a5b42db8137a3a759d04c98c1462ecf7193",
+ "how": "as a browser shows the saved page, nothing set anew, one line of the list",
+ "seen": "2026-12-25T12:36:37Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

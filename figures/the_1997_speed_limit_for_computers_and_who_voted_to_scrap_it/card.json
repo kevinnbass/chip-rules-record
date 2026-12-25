@@ -1,0 +1,536 @@
+{
+ "card": {
+  "band": [
+   "October 2022. Joe Biden is president.",
+   "A new speed limit, for AI chips",
+   "Chuck Schumer in September 2026: keeping the best AI chips from China is the “best tool we have”"
+  ],
+  "foot": [
+   "The law wasn’t a ban, the seller had to ask first, for about 50 countries. The bill of 2001",
+   "kept other controls, both parties voted for it, President Bush was for it, and it never",
+   "became law. Today’s limits count in another way. An AI chip isn’t a Mac, and China is",
+   "stronger today."
+  ],
+  "heads": [
+   "The speed limit for computers",
+   "Sept. 6, 2001. The Senate votes 85 to 14 to throw the number out of the law:"
+  ],
+  "high": 2552,
+  "kind": "runaway",
+  "prints": [
+   {
+    "cut": "CUT_biden",
+    "marks": [
+     [
+      343,
+      0,
+      1013,
+      126
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.62,
+    "words": "Biden (D-DE), Yea"
+   },
+   {
+    "cut": "CUT_clinton",
+    "marks": [
+     [
+      421,
+      0,
+      1105,
+      126
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.62,
+    "words": "Clinton (D-NY), Yea"
+   },
+   {
+    "cut": "CUT_schumer",
+    "marks": [
+     [
+      492,
+      0,
+      1176,
+      126
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.62,
+    "words": "Schumer (D-NY), Yea"
+   }
+  ],
+  "rows": [
+   [
+    "Early 1990s",
+    "The first limit",
+    "195",
+    195,
+    false
+   ],
+   [
+    "November 1997",
+    "Congress writes the limit into a law",
+    "2,000",
+    2000,
+    false
+   ],
+   [
+    "October 1999",
+    "A Mac, the G4 with 400 MHz",
+    "2,469",
+    2469,
+    true
+   ],
+   [
+    "January 2000",
+    "The limit goes up",
+    "6,500",
+    6500,
+    false
+   ],
+   [
+    "February 2000",
+    "The next one is announced",
+    "12,500",
+    12500,
+    false
+   ],
+   [
+    "April 2001",
+    "The limit by then",
+    "85,000",
+    85000,
+    false
+   ]
+  ],
+  "title": [
+   "In 2001 Joe Biden voted to scrap the speed limit for",
+   "computers that we sell to China. It had caught a Mac.",
+   "In 2022, as president, he put a new one on AI chips."
+  ],
+  "title_size": 98,
+  "under": "",
+  "unit": "in millions of operations a second"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2428,
+    218
+   ],
+   "text": "In 2001 Joe Biden voted to scrap the speed limit for"
+  },
+  {
+   "box": [
+    130,
+    252,
+    2506,
+    346
+   ],
+   "text": "computers that we sell to China. It had caught a Mac."
+  },
+  {
+   "box": [
+    130,
+    380,
+    2421,
+    473
+   ],
+   "text": "In 2022, as president, he put a new one on AI chips."
+  },
+  {
+   "box": [
+    130,
+    2370,
+    595,
+    2437
+   ],
+   "text": "stronger today."
+  },
+  {
+   "box": [
+    130,
+    2276,
+    2737,
+    2344
+   ],
+   "text": "became law. Today’s limits count in another way. An AI chip isn’t a Mac, and China is"
+  },
+  {
+   "box": [
+    130,
+    2183,
+    2680,
+    2250
+   ],
+   "text": "kept other controls, both parties voted for it, President Bush was for it, and it never"
+  },
+  {
+   "box": [
+    130,
+    2094,
+    2814,
+    2157
+   ],
+   "text": "The law wasn’t a ban, the seller had to ask first, for about 50 countries. The bill of 2001"
+  },
+  {
+   "box": [
+    130,
+    577,
+    986,
+    636
+   ],
+   "text": "The speed limit for computers"
+  },
+  {
+   "box": [
+    1016,
+    586,
+    1734,
+    633
+   ],
+   "text": "in millions of operations a second"
+  },
+  {
+   "box": [
+    130,
+    688,
+    408,
+    738
+   ],
+   "text": "Early 1990s"
+  },
+  {
+   "box": [
+    640,
+    688,
+    931,
+    728
+   ],
+   "text": "The first limit"
+  },
+  {
+   "box": [
+    1617,
+    677,
+    1770,
+    738
+   ],
+   "text": "195"
+  },
+  {
+   "box": [
+    130,
+    792,
+    503,
+    832
+   ],
+   "text": "November 1997"
+  },
+  {
+   "box": [
+    640,
+    792,
+    1423,
+    842
+   ],
+   "text": "Congress writes the limit into a law"
+  },
+  {
+   "box": [
+    1635,
+    782,
+    1859,
+    852
+   ],
+   "text": "2,000"
+  },
+  {
+   "box": [
+    130,
+    896,
+    454,
+    936
+   ],
+   "text": "October 1999"
+  },
+  {
+   "box": [
+    640,
+    896,
+    1302,
+    942
+   ],
+   "text": "A Mac, the G4 with 400 MHz"
+  },
+  {
+   "box": [
+    1640,
+    885,
+    1864,
+    956
+   ],
+   "text": "2,469"
+  },
+  {
+   "box": [
+    130,
+    1000,
+    470,
+    1050
+   ],
+   "text": "January 2000"
+  },
+  {
+   "box": [
+    640,
+    1000,
+    1028,
+    1050
+   ],
+   "text": "The limit goes up"
+  },
+  {
+   "box": [
+    1683,
+    989,
+    1907,
+    1060
+   ],
+   "text": "6,500"
+  },
+  {
+   "box": [
+    130,
+    1104,
+    491,
+    1154
+   ],
+   "text": "February 2000"
+  },
+  {
+   "box": [
+    640,
+    1104,
+    1252,
+    1144
+   ],
+   "text": "The next one is announced"
+  },
+  {
+   "box": [
+    1746,
+    1093,
+    2021,
+    1164
+   ],
+   "text": "12,500"
+  },
+  {
+   "box": [
+    130,
+    1208,
+    374,
+    1258
+   ],
+   "text": "April 2001"
+  },
+  {
+   "box": [
+    640,
+    1208,
+    1015,
+    1258
+   ],
+   "text": "The limit by then"
+  },
+  {
+   "box": [
+    2514,
+    1197,
+    2789,
+    1268
+   ],
+   "text": "85,000"
+  },
+  {
+   "box": [
+    130,
+    1353,
+    2273,
+    1412
+   ],
+   "text": "Sept. 6, 2001. The Senate votes 85 to 14 to throw the number out of the law:"
+  },
+  {
+   "box": [
+    174,
+    1664,
+    1157,
+    1721
+   ],
+   "text": "October 2022. Joe Biden is president."
+  },
+  {
+   "box": [
+    169,
+    1747,
+    2018,
+    1872
+   ],
+   "text": "A new speed limit, for AI chips"
+  },
+  {
+   "box": [
+    174,
+    1889,
+    2593,
+    1943
+   ],
+   "text": "Chuck Schumer in September 2026: keeping the best AI chips from China is the “best tool we have”"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    537,
+    2870,
+    543
+   ],
+   "name": "the line 0"
+  },
+  {
+   "box": [
+    1590,
+    673,
+    1593,
+    743
+   ],
+   "name": "the bar 195"
+  },
+  {
+   "box": [
+    1590,
+    777,
+    1611,
+    847
+   ],
+   "name": "the bar 2,000"
+  },
+  {
+   "box": [
+    116,
+    867,
+    2870,
+    965
+   ],
+   "name": "the marked row",
+   "under": true
+  },
+  {
+   "box": [
+    1590,
+    881,
+    1616,
+    951
+   ],
+   "name": "the bar 2,469"
+  },
+  {
+   "box": [
+    1590,
+    985,
+    1659,
+    1055
+   ],
+   "name": "the bar 6,500"
+  },
+  {
+   "box": [
+    1590,
+    1089,
+    1722,
+    1159
+   ],
+   "name": "the bar 12,500"
+  },
+  {
+   "box": [
+    1590,
+    1193,
+    2490,
+    1263
+   ],
+   "name": "the bar 85,000"
+  },
+  {
+   "box": [
+    130,
+    1313,
+    2870,
+    1319
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    1431,
+    1020,
+    1573
+   ],
+   "name": "the print CUT_biden"
+  },
+  {
+   "box": [
+    1054,
+    1431,
+    1944,
+    1573
+   ],
+   "name": "the print CUT_clinton"
+  },
+  {
+   "box": [
+    1978,
+    1431,
+    2868,
+    1573
+   ],
+   "name": "the print CUT_schumer"
+  },
+  {
+   "box": [
+    130,
+    1617,
+    2870,
+    1977
+   ],
+   "holds": [
+    "October 2022. Joe Biden is president.",
+    "A new speed limit, for AI chips",
+    "Chuck Schumer in September 2026: keeping the best AI chips from China is the “best tool we have”"
+   ],
+   "name": "the band"
+  }
+ ],
+ "size": 1
+}
