@@ -1,0 +1,82 @@
+{
+ "sha256": "b698a7d4e770566732eaa01a71280bcdce5e92f3dc12cfac0b07465c90eb1a3b",
+ "box": null,
+ "document": "Nick Bostrom, Optimal Timing for Superintelligence, 2026, page 26",
+ "words": "A pause, initially sold as a brief moratorium to allow social adjustments and safety work to catch up, calcifies into a de facto permaban that prevents the immense promise of superintelligence from ever being realized—or is indefinitely extended without ever being formally made permanent.",
+ "marked_words": "calcifies into a de facto permaban",
+ "marks": [
+  [
+   377,
+   115,
+   1687,
+   204
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3458,
+   89
+  ],
+  [
+   0,
+   115,
+   3172,
+   204
+  ],
+  [
+   0,
+   230,
+   3459,
+   319
+  ],
+  [
+   0,
+   345,
+   1017,
+   434
+  ]
+ ],
+ "row_words": [
+  "A pause, initially sold as a brief moratorium to allow social adjustments and safety work to",
+  "catch up, calcifies into a de facto permaban that prevents the immense promise of",
+  "superintelligence from ever being realized—or is indefinitely extended without ever being",
+  "formally made permanent."
+ ],
+ "places": [
+  [
+   210,
+   55,
+   3668,
+   144
+  ],
+  [
+   210,
+   162,
+   3382,
+   251
+  ],
+  [
+   210,
+   270,
+   3669,
+   359
+  ],
+  [
+   210,
+   377,
+   1227,
+   466
+  ]
+ ],
+ "address": "https://nickbostrom.com/optimal.pdf",
+ "page_sha256": "02e63d494ac874498dd07ea8544f733e518bfecb6aa9ef0fe9b7c638e721b5dd",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew, what stands beside the sentence in its first and last line is left out, and so is the number of a note",
+ "seen": "2026-12-25T10:47:11Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

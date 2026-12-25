@@ -1,0 +1,127 @@
+{
+ "sha256": "92fad0e41039be7baa83d29d89a8b70bf40b6eda7a3de6a9d67ff0e8ca7718ab",
+ "box": null,
+ "document": "S. 5493, section 8(b), page 9",
+ "words": "(b) PERIOD.—The period set forth in this subsection is the period beginning on the date of the enactment of this Act and ending on the date on which the Secretary determines that— (1) the Department is fully staffed; and (2) the Department has promulgated the rules described in subsection (c).",
+ "marked_words": "determines that— the Department is fully staffed;",
+ "marks": [
+  [
+   5,
+   411,
+   852,
+   522
+  ],
+  [
+   181,
+   548,
+   1662,
+   659
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2491,
+   111
+  ],
+  [
+   0,
+   137,
+   2714,
+   248
+  ],
+  [
+   0,
+   274,
+   2714,
+   385
+  ],
+  [
+   0,
+   411,
+   857,
+   522
+  ],
+  [
+   0,
+   548,
+   1873,
+   659
+  ],
+  [
+   0,
+   685,
+   2266,
+   796
+  ],
+  [
+   0,
+   822,
+   1280,
+   933
+  ]
+ ],
+ "row_words": [
+  "(b) PERIOD.—The period set forth in this subsection",
+  "is the period beginning on the date of the enactment of",
+  "this Act and ending on the date on which the Secretary",
+  "determines that—",
+  "(1) the Department is fully staffed; and",
+  "(2) the Department has promulgated the rules",
+  "described in subsection (c)."
+ ],
+ "places": [
+  [
+   290,
+   31,
+   2781,
+   142
+  ],
+  [
+   66,
+   239,
+   2780,
+   350
+  ],
+  [
+   66,
+   447,
+   2780,
+   558
+  ],
+  [
+   66,
+   655,
+   923,
+   766
+  ],
+  [
+   514,
+   863,
+   2387,
+   974
+  ],
+  [
+   514,
+   1071,
+   2780,
+   1182
+  ],
+  [
+   290,
+   1279,
+   1570,
+   1390
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s5493is/pdf/BILLS-119s5493is.pdf",
+ "page_sha256": "358f72dfc3c2ede7378123f0468e8fe312e1cce2d6bffbb00b090b692079bbbe",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew, without the line numbers",
+ "seen": "2026-12-25T10:47:19Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

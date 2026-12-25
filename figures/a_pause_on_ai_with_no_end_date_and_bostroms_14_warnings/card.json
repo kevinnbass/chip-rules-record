@@ -1,0 +1,256 @@
+{
+ "card": {
+  "field": [
+   "End date",
+   "none"
+  ],
+  "first": {
+   "cut": "CUT_bill",
+   "marks": [
+    [
+     5,
+     411,
+     852,
+     522
+    ],
+    [
+     181,
+     548,
+     1662,
+     659
+    ]
+   ],
+   "over": "The pause in Bernie Sanders’s bill, S. 5493",
+   "wide": 1690,
+   "words": "(b) PERIOD.—The period set forth in this subsection is the period beginning on the date of the enactment of this Act and ending on the date on which the Secretary determines that— (1) the Department is fully staffed; and (2) the Department has promulgated the rules described in subsection (c)."
+  },
+  "foot": [
+   "“The Secretary” is the head of the new department. The pause is for the biggest AI",
+   "models only, and an AI that’s smarter than we are would be banned for good. Whoever",
+   "breaks the pause recklessly could get up to 20 years in prison. Bostrom wrote before",
+   "there was a bill and doesn’t speak of it. He isn’t against every pause. In many of his",
+   "calculations a short one is best. The bill hasn’t left committee."
+  ],
+  "high": 3262,
+  "kind": "besidefield",
+  "prints": [
+   {
+    "cut": "CUT_control",
+    "marks": [
+     [
+      783,
+      0,
+      2230,
+      88
+     ],
+     [
+      5,
+      114,
+      804,
+      202
+     ]
+    ],
+    "over": "Nick Bostrom, who wrote the book on dangerous AI, on how a pause could backfire, 2026",
+    "wide": 2660,
+    "words": "To enforce a pause, a strong control apparatus is created. The future shifts in a more totalitarian direction."
+   },
+   {
+    "cut": "CUT_permaban",
+    "marks": [
+     [
+      377,
+      115,
+      1687,
+      204
+     ]
+    ],
+    "over": "",
+    "wide": 2660,
+    "words": "A pause, initially sold as a brief moratorium to allow social adjustments and safety work to catch up, calcifies into a de facto permaban that prevents the immense promise of superintelligence from ever being realized—or is indefinitely extended without ever being formally made permanent."
+   },
+   {
+    "cut": "CUT_2013",
+    "marks": [
+     [
+      5,
+      324,
+      1135,
+      406
+     ]
+    ],
+    "over": "The same man in 2013, on the fear of everything that could end us",
+    "wide": 1760,
+    "words": "Speculative risk- mongering could be exploited to rationalise self-serving aggressive action, expansion of costly and potentially oppressive security bureaucracies, or restrictions of civil liberties that keep societies free and sane."
+   }
+  ],
+  "room": 1760,
+  "title": [
+   "Bernie Sanders wants to pause advanced AI,",
+   "and his bill doesn’t have an end date."
+  ],
+  "title_size": 112,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2422,
+    231
+   ],
+   "text": "Bernie Sanders wants to pause advanced AI,"
+  },
+  {
+   "box": [
+    130,
+    265,
+    2008,
+    349
+   ],
+   "text": "and his bill doesn’t have an end date."
+  },
+  {
+   "box": [
+    130,
+    3094,
+    2031,
+    3147
+   ],
+   "text": "calculations a short one is best. The bill hasn’t left committee."
+  },
+  {
+   "box": [
+    130,
+    3001,
+    2688,
+    3068
+   ],
+   "text": "there was a bill and doesn’t speak of it. He isn’t against every pause. In many of his"
+  },
+  {
+   "box": [
+    130,
+    2907,
+    2766,
+    2975
+   ],
+   "text": "breaks the pause recklessly could get up to 20 years in prison. Bostrom wrote before"
+  },
+  {
+   "box": [
+    130,
+    2814,
+    2807,
+    2881
+   ],
+   "text": "models only, and an AI that’s smarter than we are would be banned for good. Whoever"
+  },
+  {
+   "box": [
+    130,
+    2720,
+    2698,
+    2788
+   ],
+   "text": "“The Secretary” is the head of the new department. The pause is for the biggest AI"
+  },
+  {
+   "box": [
+    130,
+    420,
+    1252,
+    475
+   ],
+   "text": "The pause in Bernie Sanders’s bill, S. 5493"
+  },
+  {
+   "box": [
+    2010,
+    644,
+    2353,
+    706
+   ],
+   "text": "End date"
+  },
+  {
+   "box": [
+    2000,
+    831,
+    2789,
+    1009
+   ],
+   "text": "none"
+  },
+  {
+   "box": [
+    130,
+    1199,
+    2498,
+    1254
+   ],
+   "text": "Nick Bostrom, who wrote the book on dangerous AI, on how a pause could backfire, 2026"
+  },
+  {
+   "box": [
+    130,
+    1985,
+    1879,
+    2040
+   ],
+   "text": "The same man in 2013, on the fear of everything that could end us"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    491,
+    1890,
+    1140
+   ],
+   "name": "the print CUT_bill"
+  },
+  {
+   "box": [
+    1950,
+    491,
+    2870,
+    1140
+   ],
+   "holds": [
+    "End date",
+    "none"
+   ],
+   "name": "the black field"
+  },
+  {
+   "box": [
+    130,
+    1270,
+    2870,
+    1502
+   ],
+   "name": "the print CUT_control"
+  },
+  {
+   "box": [
+    130,
+    1528,
+    2870,
+    1930
+   ],
+   "name": "the print CUT_permaban"
+  },
+  {
+   "box": [
+    130,
+    2056,
+    2870,
+    2604
+   ],
+   "name": "the print CUT_2013"
+  }
+ ],
+ "size": 1
+}

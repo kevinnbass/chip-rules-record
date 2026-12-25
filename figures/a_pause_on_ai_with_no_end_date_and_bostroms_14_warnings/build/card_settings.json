@@ -1,0 +1,53 @@
+{
+ "card": {
+  "title": [
+   "Bernie Sanders wants to pause advanced AI,",
+   "and his bill doesn't have an end date."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "\"The Secretary\" is the head of the new department. The pause is for the biggest AI",
+   "models only, and an AI that's smarter than we are would be banned for good. Whoever",
+   "breaks the pause recklessly could get up to 20 years in prison. Bostrom wrote before",
+   "there was a bill and doesn't speak of it. He isn't against every pause. In many of his",
+   "calculations a short one is best. The bill hasn't left committee."
+  ]
+ },
+ "picture": {
+  "kind": "besidefield",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3262,
+  "title_size": 112,
+  "room": 1760,
+  "first": {
+   "over": "The pause in Bernie Sanders's bill, S. 5493",
+   "cut": "CUT_bill",
+   "wide": 1690
+  },
+  "field": [
+   "End date",
+   "none"
+  ],
+  "prints": [
+   {
+    "over": "Nick Bostrom, who wrote the book on dangerous AI, on how a pause could backfire, 2026",
+    "cut": "CUT_control",
+    "wide": 2660
+   },
+   {
+    "over": "",
+    "cut": "CUT_permaban",
+    "wide": 2660
+   },
+   {
+    "over": "The same man in 2013, on the fear of everything that could end us",
+    "cut": "CUT_2013",
+    "wide": 1760
+   }
+  ]
+ }
+}

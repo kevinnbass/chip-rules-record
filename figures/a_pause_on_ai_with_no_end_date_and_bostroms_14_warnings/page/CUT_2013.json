@@ -1,0 +1,95 @@
+{
+ "sha256": "5cf398ccce0383824e7a073fd7f89670d6941b92874d2092b7daea9423ae61f0",
+ "box": null,
+ "document": "Nick Bostrom, Existential Risk Prevention as Global Priority, Global Policy, February 2013, page 27",
+ "words": "Speculative risk- mongering could be exploited to rationalise self-serving aggressive action, expansion of costly and potentially oppressive security bureaucracies, or restrictions of civil liberties that keep societies free and sane.",
+ "marked_words": "oppressive security bureaucracies,",
+ "marks": [
+  [
+   5,
+   324,
+   1135,
+   406
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   559,
+   82
+  ],
+  [
+   0,
+   108,
+   1885,
+   190
+  ],
+  [
+   0,
+   216,
+   1885,
+   298
+  ],
+  [
+   0,
+   324,
+   1885,
+   406
+  ],
+  [
+   0,
+   432,
+   1430,
+   514
+  ]
+ ],
+ "row_words": [
+  "Speculative risk-",
+  "mongering could be exploited to rationalise self-serving",
+  "aggressive action, expansion of costly and potentially",
+  "oppressive security bureaucracies, or restrictions of civil",
+  "liberties that keep societies free and sane."
+ ],
+ "places": [
+  [
+   1392,
+   45,
+   1951,
+   127
+  ],
+  [
+   66,
+   137,
+   1951,
+   219
+  ],
+  [
+   66,
+   229,
+   1951,
+   311
+  ],
+  [
+   66,
+   320,
+   1951,
+   402
+  ],
+  [
+   66,
+   412,
+   1496,
+   494
+  ]
+ ],
+ "address": "https://existential-risk.com/concept.pdf",
+ "page_sha256": "ff769eec05e6a564a1d8be885955e95f17c6cf0f8e7b74d6d1589e1e0e6c6ecb",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew, what stands beside the sentence in its first and last line is left out",
+ "seen": "2026-12-25T11:12:13Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

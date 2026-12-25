@@ -1,0 +1,50 @@
+id	source_id	who	page	words
+Q1	S1	S. 5493, section 1	-	Ban Artificial Superintelligence Act of 2026
+Q2	S7	Elon Musk	-	Worth reading Superintelligence by Bostrom.
+Q3	S7	Elon Musk	-	We need to be super careful with AI.
+Q4	S7	Elon Musk	-	Potentially more dangerous than nukes.
+Q5	S1	S. 5493, section 8(a)	-	During the period set forth in subsection (b)
+Q6	S1	S. 5493, section 8(a)(1)	-	each advanced artificial intelligence system shall be subject to a mandatory pause
+Q7	S1	S. 5493, section 8(a)(2)	-	no unreleased advanced artificial intelligence system may be deployed during this period.
+Q8	S1	S. 5493, section 8(b)	-	The period set forth in this subsection is the period beginning on the date of the enactment of this Act and ending on the date on which the Secretary determines that
+Q9	S1	S. 5493, section 8(b)(1)	-	the Department is fully staffed; and
+Q10	S1	S. 5493, section 8(b)(2)	-	the Department has promulgated the rules described in subsection (c).
+Q11	S1	S. 5493, section 8(c)	-	that the Secretary determines are clear and ensure safe and secure development and deployment of artificial intelligence
+Q12	S1	S. 5493, section 3(1)	-	computing power greater than or equal to 10^25 integer or floating point operations
+Q13	S1	S. 5493, section 3(4)	-	may not be trained, modified, or fine-tuned
+Q14	S1	S. 5493, section 3(4)	-	except to remove superintelligence precursor characteristics or to render inoperative
+Q15	S5	Nick Bostrom	25	it may be useful to briefly list some of the ways that an AI pause, or efforts to bring about such a pause, could have undesirable effects
+Q16	S5	Nick Bostrom, point 1	25	The pause occurs too early. People conclude that it was pointless, and become less willing to pause later when it would have been useful.
+Q17	S5	Nick Bostrom, point 2	25	The call for a pause results in poorly designed or incomplete regulation, producing safety theater that adds costs and bureaucracy and slows useful applications, while doing nothing to reduce the real risks. Compliance and box-ticking crowd out substantive work on risk reduction.
+Q18	S5	Nick Bostrom, point 3	25	A pause is implemented, but the developments it aims to forestall continue anyway—just elsewhere. Work may be driven underground, or shift towards less scrupulous actors or less cooperative states.
+Q19	S5	Nick Bostrom, point 4	25	The pause has an exemption for national security, pushing AI activities away from the civilian into the military sector. The result may be greater emphasis on destructive uses, lower transparency and democratic oversight, amplified AI-assisted coup risk or power concentration risk, and perhaps less competent alignment efforts.
+Q20	S5	Nick Bostrom, point 5	25	There are calls for a pause but they go unheeded—and no catastrophe occurs. Those who warned of danger are discredited, making it harder for future calls for AI safety work to be taken seriously.
+Q21	S5	Nick Bostrom, point 6	25	The push for a pause highlights the strategic importance of the technology, intensifying geopolitical AI competition.
+Q22	S5	Nick Bostrom, point 7	26	An international agreement is reached on pausing, but this creates a prisoner's dilemma in which some parties cheat (driving developments into covert programs) or triggers geopolitical conflict when some countries accuse others of cheating.
+Q23	S5	Nick Bostrom, point 8	26	A pause is implemented, leading to economic recession and general pessimism and lowered hopes for the future. People see the world more as a zero-sum battle for a limited set of resources, increasing conflict and tribalism.
+Q24	S5	Nick Bostrom, point 9	26	A pause prolongs the period during which the world is exposed to dangers from applications of already developed levels of AI (and to risks independent of AI), which more advanced AI could have helped mitigate.
+Q25	S5	Nick Bostrom, point 10	26	To enforce a pause, a strong control apparatus is created. The future shifts in a more totalitarian direction.
+Q26	S5	Nick Bostrom, point 11	26	There is a pause on AI development, yet progress in hardware and algorithm development continues. When the pause is eventually lifted, there is a massive compute and/or algorithm overhang that leads to explosive advances in AI that are riskier than if AI had advanced at a steadier pace throughout. The world will also not have had the opportunity to learn from and adapt to living with weaker AI systems. (Or in a more extreme case, the pause holds until dangerous models or superintelligence can be implemented on consumer-grade hardware, making it ungovernable.)
+Q27	S5	Nick Bostrom, point 12	26	Agitation for a pause leads to extremism. Some people become radicalized or violent. Attitudes towards AI become polarized to such an extent as to make constructive dialogue difficult and destroy the ability of institutions to pass nuanced adaptive safety policy.
+Q28	S5	Nick Bostrom, point 13	26	The push for a pause galvanizes supporters of AI to push back. Leading AI firms and AI authorities close ranks to downplay risk, marginalizing AI safety researchers and policy experts concerned with AI risk, reducing their resourcing and influence.
+Q29	S5	Nick Bostrom, point 14	26	A pause, initially sold as a brief moratorium to allow social adjustments and safety work to catch up, calcifies into a de facto permaban that prevents the immense promise of superintelligence from ever being realized—or is indefinitely extended without ever being formally made permanent.
+Q30	S6	Nick Bostrom, 2013	13	Few institutions are capable of operating consistently at such a level of effective rationality, and attempts to imitate such proactive behaviour within less perfect institutions can easily backfire.
+Q31	S6	Nick Bostrom, 2013	13	Speculative risk-mongering could be exploited to rationalise self-serving aggressive action, expansion of costly and potentially oppressive security bureaucracies, or restrictions of civil liberties that keep societies free and sane.
+Q32	S5	Nick Bostrom	27	This brings in more of the potential failure modes and side-effects that we listed. Risks of bureaucratization, militarization, self-coups, etc. are increased.
+Q33	S5	Nick Bostrom	27	The maximum duration of the pause is extended, and there is a greater risk that it would remain in place for longer than it ought to.
+Q34	S5	Nick Bostrom	27	if it is the result of technocratic pragmatics, the risk of it becoming too long or permanent is lower than if it comes about as a result of a general political anti-AI mobilization that stigmatizes the very idea of superintelligence.
+Q35	S1	S. 5493, section 9(a)	-	No person may develop, deploy (either internally or externally), acquire, possess, fund, import, or transfer artificial superintelligence or artificial intelligence systems that display one or more superintelligence precursor characteristics
+Q36	S4	Bernie Sanders	-	This legislation will permanently ban the development of artificial superintelligence and would put in place an immediate pause on advanced AI development until we have clear safety rules in place
+Q37	S1	S. 5493, section 12(b)	-	No person may develop or distribute an advanced artificial intelligence model without a charter issued by the Secretary
+Q38	S1	S. 5493, section 12(d)(1)	-	to give the Secretary full access to such advanced artificial intelligence systems, processes, staff, and physical infrastructure of the person as the Secretary considers appropriate
+Q39	S1	S. 5493, section 9(d)(2)	-	inspect the system for characteristics that pose a danger to the public
+Q40	S1	S. 5493, section 13(b)	-	imprisoned for not more than 20 years
+Q41	S4	the senator's release	-	Entities shall be subject to the corporate death penalty
+Q42	S1	S. 5493, section 16	-	may use Federal funding for research relating to defensive cybersecurity measures that utilizes artificial intelligence systems that have the characteristics described under section 3(6)(B)
+Q43	S5	Nick Bostrom	1	For many parameter settings, the optimal strategy would involve moving quickly to AGI capability, then pausing briefly before full deployment
+Q44	S5	Nick Bostrom	1	swift to harbor, slow to berth
+Q45	S5	Nick Bostrom	30	does not on its own imply support for any particular policy prescriptions
+Q46	S5	Nick Bostrom	2	One could equally maintain that if nobody builds it, everyone dies. In fact, most people are already dead. The rest of us are on course to follow within a few short decades.
+Q47	S4	Bernie Sanders	-	When you are racing towards a cliff, you don't just ease up on the gas pedal.
+Q48	S4	Bernie Sanders	-	You hit the brakes.
+Q49	S5	Nick Bostrom	26	many and quite plausible
