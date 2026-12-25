@@ -1,0 +1,43 @@
+{
+ "sha256": "161223cd35378bf850dcf4d34155c682fd13cdea4d7104ed4664082543c0fff8",
+ "box": null,
+ "document": "Richard Blumenthal, release on the plan of both senators, September 8, 2023",
+ "words": "Establish a Licensing Regime Administered by an Independent Oversight Body.",
+ "marked_words": "Establish a Licensing Regime",
+ "marks": [
+  [
+   5,
+   0,
+   1897,
+   133
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   5146,
+   133
+  ]
+ ],
+ "row_words": [
+  "Establish a Licensing Regime Administered by an Independent Oversight Body."
+ ],
+ "places": [
+  [
+   66,
+   74,
+   5212,
+   207
+  ]
+ ],
+ "address": "https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-and-hawley-announce-bipartisan-framework-on-artificial-intelligence-legislation",
+ "page_sha256": "2868d68a0fb8706787528f9254249f3795a8c35d0138730e07f981cc129aa388",
+ "how": "the words of the saved page as a browser shows them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:10:50Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

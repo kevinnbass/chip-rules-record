@@ -1,0 +1,94 @@
+{
+ "card": {
+  "title": [
+   "Sam Altman wants a federal agency to watch over AI.",
+   "In 2023 Senator Josh Hawley told him that agencies",
+   "\"usually get controlled by the people who they're",
+   "supposed to be watching.\""
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Hawley's plan had rules against a takeover by the companies, and you could still sue.",
+   "His bill of 2025 has no agency and no license, tests come first there. Altman wants",
+   "safeguards, so that the inspectors stay neutral. We found no word from Hawley on",
+   "Altman's new agency."
+  ]
+ },
+ "picture": {
+  "kind": "timeandprints",
+  "table": "quotations",
+  "dated": "the_days",
+  "tables": [
+   "quotations",
+   "the_days"
+  ],
+  "high": 3345,
+  "title_size": 96,
+  "over": "The time between them",
+  "spans": [
+   [
+    "until Hawley's own plan",
+    0,
+    2
+   ],
+   [
+    "until Altman asks again",
+    2,
+    3
+   ]
+  ],
+  "rows": [
+   {
+    "day": "May 16, 2023",
+    "head": "May 16, 2023",
+    "what": "Sam Altman of OpenAI asks the Senate for an agency",
+    "said": "Q2"
+   },
+   {
+    "day": "May 16, 2023",
+    "head": "The same day",
+    "what": "Senator Josh Hawley (R-Mo.) answers him",
+    "said": "Q3"
+   },
+   {
+    "day": "September 8, 2023",
+    "head": "Sept. 8, 2023",
+    "what": "Hawley has a plan, too, with Richard Blumenthal (D-Conn.)",
+    "said": "Q8"
+   },
+   {
+    "day": "December 23, 2026",
+    "head": "Dec. 23, 2026",
+    "what": "Altman asks again",
+    "said": "Q15"
+   }
+  ],
+  "prints": [
+   [
+    "CUT_first",
+    0.66,
+    1,
+    "#a9b2bf"
+   ],
+   [
+    "CUT_warn",
+    0.66,
+    0,
+    "#3b4a5e"
+   ],
+   [
+    "CUT_plan",
+    0.47,
+    0,
+    "#3b4a5e"
+   ],
+   [
+    "CUT_again",
+    0.66,
+    1,
+    "#a9b2bf"
+   ]
+  ]
+ }
+}

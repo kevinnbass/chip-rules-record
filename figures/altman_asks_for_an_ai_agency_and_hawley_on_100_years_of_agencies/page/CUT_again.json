@@ -1,0 +1,62 @@
+{
+ "sha256": "eff56bd913806a76360c46e98b83003ced5500bc144552da711fdee6058ec042",
+ "box": null,
+ "document": "The Next Web, with Sam Altman's post of December 23, 2026",
+ "words": "Such an agency should focus exclusively on the handful of companies developing the most advanced AI systems,",
+ "marked_words": "the handful of companies",
+ "marks": [
+  [
+   2545,
+   0,
+   3195,
+   130
+  ],
+  [
+   5,
+   156,
+   782,
+   286
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3200,
+   130
+  ],
+  [
+   0,
+   156,
+   3252,
+   286
+  ]
+ ],
+ "row_words": [
+  "Such an agency should focus exclusively on the handful",
+  "of companies developing the most advanced AI systems,"
+ ],
+ "places": [
+  [
+   208,
+   46,
+   3408,
+   176
+  ],
+  [
+   66,
+   270,
+   3318,
+   400
+  ]
+ ],
+ "address": "https://thenextweb.com/news/sam-altman-federal-ai-agency-limit-how-smart",
+ "page_sha256": "e162ea5d7520fc23f0520da072c9f2fffc56501351b58bb015afa24287b50a4c",
+ "how": "the words of the saved page as a browser shows them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:10:49Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

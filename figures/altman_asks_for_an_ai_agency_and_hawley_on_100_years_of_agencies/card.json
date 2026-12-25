@@ -1,0 +1,498 @@
+{
+ "card": {
+  "foot": [
+   "Hawley’s plan had rules against a takeover by the companies, and you could still sue.",
+   "His bill of 2025 has no agency and no license, tests come first there. Altman wants",
+   "safeguards, so that the inspectors stay neutral. We found no word from Hawley on",
+   "Altman’s new agency."
+  ],
+  "high": 3345,
+  "kind": "timeandprints",
+  "over": "The time between them",
+  "prints": [
+   {
+    "cut": "CUT_first",
+    "last": [
+     0,
+     278,
+     777,
+     391
+    ],
+    "marks": [
+     [
+      756,
+      0,
+      1649,
+      113
+     ],
+     [
+      5,
+      139,
+      1524,
+      252
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.66,
+    "tail": 1,
+    "tone": "#a9b2bf",
+    "words": "Number one, I would form a new agency that licenses any effort above a certain scale of capabilities"
+   },
+   {
+    "cut": "CUT_warn",
+    "last": [
+     0,
+     417,
+     1654,
+     530
+    ],
+    "marks": [
+     [
+      5,
+      139,
+      3841,
+      252
+     ],
+     [
+      1695,
+      278,
+      3089,
+      391
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.66,
+    "tail": 0,
+    "tone": "#3b4a5e",
+    "words": "They usually get controlled by the people who they’re supposed to be watching. I mean, that’s just been our history for 100 years. Maybe this agency would be different."
+   },
+   {
+    "cut": "CUT_plan",
+    "last": [
+     0,
+     0,
+     5146,
+     133
+    ],
+    "marks": [
+     [
+      5,
+      0,
+      1897,
+      133
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.47,
+    "tail": 0,
+    "tone": "#3b4a5e",
+    "words": "Establish a Licensing Regime Administered by an Independent Oversight Body."
+   },
+   {
+    "cut": "CUT_again",
+    "last": [
+     0,
+     156,
+     3252,
+     286
+    ],
+    "marks": [
+     [
+      2545,
+      0,
+      3195,
+      130
+     ],
+     [
+      5,
+      156,
+      782,
+      286
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.66,
+    "tail": 1,
+    "tone": "#a9b2bf",
+    "words": "Such an agency should focus exclusively on the handful of companies developing the most advanced AI systems,"
+   }
+  ],
+  "rows": [
+   {
+    "head": "May 16, 2023",
+    "what": "Sam Altman of OpenAI asks the Senate for an agency"
+   },
+   {
+    "head": "The same day",
+    "what": "Senator Josh Hawley (R-Mo.) answers him"
+   },
+   {
+    "head": "Sept. 8, 2023",
+    "what": "Hawley has a plan, too, with Richard Blumenthal (D-Conn.)"
+   },
+   {
+    "head": "Dec. 23, 2026",
+    "what": "Altman asks again"
+   }
+  ],
+  "spans": [
+   {
+    "days": 115,
+    "label": "until Hawley’s own plan"
+   },
+   {
+    "days": 1202,
+    "label": "until Altman asks again"
+   }
+  ],
+  "title": [
+   "Sam Altman wants a federal agency to watch over AI.",
+   "In 2023 Senator Josh Hawley told him that agencies",
+   "“usually get controlled by the people who they’re",
+   "supposed to be watching.”"
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2476,
+    217
+   ],
+   "text": "Sam Altman wants a federal agency to watch over AI."
+  },
+  {
+   "box": [
+    130,
+    251,
+    2427,
+    343
+   ],
+   "text": "In 2023 Senator Josh Hawley told him that agencies"
+  },
+  {
+   "box": [
+    130,
+    377,
+    2284,
+    467
+   ],
+   "text": "“usually get controlled by the people who they’re"
+  },
+  {
+   "box": [
+    130,
+    501,
+    1299,
+    592
+   ],
+   "text": "supposed to be watching.”"
+  },
+  {
+   "box": [
+    130,
+    3163,
+    798,
+    3230
+   ],
+   "text": "Altman’s new agency."
+  },
+  {
+   "box": [
+    130,
+    3070,
+    2679,
+    3137
+   ],
+   "text": "safeguards, so that the inspectors stay neutral. We found no word from Hawley on"
+  },
+  {
+   "box": [
+    130,
+    2976,
+    2692,
+    3044
+   ],
+   "text": "His bill of 2025 has no agency and no license, tests come first there. Altman wants"
+  },
+  {
+   "box": [
+    130,
+    2883,
+    2760,
+    2950
+   ],
+   "text": "Hawley’s plan had rules against a takeover by the companies, and you could still sue."
+  },
+  {
+   "box": [
+    130,
+    685,
+    832,
+    788
+   ],
+   "text": "May 16, 2023"
+  },
+  {
+   "box": [
+    920,
+    713,
+    2346,
+    768
+   ],
+   "text": "Sam Altman of OpenAI asks the Senate for an agency"
+  },
+  {
+   "box": [
+    723,
+    1036,
+    783,
+    1079
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    1188,
+    812,
+    1292
+   ],
+   "text": "The same day"
+  },
+  {
+   "box": [
+    920,
+    1212,
+    2053,
+    1272
+   ],
+   "text": "Senator Josh Hawley (R-Mo.) answers him"
+  },
+  {
+   "box": [
+    130,
+    1785,
+    792,
+    1888
+   ],
+   "text": "Sept. 8, 2023"
+  },
+  {
+   "box": [
+    920,
+    1808,
+    2466,
+    1868
+   ],
+   "text": "Hawley has a plan, too, with Richard Blumenthal (D-Conn.)"
+  },
+  {
+   "box": [
+    130,
+    2094,
+    823,
+    2191
+   ],
+   "text": "Dec. 23, 2026"
+  },
+  {
+   "box": [
+    920,
+    2122,
+    1411,
+    2177
+   ],
+   "text": "Altman asks again"
+  },
+  {
+   "box": [
+    2356,
+    2365,
+    2416,
+    2408
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    2535,
+    765,
+    2579
+   ],
+   "text": "The time between them"
+  },
+  {
+   "box": [
+    142,
+    2635,
+    331,
+    2682
+   ],
+   "text": "115 days"
+  },
+  {
+   "box": [
+    130,
+    2723,
+    633,
+    2770
+   ],
+   "text": "until Hawley’s own plan"
+  },
+  {
+   "box": [
+    2471,
+    2635,
+    2846,
+    2682
+   ],
+   "text": "1,202 more days"
+  },
+  {
+   "box": [
+    2371,
+    2723,
+    2870,
+    2770
+   ],
+   "text": "until Altman asks again"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    656,
+    2870,
+    662
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    798,
+    2870,
+    1116
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_first"
+  },
+  {
+   "box": [
+    130,
+    1160,
+    2870,
+    1166
+   ],
+   "name": "the line 2"
+  },
+  {
+   "box": [
+    130,
+    1302,
+    2870,
+    1712
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_warn"
+  },
+  {
+   "box": [
+    130,
+    1756,
+    2870,
+    1762
+   ],
+   "name": "the line 3"
+  },
+  {
+   "box": [
+    130,
+    1898,
+    2870,
+    2021
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_plan"
+  },
+  {
+   "box": [
+    130,
+    2065,
+    2870,
+    2071
+   ],
+   "name": "the line 4"
+  },
+  {
+   "box": [
+    130,
+    2207,
+    2870,
+    2456
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_again"
+  },
+  {
+   "box": [
+    130,
+    2500,
+    2870,
+    2506
+   ],
+   "name": "the last line"
+  },
+  {
+   "box": [
+    130,
+    2604,
+    369,
+    2704
+   ],
+   "name": "the time 1",
+   "under": true
+  },
+  {
+   "box": [
+    369,
+    2604,
+    2870,
+    2704
+   ],
+   "name": "the time 2",
+   "under": true
+  }
+ ],
+ "size": 1
+}

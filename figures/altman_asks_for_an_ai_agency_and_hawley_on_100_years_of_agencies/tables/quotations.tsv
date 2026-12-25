@@ -1,0 +1,18 @@
+id	source_id	who	page	words
+Q1	S1	Sam Altman	-	Yes. We've been calling for this.
+Q2	S1	Sam Altman	-	Number one, I would form a new agency that licenses any effort above a certain scale of capabilities and can take that license away and ensure compliance with safety standards.
+Q3	S1	Josh Hawley	-	I'm interested in this talk about an agency, and, you know, maybe that would work. Although, having seen how agencies work in this Government, they usually get captured by the interests that they're supposed to regulate. They usually get controlled by the people who they're supposed to be watching. I mean, that's just been our history for 100 years.
+Q4	S1	Josh Hawley	-	Maybe this agency would be different. I have a little different idea. Why don't we just let people sue you? Why don't we just make you liable in court?
+Q5	S1	Sam Altman	-	I mean, please forgive my ignorance. Can't people sue us?
+Q6	S1	Gary Marcus	-	The other obvious peril is regulatory capture. If we make it appear as if we are doing something, but it's more like greenwashing, and nothing really happens, we just keep out the little players because we put so much burden that only the big players can do it.
+Q7	S2	Josh Hawley	-	Fifth, establish a licensing system. To protect consumers and promote transparency, require generative entities working on generative AI models to obtain a license.
+Q8	S3	Josh Hawley and Richard Blumenthal	-	Establish a Licensing Regime Administered by an Independent Oversight Body.
+Q9	S4	Josh Hawley and Richard Blumenthal	1	Personnel must be subject to strong conflict of interest rules to mitigate capture and revolving door concerns.
+Q10	S4	Josh Hawley and Richard Blumenthal	1	can be held liable through oversight body enforcement and private rights of action
+Q11	S5	S. 2938	-	recommend evidence-based standards, certification procedures, licensing requirements, and regulatory oversight structures
+Q12	S5	S. 2938	-	No person may deploy an advanced artificial intelligence system for use in interstate or foreign commerce unless that person is in compliance with subsection (a).
+Q13	S5	S. 2938	-	fined not less than $1,000,000 per day of the violation.
+Q14	S6	Sam Altman	-	That is why we are proposing a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its benefits.
+Q15	S6	Sam Altman	-	Such an agency should focus exclusively on the handful of companies developing the most advanced AI systems, and only on systems reasonably capable of causing catastrophic harm.
+Q16	S6	Sam Altman	-	It should be able to inspect development at the companies it regulates, with appropriate safeguards to ensure objectivity, neutrality, and accountability of evaluators.
+Q17	S1	Sam Altman	-	We don't want to slow down smaller startups.

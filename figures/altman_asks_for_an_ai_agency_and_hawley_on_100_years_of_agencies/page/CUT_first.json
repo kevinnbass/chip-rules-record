@@ -1,0 +1,75 @@
+{
+ "sha256": "6039c3d12c62db0888dbf2dcdceb148343e21bbd34b7ba18685bf66254569970",
+ "box": null,
+ "document": "S. Hrg. 118-37, Oversight of A.I.: Rules for Artificial Intelligence, May 16, 2023",
+ "words": "Number one, I would form a new agency that licenses any effort above a certain scale of capabilities",
+ "marked_words": "I would form a new agency that licenses",
+ "marks": [
+  [
+   756,
+   0,
+   1649,
+   113
+  ],
+  [
+   5,
+   139,
+   1524,
+   252
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1654,
+   113
+  ],
+  [
+   0,
+   139,
+   3783,
+   252
+  ],
+  [
+   0,
+   278,
+   777,
+   391
+  ]
+ ],
+ "row_words": [
+  "Number one, I would form a",
+  "new agency that licenses any effort above a certain scale of",
+  "capabilities"
+ ],
+ "places": [
+  [
+   2304,
+   43,
+   3958,
+   156
+  ],
+  [
+   50,
+   163,
+   3833,
+   276
+  ],
+  [
+   50,
+   283,
+   827,
+   396
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/CHRG-118shrg52706/html/CHRG-118shrg52706.htm",
+ "page_sha256": "b2ff9090299422f0ddb41ad2d6f30bea52f68751b9b770a717844239b923d0f0",
+ "how": "the words of the saved page as a browser shows them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:10:31Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
