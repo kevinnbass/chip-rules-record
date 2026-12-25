@@ -1,0 +1,298 @@
+{
+ "card": {
+  "band": [
+   "And the old warning, on the new paper’s 167 pages?",
+   "It isn’t there."
+  ],
+  "dated": [
+   {
+    "date": "Jan. 2021",
+    "more": "Securing Semiconductor Supply Chains, page 27",
+    "prints": [
+     {
+      "cut": "CUT_permit",
+      "marks": [
+       [
+        284,
+        0,
+        1713,
+        104
+       ]
+      ],
+      "size": 1.2,
+      "words": "Box 3: Permit Chip Exports for Civilian Uses"
+     },
+     {
+      "cut": "CUT_harm",
+      "marks": [
+       [
+        728,
+        129,
+        3075,
+        232
+       ]
+      ],
+      "size": 0.84,
+      "words": "Given the large revenue exposure of U.S. chipmakers to the Chinese market, broad chip controls could severely and irreparably harm the U.S. semiconductor industry."
+     }
+    ],
+    "who": "Saif Khan, at a Georgetown think tank"
+   },
+   {
+    "date": "Dec. 2026",
+    "more": "A US-China Net Assessment in AI Compute, pages 34 and 35",
+    "prints": [
+     {
+      "cut": "CUT_stop",
+      "marks": [
+       [
+        661,
+        0,
+        2797,
+        147
+       ]
+      ],
+      "size": 0.92,
+      "words": "Pathway D: Stop legal sales of US AI chips to China"
+     },
+     {
+      "cut": "CUT_license",
+      "marks": [
+       [
+        507,
+        0,
+        1746,
+        86
+       ]
+      ],
+      "size": 0.92,
+      "words": "The US could stop licensing controlled AI chips, such as the H200, to China."
+     }
+    ],
+    "who": "Saif Khan and a colleague, at the think tank that he runs now"
+   }
+  ],
+  "foot": [
+   "The paper of 2021 is about chips of every kind. It had an idea for narrow controls on AI",
+   "chips, too, and wanted no chips for the Chinese state and military. The new one lists",
+   "options, says that somebody should weigh the economic costs, and that chipmakers",
+   "can’t make enough right now. That Khan designed the controls is his own think tank’s",
+   "word."
+  ],
+  "high": 2706,
+  "kind": "datedband",
+  "title": [
+   "Both of these headings are in papers by the man",
+   "who designed Biden’s AI chip controls."
+  ],
+  "title_size": 112,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2606,
+    231
+   ],
+   "text": "Both of these headings are in papers by the man"
+  },
+  {
+   "box": [
+    130,
+    265,
+    2103,
+    371
+   ],
+   "text": "who designed Biden’s AI chip controls."
+  },
+  {
+   "box": [
+    130,
+    2538,
+    301,
+    2591
+   ],
+   "text": "word."
+  },
+  {
+   "box": [
+    130,
+    2445,
+    2765,
+    2512
+   ],
+   "text": "can’t make enough right now. That Khan designed the controls is his own think tank’s"
+  },
+  {
+   "box": [
+    130,
+    2352,
+    2753,
+    2419
+   ],
+   "text": "options, says that somebody should weigh the economic costs, and that chipmakers"
+  },
+  {
+   "box": [
+    130,
+    2258,
+    2737,
+    2326
+   ],
+   "text": "chips, too, and wanted no chips for the Chinese state and military. The new one lists"
+  },
+  {
+   "box": [
+    130,
+    2164,
+    2802,
+    2232
+   ],
+   "text": "The paper of 2021 is about chips of every kind. It had an idea for narrow controls on AI"
+  },
+  {
+   "box": [
+    132,
+    479,
+    639,
+    561
+   ],
+   "text": "Jan. 2021"
+  },
+  {
+   "box": [
+    910,
+    465,
+    1986,
+    524
+   ],
+   "text": "Saif Khan, at a Georgetown think tank"
+  },
+  {
+   "box": [
+    910,
+    539,
+    2100,
+    593
+   ],
+   "text": "Securing Semiconductor Supply Chains, page 27"
+  },
+  {
+   "box": [
+    132,
+    1198,
+    661,
+    1281
+   ],
+   "text": "Dec. 2026"
+  },
+  {
+   "box": [
+    910,
+    1185,
+    2627,
+    1244
+   ],
+   "text": "Saif Khan and a colleague, at the think tank that he runs now"
+  },
+  {
+   "box": [
+    910,
+    1258,
+    2418,
+    1313
+   ],
+   "text": "A US-China Net Assessment in AI Compute, pages 34 and 35"
+  },
+  {
+   "box": [
+    174,
+    1805,
+    1739,
+    1867
+   ],
+   "text": "And the old warning, on the new paper’s 167 pages?"
+  },
+  {
+   "box": [
+    170,
+    1880,
+    1123,
+    1999
+   ],
+   "text": "It isn’t there."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    435,
+    2870,
+    441
+   ],
+   "name": "the row Jan. 2021"
+  },
+  {
+   "box": [
+    130,
+    611,
+    2870,
+    808
+   ],
+   "name": "the print CUT_permit"
+  },
+  {
+   "box": [
+    130,
+    824,
+    2870,
+    1091
+   ],
+   "name": "the print CUT_harm"
+  },
+  {
+   "box": [
+    130,
+    1155,
+    2870,
+    1161
+   ],
+   "name": "the row Dec. 2026"
+  },
+  {
+   "box": [
+    130,
+    1331,
+    2870,
+    1538
+   ],
+   "name": "the print CUT_stop"
+  },
+  {
+   "box": [
+    130,
+    1554,
+    2870,
+    1705
+   ],
+   "name": "the print CUT_license"
+  },
+  {
+   "box": [
+    130,
+    1765,
+    2870,
+    2045
+   ],
+   "holds": [
+    "And the old warning, on the new paper’s 167 pages?",
+    "It isn’t there."
+   ],
+   "name": "the band"
+  }
+ ],
+ "size": 1
+}

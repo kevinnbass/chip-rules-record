@@ -1,0 +1,43 @@
+{
+ "sha256": "afc1a1686d4556d2170ee3b15daacabbd168d2b5517efec0efa4fca30153c52b",
+ "box": null,
+ "document": "Pilz and Khan, A US-China Net Assessment in AI Compute, December 2026, page 35",
+ "words": "The US could stop licensing controlled AI chips, such as the H200, to China.",
+ "marked_words": "stop licensing controlled AI chips,",
+ "marks": [
+  [
+   507,
+   0,
+   1746,
+   86
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2757,
+   86
+  ]
+ ],
+ "row_words": [
+  "The US could stop licensing controlled AI chips, such as the H200, to China."
+ ],
+ "places": [
+  [
+   210,
+   56,
+   2967,
+   142
+  ]
+ ],
+ "address": "https://techstatecraft.org/wp-content/uploads/2026/12/A-US-China-Net-Assessment-in-AI-Compute_Pilz-and-Khan_December-2026_2026-12-17_0903-ET.pdf",
+ "page_sha256": "29714b9dc9c1a90df33d918a19c7f6b7e001308bd8d21c9777eaba6199adc63d",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew, what stands beside it in its first and last line is left out",
+ "seen": "2026-12-25T11:51:20Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

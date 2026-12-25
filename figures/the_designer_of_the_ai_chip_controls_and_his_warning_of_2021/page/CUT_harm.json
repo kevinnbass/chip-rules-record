@@ -1,0 +1,56 @@
+{
+ "sha256": "0ed9455db29eff44d0060aa8b9e7815953a4194fae12e5c82f3c69bd8ddde891",
+ "box": null,
+ "document": "Saif M. Khan, Securing Semiconductor Supply Chains, January 2021, page 27",
+ "words": "Given the large revenue exposure of U.S. chipmakers to the Chinese market, broad chip controls could severely and irreparably harm the U.S. semiconductor industry.",
+ "marked_words": "severely and irreparably harm the U.S. semiconductor industry.",
+ "marks": [
+  [
+   728,
+   129,
+   3075,
+   232
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3105,
+   103
+  ],
+  [
+   0,
+   129,
+   3080,
+   232
+  ]
+ ],
+ "row_words": [
+  "Given the large revenue exposure of U.S. chipmakers to the Chinese market, broad",
+  "chip controls could severely and irreparably harm the U.S. semiconductor industry."
+ ],
+ "places": [
+  [
+   271,
+   58,
+   3376,
+   161
+  ],
+  [
+   66,
+   181,
+   3146,
+   284
+  ]
+ ],
+ "address": "https://cset.georgetown.edu/wp-content/uploads/Securing-Semiconductor-Supply-Chains-Policy-Brief.pdf",
+ "page_sha256": "84c6d98670014212d19b4dadc3410ae62d41eb1c4e7f6d347db7ecc82b46b1ac",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew, what stands beside it in its first and last line is left out",
+ "seen": "2026-12-25T11:51:20Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

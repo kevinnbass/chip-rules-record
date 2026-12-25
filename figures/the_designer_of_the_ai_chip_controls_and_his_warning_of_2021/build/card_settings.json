@@ -1,0 +1,64 @@
+{
+ "card": {
+  "title": [
+   "Both of these headings are in papers by the man",
+   "who designed Biden's AI chip controls."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The paper of 2021 is about chips of every kind. It had an idea for narrow controls on AI",
+   "chips, too, and wanted no chips for the Chinese state and military. The new one lists",
+   "options, says that somebody should weigh the economic costs, and that chipmakers",
+   "can't make enough right now. That Khan designed the controls is his own think tank's",
+   "word."
+  ]
+ },
+ "picture": {
+  "kind": "datedband",
+  "table": "the_two_headings",
+  "tables": [
+   "the_two_headings"
+  ],
+  "high": 2706,
+  "title_size": 112,
+  "dated": [
+   {
+    "year": "2021",
+    "date": "Jan. 2021",
+    "who": "Saif Khan, at a Georgetown think tank",
+    "more": "Securing Semiconductor Supply Chains, page 27",
+    "prints": [
+     {
+      "cut": "CUT_permit",
+      "size": 1.2
+     },
+     {
+      "cut": "CUT_harm",
+      "size": 0.84
+     }
+    ]
+   },
+   {
+    "year": "2026",
+    "date": "Dec. 2026",
+    "who": "Saif Khan and a colleague, at the think tank that he runs now",
+    "more": "A US-China Net Assessment in AI Compute, pages 34 and 35",
+    "prints": [
+     {
+      "cut": "CUT_stop",
+      "size": 0.92
+     },
+     {
+      "cut": "CUT_license",
+      "size": 0.92
+     }
+    ]
+   }
+  ],
+  "band": [
+   "And the old warning, on the new paper's 167 pages?",
+   "It isn't there."
+  ]
+ }
+}

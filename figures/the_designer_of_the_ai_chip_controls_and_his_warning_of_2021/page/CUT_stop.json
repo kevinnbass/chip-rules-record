@@ -1,0 +1,43 @@
+{
+ "sha256": "d11f63114c1ed8b030ce2fb7df53340f79a29f02dcc46a76d068606029aee18e",
+ "box": null,
+ "document": "Pilz and Khan, A US-China Net Assessment in AI Compute, December 2026, page 34",
+ "words": "Pathway D: Stop legal sales of US AI chips to China",
+ "marked_words": "Stop legal sales of US AI chips to China",
+ "marks": [
+  [
+   661,
+   0,
+   2797,
+   147
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2802,
+   147
+  ]
+ ],
+ "row_words": [
+  "Pathway D: Stop legal sales of US AI chips to China"
+ ],
+ "places": [
+  [
+   66,
+   78,
+   2868,
+   225
+  ]
+ ],
+ "address": "https://techstatecraft.org/wp-content/uploads/2026/12/A-US-China-Net-Assessment-in-AI-Compute_Pilz-and-Khan_December-2026_2026-12-17_0903-ET.pdf",
+ "page_sha256": "29714b9dc9c1a90df33d918a19c7f6b7e001308bd8d21c9777eaba6199adc63d",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew, what stands beside it in its first and last line is left out",
+ "seen": "2026-12-25T11:51:20Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

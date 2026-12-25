@@ -1,0 +1,13 @@
+Both of these headings are in papers by the man who designed Biden’s AI chip controls.
+Jan. 2021. Saif Khan, at a Georgetown think tank. Securing Semiconductor Supply Chains, page 27.
+Box 3: Permit Chip Exports for Civilian Uses
+Given the large revenue exposure of U.S. chipmakers to the Chinese market, broad chip controls could severely and irreparably harm the U.S. semiconductor industry.
+Dec. 2026. Saif Khan and a colleague, at the think tank that he runs now. A US-China Net Assessment in AI Compute, pages 34 and 35.
+Pathway D: Stop legal sales of US AI chips to China
+The US could stop licensing controlled AI chips, such as the H200, to China.
+And the old warning, on the new paper’s 167 pages? It isn’t there.
+The paper of 2021 is about chips of every kind. It had an idea for narrow controls on AI
+chips, too, and wanted no chips for the Chinese state and military. The new one lists
+options, says that somebody should weigh the economic costs, and that chipmakers
+can’t make enough right now. That Khan designed the controls is his own think tank’s
+word.

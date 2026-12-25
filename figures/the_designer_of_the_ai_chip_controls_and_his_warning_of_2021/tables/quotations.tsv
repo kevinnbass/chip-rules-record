@@ -1,0 +1,20 @@
+id	source_id	who	page	words
+Q1	S1	the paper of 2021	27	Permit Chip Exports for Civilian Uses
+Q2	S1	the paper of 2021	27	Whatever approaches are used, chip export controls should be narrowly crafted toward security-relevant end-uses and end-users, with exports broadly permitted for peaceful, commercial uses. The United States and its allies should deny chip exports to the Chinese state, supercomputing entities, human-rights violators, and those collaborating with the Chinese military.
+Q3	S1	the paper of 2021	27	In contrast to export controls on certain supply chain inputs that produce chips, such as SME, broad export controls on chips to China could sharply impact revenues in both the near term and long term. Given the large revenue exposure of U.S. chipmakers to the Chinese market, broad chip controls could severely and irreparably harm the U.S. semiconductor industry.
+Q4	S1	the paper of 2021	27	Moreover, private Chinese spending on U.S. and allied chips-currently in the range of hundreds of billions of dollars a year-dwarfs China's $15 billion a year in state subsidies to its own industry. Thus, continued exports of chips for civilian uses would help sustain the preeminence of the U.S. and allied semiconductor industries.
+Q5	S1	the paper of 2021	30	the United States and its allies should monitor and, if necessary, apply narrow, targeted controls on AI chips
+Q6	S2	the paper of 2026	34	Stop legal sales of US AI chips to China
+Q7	S2	the paper of 2026	35	The US could stop licensing controlled AI chips, such as the H200, to China.
+Q8	S2	the paper of 2026	36	BIS could remove the "designed or marketed for use in datacenters" carve-out, so the stricter data center AI chip thresholds apply to non-data-center chips.
+Q9	S2	the paper of 2026	36	This would capture all of the RTX variants currently being sold in bulk to Chinese data center companies such as ByteDance, Alibaba, and Tencent.
+Q10	S2	the paper of 2026	36	To avoid unintended impacts, BIS could exempt final consumer devices, such as smartphones and laptops, from the controls
+Q11	S2	the paper of 2026	35	First, US AI chipmakers are supply-constrained, so every chip sold to China reduces supply for US and allied buyers.
+Q12	S2	the paper of 2026	36	Option 8 alone (targeted controls) could cut China's compute from legal US chip sales by about 4% by 2030; Options 8 and 9 together (comprehensive controls), by about 90%.
+Q13	S2	the paper of 2026	5	However, we do not provide a full cost-benefit analysis. Policymakers should also weigh the economic consequences of these actions, as well as their effect on the US-China bilateral relationship.
+Q14	S3	Saif Khan	11	Another downside, these U.S. chipmakers, like Intel, AMD, and Nvidia and Qualcomm get about one-quarter of their revenue or even as much as two-thirds of their revenue from the Chinese market. If they lose access to large parts of the Chinese market, their R&D investments in international competitiveness will be significantly impacted.
+Q15	S3	Saif Khan	11	If we continue to export chips for civilian uses, it means that the Chinese commercial sector is effectively subsidizing the chip industry in democracies, even as the Chinese government is trying to subsidize an authoritarian counterpart.
+Q16	S3	Saif Khan	11	The obvious upside to broad export controls on computer chips is a reduced chance that these chips can be later used in military systems or in ways that conflict with democratic values. That said, there are major downsides to overbroad controls.
+Q17	S4	his think tank	-	He also designed the technical and regulatory architecture of export controls on advanced AI chips and coordinated their development and implementation.
+Q18	S4	his think tank	-	Saif served in the White House as Director for Technology and National Security at the National Security Council from 2021 to 2023.
+Q19	S4	his think tank	-	Saif served as Counselor for Critical and Emerging Technologies to Commerce Secretary Gina Raimondo and as her principal advisor and coordinator on AI policy from 2023 to 2025.

@@ -1,0 +1,43 @@
+{
+ "sha256": "493996b29e247352e8663ad425f0a7dd659d6de84f46f9b7f516d47c381d04bc",
+ "box": null,
+ "document": "Saif M. Khan, Securing Semiconductor Supply Chains, January 2021, page 27",
+ "words": "Box 3: Permit Chip Exports for Civilian Uses",
+ "marked_words": "Permit Chip Exports for Civilian Uses",
+ "marks": [
+  [
+   284,
+   0,
+   1713,
+   104
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1718,
+   104
+  ]
+ ],
+ "row_words": [
+  "Box 3: Permit Chip Exports for Civilian Uses"
+ ],
+ "places": [
+  [
+   66,
+   57,
+   1784,
+   161
+  ]
+ ],
+ "address": "https://cset.georgetown.edu/wp-content/uploads/Securing-Semiconductor-Supply-Chains-Policy-Brief.pdf",
+ "page_sha256": "84c6d98670014212d19b4dadc3410ae62d41eb1c4e7f6d347db7ecc82b46b1ac",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew, what stands beside it in its first and last line is left out",
+ "seen": "2026-12-25T11:51:20Z",
+ "paper": [
+  217,
+  217,
+  217
+ ]
+}
