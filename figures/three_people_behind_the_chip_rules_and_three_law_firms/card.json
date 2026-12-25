@@ -1,0 +1,436 @@
+{
+ "card": {
+  "date": "Jan. 14, 2025",
+  "days": "114 days",
+  "foot": [
+   "He said it while he asked for more staff for his office, and it sounds like a joke. He still",
+   "backs the chip controls. People often go from an office to a law firm, and we found",
+   "nothing that says that one of the three broke a rule. The office is BIS, the Bureau of",
+   "Industry and Security in the Commerce Department."
+  ],
+  "heads": [
+   "They made the chip rules",
+   "Then they joined a law firm"
+  ],
+  "high": 2476,
+  "kind": "officetofirm",
+  "more": "At a think tank in Washington, from its transcript:",
+  "people": [
+   [
+    "Alan Estevez",
+    "Head of the office, 2022 to 2025",
+    "Covington & Burling",
+    "announced May 8, 2025"
+   ],
+   [
+    "Thea Kendler",
+    "Led the policy and the rules, 2021 to 2025",
+    "Mayer Brown",
+    "announced April 22, 2025"
+   ],
+   [
+    "Chris Chamberlain",
+    "Central part in the rules on chipmaking machines",
+    "Morrison Foerster",
+    "announced July 17, 2025"
+   ]
+  ],
+  "print": {
+   "cut": "CUT_said",
+   "marks": [
+    [
+     2497,
+     0,
+     3270,
+     128
+    ],
+    [
+     1965,
+     154,
+     3347,
+     282
+    ]
+   ],
+   "paper": [
+    255,
+    255,
+    255
+   ],
+   "size": 0.73,
+   "words": "They’re not like 30-page rules anymore; they’re 250-page rules – if you remember the export bar, like, on making big houses for you – [...]"
+  },
+  "title": [
+   "Biden’s chip control chief told the export lawyers that",
+   "his 250-page rules were “making big houses for you.”",
+   "114 days later a big law firm announced him."
+  ],
+  "title_size": 98,
+  "under": "",
+  "who": "Alan Estevez, head of the chip control office"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2519,
+    218
+   ],
+   "text": "Biden’s chip control chief told the export lawyers that"
+  },
+  {
+   "box": [
+    130,
+    252,
+    2530,
+    346
+   ],
+   "text": "his 250-page rules were “making big houses for you.”"
+  },
+  {
+   "box": [
+    130,
+    380,
+    2098,
+    474
+   ],
+   "text": "114 days later a big law firm announced him."
+  },
+  {
+   "box": [
+    130,
+    2293,
+    1764,
+    2361
+   ],
+   "text": "Industry and Security in the Commerce Department."
+  },
+  {
+   "box": [
+    130,
+    2199,
+    2692,
+    2267
+   ],
+   "text": "nothing that says that one of the three broke a rule. The office is BIS, the Bureau of"
+  },
+  {
+   "box": [
+    130,
+    2106,
+    2681,
+    2173
+   ],
+   "text": "backs the chip controls. People often go from an office to a law firm, and we found"
+  },
+  {
+   "box": [
+    130,
+    2013,
+    2754,
+    2080
+   ],
+   "text": "He said it while he asked for more staff for his office, and it sounds like a joke. He still"
+  },
+  {
+   "box": [
+    132,
+    578,
+    880,
+    684
+   ],
+   "text": "Jan. 14, 2025"
+  },
+  {
+   "box": [
+    989,
+    568,
+    2238,
+    627
+   ],
+   "text": "Alan Estevez, head of the chip control office"
+  },
+  {
+   "box": [
+    990,
+    643,
+    2160,
+    696
+   ],
+   "text": "At a think tank in Washington, from its transcript:"
+  },
+  {
+   "box": [
+    2721,
+    890,
+    2786,
+    938
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    1046,
+    847,
+    1105
+   ],
+   "text": "They made the chip rules"
+  },
+  {
+   "box": [
+    1830,
+    1046,
+    2596,
+    1105
+   ],
+   "text": "Then they joined a law firm"
+  },
+  {
+   "box": [
+    169,
+    1164,
+    840,
+    1250
+   ],
+   "text": "Alan Estevez"
+  },
+  {
+   "box": [
+    172,
+    1282,
+    880,
+    1327
+   ],
+   "text": "Head of the office, 2022 to 2025"
+  },
+  {
+   "box": [
+    1540,
+    1148,
+    1771,
+    1204
+   ],
+   "text": "114 days"
+  },
+  {
+   "box": [
+    1868,
+    1171,
+    2839,
+    1270
+   ],
+   "text": "Covington & Burling"
+  },
+  {
+   "box": [
+    1872,
+    1282,
+    2401,
+    1330
+   ],
+   "text": "announced May 8, 2025"
+  },
+  {
+   "box": [
+    170,
+    1430,
+    879,
+    1515
+   ],
+   "text": "Thea Kendler"
+  },
+  {
+   "box": [
+    172,
+    1548,
+    1080,
+    1596
+   ],
+   "text": "Led the policy and the rules, 2021 to 2025"
+  },
+  {
+   "box": [
+    1868,
+    1440,
+    2513,
+    1535
+   ],
+   "text": "Mayer Brown"
+  },
+  {
+   "box": [
+    1872,
+    1548,
+    2434,
+    1596
+   ],
+   "text": "announced April 22, 2025"
+  },
+  {
+   "box": [
+    170,
+    1696,
+    1152,
+    1781
+   ],
+   "text": "Chris Chamberlain"
+  },
+  {
+   "box": [
+    172,
+    1814,
+    1231,
+    1862
+   ],
+   "text": "Central part in the rules on chipmaking machines"
+  },
+  {
+   "box": [
+    1868,
+    1703,
+    2736,
+    1780
+   ],
+   "text": "Morrison Foerster"
+  },
+  {
+   "box": [
+    1872,
+    1814,
+    2408,
+    1862
+   ],
+   "text": "announced July 17, 2025"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    538,
+    2870,
+    544
+   ],
+   "name": "the row"
+  },
+  {
+   "box": [
+    130,
+    714,
+    2870,
+    992
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_said"
+  },
+  {
+   "box": [
+    130,
+    1124,
+    1480,
+    1364
+   ],
+   "holds": [
+    "Alan Estevez",
+    "Head of the office, 2022 to 2025"
+   ],
+   "name": "the office Alan Estevez"
+  },
+  {
+   "box": [
+    1510,
+    1214,
+    1800,
+    1303
+   ],
+   "name": "the arrow Alan Estevez"
+  },
+  {
+   "box": [
+    1830,
+    1124,
+    2870,
+    1364
+   ],
+   "holds": [
+    "Covington & Burling",
+    "announced May 8, 2025"
+   ],
+   "name": "the firm Alan Estevez"
+  },
+  {
+   "box": [
+    130,
+    1390,
+    1480,
+    1630
+   ],
+   "holds": [
+    "Thea Kendler",
+    "Led the policy and the rules, 2021 to 2025"
+   ],
+   "name": "the office Thea Kendler"
+  },
+  {
+   "box": [
+    1510,
+    1480,
+    1800,
+    1569
+   ],
+   "name": "the arrow Thea Kendler"
+  },
+  {
+   "box": [
+    1830,
+    1390,
+    2870,
+    1630
+   ],
+   "holds": [
+    "Mayer Brown",
+    "announced April 22, 2025"
+   ],
+   "name": "the firm Thea Kendler"
+  },
+  {
+   "box": [
+    130,
+    1656,
+    1480,
+    1896
+   ],
+   "holds": [
+    "Chris Chamberlain",
+    "Central part in the rules on chipmaking machines"
+   ],
+   "name": "the office Chris Chamberlain"
+  },
+  {
+   "box": [
+    1510,
+    1746,
+    1800,
+    1835
+   ],
+   "name": "the arrow Chris Chamberlain"
+  },
+  {
+   "box": [
+    1830,
+    1656,
+    2870,
+    1896
+   ],
+   "holds": [
+    "Morrison Foerster",
+    "announced July 17, 2025"
+   ],
+   "name": "the firm Chris Chamberlain"
+  }
+ ],
+ "size": 1
+}

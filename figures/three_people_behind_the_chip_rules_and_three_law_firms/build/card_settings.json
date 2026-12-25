@@ -1,0 +1,38 @@
+{
+ "card": {
+  "title": [
+   "Biden's chip control chief told the export lawyers that",
+   "his 250-page rules were \"making big houses for you.\"",
+   "114 days later a big law firm announced him."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "He said it while he asked for more staff for his office, and it sounds like a joke. He still",
+   "backs the chip controls. People often go from an office to a law firm, and we found",
+   "nothing that says that one of the three broke a rule. The office is BIS, the Bureau of",
+   "Industry and Security in the Commerce Department."
+  ]
+ },
+ "picture": {
+  "kind": "officetofirm",
+  "table": "three_people",
+  "tables": [
+   "three_people"
+  ],
+  "high": 2476,
+  "title_size": 98,
+  "day": "January 14, 2025",
+  "date": "Jan. 14, 2025",
+  "who": "Alan Estevez, head of the chip control office",
+  "more": "At a think tank in Washington, from its transcript:",
+  "print": {
+   "cut": "CUT_said",
+   "size": 0.73
+  },
+  "heads": [
+   "They made the chip rules",
+   "Then they joined a law firm"
+  ]
+ }
+}

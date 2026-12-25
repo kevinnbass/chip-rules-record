@@ -1,0 +1,62 @@
+{
+ "sha256": "340a70f0fd1418c598278bfa024d126ed23984a5cd3f4d9d38dc234bd4f249cf",
+ "box": null,
+ "document": "Center for Strategic and International Studies, talk with Under Secretary Alan Estevez, January 14, 2025, transcript",
+ "words": "They’re not like 30-page rules anymore; they’re 250-page rules – if you remember the export bar, like, on making big houses for you –",
+ "marked_words": "250-page rules making big houses for you",
+ "marks": [
+  [
+   2497,
+   0,
+   3270,
+   128
+  ],
+  [
+   1965,
+   154,
+   3347,
+   282
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3481,
+   128
+  ],
+  [
+   0,
+   154,
+   3448,
+   282
+  ]
+ ],
+ "row_words": [
+  "They’re not like 30-page rules anymore; they’re 250-page rules – if",
+  "you remember the export bar, like, on making big houses for you –"
+ ],
+ "places": [
+  [
+   378,
+   46,
+   3859,
+   174
+  ],
+  [
+   50,
+   190,
+   3498,
+   318
+  ]
+ ],
+ "address": "https://www.csis.org/analysis/reflecting-commerce-departments-role-protecting-critical-technology-under-secretary",
+ "page_sha256": "7fd1123938621d0a913ac1578cab1ab7b0e0754252596323b3bc205203741d3b",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T12:17:33Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
