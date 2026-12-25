@@ -1,0 +1,14 @@
+Four plans to stop dangerous AI, and they’re very different. But all four come to the same question.
+ControlAI’s draft law: Up to life in prison.
+MIRI’s draft treaty: A Chinese inspector in American data centers.
+PauseAI’s proposal: A world agency keeps the superhuman AI.
+A Narrow Path: One lab for the whole world.
+From all four a line goes to one box. It asks: Where are the chips?
+ControlAI: the intelligence chief watches the computing power for AI, where it is and who owns it: the global and national stocks of each designated runaway machine intelligence precursor resource, including geographic distribution and ownership;
+MIRI: a register with place and serial numbers: The register must include the location, type, quantity, serial or other unique identifiers where available, and associated interconnects of all AI chips in the CCCs.
+PauseAI: chip location tracking, as one way to check: This can be done in numerous ways : tracking GPUs , incentivizing whistleblowers, energy monitoring, data center inspections, financial intelligence, semiconductor manufacturing facility inspections, AI developer inspections, chip location tracking and chip-based reporting.
+A Narrow Path: big data centers have to track them: Companies will be required to track the physical hardware used in their data centers.
+None of the four is law, and everybody can read them online. Each one speaks only for
+itself. They believe that this kind of AI could kill all of us, and the rules would hit
+Anthropic, too. In MIRI’s treaty an American would stand in China, too, and PauseAI’s
+agency keeps the AI only until there’s a deal.

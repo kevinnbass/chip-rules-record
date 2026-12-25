@@ -1,0 +1,75 @@
+{
+ "sha256": "99a4ba7dba22650782a7f8daa116c9a54dd549410c9d73f74ce3872a0df3c1a2",
+ "box": null,
+ "document": "ControlAI, Runaway Machine Intelligence Prohibition Act of 2026, discussion draft, last updated October 30, 2026, page 11 of the PDF",
+ "words": "the global and national stocks of each designated runaway machine intelligence precursor resource, including geographic distribution and ownership;",
+ "marked_words": "global and national stocks geographic distribution and ownership;",
+ "marks": [
+  [
+   170,
+   0,
+   1352,
+   114
+  ],
+  [
+   5,
+   280,
+   1777,
+   394
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2217,
+   114
+  ],
+  [
+   0,
+   140,
+   2705,
+   254
+  ],
+  [
+   0,
+   280,
+   1782,
+   394
+  ]
+ ],
+ "row_words": [
+  "the global and national stocks of each designated",
+  "runaway machine intelligence precursor resource, including",
+  "geographic distribution and ownership;"
+ ],
+ "places": [
+  [
+   354,
+   56,
+   2571,
+   170
+  ],
+  [
+   138,
+   185,
+   2843,
+   299
+  ],
+  [
+   138,
+   314,
+   1920,
+   428
+  ]
+ ],
+ "address": "https://drafts.controlai.org/bill.pdf",
+ "page_sha256": "ad9949a9025bb141610fcc902aabed12928428c32143ec38fbaff7a2c1829721",
+ "how": "as pdftoppm draws page 11 of the saved PDF, section 7(b)(1)(A), whole, without the letter in front",
+ "seen": "2026-12-25T08:17:25Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

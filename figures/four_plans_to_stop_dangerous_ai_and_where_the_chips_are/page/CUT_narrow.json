@@ -1,0 +1,62 @@
+{
+ "sha256": "303de0dbc950efae119f67985a064876ab786d7d870a3dbdf9633b91b0e5f399",
+ "box": null,
+ "document": "A Narrow Path, April 2025, page 39 of the PDF",
+ "words": "Companies will be required to track the physical hardware used in their data centers.",
+ "marked_words": "required to track the physical hardware",
+ "marks": [
+  [
+   897,
+   0,
+   2269,
+   96
+  ],
+  [
+   5,
+   122,
+   412,
+   218
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2274,
+   96
+  ],
+  [
+   0,
+   122,
+   1541,
+   218
+  ]
+ ],
+ "row_words": [
+  "Companies will be required to track the physical",
+  "hardware used in their data centers."
+ ],
+ "places": [
+  [
+   1063,
+   53,
+   3337,
+   149
+  ],
+  [
+   66,
+   176,
+   1607,
+   272
+  ]
+ ],
+ "address": "https://pdf.narrowpath.co/A_Narrow_Path.pdf",
+ "page_sha256": "45acb01ef9fbdf1af500f3adce10b87c57589c8754922c79f73da7bbb07be022",
+ "how": "as pdftoppm draws page 39 of the saved PDF, one whole sentence, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T08:26:58Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

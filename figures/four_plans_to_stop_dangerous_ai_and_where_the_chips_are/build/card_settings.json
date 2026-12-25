@@ -1,0 +1,51 @@
+{
+ "card": {
+  "title": [
+   "Four plans to stop dangerous AI, and they're very different.",
+   "But all four come to the same question."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "None of the four is law, and everybody can read them online. Each one speaks only for",
+   "itself. They believe that this kind of AI could kill all of us, and the rules would hit",
+   "Anthropic, too. In MIRI's treaty an American would stand in China, too, and PauseAI's",
+   "agency keeps the AI only until there's a deal."
+  ]
+ },
+ "picture": {
+  "kind": "fourplans",
+  "table": "the_four_plans",
+  "tables": [
+   "the_four_plans"
+  ],
+  "high": 3609,
+  "title_size": 100,
+  "box": [
+   "Where are",
+   "the chips?"
+  ],
+  "prints": [
+   {
+    "over": "ControlAI: the intelligence chief watches the computing power for AI, where it is and who owns it",
+    "cut": "CUT_controlai",
+    "wide": 1900
+   },
+   {
+    "over": "MIRI: a register with place and serial numbers",
+    "cut": "CUT_miri",
+    "wide": 2587
+   },
+   {
+    "over": "PauseAI: chip location tracking, as one way to check",
+    "cut": "CUT_pause",
+    "wide": 2587
+   },
+   {
+    "over": "A Narrow Path: big data centers have to track them",
+    "cut": "CUT_narrow",
+    "wide": 2100
+   }
+  ]
+ }
+}

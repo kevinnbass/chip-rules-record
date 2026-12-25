@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### Four plans to stop dangerous AI, and they're very different. But all four come to the same question: where are the chips?
+
+![Four plans on the left, up to life in prison, a Chinese inspector in American data centers, a world agency keeps the superhuman AI, one lab for the whole world, and lines from all four to one black box: Where are the chips? Below them the printed sentences of the four plans with the words on chips marked](figures/four_plans_to_stop_dangerous_ai_and_where_the_chips_are/CARD.png)
+
+ControlAI's draft law, MIRI's draft treaty for America and China, PauseAI's proposal and A Narrow Path side by side, each with its page: what it would forbid, who decides, and how it would find the chips. None of the four is law, and each one speaks only for itself.
+
+Folder: [figures/four_plans_to_stop_dangerous_ai_and_where_the_chips_are/](figures/four_plans_to_stop_dangerous_ai_and_where_the_chips_are/) · [LIMITS](figures/four_plans_to_stop_dangerous_ai_and_where_the_chips_are/LIMITS.md)
+
 ### Under a House bill, if an AI kills more than 50 people, you couldn't sue the ones who checked it. Almost two out of three words of that part stand in the law behind the covid vaccine shield
 
 ![Two passages side by side with the same 29 words marked, on the left the law behind the covid vaccine shield, on the right the House bill on AI, and below them a bar: 221 of the 340 words in this part of the bill stand in the vaccine law, in the same order](figures/you_cant_sue_the_ai_checker/CARD.png)

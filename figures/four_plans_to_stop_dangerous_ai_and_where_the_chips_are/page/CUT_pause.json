@@ -1,0 +1,101 @@
+{
+ "sha256": "542ae2e36e0af6734fb95ed8666bddd975e290ed469b4751f167e45d759332ae",
+ "box": null,
+ "document": "PauseAI, PauseAI Proposal, version of April 5, 2026",
+ "words": "This can be done in numerous ways : tracking GPUs , incentivizing whistleblowers, energy monitoring, data center inspections, financial intelligence, semiconductor manufacturing facility inspections, AI developer inspections, chip location tracking and chip-based reporting.",
+ "marked_words": "chip location tracking and chip-based reporting.",
+ "marks": [
+  [
+   4458,
+   582,
+   5418,
+   750
+  ],
+  [
+   5,
+   776,
+   2537,
+   944
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1260,
+   168
+  ],
+  [
+   0,
+   194,
+   5473,
+   362
+  ],
+  [
+   0,
+   388,
+   5359,
+   556
+  ],
+  [
+   0,
+   582,
+   5423,
+   750
+  ],
+  [
+   0,
+   776,
+   2542,
+   944
+  ]
+ ],
+ "row_words": [
+  "This can be done",
+  "in numerous ways : tracking GPUs , incentivizing whistleblowers, energy",
+  "monitoring, data center inspections, financial intelligence, semiconductor",
+  "manufacturing facility inspections, AI developer inspections, chip location",
+  "tracking and chip-based reporting."
+ ],
+ "places": [
+  [
+   4598,
+   74,
+   5858,
+   242
+  ],
+  [
+   143,
+   304,
+   5616,
+   472
+  ],
+  [
+   143,
+   535,
+   5502,
+   703
+  ],
+  [
+   143,
+   765,
+   5566,
+   933
+  ],
+  [
+   143,
+   996,
+   2685,
+   1164
+  ]
+ ],
+ "address": "https://pauseai.info/proposal",
+ "page_sha256": "66dc7b35a28d376ed1d6f5910ed7466fe5a1f37c7383337be53c935dfef8346a",
+ "how": "as a browser shows the saved page, one whole sentence, what stands before it in its line is left out",
+ "seen": "2026-12-25T08:18:08Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

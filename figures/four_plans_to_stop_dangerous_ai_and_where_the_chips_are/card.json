@@ -1,0 +1,452 @@
+{
+ "card": {
+  "box": [
+   "Where are",
+   "the chips?"
+  ],
+  "foot": [
+   "None of the four is law, and everybody can read them online. Each one speaks only for",
+   "itself. They believe that this kind of AI could kill all of us, and the rules would hit",
+   "Anthropic, too. In MIRI’s treaty an American would stand in China, too, and PauseAI’s",
+   "agency keeps the AI only until there’s a deal."
+  ],
+  "high": 3609,
+  "kind": "fourplans",
+  "prints": [
+   {
+    "cut": "CUT_controlai",
+    "hole": 0,
+    "marks": [
+     [
+      170,
+      0,
+      1352,
+      114
+     ],
+     [
+      5,
+      280,
+      1777,
+      394
+     ]
+    ],
+    "over": "ControlAI: the intelligence chief watches the computing power for AI, where it is and who owns it",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "wide": 1900,
+    "words": "the global and national stocks of each designated runaway machine intelligence precursor resource, including geographic distribution and ownership;"
+   },
+   {
+    "cut": "CUT_miri",
+    "hole": 0,
+    "marks": [
+     [
+      952,
+      0,
+      1244,
+      83
+     ],
+     [
+      1721,
+      0,
+      2415,
+      83
+     ],
+     [
+      5,
+      109,
+      340,
+      192
+     ]
+    ],
+    "over": "MIRI: a register with place and serial numbers",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "wide": 2587,
+    "words": "The register must include the location, type, quantity, serial or other unique identifiers where available, and associated interconnects of all AI chips in the CCCs."
+   },
+   {
+    "cut": "CUT_pause",
+    "hole": 0,
+    "marks": [
+     [
+      4458,
+      582,
+      5418,
+      750
+     ],
+     [
+      5,
+      776,
+      2537,
+      944
+     ]
+    ],
+    "over": "PauseAI: chip location tracking, as one way to check",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "wide": 2587,
+    "words": "This can be done in numerous ways : tracking GPUs , incentivizing whistleblowers, energy monitoring, data center inspections, financial intelligence, semiconductor manufacturing facility inspections, AI developer inspections, chip location tracking and chip-based reporting."
+   },
+   {
+    "cut": "CUT_narrow",
+    "hole": 0,
+    "marks": [
+     [
+      897,
+      0,
+      2269,
+      96
+     ],
+     [
+      5,
+      122,
+      412,
+      218
+     ]
+    ],
+    "over": "A Narrow Path: big data centers have to track them",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "wide": 2100,
+    "words": "Companies will be required to track the physical hardware used in their data centers."
+   }
+  ],
+  "rows": [
+   {
+    "plan": "ControlAI’s draft law",
+    "what": "Up to life in prison"
+   },
+   {
+    "plan": "MIRI’s draft treaty",
+    "what": "A Chinese inspector in American data centers"
+   },
+   {
+    "plan": "PauseAI’s proposal",
+    "what": "A world agency keeps the superhuman AI"
+   },
+   {
+    "plan": "A Narrow Path",
+    "what": "One lab for the whole world"
+   }
+  ],
+  "title": [
+   "Four plans to stop dangerous AI, and they’re very different.",
+   "But all four come to the same question."
+  ],
+  "title_size": 100,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2819,
+    220
+   ],
+   "text": "Four plans to stop dangerous AI, and they’re very different."
+  },
+  {
+   "box": [
+    130,
+    254,
+    1920,
+    349
+   ],
+   "text": "But all four come to the same question."
+  },
+  {
+   "box": [
+    130,
+    3427,
+    1503,
+    3494
+   ],
+   "text": "agency keeps the AI only until there’s a deal."
+  },
+  {
+   "box": [
+    130,
+    3333,
+    2743,
+    3401
+   ],
+   "text": "Anthropic, too. In MIRI’s treaty an American would stand in China, too, and PauseAI’s"
+  },
+  {
+   "box": [
+    130,
+    3240,
+    2565,
+    3307
+   ],
+   "text": "itself. They believe that this kind of AI could kill all of us, and the rules would hit"
+  },
+  {
+   "box": [
+    130,
+    3147,
+    2813,
+    3214
+   ],
+   "text": "None of the four is law, and everybody can read them online. Each one speaks only for"
+  },
+  {
+   "box": [
+    182,
+    439,
+    688,
+    480
+   ],
+   "text": "ControlAI’s draft law"
+  },
+  {
+   "box": [
+    180,
+    504,
+    927,
+    586
+   ],
+   "text": "Up to life in prison"
+  },
+  {
+   "box": [
+    182,
+    655,
+    624,
+    706
+   ],
+   "text": "MIRI’s draft treaty"
+  },
+  {
+   "box": [
+    179,
+    720,
+    2002,
+    802
+   ],
+   "text": "A Chinese inspector in American data centers"
+  },
+  {
+   "box": [
+    182,
+    871,
+    652,
+    922
+   ],
+   "text": "PauseAI’s proposal"
+  },
+  {
+   "box": [
+    179,
+    936,
+    1833,
+    1019
+   ],
+   "text": "A world agency keeps the superhuman AI"
+  },
+  {
+   "box": [
+    182,
+    1087,
+    542,
+    1128
+   ],
+   "text": "A Narrow Path"
+  },
+  {
+   "box": [
+    180,
+    1152,
+    1292,
+    1218
+   ],
+   "text": "One lab for the whole world"
+  },
+  {
+   "box": [
+    2308,
+    726,
+    2830,
+    806
+   ],
+   "text": "Where are"
+  },
+  {
+   "box": [
+    2320,
+    850,
+    2820,
+    952
+   ],
+   "text": "the chips?"
+  },
+  {
+   "box": [
+    130,
+    1320,
+    2698,
+    1375
+   ],
+   "text": "ControlAI: the intelligence chief watches the computing power for AI, where it is and who owns it"
+  },
+  {
+   "box": [
+    130,
+    1761,
+    1339,
+    1816
+   ],
+   "text": "MIRI: a register with place and serial numbers"
+  },
+  {
+   "box": [
+    130,
+    2107,
+    1519,
+    2162
+   ],
+   "text": "PauseAI: chip location tracking, as one way to check"
+  },
+  {
+   "box": [
+    130,
+    2717,
+    1488,
+    2772
+   ],
+   "text": "A Narrow Path: big data centers have to track them"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    413,
+    2060,
+    603
+   ],
+   "holds": [
+    "ControlAI’s draft law",
+    "Up to life in prison"
+   ],
+   "name": "the plan ControlAI’s draft law"
+  },
+  {
+   "box": [
+    130,
+    629,
+    2060,
+    819
+   ],
+   "holds": [
+    "MIRI’s draft treaty",
+    "A Chinese inspector in American data centers"
+   ],
+   "name": "the plan MIRI’s draft treaty"
+  },
+  {
+   "box": [
+    130,
+    845,
+    2060,
+    1035
+   ],
+   "holds": [
+    "PauseAI’s proposal",
+    "A world agency keeps the superhuman AI"
+   ],
+   "name": "the plan PauseAI’s proposal"
+  },
+  {
+   "box": [
+    130,
+    1061,
+    2060,
+    1251
+   ],
+   "holds": [
+    "A Narrow Path",
+    "One lab for the whole world"
+   ],
+   "name": "the plan A Narrow Path"
+  },
+  {
+   "box": [
+    2060,
+    413,
+    2270,
+    1251
+   ],
+   "holds": [],
+   "name": "the four lines"
+  },
+  {
+   "box": [
+    2270,
+    582,
+    2870,
+    1082
+   ],
+   "holds": [
+    "Where are",
+    "the chips?"
+   ],
+   "name": "the box"
+  },
+  {
+   "box": [
+    130,
+    1389,
+    2870,
+    1714
+   ],
+   "holds": [],
+   "name": "the print CUT_controlai"
+  },
+  {
+   "box": [
+    130,
+    1830,
+    2870,
+    2060
+   ],
+   "holds": [],
+   "name": "the print CUT_miri"
+  },
+  {
+   "box": [
+    130,
+    2176,
+    2870,
+    2670
+   ],
+   "holds": [],
+   "name": "the print CUT_pause"
+  },
+  {
+   "box": [
+    130,
+    2786,
+    2870,
+    3035
+   ],
+   "holds": [],
+   "name": "the print CUT_narrow"
+  }
+ ],
+ "size": 1
+}

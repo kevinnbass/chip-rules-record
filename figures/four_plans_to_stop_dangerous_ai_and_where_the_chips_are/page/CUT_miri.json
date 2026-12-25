@@ -1,0 +1,68 @@
+{
+ "sha256": "0520510b97dabb7b34f2703e0841e6e1f22d8fe4e463798e4e95537bf3c7d85e",
+ "box": null,
+ "document": "MIRI, An International Agreement to Prevent the Premature Creation of Artificial Superintelligence, May 8, 2026, page 26, Article V, paragraph 5",
+ "words": "The register must include the location, type, quantity, serial or other unique identifiers where available, and associated interconnects of all AI chips in the CCCs.",
+ "marked_words": "location, serial or other unique identifiers",
+ "marks": [
+  [
+   952,
+   0,
+   1244,
+   83
+  ],
+  [
+   1721,
+   0,
+   2415,
+   83
+  ],
+  [
+   5,
+   109,
+   340,
+   192
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2420,
+   83
+  ],
+  [
+   0,
+   109,
+   2723,
+   192
+  ]
+ ],
+ "row_words": [
+  "The register must include the location, type, quantity, serial or other unique",
+  "identifiers where available, and associated interconnects of all AI chips in the CCCs."
+ ],
+ "places": [
+  [
+   553,
+   33,
+   2973,
+   116
+  ],
+  [
+   66,
+   121,
+   2789,
+   204
+  ]
+ ],
+ "address": "https://arxiv.org/pdf/2511.10783v3",
+ "page_sha256": "b204964c08bf71ce6c77f471e8a518a10eff9912776b3d98d49882e67510b55b",
+ "how": "as pdftoppm draws page 26 of the saved PDF, one whole sentence, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T08:17:27Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
