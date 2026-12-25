@@ -1,0 +1,4 @@
+size	from_steps	to_steps	rule	where
+small		10^22	no approval	page 24, Article IV, 3
+mid-sized	10^22	10^24	written approval of an American and a Chinese inspector	page 23, Article IV, 2(b)
+bigger	10^24		banned, unless both countries let an exception through	page 23, Article IV, 1, and page 24, Article IV, 4

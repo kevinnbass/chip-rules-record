@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### An AI safety group wrote a draft treaty for America and China. Under it a Chinese inspector in an American data center would have to sign before a mid-sized AI can be trained there
+
+![The title says, Under an AI safety group's draft treaty, a Chinese inspector could stop an American company from training a mid-sized AI in an American data center. Below it are three columns. Small AI is allowed, up to what 16 of Nvidia's H100 chips can do in about a week. Mid-sized AI needs two signatures, with an empty line for an American inspector and one for a Chinese inspector. Bigger AI is banned, from 100 times as much computing on, shown by a small and a large square. Under them are two prints with yellow marks, page 23 of the draft treaty with "Either may withhold approval or require modifications." and the group's one-page memo with "Medium-scale training must be overseen." The small print says that it's MIRI's draft in the version of May 2026, that the authors say the political will isn't there yet, that it works both ways, that today's AI could stay, and that exceptions from the ban are possible](figures/a_chinese_inspector_in_an_american_data_center/CARD.png)
+
+Pages 21 to 26 of MIRI's draft agreement of May 8, 2026: the three sizes of AI, the two inspectors and their signatures, the exceptions, and what the authors say it costs America. Next to it stand the one-page memo and what speaks for the plan.
+
+Folder: [figures/a_chinese_inspector_in_an_american_data_center/](figures/a_chinese_inspector_in_an_american_data_center/) · [LIMITS](figures/a_chinese_inspector_in_an_american_data_center/LIMITS.md)
+
 ### A plan from the AI safety world has "criminal action" in it for giving a big AI model away for free. One of its four authors is the head of ControlAI
 
 ![The title says, There's a plan from the AI safety world under which people could be prosecuted for giving a big AI model away for free. Below it are two bars for computing steps. The short one is the plan's line, from which on an AI needs a license and nobody may give it away. The long one is Meta's biggest Llama 3.1, which anybody could download from July 2024 on, 3.8 times the line. Under them are two prints from A Narrow Path with yellow marks, page 37 with "must not 'Open Source' or publicly release any part of the code or model weights" and page 38 with "criminal action taken against those involved in releasing the model publicly and found to be using the code in any other application". The small print says that it's from April 2025 and no law, that the rule is for new models, and that small ones could still be given away](figures/a_plan_with_criminal_action_for_giving_an_ai_model_away/CARD.png)

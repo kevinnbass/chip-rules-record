@@ -1,0 +1,442 @@
+{
+ "card": {
+  "columns": [
+   {
+    "answer": "Allowed",
+    "fill": "#a29c8e",
+    "lines": [
+     "Up to what 16 of Nvidia’s",
+     "H100 chips can do",
+     "in about a week"
+    ],
+    "name": "Small AI",
+    "signers": []
+   },
+   {
+    "answer": "Two signatures",
+    "fill": "#3b4a5e",
+    "lines": [
+     "Both inspectors have to be",
+     "there and sign before",
+     "the training starts"
+    ],
+    "name": "Mid-sized AI",
+    "signers": [
+     "An American inspector",
+     "A Chinese inspector"
+    ]
+   },
+   {
+    "answer": "Banned",
+    "fill": "#141413",
+    "lines": [
+     "From 100 times as much",
+     "computing on. The two",
+     "squares are to scale"
+    ],
+    "name": "Bigger AI",
+    "signers": []
+   }
+  ],
+  "foot": [
+   "MIRI is an AI safety group in Berkeley. This is its draft in the version of May 2026, and",
+   "the authors say that the political will isn’t there yet. It works both ways: in China, an",
+   "American inspector could stop a Chinese company. The AI that we have today could",
+   "stay. Exceptions from the ban are possible if both countries let them through."
+  ],
+  "high": 2850,
+  "high_side": 440,
+  "kind": "threesizes",
+  "low_side": 44,
+  "prints": [
+   {
+    "cut": "CUT_treaty",
+    "marks": [
+     [
+      2412,
+      0,
+      2745,
+      84
+     ],
+     [
+      5,
+      110,
+      2397,
+      194
+     ],
+     [
+      2059,
+      220,
+      2742,
+      304
+     ],
+     [
+      5,
+      330,
+      1124,
+      414
+     ]
+    ],
+    "over": "The draft treaty, page 23. PRC means China",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "wide": 2640,
+    "words": "Training runs above the Monitored Threshold require explicit approval from inspectors representing the U.S. and the PRC, physically present at the training facility. Inspectors must provide written approval before training may commence. Either may withhold approval or require modifications."
+   },
+   {
+    "cut": "CUT_memo",
+    "marks": [
+     [
+      864,
+      0,
+      1569,
+      85
+     ]
+    ],
+    "over": "The same rule in the group’s one-page memo",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "wide": 1240,
+    "words": "Medium-scale training must be overseen."
+   }
+  ],
+  "title": [
+   "Under an AI safety group’s draft treaty, a Chinese inspector",
+   "could stop an American company from training a mid-sized AI",
+   "in an American data center."
+  ],
+  "title_size": 92,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2621,
+    214
+   ],
+   "text": "Under an AI safety group’s draft treaty, a Chinese inspector"
+  },
+  {
+   "box": [
+    130,
+    248,
+    2738,
+    337
+   ],
+   "text": "could stop an American company from training a mid-sized AI"
+  },
+  {
+   "box": [
+    130,
+    371,
+    1287,
+    441
+   ],
+   "text": "in an American data center."
+  },
+  {
+   "box": [
+    130,
+    2668,
+    2514,
+    2735
+   ],
+   "text": "stay. Exceptions from the ban are possible if both countries let them through."
+  },
+  {
+   "box": [
+    130,
+    2574,
+    2751,
+    2642
+   ],
+   "text": "American inspector could stop a Chinese company. The AI that we have today could"
+  },
+  {
+   "box": [
+    130,
+    2480,
+    2687,
+    2548
+   ],
+   "text": "the authors say that the political will isn’t there yet. It works both ways: in China, an"
+  },
+  {
+   "box": [
+    130,
+    2386,
+    2763,
+    2454
+   ],
+   "text": "MIRI is an AI safety group in Berkeley. This is its draft in the version of May 2026, and"
+  },
+  {
+   "box": [
+    130,
+    569,
+    364,
+    616
+   ],
+   "text": "Small AI"
+  },
+  {
+   "box": [
+    129,
+    663,
+    579,
+    752
+   ],
+   "text": "Allowed"
+  },
+  {
+   "box": [
+    130,
+    792,
+    701,
+    844
+   ],
+   "text": "Up to what 16 of Nvidia’s"
+  },
+  {
+   "box": [
+    130,
+    858,
+    566,
+    910
+   ],
+   "text": "H100 chips can do"
+  },
+  {
+   "box": [
+    130,
+    925,
+    499,
+    966
+   ],
+   "text": "in about a week"
+  },
+  {
+   "box": [
+    1063,
+    569,
+    1422,
+    616
+   ],
+   "text": "Mid-sized AI"
+  },
+  {
+   "box": [
+    1063,
+    663,
+    1904,
+    776
+   ],
+   "text": "Two signatures"
+  },
+  {
+   "box": [
+    1063,
+    793,
+    1687,
+    844
+   ],
+   "text": "Both inspectors have to be"
+  },
+  {
+   "box": [
+    1063,
+    859,
+    1560,
+    910
+   ],
+   "text": "there and sign before"
+  },
+  {
+   "box": [
+    1063,
+    925,
+    1470,
+    976
+   ],
+   "text": "the training starts"
+  },
+  {
+   "box": [
+    1063,
+    1181,
+    1635,
+    1232
+   ],
+   "text": "An American inspector"
+  },
+  {
+   "box": [
+    1063,
+    1401,
+    1566,
+    1452
+   ],
+   "text": "A Chinese inspector"
+  },
+  {
+   "box": [
+    1996,
+    569,
+    2257,
+    628
+   ],
+   "text": "Bigger AI"
+  },
+  {
+   "box": [
+    1996,
+    663,
+    2419,
+    752
+   ],
+   "text": "Banned"
+  },
+  {
+   "box": [
+    1996,
+    792,
+    2571,
+    834
+   ],
+   "text": "From 100 times as much"
+  },
+  {
+   "box": [
+    1996,
+    859,
+    2538,
+    910
+   ],
+   "text": "computing on. The two"
+  },
+  {
+   "box": [
+    1996,
+    925,
+    2463,
+    976
+   ],
+   "text": "squares are to scale"
+  },
+  {
+   "box": [
+    130,
+    1508,
+    1289,
+    1563
+   ],
+   "text": "The draft treaty, page 23. PRC means China"
+  },
+  {
+   "box": [
+    130,
+    2069,
+    1331,
+    2124
+   ],
+   "text": "The same rule in the group’s one-page memo"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    515,
+    1003,
+    531
+   ],
+   "holds": [],
+   "name": "column 1"
+  },
+  {
+   "box": [
+    130,
+    1005,
+    174,
+    1049
+   ],
+   "name": "the small square"
+  },
+  {
+   "box": [
+    1063,
+    515,
+    1936,
+    531
+   ],
+   "holds": [],
+   "name": "column 2"
+  },
+  {
+   "box": [
+    1063,
+    1153,
+    1936,
+    1161
+   ],
+   "name": "line to sign 1"
+  },
+  {
+   "box": [
+    1063,
+    1373,
+    1936,
+    1381
+   ],
+   "name": "line to sign 2"
+  },
+  {
+   "box": [
+    1996,
+    515,
+    2869,
+    531
+   ],
+   "holds": [],
+   "name": "column 3"
+  },
+  {
+   "box": [
+    1996,
+    1005,
+    2436,
+    1445
+   ],
+   "name": "the big square"
+  },
+  {
+   "box": [
+    130,
+    1577,
+    2870,
+    2022
+   ],
+   "holds": [],
+   "name": "the print CUT_treaty"
+  },
+  {
+   "box": [
+    130,
+    2138,
+    2870,
+    2253
+   ],
+   "holds": [],
+   "name": "the print CUT_memo"
+  }
+ ],
+ "size": 1
+}

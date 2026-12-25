@@ -1,0 +1,100 @@
+{
+ "sha256": "92e0d354d27f7eb8f347fc2b1be147a6ef9c0576f6c57abb8066cb7b9862fad1",
+ "box": null,
+ "document": "MIRI, An International Agreement to Prevent the Premature Creation of Artificial Superintelligence, May 8, 2026, page 23, Article IV, paragraph 2(b)",
+ "words": "Training runs above the Monitored Threshold require explicit approval from inspectors representing the U.S. and the PRC, physically present at the training facility. Inspectors must provide written approval before training may commence. Either may withhold approval or require modifications.",
+ "marked_words": "inspectors representing the U.S. and the PRC, physically present at the training facility. Either may withhold approval or require modifications.",
+ "marks": [
+  [
+   2412,
+   0,
+   2745,
+   84
+  ],
+  [
+   5,
+   110,
+   2397,
+   194
+  ],
+  [
+   2059,
+   220,
+   2742,
+   304
+  ],
+  [
+   5,
+   330,
+   1124,
+   414
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2750,
+   84
+  ],
+  [
+   0,
+   110,
+   2747,
+   194
+  ],
+  [
+   0,
+   220,
+   2747,
+   304
+  ],
+  [
+   0,
+   330,
+   1129,
+   414
+  ]
+ ],
+ "row_words": [
+  "Training runs above the Monitored Threshold require explicit approval from inspectors",
+  "representing the U.S. and the PRC, physically present at the training facility. Inspectors",
+  "must provide written approval before training may commence. Either may withhold",
+  "approval or require modifications."
+ ],
+ "places": [
+  [
+   196,
+   32,
+   2946,
+   116
+  ],
+  [
+   199,
+   120,
+   2946,
+   204
+  ],
+  [
+   199,
+   207,
+   2946,
+   291
+  ],
+  [
+   199,
+   294,
+   1328,
+   378
+  ]
+ ],
+ "address": "https://arxiv.org/pdf/2511.10783v3",
+ "page_sha256": "b204964c08bf71ce6c77f471e8a518a10eff9912776b3d98d49882e67510b55b",
+ "how": "as pdftoppm draws page 23 of the saved PDF, three whole sentences, without the letter in front, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T09:50:22Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

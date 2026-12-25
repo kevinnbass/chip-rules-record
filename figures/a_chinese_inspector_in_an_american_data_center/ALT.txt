@@ -1,0 +1,10 @@
+Under an AI safety group’s draft treaty, a Chinese inspector could stop an American company from training a mid-sized AI in an American data center.
+Small AI: Allowed. Up to what 16 of Nvidia’s H100 chips can do in about a week
+Mid-sized AI: Two signatures. Both inspectors have to be there and sign before the training starts An American inspector: a line to sign. A Chinese inspector: a line to sign.
+Bigger AI: Banned. From 100 times as much computing on. The two squares are to scale
+The draft treaty, page 23. PRC means China: Training runs above the Monitored Threshold require explicit approval from inspectors representing the U.S. and the PRC, physically present at the training facility. Inspectors must provide written approval before training may commence. Either may withhold approval or require modifications.
+The same rule in the group’s one-page memo: Medium-scale training must be overseen.
+MIRI is an AI safety group in Berkeley. This is its draft in the version of May 2026, and
+the authors say that the political will isn’t there yet. It works both ways: in China, an
+American inspector could stop a Chinese company. The AI that we have today could
+stay. Exceptions from the ban are possible if both countries let them through.

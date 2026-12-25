@@ -1,0 +1,30 @@
+id	source_id	who	page	words
+Q1	S1	the draft treaty	1	Additionally, there does not yet exist the political will to put such an agreement in place.
+Q2	S1	the draft treaty	1	while preserving access to current, safe AI applications
+Q3	S1	the draft treaty	1	the risk of human extinction from misaligned ASI
+Q4	S1	the draft treaty	2	Our proposed agreement is not without tradeoffs and risks: it forgoes beneficial AI capabilities, creates some pathways for authoritarian risk (although we think less risk than the current trajectory), cedes the U.S. technological lead in AI, risks leaking sensitive information due to verification, and would impose costs on industry and financial markets.
+Q5	S1	the draft treaty	2	Despite these downsides, we believe this agreement is worth pursuing because the alternative of racing towards ASI poses even greater risks.
+Q6	S1	the draft treaty	5	AI training runs above the Strict Threshold (i.e., 10^24 FLOP) are prohibited. Training runs below this threshold but above the Monitored Threshold (i.e., 10^22 FLOP) must be approved and monitored by coalition authorities. Training runs below the Monitored Threshold require no approval or monitoring.
+Q7	S1	the draft treaty	21	The Executive Council initially consists of the United States of America and the People's Republic of China.
+Q8	S1	the draft treaty	21	Each member of the Executive Council has veto power over decisions by the CTB.
+Q9	S1	the draft treaty	23	Training runs above the Monitored Threshold require explicit approval from inspectors representing the U.S. and the PRC, physically present at the training facility. Inspectors must provide written approval before training may commence. Either may withhold approval or require modifications.
+Q10	S1	the draft treaty	23	may not remove electronic storage devices or data from the training facility
+Q11	S1	the draft treaty	24	Each Party, and entities within its jurisdiction, may conduct training runs of less FLOP than the Monitored Threshold without oversight or approval from the CTB.
+Q12	S1	the draft treaty	24	may authorize specific carveouts for activities such as safety evaluations, self-driving vehicles, medical technology, and other activities deemed safe
+Q13	S1	the draft treaty	24	The training limit we have suggested as a starting point is low enough that some AI models trained today would exceed it
+Q14	S1	the draft treaty	25	A 10^22 FLOP (Monitored Threshold) training run on 16 H100s would take around one week.
+Q15	S1	the draft treaty	26	Parties provide the CTB with advance notice of any planned transfer of AI chips, whether domestic or international, no less than 14 days before the planned transfer. The CTB must approve any transfer before it proceeds.
+Q16	S1	the draft treaty	30	Article XI of the 1987 INF allowed for thirteen years of inspections of designated facilities where intermediate-range nuclear delivery systems had previously been produced
+Q17	S1	the draft treaty	29	a presumption of approval
+Q18	S1	the draft treaty	32	less extensive physical access for foreign inspectors
+Q19	S1	the draft treaty	32	U.S. meat producers cannot conduct slaughter operations if inspection personnel
+Q20	S1	the draft treaty	32	are not on site to oversee them.
+Q21	S1	the draft treaty	43	military actions to disable or destroy AI hardware
+Q22	S1	the draft treaty	46	12 months in advance
+Q23	S2	MIRI's summary	-	this draft is framed as a bilateral agreement between the two countries, to be later joined by other nations.
+Q24	S2	MIRI's summary	-	Such runs still require approval from both U.S. and Chinese inspectors onsite.
+Q25	S2	MIRI's summary	-	This is about the size of a compute cluster at a well-funded university lab.
+Q26	S3	MIRI's memo	1	Medium-scale training must be overseen.
+Q27	S3	MIRI's memo	1	The full agreement text and commentary are available at intelligence.org/agreement.
+Q28	S4	MIRI	-	MIRI has been warning about the extinction threat from superintelligent AI for over two decades.
+Q29	S5	the treaty of 1987	-	Upon entry into force of this Treaty, the facilities to be inspected by continuous monitoring shall be: in accordance with subparagraph (b), for the United States of America, Hercules Plant Number 1, at Magna, Utah; in accordance with subparagraph (a), for the Union of Soviet Socialist Republics, the Votkinsk Machine Building Plant

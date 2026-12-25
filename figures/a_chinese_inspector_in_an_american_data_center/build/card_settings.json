@@ -1,0 +1,82 @@
+{
+ "card": {
+  "title": [
+   "Under an AI safety group's draft treaty, a Chinese inspector",
+   "could stop an American company from training a mid-sized AI",
+   "in an American data center."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "MIRI is an AI safety group in Berkeley. This is its draft in the version of May 2026, and",
+   "the authors say that the political will isn't there yet. It works both ways: in China, an",
+   "American inspector could stop a Chinese company. The AI that we have today could",
+   "stay. Exceptions from the ban are possible if both countries let them through."
+  ]
+ },
+ "picture": {
+  "kind": "threesizes",
+  "table": "the_three_sizes",
+  "tables": [
+   "the_three_sizes"
+  ],
+  "high": 2850,
+  "title_size": 92,
+  "low_side": 44,
+  "high_side": 440,
+  "columns": [
+   {
+    "row": "small",
+    "rule": "no approval",
+    "name": "Small AI",
+    "answer": "Allowed",
+    "lines": [
+     "Up to what 16 of Nvidia's",
+     "H100 chips can do",
+     "in about a week"
+    ],
+    "fill": "#a29c8e"
+   },
+   {
+    "row": "mid-sized",
+    "rule": "written approval of an American and a Chinese inspector",
+    "name": "Mid-sized AI",
+    "answer": "Two signatures",
+    "lines": [
+     "Both inspectors have to be",
+     "there and sign before",
+     "the training starts"
+    ],
+    "signers": [
+     "An American inspector",
+     "A Chinese inspector"
+    ],
+    "fill": "#3b4a5e"
+   },
+   {
+    "row": "bigger",
+    "rule": "banned, unless both countries let an exception through",
+    "name": "Bigger AI",
+    "answer": "Banned",
+    "lines": [
+     "From 100 times as much",
+     "computing on. The two",
+     "squares are to scale"
+    ],
+    "fill": "#141413"
+   }
+  ],
+  "prints": [
+   {
+    "over": "The draft treaty, page 23. PRC means China",
+    "cut": "CUT_treaty",
+    "wide": 2640
+   },
+   {
+    "over": "The same rule in the group's one-page memo",
+    "cut": "CUT_memo",
+    "wide": 1240
+   }
+  ]
+ }
+}

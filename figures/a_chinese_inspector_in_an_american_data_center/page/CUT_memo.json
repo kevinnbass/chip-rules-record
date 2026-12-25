@@ -1,0 +1,43 @@
+{
+ "sha256": "c0370f878a56ab67211292782a768dd35919caba0f4a9566dabfccd5e2e4b1ea",
+ "box": null,
+ "document": "MIRI, one-page memo on its proposed agreement (Plan S)",
+ "words": "Medium-scale training must be overseen.",
+ "marked_words": "must be overseen.",
+ "marks": [
+  [
+   864,
+   0,
+   1569,
+   85
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1574,
+   85
+  ]
+ ],
+ "row_words": [
+  "Medium-scale training must be overseen."
+ ],
+ "places": [
+  [
+   66,
+   89,
+   1640,
+   174
+  ]
+ ],
+ "address": "https://intelligence.org/wp-content/uploads/MIRIs-International-Agreement-Plan-S-1-Pager.pdf",
+ "page_sha256": "76bed8b0bbaddf3af4da2c6ddba4d2a1291b073d1cf71e138469df5f7602f5a7",
+ "how": "as pdftoppm draws page 1 of the saved PDF, one whole line, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T09:51:07Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
