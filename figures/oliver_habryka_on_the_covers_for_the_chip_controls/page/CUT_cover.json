@@ -1,0 +1,145 @@
+{
+ "sha256": "03c5a7e1472c4bbbc2bc54ff26a13495978382133ac1ef36ff7f7f3716ea4bcd",
+ "box": null,
+ "document": "Oliver Habryka, comment of November 2, 2026, LessWrong's text of it",
+ "words": "Indeed the chip sanctions are my standard go-to example of how our friends in DC are building policy coalitions under covers that are completely disconnected from a huge fraction of their true beliefs (and they have also just told me they are doing that).",
+ "marked_words": "under covers that are completely disconnected from a huge fraction of their true beliefs they have also just told me they are doing that).",
+ "marks": [
+  [
+   1875,
+   308,
+   2182,
+   436
+  ],
+  [
+   5,
+   462,
+   2068,
+   590
+  ],
+  [
+   5,
+   616,
+   2079,
+   744
+  ],
+  [
+   264,
+   770,
+   2090,
+   898
+  ],
+  [
+   5,
+   924,
+   611,
+   1052
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1707,
+   128
+  ],
+  [
+   0,
+   154,
+   2208,
+   282
+  ],
+  [
+   0,
+   308,
+   2187,
+   436
+  ],
+  [
+   0,
+   462,
+   2073,
+   590
+  ],
+  [
+   0,
+   616,
+   2084,
+   744
+  ],
+  [
+   0,
+   770,
+   2095,
+   898
+  ],
+  [
+   0,
+   924,
+   616,
+   1052
+  ]
+ ],
+ "row_words": [
+  "Indeed the chip sanctions are my",
+  "standard go-to example of how our friends",
+  "in DC are building policy coalitions under",
+  "covers that are completely disconnected",
+  "from a huge fraction of their true beliefs",
+  "(and they have also just told me they are",
+  "doing that)."
+ ],
+ "places": [
+  [
+   507,
+   49,
+   2214,
+   177
+  ],
+  [
+   50,
+   193,
+   2258,
+   321
+  ],
+  [
+   50,
+   337,
+   2237,
+   465
+  ],
+  [
+   50,
+   481,
+   2123,
+   609
+  ],
+  [
+   50,
+   625,
+   2134,
+   753
+  ],
+  [
+   50,
+   769,
+   2145,
+   897
+  ],
+  [
+   50,
+   913,
+   666,
+   1041
+  ]
+ ],
+ "address": "https://www.lesswrong.com/posts/xikGZ8fuhdG6DApAo/against-sura?commentId=hjtt3yAmWA22yptfG",
+ "page_sha256": "76c1d3b6f66788f74718550ffe9ba3dd7156269634f9b0fcfc6b2cf8a40798df",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:46:04Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

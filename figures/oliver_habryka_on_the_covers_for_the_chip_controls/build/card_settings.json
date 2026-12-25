@@ -1,0 +1,50 @@
+{
+ "card": {
+  "title": [
+   "The man who runs the forum where the AI safety",
+   "world talks says his friends in Washington push",
+   "the chip controls \"under covers.\" They told him",
+   "so themselves, he says."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Habryka gives no names. The writer Scott Alexander, whom he's answering, says that",
+   "they're honest about why they want the chip controls. Habryka himself is more skeptical",
+   "of the chip controls than most people in AI safety, he wrote a week later."
+  ]
+ },
+ "picture": {
+  "kind": "stackedprints",
+  "table": "what_they_wrote",
+  "tables": [
+   "what_they_wrote"
+  ],
+  "high": 3175,
+  "title_size": 96,
+  "sheets": [
+   {
+    "day": "November 2, 2026",
+    "over": "Oliver Habryka, who runs the forum LessWrong, November 2, 2026",
+    "more": "On the chip controls on China. \"DC\" is Washington",
+    "line": true,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_cover",
+     1.0
+    ]
+   },
+   {
+    "day": "November 2, 2026",
+    "over": "",
+    "more": "Some lines before, in the same argument",
+    "line": false,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_wake",
+     1.0
+    ]
+   }
+  ]
+ }
+}

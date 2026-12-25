@@ -1,0 +1,88 @@
+{
+ "sha256": "cd76f8b9c647fcb3925facf4f0ab18a348b12a0bceb8f88a9dc9b753d1669633",
+ "box": null,
+ "document": "Oliver Habryka, comment of November 2, 2026, LessWrong's text of it",
+ "words": "if your plan is \"me and my coalition just need to get as much lead as possible\" then of course you don't want to wake up the world to what's happening.",
+ "marked_words": "you don't want to wake up the world to what's happening.",
+ "marks": [
+  [
+   371,
+   308,
+   2255,
+   436
+  ],
+  [
+   5,
+   462,
+   1071,
+   590
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2090,
+   128
+  ],
+  [
+   0,
+   154,
+   2321,
+   282
+  ],
+  [
+   0,
+   308,
+   2260,
+   436
+  ],
+  [
+   0,
+   462,
+   1076,
+   590
+  ]
+ ],
+ "row_words": [
+  "if your plan is \"me and my coalition just",
+  "need to get as much lead as possible\" then of",
+  "course you don't want to wake up the world",
+  "to what's happening."
+ ],
+ "places": [
+  [
+   274,
+   49,
+   2364,
+   177
+  ],
+  [
+   50,
+   193,
+   2371,
+   321
+  ],
+  [
+   50,
+   337,
+   2310,
+   465
+  ],
+  [
+   50,
+   481,
+   1126,
+   609
+  ]
+ ],
+ "address": "https://www.lesswrong.com/posts/xikGZ8fuhdG6DApAo/against-sura?commentId=hjtt3yAmWA22yptfG",
+ "page_sha256": "76c1d3b6f66788f74718550ffe9ba3dd7156269634f9b0fcfc6b2cf8a40798df",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:46:04Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

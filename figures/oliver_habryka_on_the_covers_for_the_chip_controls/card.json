@@ -1,0 +1,217 @@
+{
+ "card": {
+  "foot": [
+   "Habryka gives no names. The writer Scott Alexander, whom he’s answering, says that",
+   "they’re honest about why they want the chip controls. Habryka himself is more skeptical",
+   "of the chip controls than most people in AI safety, he wrote a week later."
+  ],
+  "high": 3175,
+  "kind": "stackedprints",
+  "sheets": [
+   {
+    "color": "#3b4a5e",
+    "cut": "CUT_cover",
+    "line": true,
+    "marks": [
+     [
+      1875,
+      308,
+      2182,
+      436
+     ],
+     [
+      5,
+      462,
+      2068,
+      590
+     ],
+     [
+      5,
+      616,
+      2079,
+      744
+     ],
+     [
+      264,
+      770,
+      2090,
+      898
+     ],
+     [
+      5,
+      924,
+      611,
+      1052
+     ]
+    ],
+    "more": "On the chip controls on China. “DC” is Washington",
+    "over": "Oliver Habryka, who runs the forum LessWrong, November 2, 2026",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 1.0,
+    "words": "Indeed the chip sanctions are my standard go-to example of how our friends in DC are building policy coalitions under covers that are completely disconnected from a huge fraction of their true beliefs (and they have also just told me they are doing that)."
+   },
+   {
+    "color": "#3b4a5e",
+    "cut": "CUT_wake",
+    "line": false,
+    "marks": [
+     [
+      371,
+      308,
+      2255,
+      436
+     ],
+     [
+      5,
+      462,
+      1071,
+      590
+     ]
+    ],
+    "more": "Some lines before, in the same argument",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 1.0,
+    "words": "if your plan is “me and my coalition just need to get as much lead as possible” then of course you don’t want to wake up the world to what’s happening."
+   }
+  ],
+  "title": [
+   "The man who runs the forum where the AI safety",
+   "world talks says his friends in Washington push",
+   "the chip controls “under covers.” They told him",
+   "so themselves, he says."
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2281,
+    215
+   ],
+   "text": "The man who runs the forum where the AI safety"
+  },
+  {
+   "box": [
+    130,
+    249,
+    2218,
+    340
+   ],
+   "text": "world talks says his friends in Washington push"
+  },
+  {
+   "box": [
+    130,
+    374,
+    2189,
+    465
+   ],
+   "text": "the chip controls “under covers.” They told him"
+  },
+  {
+   "box": [
+    130,
+    499,
+    1168,
+    589
+   ],
+   "text": "so themselves, he says."
+  },
+  {
+   "box": [
+    130,
+    2993,
+    2362,
+    3060
+   ],
+   "text": "of the chip controls than most people in AI safety, he wrote a week later."
+  },
+  {
+   "box": [
+    130,
+    2900,
+    2859,
+    2967
+   ],
+   "text": "they’re honest about why they want the chip controls. Habryka himself is more skeptical"
+  },
+  {
+   "box": [
+    130,
+    2806,
+    2775,
+    2874
+   ],
+   "text": "Habryka gives no names. The writer Scott Alexander, whom he’s answering, says that"
+  },
+  {
+   "box": [
+    130,
+    691,
+    2030,
+    750
+   ],
+   "text": "Oliver Habryka, who runs the forum LessWrong, November 2, 2026"
+  },
+  {
+   "box": [
+    130,
+    763,
+    1219,
+    811
+   ],
+   "text": "On the chip controls on China. “DC” is Washington"
+  },
+  {
+   "box": [
+    130,
+    1981,
+    1016,
+    2029
+   ],
+   "text": "Some lines before, in the same argument"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    653,
+    2870,
+    659
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    825,
+    2870,
+    1933
+   ],
+   "name": "the print CUT_cover"
+  },
+  {
+   "box": [
+    130,
+    2043,
+    2870,
+    2689
+   ],
+   "name": "the print CUT_wake"
+  }
+ ],
+ "size": 1
+}
