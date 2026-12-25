@@ -1,0 +1,52 @@
+{
+ "card": {
+  "title": [
+   "A House committee voted 43 to 0 to find out if our chip",
+   "controls on China even work. Eight months later the",
+   "House voted 331 to 0 for more of them."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The amendment had critical minerals in it, too, and the vote doesn't say which half they",
+   "didn't want. The report still has to say what each control did to China's own chip",
+   "industry. Stanton, a Democrat from Arizona, says that his bill should make the controls",
+   "stronger. The report is due 360 days after the bill is law."
+  ]
+ },
+ "picture": {
+  "kind": "votesonscale",
+  "table": "the_votes",
+  "tables": [
+   "the_votes"
+  ],
+  "high": 2900,
+  "title_size": 100,
+  "over": "The words that were voted down, in Greg Stanton's amendment:",
+  "votes": [
+   {
+    "about": "amendment #75",
+    "passed": false,
+    "what": "Voted down: to ask if they helped China build its chips",
+    "when": "April 22, 2026, a House committee, on one amendment"
+   },
+   {
+    "about": "H.R. 8287",
+    "passed": true,
+    "what": "Passed: a report on whether the controls work",
+    "when": "April 22, the same committee, the next vote"
+   },
+   {
+    "about": "S. 6088",
+    "passed": true,
+    "what": "Passed: more chip controls, and the report",
+    "when": "December 21, the House, both in one bill"
+   }
+  ],
+  "print": [
+   "CUT_words",
+   0.92,
+   0
+  ]
+ }
+}

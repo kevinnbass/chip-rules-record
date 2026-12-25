@@ -1,0 +1,346 @@
+{
+ "card": {
+  "foot": [
+   "The amendment had critical minerals in it, too, and the vote doesn’t say which half they",
+   "didn’t want. The report still has to say what each control did to China’s own chip",
+   "industry. Stanton, a Democrat from Arizona, says that his bill should make the controls",
+   "stronger. The report is due 360 days after the bill is law."
+  ],
+  "high": 2900,
+  "kind": "votesonscale",
+  "most": 331,
+  "over": "The words that were voted down, in Greg Stanton’s amendment:",
+  "print": {
+   "cut": "CUT_words",
+   "marks": [
+    [
+     522,
+     0,
+     1408,
+     111
+    ],
+    [
+     5,
+     137,
+     2709,
+     248
+    ],
+    [
+     5,
+     274,
+     1758,
+     385
+    ]
+   ],
+   "paper": [
+    255,
+    255,
+    255
+   ],
+   "size": 0.92,
+   "words": "‘‘including any unintended ef- fects such as contributing to the development of the PRC indigenous semiconductor industry,’’"
+  },
+  "title": [
+   "A House committee voted 43 to 0 to find out if our chip",
+   "controls on China even work. Eight months later the",
+   "House voted 331 to 0 for more of them."
+  ],
+  "title_size": 100,
+  "under": "",
+  "votes": [
+   {
+    "no": 25,
+    "number": "25 to 19",
+    "passed": false,
+    "what": "Voted down: to ask if they helped China build its chips",
+    "when": "April 22, 2026, a House committee, on one amendment",
+    "yes": 19
+   },
+   {
+    "no": 0,
+    "number": "43 to 0",
+    "passed": true,
+    "what": "Passed: a report on whether the controls work",
+    "when": "April 22, the same committee, the next vote",
+    "yes": 43
+   },
+   {
+    "no": 0,
+    "number": "331 to 0",
+    "passed": true,
+    "what": "Passed: more chip controls, and the report",
+    "when": "December 21, the House, both in one bill",
+    "yes": 331
+   }
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2644,
+    221
+   ],
+   "text": "A House committee voted 43 to 0 to find out if our chip"
+  },
+  {
+   "box": [
+    130,
+    255,
+    2497,
+    350
+   ],
+   "text": "controls on China even work. Eight months later the"
+  },
+  {
+   "box": [
+    130,
+    384,
+    1914,
+    460
+   ],
+   "text": "House voted 331 to 0 for more of them."
+  },
+  {
+   "box": [
+    130,
+    2717,
+    1846,
+    2785
+   ],
+   "text": "stronger. The report is due 360 days after the bill is law."
+  },
+  {
+   "box": [
+    130,
+    2623,
+    2793,
+    2691
+   ],
+   "text": "industry. Stanton, a Democrat from Arizona, says that his bill should make the controls"
+  },
+  {
+   "box": [
+    130,
+    2529,
+    2595,
+    2597
+   ],
+   "text": "didn’t want. The report still has to say what each control did to China’s own chip"
+  },
+  {
+   "box": [
+    130,
+    2436,
+    2827,
+    2503
+   ],
+   "text": "The amendment had critical minerals in it, too, and the vote doesn’t say which half they"
+  },
+  {
+   "box": [
+    130,
+    578,
+    1064,
+    755
+   ],
+   "text": "25 to 19"
+  },
+  {
+   "box": [
+    1130,
+    600,
+    2758,
+    662
+   ],
+   "text": "Voted down: to ask if they helped China build its chips"
+  },
+  {
+   "box": [
+    1130,
+    688,
+    2471,
+    742
+   ],
+   "text": "April 22, 2026, a House committee, on one amendment"
+  },
+  {
+   "box": [
+    520,
+    821,
+    847,
+    874
+   ],
+   "text": "19 yes, 25 no"
+  },
+  {
+   "box": [
+    130,
+    934,
+    1684,
+    988
+   ],
+   "text": "The words that were voted down, in Greg Stanton’s amendment:"
+  },
+  {
+   "box": [
+    130,
+    1548,
+    913,
+    1719
+   ],
+   "text": "43 to 0"
+  },
+  {
+   "box": [
+    1130,
+    1568,
+    2528,
+    1630
+   ],
+   "text": "Passed: a report on whether the controls work"
+  },
+  {
+   "box": [
+    1130,
+    1656,
+    2183,
+    1710
+   ],
+   "text": "April 22, the same committee, the next vote"
+  },
+  {
+   "box": [
+    512,
+    1789,
+    824,
+    1842
+   ],
+   "text": "43 yes, 0 no"
+  },
+  {
+   "box": [
+    130,
+    1970,
+    1064,
+    2141
+   ],
+   "text": "331 to 0"
+  },
+  {
+   "box": [
+    1130,
+    1990,
+    2411,
+    2052
+   ],
+   "text": "Passed: more chip controls, and the report"
+  },
+  {
+   "box": [
+    1130,
+    2078,
+    2105,
+    2128
+   ],
+   "text": "December 21, the House, both in one bill"
+  },
+  {
+   "box": [
+    160,
+    2211,
+    492,
+    2264
+   ],
+   "text": "331 yes, 0 no"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    524,
+    2870,
+    530
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    792,
+    283,
+    892
+   ],
+   "holds": [
+    "19 yes, 25 no"
+   ],
+   "name": "the yes 1"
+  },
+  {
+   "box": [
+    287,
+    792,
+    490,
+    892
+   ],
+   "holds": [
+    "25 no, 25 no"
+   ],
+   "name": "the no 1"
+  },
+  {
+   "box": [
+    130,
+    1004,
+    2870,
+    1438
+   ],
+   "name": "the print CUT_words"
+  },
+  {
+   "box": [
+    130,
+    1492,
+    2870,
+    1498
+   ],
+   "name": "the line 2"
+  },
+  {
+   "box": [
+    130,
+    1760,
+    482,
+    1860
+   ],
+   "holds": [
+    "43 yes, 0 no"
+   ],
+   "name": "the yes 2"
+  },
+  {
+   "box": [
+    130,
+    1914,
+    2870,
+    1920
+   ],
+   "name": "the line 3"
+  },
+  {
+   "box": [
+    130,
+    2182,
+    2866,
+    2282
+   ],
+   "holds": [
+    "331 yes, 0 no"
+   ],
+   "name": "the yes 3"
+  }
+ ],
+ "size": 1
+}

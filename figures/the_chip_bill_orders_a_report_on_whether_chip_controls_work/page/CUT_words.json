@@ -1,0 +1,81 @@
+{
+ "sha256": "42eeb1ebcb9df13ae90917ab06065212a3209bedb8070f80d268c07a03cbdae1",
+ "box": null,
+ "document": "Greg Stanton's amendment #75 to H.R. 8287, April 22, 2026, page 1",
+ "words": "‘‘including any unintended ef- fects such as contributing to the development of the PRC indigenous semiconductor industry,’’",
+ "marked_words": "any unintended ef- fects such as contributing to the development of the PRC indigenous semiconductor industry,’’",
+ "marks": [
+  [
+   522,
+   0,
+   1408,
+   111
+  ],
+  [
+   5,
+   137,
+   2709,
+   248
+  ],
+  [
+   5,
+   274,
+   1758,
+   385
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1413,
+   111
+  ],
+  [
+   0,
+   137,
+   2714,
+   248
+  ],
+  [
+   0,
+   274,
+   1763,
+   385
+  ]
+ ],
+ "row_words": [
+  "‘‘including any unintended ef-",
+  "fects such as contributing to the development of the PRC",
+  "indigenous semiconductor industry,’’"
+ ],
+ "places": [
+  [
+   1368,
+   31,
+   2781,
+   142
+  ],
+  [
+   66,
+   239,
+   2780,
+   350
+  ],
+  [
+   66,
+   447,
+   1829,
+   558
+  ]
+ ],
+ "address": "http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-119-8287-S001211-Amdt-75.pdf",
+ "page_sha256": "685e6218cb3b4bbcb7eaf22c1dff20d678bfab0c66def84116ff40ae85dd3adb",
+ "how": "three lines of the PDF page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T13:47:18Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
