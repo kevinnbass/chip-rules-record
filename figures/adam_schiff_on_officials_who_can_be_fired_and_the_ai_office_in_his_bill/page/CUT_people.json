@@ -1,0 +1,56 @@
+{
+ "sha256": "34670bb1b6e64dd25f23c315e6928874b1fa7904cff32fd5d1aa267f8612bc84",
+ "box": null,
+ "document": "S. 5856, MONITOR Act, as introduced on December 3, 2026",
+ "words": "discharge, demote, suspend, threaten, harass,",
+ "marked_words": "discharge, demote,",
+ "marks": [
+  [
+   5,
+   0,
+   1149,
+   112
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1717,
+   112
+  ],
+  [
+   0,
+   138,
+   1090,
+   250
+  ]
+ ],
+ "row_words": [
+  "discharge, demote, suspend,",
+  "threaten, harass,"
+ ],
+ "places": [
+  [
+   2742,
+   44,
+   4459,
+   156
+  ],
+  [
+   551,
+   164,
+   1641,
+   276
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s5856is/html/BILLS-119s5856is.htm",
+ "page_sha256": "56d54fc08e16314ee6503d07ed6df9522f36cf5801c87ef8ed78ceef9aca38d5",
+ "how": "the words of the saved page as a browser shows them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:13:31Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,558 @@
+{
+ "card": {
+  "asked": "Who’s protected from being fired in his bill?",
+  "foot": [
+   "The letter was about a commission with several members. Schiff calls the monitors",
+   "independent, not the Director. A no is only about severe harm, it has to be in writing,",
+   "and a company can go to court. Other laws may still protect the Director a little. By",
+   "December 14 the bill hadn’t been voted on."
+  ],
+  "high": 2810,
+  "kind": "emptyrow",
+  "papers": [
+   [
+    "March 20, 2025, a letter he signed",
+    "In the words of the Supreme Court of 1935"
+   ],
+   [
+    "December 3, 2026, his own bill",
+    "The MONITOR Act, on its new AI office"
+   ]
+  ],
+  "prints": [
+   {
+    "cut": "CUT_letter",
+    "last": [
+     0,
+     462,
+     893,
+     590
+    ],
+    "marks": [
+     [
+      1849,
+      154,
+      2213,
+      282
+     ],
+     [
+      5,
+      308,
+      952,
+      436
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.57,
+    "tail": false,
+    "words": "one who holds his office only during the pleasure of another cannot be depended upon to maintain an attitude of independence."
+   },
+   {
+    "cut": "CUT_head",
+    "last": [
+     0,
+     137,
+     1842,
+     248
+    ],
+    "marks": [
+     [
+      5,
+      137,
+      1837,
+      248
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.66,
+    "tail": false,
+    "words": "headed by a Director appointed by the Secretary of Commerce."
+   },
+   {
+    "cut": "CUT_monitors",
+    "last": [
+     0,
+     0,
+     2343,
+     112
+    ],
+    "marks": [
+     [
+      5,
+      0,
+      2338,
+      112
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.55,
+    "tail": false,
+    "words": "without the approval of the Director."
+   },
+   {
+    "cut": "CUT_people",
+    "last": [
+     0,
+     138,
+     1090,
+     250
+    ],
+    "marks": [
+     [
+      5,
+      0,
+      1149,
+      112
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.55,
+    "tail": true,
+    "words": "discharge, demote, suspend, threaten, harass,"
+   }
+  ],
+  "rows": [
+   {
+    "line": "A company may not terminate them",
+    "mark": "Yes",
+    "who": [
+     "The monitors",
+     "in the companies"
+    ]
+   },
+   {
+    "line": "For that a company may not",
+    "mark": "Yes",
+    "who": [
+     "The company’s people",
+     "who talk to them"
+    ]
+   },
+   {
+    "line": "How often these words stand in the whole bill",
+    "mark": "Nothing",
+    "who": [
+     "The Director"
+    ]
+   }
+  ],
+  "title": [
+   "In Adam Schiff’s AI bill a company can’t just fire the",
+   "monitors that check it. For the Director, who says yes",
+   "or no to the biggest new AI models, there’s nothing like that."
+  ],
+  "title_size": 96,
+  "under": "",
+  "zeros": [
+   "removal",
+   "tenure",
+   "advice and consent",
+   "President"
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2371,
+    217
+   ],
+   "text": "In Adam Schiff’s AI bill a company can’t just fire the"
+  },
+  {
+   "box": [
+    130,
+    251,
+    2457,
+    342
+   ],
+   "text": "monitors that check it. For the Director, who says yes"
+  },
+  {
+   "box": [
+    130,
+    376,
+    2752,
+    467
+   ],
+   "text": "or no to the biggest new AI models, there’s nothing like that."
+  },
+  {
+   "box": [
+    130,
+    2642,
+    1459,
+    2695
+   ],
+   "text": "December 14 the bill hadn’t been voted on."
+  },
+  {
+   "box": [
+    130,
+    2548,
+    2684,
+    2616
+   ],
+   "text": "and a company can go to court. Other laws may still protect the Director a little. By"
+  },
+  {
+   "box": [
+    130,
+    2455,
+    2725,
+    2522
+   ],
+   "text": "independent, not the Director. A no is only about severe harm, it has to be in writing,"
+  },
+  {
+   "box": [
+    130,
+    2375,
+    2696,
+    2429
+   ],
+   "text": "The letter was about a commission with several members. Schiff calls the monitors"
+  },
+  {
+   "box": [
+    130,
+    567,
+    1094,
+    626
+   ],
+   "text": "March 20, 2025, a letter he signed"
+  },
+  {
+   "box": [
+    130,
+    641,
+    1053,
+    689
+   ],
+   "text": "In the words of the Supreme Court of 1935"
+  },
+  {
+   "box": [
+    1520,
+    567,
+    2388,
+    622
+   ],
+   "text": "December 3, 2026, his own bill"
+  },
+  {
+   "box": [
+    1520,
+    641,
+    2361,
+    686
+   ],
+   "text": "The MONITOR Act, on its new AI office"
+  },
+  {
+   "box": [
+    128,
+    1188,
+    2301,
+    1293
+   ],
+   "text": "Who’s protected from being fired in his bill?"
+  },
+  {
+   "box": [
+    972,
+    1349,
+    1165,
+    1436
+   ],
+   "text": "Yes"
+  },
+  {
+   "box": [
+    130,
+    1333,
+    510,
+    1380
+   ],
+   "text": "The monitors"
+  },
+  {
+   "box": [
+    130,
+    1409,
+    618,
+    1468
+   ],
+   "text": "in the companies"
+  },
+  {
+   "box": [
+    1250,
+    1312,
+    2026,
+    1359
+   ],
+   "text": "A company may not terminate them"
+  },
+  {
+   "box": [
+    972,
+    1611,
+    1165,
+    1698
+   ],
+   "text": "Yes"
+  },
+  {
+   "box": [
+    130,
+    1595,
+    772,
+    1654
+   ],
+   "text": "The company’s people"
+  },
+  {
+   "box": [
+    130,
+    1671,
+    607,
+    1718
+   ],
+   "text": "who talk to them"
+  },
+  {
+   "box": [
+    1250,
+    1536,
+    1858,
+    1583
+   ],
+   "text": "For that a company may not"
+  },
+  {
+   "box": [
+    1910,
+    1711,
+    1970,
+    1754
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    190,
+    1907,
+    999,
+    2007
+   ],
+   "text": "The Director"
+  },
+  {
+   "box": [
+    190,
+    2062,
+    701,
+    2189
+   ],
+   "text": "Nothing"
+  },
+  {
+   "box": [
+    1250,
+    1876,
+    2230,
+    1914
+   ],
+   "text": "How often these words stand in the whole bill"
+  },
+  {
+   "box": [
+    1250,
+    1951,
+    1387,
+    2106
+   ],
+   "text": "0"
+  },
+  {
+   "box": [
+    1250,
+    2145,
+    1450,
+    2186
+   ],
+   "text": "removal"
+  },
+  {
+   "box": [
+    1580,
+    1951,
+    1717,
+    2106
+   ],
+   "text": "0"
+  },
+  {
+   "box": [
+    1580,
+    2149,
+    1743,
+    2186
+   ],
+   "text": "tenure"
+  },
+  {
+   "box": [
+    1873,
+    1951,
+    2010,
+    2106
+   ],
+   "text": "0"
+  },
+  {
+   "box": [
+    1873,
+    2145,
+    2359,
+    2186
+   ],
+   "text": "advice and consent"
+  },
+  {
+   "box": [
+    2489,
+    1951,
+    2626,
+    2106
+   ],
+   "text": "0"
+  },
+  {
+   "box": [
+    2489,
+    2145,
+    2729,
+    2186
+   ],
+   "text": "President"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    531,
+    2870,
+    537
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    705,
+    1480,
+    1097
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_letter"
+  },
+  {
+   "box": [
+    1520,
+    705,
+    2870,
+    1097
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_head"
+  },
+  {
+   "box": [
+    130,
+    1145,
+    2870,
+    1151
+   ],
+   "name": "the line 2"
+  },
+  {
+   "box": [
+    930,
+    1305,
+    1210,
+    1489
+   ],
+   "name": "the yes 1",
+   "under": true
+  },
+  {
+   "box": [
+    1250,
+    1371,
+    2870,
+    1489
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_monitors"
+  },
+  {
+   "box": [
+    930,
+    1529,
+    1210,
+    1789
+   ],
+   "name": "the yes 2",
+   "under": true
+  },
+  {
+   "box": [
+    1250,
+    1595,
+    2870,
+    1789
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_people"
+  },
+  {
+   "box": [
+    130,
+    1829,
+    2870,
+    2249
+   ],
+   "name": "the empty row",
+   "under": true
+  }
+ ],
+ "size": 1
+}

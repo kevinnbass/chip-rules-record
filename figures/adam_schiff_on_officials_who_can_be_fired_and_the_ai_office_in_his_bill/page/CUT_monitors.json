@@ -1,0 +1,43 @@
+{
+ "sha256": "74c1ecd1f735c20555832f7ba27c03368fbb4692a80dba424e558f5c2551e72d",
+ "box": null,
+ "document": "S. 5856, MONITOR Act, as introduced on December 3, 2026",
+ "words": "without the approval of the Director.",
+ "marked_words": "without the approval of the Director.",
+ "marks": [
+  [
+   5,
+   0,
+   2338,
+   112
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2343,
+   112
+  ]
+ ],
+ "row_words": [
+  "without the approval of the Director."
+ ],
+ "places": [
+  [
+   1490,
+   43,
+   3833,
+   155
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s5856is/html/BILLS-119s5856is.htm",
+ "page_sha256": "56d54fc08e16314ee6503d07ed6df9522f36cf5801c87ef8ed78ceef9aca38d5",
+ "how": "the words of the saved page as a browser shows them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:13:23Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

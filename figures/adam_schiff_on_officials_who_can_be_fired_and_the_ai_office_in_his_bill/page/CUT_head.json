@@ -1,0 +1,56 @@
+{
+ "sha256": "8e79c3daf4084deeff9098a919c6dd810e8a130c3b16bbe6a01d150c4f7b039a",
+ "box": null,
+ "document": "S. 5856, MONITOR Act, as introduced on December 3, 2026",
+ "words": "headed by a Director appointed by the Secretary of Commerce.",
+ "marked_words": "by the Secretary of Commerce.",
+ "marks": [
+  [
+   5,
+   137,
+   1837,
+   248
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1905,
+   111
+  ],
+  [
+   0,
+   137,
+   1842,
+   248
+  ]
+ ],
+ "row_words": [
+  "headed by a Director appointed",
+  "by the Secretary of Commerce."
+ ],
+ "places": [
+  [
+   2617,
+   44,
+   4522,
+   155
+  ],
+  [
+   551,
+   164,
+   2393,
+   275
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s5856is/html/BILLS-119s5856is.htm",
+ "page_sha256": "56d54fc08e16314ee6503d07ed6df9522f36cf5801c87ef8ed78ceef9aca38d5",
+ "how": "the words of the saved page as a browser shows them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:13:23Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

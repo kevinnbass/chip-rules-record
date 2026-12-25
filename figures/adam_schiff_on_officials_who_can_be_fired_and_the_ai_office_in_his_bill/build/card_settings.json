@@ -1,0 +1,94 @@
+{
+ "card": {
+  "title": [
+   "In Adam Schiff's AI bill a company can't just fire the",
+   "monitors that check it. For the Director, who says yes",
+   "or no to the biggest new AI models, there's nothing like that."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The letter was about a commission with several members. Schiff calls the monitors",
+   "independent, not the Director. A no is only about severe harm, it has to be in writing,",
+   "and a company can go to court. Other laws may still protect the Director a little. By",
+   "December 14 the bill hadn't been voted on."
+  ]
+ },
+ "picture": {
+  "kind": "emptyrow",
+  "table": "who_is_protected",
+  "counted": "words_in_the_bill",
+  "tables": [
+   "who_is_protected",
+   "words_in_the_bill"
+  ],
+  "high": 2810,
+  "title_size": 96,
+  "papers": [
+   [
+    "March 20, 2025, a letter he signed",
+    "In the words of the Supreme Court of 1935"
+   ],
+   [
+    "December 3, 2026, his own bill",
+    "The MONITOR Act, on its new AI office"
+   ]
+  ],
+  "asked": "Who's protected from being fired in his bill?",
+  "held": [
+   "The monitors in the companies",
+   "The companies' own people who talk to the monitors",
+   "The Director"
+  ],
+  "rows": [
+   {
+    "who": [
+     "The monitors",
+     "in the companies"
+    ],
+    "mark": "Yes",
+    "line": "A company may not terminate them"
+   },
+   {
+    "who": [
+     "The company's people",
+     "who talk to them"
+    ],
+    "mark": "Yes",
+    "line": "For that a company may not"
+   },
+   {
+    "who": [
+     "The Director"
+    ],
+    "mark": "Nothing",
+    "line": "How often these words stand in the whole bill"
+   }
+  ],
+  "tail": "CUT_people",
+  "zeros": [
+   "removal",
+   "tenure",
+   "advice and consent",
+   "President"
+  ],
+  "prints": [
+   [
+    "CUT_letter",
+    0.57
+   ],
+   [
+    "CUT_head",
+    0.66
+   ],
+   [
+    "CUT_monitors",
+    0.55
+   ],
+   [
+    "CUT_people",
+    0.55
+   ]
+  ]
+ }
+}

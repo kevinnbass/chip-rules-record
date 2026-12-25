@@ -1,0 +1,88 @@
+{
+ "sha256": "683e6b0bace0c45e83c7343520b7f3a8e7bbd8df0966e67e0883cc0d4b413c52",
+ "box": null,
+ "document": "Adam Schiff, release of March 20, 2025 with the letter to President Trump on the FTC",
+ "words": "one who holds his office only during the pleasure of another cannot be depended upon to maintain an attitude of independence.",
+ "marked_words": "cannot be depended upon",
+ "marks": [
+  [
+   1849,
+   154,
+   2213,
+   282
+  ],
+  [
+   5,
+   308,
+   952,
+   436
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1263,
+   128
+  ],
+  [
+   0,
+   154,
+   2218,
+   282
+  ],
+  [
+   0,
+   308,
+   2159,
+   436
+  ],
+  [
+   0,
+   462,
+   893,
+   590
+  ]
+ ],
+ "row_words": [
+  "one who holds his office",
+  "only during the pleasure of another cannot",
+  "be depended upon to maintain an attitude",
+  "of independence."
+ ],
+ "places": [
+  [
+   971,
+   47,
+   2234,
+   175
+  ],
+  [
+   50,
+   191,
+   2268,
+   319
+  ],
+  [
+   50,
+   335,
+   2209,
+   463
+  ],
+  [
+   50,
+   479,
+   943,
+   607
+  ]
+ ],
+ "address": "https://www.schiff.senate.gov/news/press-releases/news-sens-schiff-padilla-join-sens-klobuchar-durbin-cantwell-colleagues-to-call-on-president-trump-to-reverse-the-illegal-firing-of-ftc-commissioners/",
+ "page_sha256": "e4d9d646ad902fd685ea4f278eff79bbc4a7190a0b78c7f87323ae4496b3e209",
+ "how": "the words of the saved page as a browser shows them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:14:45Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
