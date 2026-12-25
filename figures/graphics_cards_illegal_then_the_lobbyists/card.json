@@ -97,7 +97,7 @@
      }
     ],
     "day": "Then the money",
-    "head": "$3,159,000 to two groups that lobby Congress"
+    "head": "$3,159,000 to two groups that lobbied Congress"
    },
    {
     "address": "https://www.lesswrong.com/posts/J7Ju6t6QCpgbnYx4D/please-donate-to-caip-post-1-of-7-on-ai-governance",
@@ -165,7 +165,7 @@
    },
    {
     "day": "December 21, 2026",
-    "head": "Congress passes that act, inside the chip bill"
+    "head": "Congress passes a version of that act, inside the chip bill"
    }
   ],
   "title": [
@@ -274,10 +274,10 @@
    "box": [
     742,
     1212,
-    2067,
+    2121,
     1282
    ],
-   "text": "$3,159,000 to two groups that lobby Congress"
+   "text": "$3,159,000 to two groups that lobbied Congress"
   },
   {
    "box": [
@@ -517,10 +517,10 @@
    "box": [
     837,
     2760,
-    2104,
+    2450,
     2823
    ],
-   "text": "Congress passes that act, inside the chip bill"
+   "text": "Congress passes a version of that act, inside the chip bill"
   }
  ],
  "marks": [

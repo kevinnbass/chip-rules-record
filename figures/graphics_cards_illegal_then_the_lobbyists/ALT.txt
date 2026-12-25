@@ -1,10 +1,10 @@
 Illegal graphics cards and a pause button for AI
 From Jaan Tallinn, who led Anthropic’s first funding round, and from a group that got Tallinn’s money
 November 13, 2023. Tallinn on a podcast, on what governments could do: “You can also say that producing graphics cards above a certain capability level is now illegal,”
-Then the money. $3,159,000 to two groups that lobby Congress November 17, 2023, Center for AI Policy, $250,000; April 18, 2024, Center for AI Safety Action Fund, $720,000; April 24, 2024, Center for AI Safety Action Fund, $1,000,000; June 5, 2024, Center for AI Policy, $10,000; June 5, 2024, Center for AI Safety Action Fund, $400,000; November 15, 2024, Center for AI Policy, $278,000; November 15, 2024, Center for AI Safety Action Fund, $501,000.
+Then the money. $3,159,000 to two groups that lobbied Congress November 17, 2023, Center for AI Policy, $250,000; April 18, 2024, Center for AI Safety Action Fund, $720,000; April 24, 2024, Center for AI Safety Action Fund, $1,000,000; June 5, 2024, Center for AI Policy, $10,000; June 5, 2024, Center for AI Safety Action Fund, $400,000; November 15, 2024, Center for AI Policy, $278,000; November 15, 2024, Center for AI Safety Action Fund, $501,000.
 May 7, 2025. the director of the Center for AI Policy, on its model law: “creates a greater ability for the government to press the ‘off switch’ or a ‘pause button’”
 May 15, 2025. the same group, eight days later: “The Center for AI Policy supports the Chip Security Act. Tracking the location of advanced AI chips is good policy,”
-December 21, 2026. Congress passes that act, inside the chip bill
+December 21, 2026. Congress passes a version of that act, inside the chip bill
 The group wasn’t asking for a pause. The first of its two passages is about its own model law, the second about
 the Chip Security Act. That act is about smuggling and outlaws no graphics card. It came after the money, and
 Tallinn’s list gives the money as general support, one payment as an unconditional gift.

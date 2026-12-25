@@ -268,11 +268,13 @@ The words are from the plan itself, AI 2040: Plan A of July 2026, and from the t
 
 Folder: [figures/a_chip_that_needs_a_message_from_china/](figures/a_chip_that_needs_a_message_from_china/) · [LIMITS](figures/a_chip_that_needs_a_message_from_china/LIMITS.md)
 
-### The man who led Anthropic's first funding round said that governments could make powerful graphics cards illegal, then gave $3,159,000 to two groups that lobby Congress
+### The man who led Anthropic's first funding round said that governments could make powerful graphics cards illegal, then gave $3,159,000 to two groups that lobbied Congress
 
-![A line of time from November 2023 to May 2025: Jaan Tallinn's words on illegal graphics cards, seven payments of $3,159,000 to two groups that lobby Congress, and the pause button of one of the two](figures/graphics_cards_illegal_then_the_lobbyists/CARD.png)
+![A line of time from November 2023 to May 2025: Jaan Tallinn's words on illegal graphics cards, seven payments of $3,159,000 to two groups that lobbied Congress, and the pause button of one of the two](figures/graphics_cards_illegal_then_the_lobbyists/CARD.png)
 
-The words are from the show's own printed transcript, the payments from Tallinn's own list of donations. One of the two groups wrote a model law of its own: everybody who buys, sells or moves one of the strongest AI chips reports it on a government website, in an emergency a president who could "physically seize AI laboratories with guards", and grants for research into chips that are "easier to remotely monitor or remotely disable". It never became law. The group's director wrote that such a law helps the government to press a "pause button" on AI, and both groups came out for the Chip Security Act, which is part of the chip bill now. The bill itself is about smuggling to China, and it has no kill switch and no ban on graphics cards.
+The words are from the show's own printed transcript, the payments from Tallinn's own list of donations. One of the two groups wrote a model law of its own: everybody who buys, sells or moves one of the strongest AI chips reports it on a government website, in an emergency a president who could "physically seize AI laboratories with guards", and grants for research into chips that are "easier to remotely monitor or remotely disable". It never became law. The group's director wrote that such a law helps the government to press a "pause button" on AI, and both groups came out for the Chip Security Act, and a version of it is part of the chip bill now. The bill itself is about smuggling to China, and it has no kill switch and no ban on graphics cards.
+
+Corrected on Dec. 25, 2026: a version of the act is in the chip bill, not the act itself.
 
 Folder: [figures/graphics_cards_illegal_then_the_lobbyists/](figures/graphics_cards_illegal_then_the_lobbyists/) · [LIMITS](figures/graphics_cards_illegal_then_the_lobbyists/LIMITS.md)
 
