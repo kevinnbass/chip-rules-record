@@ -1,0 +1,69 @@
+{
+ "sha256": "1d1d1945d12ebfb4fafa4f6467c05b19489dd5552441307828b498eb3d753ede",
+ "box": null,
+ "document": "Andy Jassy on the All-In podcast, December 16, 2026, a transcript made by a machine",
+ "words": "we will be making a huge mistake as a country if we fall prey to legislating out open models.",
+ "marked_words": "a huge mistake",
+ "marks": [
+  [
+   987,
+   0,
+   1770,
+   128
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1914,
+   128
+  ],
+  [
+   0,
+   154,
+   2152,
+   282
+  ],
+  [
+   0,
+   308,
+   709,
+   436
+  ]
+ ],
+ "row_words": [
+  "we will be making a huge mistake as",
+  "a country if we fall prey to legislating out",
+  "open models."
+ ],
+ "places": [
+  [
+   302,
+   46,
+   2216,
+   174
+  ],
+  [
+   50,
+   190,
+   2202,
+   318
+  ],
+  [
+   50,
+   334,
+   759,
+   462
+  ]
+ ],
+ "address": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/andy-jassy-amazon-s-ai-buildout-1t-aws-open-source-nyc-vs-amazon-the-data-center-fight",
+ "page_sha256": "ae8a4ed1b749f9fbea76c788bd26a0f597d40c08ceecfcfe5fc576ac072425c9",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T13:50:49Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,9 @@
+Amazon owns 14.6 percent of Anthropic. Its CEO says that it’s “very dangerous” to have all the power over AI in just a couple of companies.
+What Amazon owns of Anthropic, by the prospectus of November 18, 2026 14.6%, 23.6% if all its notes were turned into shares.
+Is it dangerous? Andy Jassy, Amazon’s CEO. All-In podcast, December 16, 2026: Having all that power invested in just a couple of companies is very dangerous.
+Who should check new models? Andy Jassy, Amazon’s CEO: [...] I don’t think we’re going to want governments doing it [...] Dario Amodei, Anthropic’s CEO, July 27, 2026: All sufficiently capable models, open and closed, should go through mandatory safety testing.
+Ban open models? Andy Jassy, Amazon’s CEO: [...] we will be making a huge mistake as a country if we fall prey to legislating out open models. Dario Amodei, Anthropic’s CEO, July 27, 2026: Anthropic has never advocated for a ban on open-weights models.
+Jassy wants new models checked, too, but by the industry and not by governments.
+Amodei is against a ban on open models, and Jassy says that he believes him. Small
+models would be exempt by the proposals that Amodei praises. Amazon sells an open
+model of its own. Jassy’s words are from a machine’s transcript.

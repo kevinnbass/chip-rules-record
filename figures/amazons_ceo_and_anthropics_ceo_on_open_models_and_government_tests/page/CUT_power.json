@@ -1,0 +1,56 @@
+{
+ "sha256": "52a0ae5b73296bc04c85aef8ddb3dd29f423e85b1648f25952328bb822473d9f",
+ "box": null,
+ "document": "Andy Jassy on the All-In podcast, December 16, 2026, a transcript made by a machine",
+ "words": "Having all that power invested in just a couple of companies is very dangerous.",
+ "marked_words": "is very dangerous.",
+ "marks": [
+  [
+   1185,
+   154,
+   2136,
+   282
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1946,
+   128
+  ],
+  [
+   0,
+   154,
+   2141,
+   282
+  ]
+ ],
+ "row_words": [
+  "Having all that power invested in just",
+  "a couple of companies is very dangerous."
+ ],
+ "places": [
+  [
+   398,
+   46,
+   2344,
+   174
+  ],
+  [
+   50,
+   190,
+   2191,
+   318
+  ]
+ ],
+ "address": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/andy-jassy-amazon-s-ai-buildout-1t-aws-open-source-nyc-vs-amazon-the-data-center-fight",
+ "page_sha256": "ae8a4ed1b749f9fbea76c788bd26a0f597d40c08ceecfcfe5fc576ac072425c9",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T13:50:43Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

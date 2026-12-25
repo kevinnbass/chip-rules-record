@@ -1,0 +1,62 @@
+{
+ "sha256": "b2d5163a57fac52a03534d6e5e8641588fc3db44be024a4cd5bb7c7ce489b97e",
+ "box": null,
+ "document": "Andy Jassy on the All-In podcast, December 16, 2026, a transcript made by a machine",
+ "words": "I don't think we're going to want governments doing it",
+ "marked_words": "I don't think we're going to want governments doing it",
+ "marks": [
+  [
+   5,
+   0,
+   1269,
+   127
+  ],
+  [
+   5,
+   153,
+   1521,
+   280
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1274,
+   127
+  ],
+  [
+   0,
+   153,
+   1526,
+   280
+  ]
+ ],
+ "row_words": [
+  "I don't think we're going",
+  "to want governments doing it"
+ ],
+ "places": [
+  [
+   906,
+   47,
+   2180,
+   174
+  ],
+  [
+   50,
+   191,
+   1576,
+   318
+  ]
+ ],
+ "address": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/andy-jassy-amazon-s-ai-buildout-1t-aws-open-source-nyc-vs-amazon-the-data-center-fight",
+ "page_sha256": "ae8a4ed1b749f9fbea76c788bd26a0f597d40c08ceecfcfe5fc576ac072425c9",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T13:50:43Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

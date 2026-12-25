@@ -1,0 +1,518 @@
+{
+ "card": {
+  "foot": [
+   "Jassy wants new models checked, too, but by the industry and not by governments.",
+   "Amodei is against a ban on open models, and Jassy says that he believes him. Small",
+   "models would be exempt by the proposals that Amodei praises. Amazon sells an open",
+   "model of its own. Jassy’s words are from a machine’s transcript."
+  ],
+  "high": 3036,
+  "kind": "ownerandchief",
+  "labels": [
+   "14.6%",
+   "23.6% if all its notes were turned into shares"
+  ],
+  "over": "What Amazon owns of Anthropic, by the prospectus of November 18, 2026",
+  "prints": [
+   {
+    "base": 100,
+    "cut": "CUT_power",
+    "first": 0,
+    "last": [
+     0,
+     154,
+     2141,
+     282
+    ],
+    "marks": [
+     [
+      1185,
+      154,
+      2136,
+      282
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 1.0,
+    "tail": 0,
+    "words": "Having all that power invested in just a couple of companies is very dangerous."
+   },
+   {
+    "base": 100,
+    "cut": "CUT_check",
+    "first": 1,
+    "last": [
+     0,
+     153,
+     1526,
+     280
+    ],
+    "marks": [
+     [
+      5,
+      0,
+      1269,
+      127
+     ],
+     [
+      5,
+      153,
+      1521,
+      280
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.7,
+    "tail": 1,
+    "words": "I don’t think we’re going to want governments doing it"
+   },
+   {
+    "base": 100,
+    "cut": "CUT_tests",
+    "first": 0,
+    "last": [
+     0,
+     310,
+     421,
+     439
+    ],
+    "marks": [
+     [
+      1429,
+      155,
+      2401,
+      284
+     ],
+     [
+      5,
+      310,
+      416,
+      439
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.525,
+    "tail": 0,
+    "words": "All sufficiently capable models, open and closed, should go through mandatory safety testing."
+   },
+   {
+    "base": 100,
+    "cut": "CUT_mistake",
+    "first": 1,
+    "last": [
+     0,
+     308,
+     709,
+     436
+    ],
+    "marks": [
+     [
+      987,
+      0,
+      1770,
+      128
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.55,
+    "tail": 0,
+    "words": "we will be making a huge mistake as a country if we fall prey to legislating out open models."
+   },
+   {
+    "base": 100,
+    "cut": "CUT_ban",
+    "first": 0,
+    "last": [
+     0,
+     155,
+     1598,
+     284
+    ],
+    "marks": [
+     [
+      597,
+      0,
+      2009,
+      129
+     ],
+     [
+      5,
+      155,
+      395,
+      284
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.62,
+    "tail": 0,
+    "words": "Anthropic has never advocated for a ban on open-weights models."
+   }
+  ],
+  "questions": [
+   "Is it dangerous?",
+   "Who should check new models?",
+   "Ban open models?"
+  ],
+  "shares": [
+   14.6,
+   23.6
+  ],
+  "title": [
+   "Amazon owns 14.6 percent of Anthropic. Its CEO says that",
+   "it’s “very dangerous” to have all the power over AI",
+   "in just a couple of companies."
+  ],
+  "title_size": 96,
+  "under": "",
+  "who": [
+   [
+    "Andy Jassy, Amazon’s CEO",
+    "All-In podcast, December 16, 2026"
+   ],
+   [
+    "Dario Amodei, Anthropic’s CEO",
+    "July 27, 2026"
+   ]
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2690,
+    217
+   ],
+   "text": "Amazon owns 14.6 percent of Anthropic. Its CEO says that"
+  },
+  {
+   "box": [
+    130,
+    251,
+    2312,
+    342
+   ],
+   "text": "it’s “very dangerous” to have all the power over AI"
+  },
+  {
+   "box": [
+    130,
+    376,
+    1435,
+    467
+   ],
+   "text": "in just a couple of companies."
+  },
+  {
+   "box": [
+    130,
+    2854,
+    2098,
+    2921
+   ],
+   "text": "model of its own. Jassy’s words are from a machine’s transcript."
+  },
+  {
+   "box": [
+    130,
+    2761,
+    2801,
+    2828
+   ],
+   "text": "models would be exempt by the proposals that Amodei praises. Amazon sells an open"
+  },
+  {
+   "box": [
+    130,
+    2667,
+    2746,
+    2735
+   ],
+   "text": "Amodei is against a ban on open models, and Jassy says that he believes him. Small"
+  },
+  {
+   "box": [
+    130,
+    2574,
+    2741,
+    2641
+   ],
+   "text": "Jassy wants new models checked, too, but by the industry and not by governments."
+  },
+  {
+   "box": [
+    130,
+    567,
+    2254,
+    626
+   ],
+   "text": "What Amazon owns of Anthropic, by the prospectus of November 18, 2026"
+  },
+  {
+   "box": [
+    164,
+    678,
+    456,
+    750
+   ],
+   "text": "14.6%"
+  },
+  {
+   "box": [
+    811,
+    694,
+    1876,
+    738
+   ],
+   "text": "23.6% if all its notes were turned into shares"
+  },
+  {
+   "box": [
+    130,
+    872,
+    849,
+    966
+   ],
+   "text": "Is it dangerous?"
+  },
+  {
+   "box": [
+    130,
+    983,
+    804,
+    1034
+   ],
+   "text": "Andy Jassy, Amazon’s CEO"
+  },
+  {
+   "box": [
+    2119,
+    985,
+    2870,
+    1033
+   ],
+   "text": "All-In podcast, December 16, 2026"
+  },
+  {
+   "box": [
+    128,
+    1477,
+    1580,
+    1552
+   ],
+   "text": "Who should check new models?"
+  },
+  {
+   "box": [
+    130,
+    1589,
+    804,
+    1640
+   ],
+   "text": "Andy Jassy, Amazon’s CEO"
+  },
+  {
+   "box": [
+    1520,
+    1589,
+    2289,
+    1640
+   ],
+   "text": "Dario Amodei, Anthropic’s CEO"
+  },
+  {
+   "box": [
+    2580,
+    1591,
+    2870,
+    1639
+   ],
+   "text": "July 27, 2026"
+  },
+  {
+   "box": [
+    178,
+    1719,
+    238,
+    1762
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    1368,
+    1826,
+    1428,
+    1869
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    2032,
+    959,
+    2125
+   ],
+   "text": "Ban open models?"
+  },
+  {
+   "box": [
+    178,
+    2186,
+    238,
+    2229
+   ],
+   "text": "[...]"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    531,
+    2870,
+    537
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    647,
+    2870,
+    787
+   ],
+   "name": "the whole",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    647,
+    530,
+    787
+   ],
+   "name": "the share",
+   "under": true
+  },
+  {
+   "box": [
+    530,
+    647,
+    777,
+    787
+   ],
+   "name": "the share with notes",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    831,
+    2870,
+    837
+   ],
+   "name": "the line 2"
+  },
+  {
+   "box": [
+    130,
+    1047,
+    2870,
+    1393
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_power"
+  },
+  {
+   "box": [
+    130,
+    1437,
+    2870,
+    1443
+   ],
+   "name": "the line 3"
+  },
+  {
+   "box": [
+    130,
+    1653,
+    1480,
+    1947
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_check"
+  },
+  {
+   "box": [
+    1520,
+    1653,
+    2870,
+    1947
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_tests"
+  },
+  {
+   "box": [
+    130,
+    1991,
+    2870,
+    1997
+   ],
+   "name": "the line 4"
+  },
+  {
+   "box": [
+    130,
+    2135,
+    1480,
+    2439
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_mistake"
+  },
+  {
+   "box": [
+    1520,
+    2135,
+    2870,
+    2439
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_ban"
+  }
+ ],
+ "size": 1
+}

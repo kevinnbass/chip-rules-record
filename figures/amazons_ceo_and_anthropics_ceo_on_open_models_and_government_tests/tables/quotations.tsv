@@ -1,0 +1,21 @@
+id	source_id	who	page	words
+Q1	S1	Andy Jassy	-	Having all that power invested in just a couple of companies is very dangerous.
+Q2	S1	Andy Jassy	-	It's dangerous in every imaginable way. It's dangerous from a security perspective, from a control perspective, from an affordability perspective, from a decision-making perspective, from a pace of innovation perspective.
+Q3	S1	Andy Jassy	-	We will not like a world where there's really just two or three players in that space.
+Q4	S1	Andy Jassy	-	I think it would be a very significant mistake to get rid of or to legislate out open-weights models.
+Q5	S1	Andy Jassy	-	And we will be making a huge mistake as a country if we fall prey to legislating out open models.
+Q6	S1	Andy Jassy	-	I think he would tell you that he actually believes there should be open-weights models. I don't actually believe that he thinks there shouldn't be.
+Q7	S1	Andy Jassy	-	And I really believe the industry needs to stop talking about it and do something about it.
+Q8	S1	Andy Jassy	-	Needs to get together and do something about it because I don't think we're going to want governments doing it because the industry is going to know more about where the real risks are.
+Q9	S1	Andy Jassy	-	we need a way for there to be a small group of people that can vet those models.
+Q10	S1	Andy Jassy	-	They can find some of the escapes from the guardrails before those models are out in the open.
+Q11	S2	Dario Amodei	-	Anthropic has never advocated for a ban on open-weights models.
+Q12	S2	Dario Amodei	-	Open-weights models that don't have dangerous capabilities are a public good
+Q13	S2	Dario Amodei	-	All sufficiently capable models, open and closed, should go through mandatory safety testing.
+Q14	S2	Dario Amodei	-	while exempting less capable models, such as those from startups and academia, entirely
+Q15	S2	Dario Amodei	-	We should instead focus on keeping powerful chips out of authoritarian hands, stopping industrial-scale distillation, and requiring safety testing of all sufficiently capable models, open and closed.
+Q16	S2	Dario Amodei	-	I have been heartened both that the Trump administration has moved in this direction in recent months, and by recent industry proposals
+Q17	S3	Anthropic	22	if the Amazon Notes (as defined below) were converted in full without giving effect to the ownership cap
+Q18	S3	Anthropic	22	representing 34.4% and 31.5% of our outstanding Class N common stock, respectively, and 14.6% and 13.4% of our outstanding capital stock, respectively.
+Q19	S3	Anthropic	21	Shares of our Class N common stock have no voting rights, except as otherwise required by law.
+Q20	S3	Anthropic	22	Amazon would hold 3,484,128,662 shares of our Class N common stock, representing 48.5% of our outstanding Class N common stock and 23.6% of our outstanding capital stock.

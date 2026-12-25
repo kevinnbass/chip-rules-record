@@ -1,0 +1,62 @@
+{
+ "sha256": "88a902ae4e9503b8d33b1be976b0cd993b1b8545908f56de9c2238add105c4fa",
+ "box": null,
+ "document": "Dario Amodei, Our position on open-weights models, July 27, 2026",
+ "words": "Anthropic has never advocated for a ban on open-weights models.",
+ "marked_words": "has never advocated for a ban on",
+ "marks": [
+  [
+   597,
+   0,
+   2009,
+   129
+  ],
+  [
+   5,
+   155,
+   395,
+   284
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2014,
+   129
+  ],
+  [
+   0,
+   155,
+   1598,
+   284
+  ]
+ ],
+ "row_words": [
+  "Anthropic has never advocated for a",
+  "ban on open-weights models."
+ ],
+ "places": [
+  [
+   50,
+   52,
+   2064,
+   181
+  ],
+  [
+   50,
+   196,
+   1648,
+   325
+  ]
+ ],
+ "address": "https://www.anthropic.com/news/position-open-weights-models",
+ "page_sha256": "eb3776b3f5a0caaf2e577e880d11aa4f716f1d04ed3e82c32a08fab50c65fb71",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T13:51:00Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

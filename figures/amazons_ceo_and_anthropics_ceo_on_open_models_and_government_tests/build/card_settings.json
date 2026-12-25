@@ -1,0 +1,93 @@
+{
+ "card": {
+  "title": [
+   "Amazon owns 14.6 percent of Anthropic. Its CEO says that",
+   "it's \"very dangerous\" to have all the power over AI",
+   "in just a couple of companies."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Jassy wants new models checked, too, but by the industry and not by governments.",
+   "Amodei is against a ban on open models, and Jassy says that he believes him. Small",
+   "models would be exempt by the proposals that Amodei praises. Amazon sells an open",
+   "model of its own. Jassy's words are from a machine's transcript."
+  ]
+ },
+ "picture": {
+  "kind": "ownerandchief",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3036,
+  "title_size": 96,
+  "over": "What Amazon owns of Anthropic, by the prospectus of November 18, 2026",
+  "shares": [
+   [
+    14.6,
+    "Q18"
+   ],
+   [
+    23.6,
+    "Q20"
+   ]
+  ],
+  "labels": [
+   "14.6%",
+   "23.6% if all its notes were turned into shares"
+  ],
+  "who": [
+   [
+    "Andy Jassy, Amazon's CEO",
+    "All-In podcast, December 16, 2026"
+   ],
+   [
+    "Dario Amodei, Anthropic's CEO",
+    "July 27, 2026"
+   ]
+  ],
+  "questions": [
+   "Is it dangerous?",
+   "Who should check new models?",
+   "Ban open models?"
+  ],
+  "prints": [
+   [
+    "CUT_power",
+    1.0,
+    0,
+    0,
+    100
+   ],
+   [
+    "CUT_check",
+    0.7,
+    1,
+    1,
+    100
+   ],
+   [
+    "CUT_tests",
+    0.525,
+    0,
+    0,
+    100
+   ],
+   [
+    "CUT_mistake",
+    0.55,
+    1,
+    0,
+    100
+   ],
+   [
+    "CUT_ban",
+    0.62,
+    0,
+    0,
+    100
+   ]
+  ]
+ }
+}
