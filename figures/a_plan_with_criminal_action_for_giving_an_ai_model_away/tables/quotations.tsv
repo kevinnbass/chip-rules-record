@@ -1,0 +1,18 @@
+id	source_id	who	page	words
+Q1	S1	A Narrow Path	1	Andrea Miotti, Tolga Bilge, Dave Kasten, James Newport
+Q2	S2	ControlAI	-	Andrea Miotti is the founder and CEO of ControlAI
+Q3	S1	A Narrow Path	37	Compliance requirement: developers must not 'Open Source' or publicly release any part of the code or model weights. This licensing regime seeks to drive and incentivize a safety-driven approach to model development.
+Q4	S1	A Narrow Path	38	Releasing a model's code publicly for viewing, adaptation, or use undermines this as it would enable the model to be significantly altered by unregulated actors post-hoc.
+Q5	S1	A Narrow Path	38	Therefore, any new model or application that is captured by the licensing regime must not be open sourced.
+Q6	S1	A Narrow Path	38	Instead, external entities will be able to get meaningful access via API, which developers will be required to keep while the model meets the relevant threshold for frontier models.
+Q7	S1	A Narrow Path	38	Failure to comply with this should result in severe penalties, including but not limited to: the model being instantly shut down and the developer having their license removed, fines for the developer, and criminal action taken against those involved in releasing the model publicly and found to be using the code in any other application.
+Q8	S1	A Narrow Path	34	A breach in the licensing requirements would need to face significant civil, and potentially criminal, action given the severity of the risks that it could pose.
+Q9	S1	A Narrow Path	34	prosecute members of the organization or company involved in breach of regulations;
+Q10	S1	A Narrow Path	32	All AI developers seeking to train frontier AI models above the compute thresholds of 10^25 FLOP must apply for a TL and have their application approved prior to training the proposed model.
+Q11	S1	A Narrow Path	42	would not require licenses to operate and develop these products and services.
+Q12	S1	A Narrow Path	53	In this system, AI models would only be permitted to be trained within certain compute limits, and with restrictions on the computing power of data centers used to train them.
+Q13	S3	ControlAI, 3(a)(2)(C)	4	own, deploy, transfer, or provide runaway machine intelligence
+Q14	S4	Meta	1	was pre-trained using 3.8 × 10^25 FLOPs, almost 50× more than the largest version of Llama 2.
+Q15	S5	Meta	-	True to our commitment to open source, starting today, we're making these models available to the community for download
+Q16	S6	the White House	7	Encourage Open-Source and Open-Weight AI
+Q17	S6	the White House	7	While the decision of whether and how to release an open or closed model is fundamentally up to the developer, the Federal government should create a supportive environment for open models.

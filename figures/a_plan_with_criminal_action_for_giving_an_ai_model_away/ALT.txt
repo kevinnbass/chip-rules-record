@@ -1,0 +1,9 @@
+There’s a plan from the AI safety world under which people could be prosecuted for giving a big AI model away for free.
+From this many computing steps on, an AI needs a license, and nobody may give it away: The plan’s line.
+Meta’s biggest Llama 3.1, which anybody could download from July 2024 on: 3.8 times the line.
+The ban, on page 37 of the PDF: Compliance requirement: developers must not ‘Open Source’ or publicly release any part of the code or model weights.
+What should happen if somebody does it anyway, on page 38: Failure to comply with this should result in severe penalties, including but not limited to: the model being instantly shut down and the developer having their license removed, fines for the developer, and criminal action taken against those involved in releasing the model publicly and found to be using the code in any other application.
+It’s called A Narrow Path, it’s from April 2025, and it’s no law. One of its four authors is
+Andrea Miotti, the head of ControlAI. The rule is for new models, and small ones could
+still be given away. The sentence on page 38 can be read in two ways, that’s why we
+say “could.” ControlAI’s own draft law for Congress doesn’t mention open models.

@@ -1,0 +1,4 @@
+words_on_page_54	limit
+No more than 10^23 FLOP can be used for training (unless a license is received)	10^23
+National developers with a license can train up to this limit	10^25
+Only GUARD can train models up to this limit	10^27

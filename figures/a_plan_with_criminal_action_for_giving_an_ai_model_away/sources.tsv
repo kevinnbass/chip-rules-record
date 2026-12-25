@@ -1,0 +1,7 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	A Narrow Path, April 2025, 83 pages	https://pdf.narrowpath.co/A_Narrow_Path.pdf	narrow_path.pdf	2026-12-25	45acb01ef9fbdf1af500f3adce10b87c57589c8754922c79f73da7bbb07be022
+S2	ControlAI, About	https://controlai.org/about	controlai_about.html	2026-12-25	967e97df7209c3b342b81f317df276e4c08b88dc541b7adecce244d9cbae6c64
+S3	ControlAI, discussion draft of the Runaway Machine Intelligence Prohibition Act of 2026, last updated October 30, 2026, 24 pages	https://drafts.controlai.org/bill.pdf	controlai_bill.pdf	2026-12-25	ad9949a9025bb141610fcc902aabed12928428c32143ec38fbaff7a2c1829721
+S4	Meta, The Llama 3 Herd of Models, 2024	https://arxiv.org/pdf/2407.21783	llama3.pdf	2026-12-25	481f1599468f95a07d05e97fafe55bbe786dc1624c6f881bcb4c7d14c933d083
+S5	Meta, Introducing Llama 3.1, July 23, 2024	https://ai.meta.com/blog/meta-llama-3-1/	llama31_blog.html	2026-12-25	0d934ac905f721d51f66b4b5530566764a130edecbc15e35050cc527d5fd0377
+S6	The White House, America's AI Action Plan, July 2025	https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf	ai_action_plan.pdf	2026-12-25	91d56ab3ddefe43f395bde31e1c3923fb37f47091275aaf2a0d7da500ff547f4

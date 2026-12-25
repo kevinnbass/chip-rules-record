@@ -1,0 +1,61 @@
+{
+ "card": {
+  "title": [
+   "There's a plan from the AI safety world under which people could",
+   "be prosecuted for giving a big AI model away for free."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "It's called A Narrow Path, it's from April 2025, and it's no law. One of its four authors is",
+   "Andrea Miotti, the head of ControlAI. The rule is for new models, and small ones could",
+   "still be given away. The sentence on page 38 can be read in two ways, that's why we",
+   "say \"could.\" ControlAI's own draft law for Congress doesn't mention open models."
+  ]
+ },
+ "picture": {
+  "kind": "barprints",
+  "table": "how_big_is_big",
+  "tables": [
+   "how_big_is_big"
+  ],
+  "name": "what",
+  "number": "times_the_line",
+  "not_drawn": [
+   "The line for a license, in the treaty stage"
+  ],
+  "high": 2473,
+  "title_size": 92,
+  "span": 1440,
+  "bars": [
+   {
+    "row": "The line for a license, in the first stage",
+    "over": "From this many computing steps on, an AI needs a license, and nobody may give it away",
+    "says": "The plan's line",
+    "fill": "#a29c8e"
+   },
+   {
+    "row": "Meta's biggest Llama 3.1, July 2024",
+    "over": "Meta's biggest Llama 3.1, which anybody could download from July 2024 on",
+    "says": "3.8 times the line",
+    "fill": "#3b4a5e"
+   }
+  ],
+  "prints": [
+   [
+    {
+     "over": "The ban, on page 37 of the PDF",
+     "cut": "CUT_ban",
+     "wide": 2560
+    }
+   ],
+   [
+    {
+     "over": "What should happen if somebody does it anyway, on page 38",
+     "cut": "CUT_crime",
+     "wide": 2560
+    }
+   ]
+  ]
+ }
+}

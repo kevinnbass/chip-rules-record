@@ -1,0 +1,62 @@
+{
+ "sha256": "9d61dcac6f820f23d7fac9f58e26de222596b744ed02b70a97d1e67336f5e3f0",
+ "box": null,
+ "document": "A Narrow Path, April 2025, page 37 of the PDF",
+ "words": "Compliance requirement: developers must not ‘Open Source’ or publicly release any part of the code or model weights.",
+ "marked_words": "must not ‘Open Source’ or publicly release any part of the code or model weights.",
+ "marks": [
+  [
+   1681,
+   0,
+   3268,
+   97
+  ],
+  [
+   5,
+   123,
+   2066,
+   220
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3273,
+   97
+  ],
+  [
+   0,
+   123,
+   2071,
+   220
+  ]
+ ],
+ "row_words": [
+  "Compliance requirement: developers must not ‘Open Source’ or publicly",
+  "release any part of the code or model weights."
+ ],
+ "places": [
+  [
+   210,
+   52,
+   3483,
+   149
+  ],
+  [
+   210,
+   175,
+   2281,
+   272
+  ]
+ ],
+ "address": "https://pdf.narrowpath.co/A_Narrow_Path.pdf",
+ "page_sha256": "45acb01ef9fbdf1af500f3adce10b87c57589c8754922c79f73da7bbb07be022",
+ "how": "as pdftoppm draws page 37 of the saved PDF, one whole sentence, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T09:46:43Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

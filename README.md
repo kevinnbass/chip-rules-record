@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### A plan from the AI safety world has "criminal action" in it for giving a big AI model away for free. One of its four authors is the head of ControlAI
+
+![The title says, There's a plan from the AI safety world under which people could be prosecuted for giving a big AI model away for free. Below it are two bars for computing steps. The short one is the plan's line, from which on an AI needs a license and nobody may give it away. The long one is Meta's biggest Llama 3.1, which anybody could download from July 2024 on, 3.8 times the line. Under them are two prints from A Narrow Path with yellow marks, page 37 with "must not 'Open Source' or publicly release any part of the code or model weights" and page 38 with "criminal action taken against those involved in releasing the model publicly and found to be using the code in any other application". The small print says that it's from April 2025 and no law, that the rule is for new models, and that small ones could still be given away](figures/a_plan_with_criminal_action_for_giving_an_ai_model_away/CARD.png)
+
+Pages 32 to 54 of A Narrow Path on open models: what counts as a big model, what may not be released, what happens to those who do it anyway, and what changes in the next stage. Next to it stand the size of Llama 3.1 in Meta's own paper and the sentence on open models in the AI Action Plan of July 2025.
+
+Folder: [figures/a_plan_with_criminal_action_for_giving_an_ai_model_away/](figures/a_plan_with_criminal_action_for_giving_an_ai_model_away/) · [LIMITS](figures/a_plan_with_criminal_action_for_giving_an_ai_model_away/LIMITS.md)
+
 ### As it's written, a bill in Congress would shut down the main supercomputer that's used to check America's nuclear weapons. It counts as an AI data center, because it draws more than 20 megawatts and is cooled with liquid
 
 ![The title says, As it's written, a bill in Congress would shut down the main supercomputer that's used to check America's nuclear weapons. Two bars on one scale. The bill's line for an "AI data center" with liquid cooling is more than 20 megawatts. El Capitan, the supercomputer at Livermore, cooled with liquid, needs about 30 megawatts at its peak. Below them are four prints with yellow marks: two sentences of the lab, on the nuclear stockpile and on the 30 megawatts, one of the two ways to be an AI data center in the bill, and the order to "cease, or order its lessee to cease, operations" not later than 30 days after it becomes law. The small print says that this is our reading of the bill, that the bill doesn't name the machine, and that it ends with this Congress on January 3](figures/a_bill_on_data_centers_and_the_computer_that_checks_nuclear_weapons/CARD.png)

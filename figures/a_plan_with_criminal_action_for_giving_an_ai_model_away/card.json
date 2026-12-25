@@ -1,0 +1,242 @@
+{
+ "card": {
+  "bars": [
+   {
+    "fill": "#a29c8e",
+    "n": 1,
+    "over": "From this many computing steps on, an AI needs a license, and nobody may give it away",
+    "says": "The plan’s line"
+   },
+   {
+    "fill": "#3b4a5e",
+    "n": 3.8,
+    "over": "Meta’s biggest Llama 3.1, which anybody could download from July 2024 on",
+    "says": "3.8 times the line"
+   }
+  ],
+  "foot": [
+   "It’s called A Narrow Path, it’s from April 2025, and it’s no law. One of its four authors is",
+   "Andrea Miotti, the head of ControlAI. The rule is for new models, and small ones could",
+   "still be given away. The sentence on page 38 can be read in two ways, that’s why we",
+   "say “could.” ControlAI’s own draft law for Congress doesn’t mention open models."
+  ],
+  "high": 2473,
+  "kind": "barprints",
+  "prints": [
+   [
+    {
+     "cut": "CUT_ban",
+     "marks": [
+      [
+       1681,
+       0,
+       3268,
+       97
+      ],
+      [
+       5,
+       123,
+       2066,
+       220
+      ]
+     ],
+     "over": "The ban, on page 37 of the PDF",
+     "paper": [
+      255,
+      255,
+      255
+     ],
+     "wide": 2560,
+     "words": "Compliance requirement: developers must not ‘Open Source’ or publicly release any part of the code or model weights."
+    }
+   ],
+   [
+    {
+     "cut": "CUT_crime",
+     "marks": [
+      [
+       221,
+       366,
+       3264,
+       462
+      ],
+      [
+       5,
+       488,
+       2685,
+       584
+      ]
+     ],
+     "over": "What should happen if somebody does it anyway, on page 38",
+     "paper": [
+      255,
+      255,
+      255
+     ],
+     "wide": 2560,
+     "words": "Failure to comply with this should result in severe penalties, including but not limited to: the model being instantly shut down and the developer having their license removed, fines for the developer, and criminal action taken against those involved in releasing the model publicly and found to be using the code in any other application."
+    }
+   ]
+  ],
+  "span": 1440,
+  "title": [
+   "There’s a plan from the AI safety world under which people could",
+   "be prosecuted for giving a big AI model away for free."
+  ],
+  "title_size": 92,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2862,
+    213
+   ],
+   "text": "There’s a plan from the AI safety world under which people could"
+  },
+  {
+   "box": [
+    130,
+    247,
+    2378,
+    336
+   ],
+   "text": "be prosecuted for giving a big AI model away for free."
+  },
+  {
+   "box": [
+    130,
+    2290,
+    2649,
+    2358
+   ],
+   "text": "say “could.” ControlAI’s own draft law for Congress doesn’t mention open models."
+  },
+  {
+   "box": [
+    130,
+    2196,
+    2758,
+    2264
+   ],
+   "text": "still be given away. The sentence on page 38 can be read in two ways, that’s why we"
+  },
+  {
+   "box": [
+    130,
+    2107,
+    2792,
+    2170
+   ],
+   "text": "Andrea Miotti, the head of ControlAI. The rule is for new models, and small ones could"
+  },
+  {
+   "box": [
+    130,
+    2013,
+    2769,
+    2081
+   ],
+   "text": "It’s called A Narrow Path, it’s from April 2025, and it’s no law. One of its four authors is"
+  },
+  {
+   "box": [
+    130,
+    404,
+    2627,
+    463
+   ],
+   "text": "From this many computing steps on, an AI needs a license, and nobody may give it away"
+  },
+  {
+   "box": [
+    545,
+    502,
+    1359,
+    618
+   ],
+   "text": "The plan’s line"
+  },
+  {
+   "box": [
+    130,
+    690,
+    2285,
+    749
+   ],
+   "text": "Meta’s biggest Llama 3.1, which anybody could download from July 2024 on"
+  },
+  {
+   "box": [
+    1606,
+    790,
+    2577,
+    880
+   ],
+   "text": "3.8 times the line"
+  },
+  {
+   "box": [
+    130,
+    987,
+    958,
+    1042
+   ],
+   "text": "The ban, on page 37 of the PDF"
+  },
+  {
+   "box": [
+    130,
+    1323,
+    1757,
+    1378
+   ],
+   "text": "What should happen if somebody does it anyway, on page 38"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    478,
+    509,
+    628
+   ],
+   "n": 1,
+   "name": "bar 1"
+  },
+  {
+   "box": [
+    130,
+    764,
+    1570,
+    914
+   ],
+   "n": 3.8,
+   "name": "bar 2"
+  },
+  {
+   "box": [
+    130,
+    1056,
+    2870,
+    1276
+   ],
+   "holds": [],
+   "name": "the print CUT_ban"
+  },
+  {
+   "box": [
+    130,
+    1392,
+    2870,
+    1897
+   ],
+   "holds": [],
+   "name": "the print CUT_crime"
+  }
+ ],
+ "size": 1
+}
