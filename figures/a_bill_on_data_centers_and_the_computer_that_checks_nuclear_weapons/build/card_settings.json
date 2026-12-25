@@ -1,0 +1,70 @@
+{
+ "card": {
+  "title": [
+   "As it's written, a bill in Congress would shut down the main",
+   "supercomputer that's used to check America's nuclear weapons."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "That's our reading of the bill, and no court has looked at it. The bill doesn't name the",
+   "machine. Rashida Tlaib is going after Big Tech and the government's plans for huge",
+   "new data centers. The only land it leaves out is land held in trust for Indian tribes and",
+   "their members. It's in committee, and it ends with this Congress on January 3."
+  ]
+ },
+ "picture": {
+  "kind": "barprints",
+  "table": "twenty_and_thirty",
+  "tables": [
+   "twenty_and_thirty"
+  ],
+  "name": "what",
+  "number": "megawatts",
+  "high": 3541,
+  "title_size": 92,
+  "span": 1440,
+  "bars": [
+   {
+    "row": "the bill's line for a data center with liquid cooling",
+    "over": "With liquid cooling, the bill's line for an \"AI data center\"",
+    "says": "More than 20 megawatts",
+    "fill": "#a29c8e"
+   },
+   {
+    "row": "El Capitan at its peak",
+    "over": "El Capitan, the supercomputer at Livermore, cooled with liquid, at its peak",
+    "says": "About 30 megawatts",
+    "fill": "#3b4a5e"
+   }
+  ],
+  "prints": [
+   [
+    {
+     "over": "What the lab says it's for",
+     "cut": "CUT_job",
+     "wide": 1012
+    },
+    {
+     "over": "What the lab says it needs",
+     "cut": "CUT_power",
+     "wide": 1276
+    }
+   ],
+   [
+    {
+     "over": "One of two ways to be an AI data center in the bill",
+     "cut": "CUT_counts",
+     "wide": 2060
+    }
+   ],
+   [
+    {
+     "over": "What the government would have to do on its land",
+     "cut": "CUT_days",
+     "wide": 2571
+    }
+   ]
+  ]
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "sha256": "70f7fdaadc9a836a470913ebc392b562e5103d3f2d6d470462939765656041f0",
+ "box": null,
+ "document": "Lawrence Livermore National Laboratory, Advanced Simulation and Computing, El Capitan",
+ "words": "El Capitan's capabilities help researchers ensure the safety, security, and reliability of the nation’s nuclear stockpile in the absence of underground testing.",
+ "marked_words": "nuclear stockpile",
+ "marks": [
+  [
+   1511,
+   298,
+   1917,
+   421
+  ],
+  [
+   5,
+   447,
+   482,
+   570
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1496,
+   123
+  ],
+  [
+   0,
+   149,
+   2072,
+   272
+  ],
+  [
+   0,
+   298,
+   1922,
+   421
+  ],
+  [
+   0,
+   447,
+   2133,
+   570
+  ],
+  [
+   0,
+   596,
+   409,
+   719
+  ]
+ ],
+ "row_words": [
+  "El Capitan's capabilities help",
+  "researchers ensure the safety, security,",
+  "and reliability of the nation’s nuclear",
+  "stockpile in the absence of underground",
+  "testing."
+ ],
+ "places": [
+  [
+   704,
+   68,
+   2200,
+   191
+  ],
+  [
+   66,
+   228,
+   2138,
+   351
+  ],
+  [
+   66,
+   388,
+   1988,
+   511
+  ],
+  [
+   66,
+   548,
+   2199,
+   671
+  ],
+  [
+   66,
+   708,
+   475,
+   831
+  ]
+ ],
+ "address": "https://asc.llnl.gov/exascale/el-capitan",
+ "page_sha256": "3753c10a61432512a38a62c7eb972ce4e9719930fac3c91ace4a4694c49663b3",
+ "how": "as a browser shows the saved page, one whole sentence, what stands in front of it in its line and the closed phone menu of the page is left out",
+ "seen": "2026-12-25T09:14:37Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

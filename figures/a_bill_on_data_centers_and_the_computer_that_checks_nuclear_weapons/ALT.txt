@@ -1,0 +1,11 @@
+As it’s written, a bill in Congress would shut down the main supercomputer that’s used to check America’s nuclear weapons.
+With liquid cooling, the bill’s line for an “AI data center”: More than 20 megawatts.
+El Capitan, the supercomputer at Livermore, cooled with liquid, at its peak: About 30 megawatts.
+What the lab says it’s for: El Capitan’s capabilities help researchers ensure the safety, security, and reliability of the nation’s nuclear stockpile in the absence of underground testing.
+What the lab says it needs: While it is one of the world’s most energy-efficient supercomputers, El Capitan requires about 30 megawatts (MW) of energy to run at peak—enough power to run a mid-size city.
+One of two ways to be an AI data center in the bill: (ii)(I) have a maximum rated power capacity or total peak power load in excess of 20 megawatts; and (II) are designed or equipped to-- (aa) deliver 20 kilowatts or more of electrical power to a single server rack; or (bb) utilize cooling systems that circulate liquid to individual hardware components or submerge electronic hardware in liquid.
+What the government would have to do on its land: (b) Removal.--Not later than 30 days after the date of the enactment of this Act, each agency described in subsection (a)(2) shall-- (1) cease, or order its lessee to cease, operations or construction of each Artificial Intelligence Data Center and associated infrastructure on Federal land, as applicable;
+That’s our reading of the bill, and no court has looked at it. The bill doesn’t name the
+machine. Rashida Tlaib is going after Big Tech and the government’s plans for huge
+new data centers. The only land it leaves out is land held in trust for Indian tribes and
+their members. It’s in committee, and it ends with this Congress on January 3.

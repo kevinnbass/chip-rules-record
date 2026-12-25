@@ -1,0 +1,88 @@
+{
+ "sha256": "04d79be776ccd23f56042416486b2d04525d37c184e9cf436d693aa22c5a533e",
+ "box": null,
+ "document": "Lawrence Livermore National Laboratory, Advanced Simulation and Computing, El Capitan",
+ "words": "While it is one of the world’s most energy-efficient supercomputers, El Capitan requires about 30 megawatts (MW) of energy to run at peak—enough power to run a mid-size city.",
+ "marked_words": "about 30 megawatts (MW)",
+ "marks": [
+  [
+   1941,
+   149,
+   2421,
+   272
+  ],
+  [
+   5,
+   298,
+   892,
+   421
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2622,
+   123
+  ],
+  [
+   0,
+   149,
+   2426,
+   272
+  ],
+  [
+   0,
+   298,
+   2688,
+   421
+  ],
+  [
+   0,
+   447,
+   1496,
+   570
+  ]
+ ],
+ "row_words": [
+  "While it is one of the world’s most energy-efficient",
+  "supercomputers, El Capitan requires about 30",
+  "megawatts (MW) of energy to run at peak—enough",
+  "power to run a mid-size city."
+ ],
+ "places": [
+  [
+   66,
+   72,
+   2688,
+   195
+  ],
+  [
+   66,
+   232,
+   2492,
+   355
+  ],
+  [
+   66,
+   392,
+   2754,
+   515
+  ],
+  [
+   66,
+   552,
+   1562,
+   675
+  ]
+ ],
+ "address": "https://asc.llnl.gov/exascale/el-capitan",
+ "page_sha256": "3753c10a61432512a38a62c7eb972ce4e9719930fac3c91ace4a4694c49663b3",
+ "how": "as a browser shows the saved page, one whole sentence, the closed phone menu of the page is left out",
+ "seen": "2026-12-25T09:14:38Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

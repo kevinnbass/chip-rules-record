@@ -1,0 +1,338 @@
+{
+ "card": {
+  "bars": [
+   {
+    "fill": "#a29c8e",
+    "n": 20,
+    "over": "With liquid cooling, the bill’s line for an “AI data center”",
+    "says": "More than 20 megawatts"
+   },
+   {
+    "fill": "#3b4a5e",
+    "n": 30,
+    "over": "El Capitan, the supercomputer at Livermore, cooled with liquid, at its peak",
+    "says": "About 30 megawatts"
+   }
+  ],
+  "foot": [
+   "That’s our reading of the bill, and no court has looked at it. The bill doesn’t name the",
+   "machine. Rashida Tlaib is going after Big Tech and the government’s plans for huge",
+   "new data centers. The only land it leaves out is land held in trust for Indian tribes and",
+   "their members. It’s in committee, and it ends with this Congress on January 3."
+  ],
+  "high": 3541,
+  "kind": "barprints",
+  "prints": [
+   [
+    {
+     "cut": "CUT_job",
+     "marks": [
+      [
+       1511,
+       298,
+       1917,
+       421
+      ],
+      [
+       5,
+       447,
+       482,
+       570
+      ]
+     ],
+     "over": "What the lab says it’s for",
+     "paper": [
+      255,
+      255,
+      255
+     ],
+     "wide": 1012,
+     "words": "El Capitan’s capabilities help researchers ensure the safety, security, and reliability of the nation’s nuclear stockpile in the absence of underground testing."
+    },
+    {
+     "cut": "CUT_power",
+     "marks": [
+      [
+       1941,
+       149,
+       2421,
+       272
+      ],
+      [
+       5,
+       298,
+       892,
+       421
+      ]
+     ],
+     "over": "What the lab says it needs",
+     "paper": [
+      255,
+      255,
+      255
+     ],
+     "wide": 1276,
+     "words": "While it is one of the world’s most energy-efficient supercomputers, El Capitan requires about 30 megawatts (MW) of energy to run at peak—enough power to run a mid-size city."
+    }
+   ],
+   [
+    {
+     "cut": "CUT_counts",
+     "marks": [
+      [
+       1382,
+       139,
+       3026,
+       252
+      ],
+      [
+       819,
+       695,
+       2714,
+       808
+      ],
+      [
+       5,
+       834,
+       396,
+       947
+      ]
+     ],
+     "over": "One of two ways to be an AI data center in the bill",
+     "paper": [
+      255,
+      255,
+      255
+     ],
+     "wide": 2060,
+     "words": "(ii)(I) have a maximum rated power capacity or total peak power load in excess of 20 megawatts; and (II) are designed or equipped to-- (aa) deliver 20 kilowatts or more of electrical power to a single server rack; or (bb) utilize cooling systems that circulate liquid to individual hardware components or submerge electronic hardware in liquid."
+    }
+   ],
+   [
+    {
+     "cut": "CUT_days",
+     "marks": [
+      [
+       256,
+       0,
+       2276,
+       113
+      ],
+      [
+       256,
+       417,
+       3215,
+       530
+      ]
+     ],
+     "over": "What the government would have to do on its land",
+     "paper": [
+      255,
+      255,
+      255
+     ],
+     "wide": 2571,
+     "words": "(b) Removal.--Not later than 30 days after the date of the enactment of this Act, each agency described in subsection (a)(2) shall-- (1) cease, or order its lessee to cease, operations or construction of each Artificial Intelligence Data Center and associated infrastructure on Federal land, as applicable;"
+    }
+   ]
+  ],
+  "span": 1440,
+  "title": [
+   "As it’s written, a bill in Congress would shut down the main",
+   "supercomputer that’s used to check America’s nuclear weapons."
+  ],
+  "title_size": 92,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2596,
+    214
+   ],
+   "text": "As it’s written, a bill in Congress would shut down the main"
+  },
+  {
+   "box": [
+    130,
+    248,
+    2862,
+    336
+   ],
+   "text": "supercomputer that’s used to check America’s nuclear weapons."
+  },
+  {
+   "box": [
+    130,
+    3358,
+    2541,
+    3426
+   ],
+   "text": "their members. It’s in committee, and it ends with this Congress on January 3."
+  },
+  {
+   "box": [
+    130,
+    3265,
+    2751,
+    3332
+   ],
+   "text": "new data centers. The only land it leaves out is land held in trust for Indian tribes and"
+  },
+  {
+   "box": [
+    130,
+    3172,
+    2712,
+    3239
+   ],
+   "text": "machine. Rashida Tlaib is going after Big Tech and the government’s plans for huge"
+  },
+  {
+   "box": [
+    130,
+    3079,
+    2725,
+    3146
+   ],
+   "text": "That’s our reading of the bill, and no court has looked at it. The bill doesn’t name the"
+  },
+  {
+   "box": [
+    130,
+    404,
+    1675,
+    463
+   ],
+   "text": "With liquid cooling, the bill’s line for an “AI data center”"
+  },
+  {
+   "box": [
+    1126,
+    504,
+    2547,
+    619
+   ],
+   "text": "More than 20 megawatts"
+  },
+  {
+   "box": [
+    130,
+    690,
+    2222,
+    749
+   ],
+   "text": "El Capitan, the supercomputer at Livermore, cooled with liquid, at its peak"
+  },
+  {
+   "box": [
+    1605,
+    790,
+    2783,
+    905
+   ],
+   "text": "About 30 megawatts"
+  },
+  {
+   "box": [
+    130,
+    987,
+    782,
+    1042
+   ],
+   "text": "What the lab says it’s for"
+  },
+  {
+   "box": [
+    1530,
+    987,
+    2229,
+    1042
+   ],
+   "text": "What the lab says it needs"
+  },
+  {
+   "box": [
+    130,
+    1492,
+    1439,
+    1547
+   ],
+   "text": "One of two ways to be an AI data center in the bill"
+  },
+  {
+   "box": [
+    130,
+    2338,
+    1464,
+    2393
+   ],
+   "text": "What the government would have to do on its land"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    478,
+    1090,
+    628
+   ],
+   "n": 20,
+   "name": "bar 1"
+  },
+  {
+   "box": [
+    130,
+    764,
+    1570,
+    914
+   ],
+   "n": 30,
+   "name": "bar 2"
+  },
+  {
+   "box": [
+    130,
+    1056,
+    1470,
+    1445
+   ],
+   "holds": [],
+   "name": "the print CUT_job"
+  },
+  {
+   "box": [
+    1530,
+    1056,
+    2870,
+    1445
+   ],
+   "holds": [],
+   "name": "the print CUT_power"
+  },
+  {
+   "box": [
+    130,
+    1561,
+    2870,
+    2291
+   ],
+   "holds": [],
+   "name": "the print CUT_counts"
+  },
+  {
+   "box": [
+    130,
+    2407,
+    2870,
+    2962
+   ],
+   "holds": [],
+   "name": "the print CUT_days"
+  }
+ ],
+ "size": 1
+}

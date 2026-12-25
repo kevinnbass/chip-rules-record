@@ -1,0 +1,28 @@
+id	source_id	who	page	words
+Q1	S1	H.R. 9939, section 1	-	No AI Data Centers on Federal Lands Act
+Q2	S1	H.R. 9939, section 2(a)(1)	-	the construction or operation of an Artificial Intelligence Data Center or associated infrastructure on Federal land is prohibited;
+Q3	S1	H.R. 9939, section 2(b)(1)	-	cease, or order its lessee to cease, operations or construction
+Q4	S1	H.R. 9939, section 2(b)(2)	-	begin the removal
+Q5	S1	H.R. 9939, section 2(a)	-	Notwithstanding any other provision of law
+Q6	S1	H.R. 9939, section 2(d)(2)(C)(i)	-	are used for the development or operation of artificial intelligence models at scale
+Q7	S1	H.R. 9939, section 2(d)(4)(B)	-	land held in trust by the United States for the benefit of an Indian Tribe or member of an Indian Tribe.
+Q8	S1	H.R. 9939, section 2(d)(4)(A)	-	all land owned or managed by the United States, including land under the jurisdiction of the Department of Defense
+Q9	S1	H.R. 9939, section 2(d)(2)(C)(ii)(I)	-	have a maximum rated power capacity or total peak power load in excess of 20 megawatts
+Q10	S1	H.R. 9939, section 2(d)(2)(C)(ii)(II)(bb)	-	utilize cooling systems that circulate liquid to individual hardware components
+Q11	S2	Livermore	-	El Capitan's capabilities help researchers ensure the safety, security, and reliability of the nation's nuclear stockpile in the absence of underground testing.
+Q12	S2	Livermore	-	While it is one of the world's most energy-efficient supercomputers, El Capitan requires about 30 megawatts (MW) of energy to run at peak—enough power to run a mid-size city.
+Q13	S2	Livermore	-	Peak power ~35 MW
+Q14	S3	Livermore	1	the flagship supercomputer for NNSA's Advanced Simulation and Computing (ASC) program
+Q15	S4	Livermore	-	the liquid-cooled exascale supercomputer El Capitan
+Q16	S4	Livermore	-	circulating water directly to where heat is generated
+Q17	S5	National Nuclear Security Administration	-	following the end of underground nuclear explosive testing in 1992.
+Q18	S6	Energy Department	-	LLNL consists of two federally owned sites
+Q19	S7	Los Alamos	-	Los Alamos' Venado hosts OpenAI models that enable super intelligence–powered research for Los Alamos, Sandia and Lawrence Livermore national laboratories.
+Q20	S8	Energy Department	9	The U.S. Government has owned the LANL site since 1943
+Q21	S9	Tlaib in the House	-	It would also remove any existing qualifying AI data center and mandate site remediation to protect our health and our environment.
+Q22	S9	Tlaib in the House	-	Our bill would permanently ban large data centers on Federal lands, including military bases.
+Q23	S9	Tlaib in the House	-	Our Congress needs to act quickly because we all know that the Trump administration is selling our land to Big Tech right now.
+Q24	S9	Tlaib in the House	-	We know that the Department of Defense has already requested $30 billion to build hyperscale data centers.
+Q25	S10	release of Tlaib	-	the Department of Energy is pushing AI data centers at as many as 16 federal sites nationally.
+Q26	S11	Energy Department	-	Pantex is the nation's primary site for assembly and disassembly of nuclear weapons
+Q27	S12	the letter	2	we need Congress to move forward H.R. 9939 and protect our federal lands from AI data center expansion.

@@ -1,0 +1,114 @@
+{
+ "sha256": "8db941c7dec2a2172f5d59aa44c8b5c12a49bebab234595a9e72e52b66bca021",
+ "box": null,
+ "document": "H.R. 9939, No AI Data Centers on Federal Lands Act, July 23, 2026, section 2(b)(1)",
+ "words": "(b) Removal.--Not later than 30 days after the date of the enactment of this Act, each agency described in subsection (a)(2) shall-- (1) cease, or order its lessee to cease, operations or construction of each Artificial Intelligence Data Center and associated infrastructure on Federal land, as applicable;",
+ "marked_words": "Removal.--Not later than 30 days cease, or order its lessee to cease, operations",
+ "marks": [
+  [
+   256,
+   0,
+   2276,
+   113
+  ],
+  [
+   256,
+   417,
+   3215,
+   530
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3658,
+   113
+  ],
+  [
+   0,
+   139,
+   4096,
+   252
+  ],
+  [
+   0,
+   278,
+   464,
+   391
+  ],
+  [
+   0,
+   417,
+   3407,
+   530
+  ],
+  [
+   0,
+   556,
+   3783,
+   669
+  ],
+  [
+   0,
+   695,
+   3595,
+   808
+  ]
+ ],
+ "row_words": [
+  "(b) Removal.--Not later than 30 days after the date of the",
+  "enactment of this Act, each agency described in subsection (a)(2)",
+  "shall--",
+  "(1) cease, or order its lessee to cease, operations or",
+  "construction of each Artificial Intelligence Data Center and",
+  "associated infrastructure on Federal land, as applicable;"
+ ],
+ "places": [
+  [
+   300,
+   43,
+   3958,
+   156
+  ],
+  [
+   50,
+   163,
+   4146,
+   276
+  ],
+  [
+   50,
+   283,
+   514,
+   396
+  ],
+  [
+   801,
+   403,
+   4208,
+   516
+  ],
+  [
+   551,
+   523,
+   4334,
+   636
+  ],
+  [
+   551,
+   643,
+   4146,
+   756
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119hr9939ih/html/BILLS-119hr9939ih.htm",
+ "page_sha256": "2137d3bef9ef1ec33f212e1d9c859d85a7b53a2898f486422dacfb392dc927ac",
+ "how": "as a browser shows the saved page, the first of the two points, with the words in front of it",
+ "seen": "2026-12-25T09:17:02Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

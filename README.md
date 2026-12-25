@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### As it's written, a bill in Congress would shut down the main supercomputer that's used to check America's nuclear weapons. It counts as an AI data center, because it draws more than 20 megawatts and is cooled with liquid
+
+![The title says, As it's written, a bill in Congress would shut down the main supercomputer that's used to check America's nuclear weapons. Two bars on one scale. The bill's line for an "AI data center" with liquid cooling is more than 20 megawatts. El Capitan, the supercomputer at Livermore, cooled with liquid, needs about 30 megawatts at its peak. Below them are four prints with yellow marks: two sentences of the lab, on the nuclear stockpile and on the 30 megawatts, one of the two ways to be an AI data center in the bill, and the order to "cease, or order its lessee to cease, operations" not later than 30 days after it becomes law. The small print says that this is our reading of the bill, that the bill doesn't name the machine, and that it ends with this Congress on January 3](figures/a_bill_on_data_centers_and_the_computer_that_checks_nuclear_weapons/CARD.png)
+
+The No AI Data Centers on Federal Lands Act by Rep. Rashida Tlaib, definition by definition, next to the laboratory's own pages on El Capitan: the 20 megawatts, the liquid cooling, the federal land, the 30 days, and the one exception that the bill has. The bill ends with the 119th Congress on January 3, 2027.
+
+Folder: [figures/a_bill_on_data_centers_and_the_computer_that_checks_nuclear_weapons/](figures/a_bill_on_data_centers_and_the_computer_that_checks_nuclear_weapons/) · [LIMITS](figures/a_bill_on_data_centers_and_the_computer_that_checks_nuclear_weapons/LIMITS.md)
+
 ### In 2024 Scott Wiener said that AI companies wouldn't need "any form of permission from the government" under his California bill. In December 2026 he announced a bill with "a stringent compute cap"
 
 ![The title says, In 2024 Scott Wiener said his California bill wouldn't make AI companies ask the government for permission. Now he wants a speed limit for AI. On the left, his California bill of 2024, "No need to ask", and under it a print of Wiener's statement of June 25, 2024 with "any form of permission from the government" marked in yellow. On the right, his plan for Congress of 2026, "A speed limit", and under it two prints of the Punchbowl News story that he posted himself, with "slow this the hell down" and "issue a rule limiting how fast AI capabilities may grow" in yellow. The small print says that those are two bills, that the new one isn't out yet, and that the old one wasn't soft](figures/scott_wiener_in_2024_and_his_cap_on_ai_in_2026/CARD.png)

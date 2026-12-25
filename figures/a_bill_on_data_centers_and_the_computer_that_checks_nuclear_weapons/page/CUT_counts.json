@@ -1,0 +1,146 @@
+{
+ "sha256": "51dae7765f9b65ff820e65e3d77037f220613b7ff9e78b0e65d36c98d0eeaeff",
+ "box": null,
+ "document": "H.R. 9939, No AI Data Centers on Federal Lands Act, July 23, 2026, section 2(d)(2)(C)(ii)",
+ "words": "(ii)(I) have a maximum rated power capacity or total peak power load in excess of 20 megawatts; and (II) are designed or equipped to-- (aa) deliver 20 kilowatts or more of electrical power to a single server rack; or (bb) utilize cooling systems that circulate liquid to individual hardware components or submerge electronic hardware in liquid.",
+ "marked_words": "in excess of 20 megawatts; cooling systems that circulate liquid",
+ "marks": [
+  [
+   1382,
+   139,
+   3026,
+   252
+  ],
+  [
+   819,
+   695,
+   2714,
+   808
+  ],
+  [
+   5,
+   834,
+   396,
+   947
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2906,
+   113
+  ],
+  [
+   0,
+   139,
+   3282,
+   252
+  ],
+  [
+   0,
+   278,
+   2155,
+   391
+  ],
+  [
+   0,
+   417,
+   2280,
+   530
+  ],
+  [
+   0,
+   556,
+   2781,
+   669
+  ],
+  [
+   0,
+   695,
+   2719,
+   808
+  ],
+  [
+   0,
+   834,
+   2718,
+   947
+  ],
+  [
+   0,
+   973,
+   2468,
+   1086
+  ]
+ ],
+ "row_words": [
+  "(ii)(I) have a maximum rated power capacity or",
+  "total peak power load in excess of 20 megawatts; and",
+  "(II) are designed or equipped to--",
+  "(aa) deliver 20 kilowatts or more of",
+  "electrical power to a single server rack; or",
+  "(bb) utilize cooling systems that circulate",
+  "liquid to individual hardware components or",
+  "submerge electronic hardware in liquid."
+ ],
+ "places": [
+  [
+   1302,
+   43,
+   4208,
+   156
+  ],
+  [
+   1052,
+   163,
+   4334,
+   276
+  ],
+  [
+   1302,
+   283,
+   3457,
+   396
+  ],
+  [
+   1803,
+   403,
+   4083,
+   516
+  ],
+  [
+   1553,
+   523,
+   4334,
+   636
+  ],
+  [
+   1803,
+   643,
+   4522,
+   756
+  ],
+  [
+   1553,
+   763,
+   4271,
+   876
+  ],
+  [
+   1553,
+   883,
+   4021,
+   996
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119hr9939ih/html/BILLS-119hr9939ih.htm",
+ "page_sha256": "2137d3bef9ef1ec33f212e1d9c859d85a7b53a2898f486422dacfb392dc927ac",
+ "how": "as a browser shows the saved page, the whole point",
+ "seen": "2026-12-25T09:17:02Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
