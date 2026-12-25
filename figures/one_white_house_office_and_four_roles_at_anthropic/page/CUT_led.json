@@ -1,0 +1,43 @@
+{
+ "sha256": "4bc7cbd10c342e34180b6046066123e7ee930b4f016df6c90fc74c6f7e24d167",
+ "box": null,
+ "document": "Hoover Institution, page on Tarun Chhabra, as saved on December 24, 2026",
+ "words": "Chhabra led the development of US policy on export controls,",
+ "marked_words": "led the development of US policy on export controls,",
+ "marks": [
+  [
+   647,
+   0,
+   4373,
+   147
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4378,
+   147
+  ]
+ ],
+ "row_words": [
+  "Chhabra led the development of US policy on export controls,"
+ ],
+ "places": [
+  [
+   66,
+   101,
+   4444,
+   248
+  ]
+ ],
+ "address": "https://www.hoover.org/profiles/tarun-chhabra",
+ "page_sha256": "be24739a80766da258b79971742349ade7c646007681898bcd7b9d41a627e309",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T12:59:12Z",
+ "paper": [
+  248,
+  248,
+  248
+ ]
+}

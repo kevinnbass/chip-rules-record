@@ -1,0 +1,57 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	Federal Register, October 13, 2022, the rules of the Bureau of Industry and Security on advanced computing	https://www.govinfo.gov/content/pkg/FR-2022-10-13/html/2022-21658.htm	fr_20221013.htm	2026-12-25	c039b96fbfe0b23088edb679b16dd0a0e839300398277d013d3a2ad3926d00ab
+S2	Hoover Institution, page on Tarun Chhabra	https://www.hoover.org/profiles/tarun-chhabra	GC5031.html	2026-12-24	be24739a80766da258b79971742349ade7c646007681898bcd7b9d41a627e309
+S3	Center for Technology & Statecraft, page on Saif Khan	https://techstatecraft.org/saif-khan/	GC5021.html	2026-12-24	cc9963298c81ea95a03e4144aa1f088c8ce71820badbeb302e66027a4ea4b558
+S4	cgci.org, page on its team, changed on December 17, 2026	https://cgci.org/team/	T1556.html	2026-12-24	de363c974706e746325cb3ba3b17e85a14a82b4ac34d33bf0623d5b4cb02cd79
+S5	Yale Law School, event with Benjamin Della Rocca and Nikita Lalwani on October 1, 2026	https://law.yale.edu/yls-today/yale-law-school-events/nsg-event-perspectives-ai-natl-security-yls-alumni-anthropic	T0738.html	2026-12-24	f1625200d36515505e8900b9054c57bb3a6326d8b8c2569164b8d695517bb12c
+S6	Ben Buchanan, written testimony, House, July 21, 2026	https://www.congress.gov/119/meeting/house/119472/witnesses/HHRG-119-IG00-Wstate-BuchananB-20260721.pdf	T0341.pdf	2026-12-24	3026fe817590f446b691b61b304d1441999b2d5835f5827868528d8a128ef751
+S7	Anthropic, "The Long-Term Benefit Trust", as saved on September 16, 2026	https://www.anthropic.com/news/the-long-term-benefit-trust	ltbt_20260916.html	2026-09-16	818f0569c7f948aa6574a0b6ef13421ea16fa6672dc0f2b978740ddbd8d048db
+S8	RAND, commentary by Nikita Lalwani and another author, April 2025	https://www.rand.org/pubs/commentary/2025/04/how-america-can-stay-ahead-of-china-in-the-ai-race.html	GC5007.html	2026-12-24	08813ed12823099442ea790c5b1427df899e82912769526f7f0d6125fe3942ab
+S9	pulse2.com, on a study of Stony Brook University and OpenAI	https://pulse2.com/stony-brook-university-and-openai-study-how-ai-collaboration-changes-human-creativity/	GC5065.html	2026-12-24	a89161e2f6e73168de4c94089b029ed9e2dff97c0e37d0a9729faea336559e24
+S10	Dario Amodei, "We Must Pace the Frontier", September 12, 2026	https://darioamodei.com/post/we-must-pace-the-frontier	pace.html	2026-12-25	346a14ea12a7eedc79251aac8fdfb131f912fe3000607698ab2ca58cdcff48eb
+S11	emergingtech.sais.jhu.edu, on Ben Buchanan	https://emergingtech.sais.jhu.edu/ben-buchanan	T0338.html	2026-12-24	8439da37e275759c15e1a61fb15ab88ce43809b4ae4f10c207b576cfa1185553
+S12	cset.georgetown.edu, on Jason Matheny	https://cset.georgetown.edu/article/jason-matheny-to-serve-biden-white-house-in-national-security-and-tech-roles/	T0332.html	2026-12-24	51f47ca0464aea1674bd49abe1667465cbbdd6dfaa4bb449107dc25f2a443412
+S13	rand.org, on Jason Matheny	https://www.rand.org/about/people/m/matheny_jason.html	GC5022.html	2026-12-24	ba96d589ebbf9d2f19c0eb0aa3109c8e7dae9c61ae85a06b54463bb7bae1c305
+S14	cfr.org, on Chris McGuire	https://www.cfr.org/experts/chris-mcguire	GC5019.html	2026-12-24	02627d65eec9081eec51d0a1aba14ba6fbfa53a737d9bd8f5989f9a455abdce6
+S15	penguinrandomhouse.com, on Tantum Collins	https://www.penguinrandomhouse.com/authors/275448/tantum-collins/	T0179.html	2026-12-24	0108bc8111865d5be77e485dadccb2f71eeaf2bd06932bd6f330bc29152c7af5
+S16	energy.gov, on Helena Fu	https://www.energy.gov/node/4835958	T1095.html	2026-12-24	13523edf79594a1be39b802892a20ecbdc570747298506499f3bed3c45778580
+S17	meritalk.com, on Garrett Berntsen	https://www.meritalk.com/articles/nsc-taps-garrett-berntsen-as-director-for-technology-and-national-security/	T1097.html	2026-12-24	b18cff18da481ebeb1feec4f6322713b2f521fa8d33347334d13b6de82028498
+S18	cdomagazine.tech, on Garrett Berntsen	https://www.cdomagazine.tech/leadership-moves/accenture-federal-services-appoints-garrett-berntsen-as-chief-ai-officer	GC5012.html	2026-12-24	ae7e9c7525fef1345b166d3b49e8695e23ff09c9bf9fc731a519d38e7ebe3130
+S19	scai.gov.sg, on Jeff Alstott	https://www.scai.gov.sg/2025/participants-of-scai-2025/jeff-alstott/	T1101.html	2026-12-24	2214e680c65c8b5e50a43f541420d72243376e9e0666e0f93b10b6d0d7c37c16
+S20	cyber.harvard.edu, on Jeff Alstott	https://cyber.harvard.edu/events/artificial-general-intelligences-five-hard-national-security-problems	GC5023.html	2026-12-24	b4c72e1104f90675daae3c2c83ca5f350c0992007753dae283d198f9e653623e
+S21	china.ucsd.edu, on Michelle Rozo	https://china.ucsd.edu/policy/china-forum/participants/michelle-rozo.html	GC5014.html	2026-12-24	fde54d499802c1ecac5556c8742ddb0fcdaeba6145c04cb1b64760ef1da47771
+S22	euresearchsecurityconference.service-facility.eu, on Sarah Stalker-Lehoux	https://euresearchsecurityconference.service-facility.eu/en/speaker/81-0-stefan-tornqvist	GC5010.html	2026-12-24	ad6b9e8d3387185abb215058869d2f2e7da4139ac394c67b8159fba674166598
+S23	compete.org, on Joshua Baron	https://compete.org/joshua-baron/	GC5001.html	2026-12-24	10406e487fc92ad4d5e6821edbec53877efa324aff13b280ad5a42740162c7fd
+S24	carnegieendowment.org, on Nikita Lalwani	https://carnegieendowment.org/people/nikita-lalwani	GC5004.html	2026-12-24	ea9af66938b253e9d580651e6f27f8e8a5ca81191605a9820021ebc8eac7893d
+S25	ascend.events, on Anne Cheever	https://www.ascend.events/speaker/anne-cheever/	GC5008.html	2026-12-24	2b42f74d5cd2fac3d773430bcba5bbfdfcb80257625d34e838ac26261058323f
+S26	tunny-yellow-recy.squarespace.com, on Kristine Lee	https://tunny-yellow-recy.squarespace.com/speakers-1	GC5071.html	2026-12-24	8fb910b8bb71474c184de401f45b91571b1686e884fda64ea616af2e4b8acb27
+S27	revolvingdoorproject.substack.com, on Kristine Lee	https://revolvingdoorproject.substack.com/p/what-the-ai-industry-gains-from-hiring	GC5032.html	2026-12-24	725d9c6c554ba4f304d958777023a2c050b37da5a9b9a35f73fbc1b7c72f2727
+S28	deepfathom.ai, on Rob Bair	https://www.deepfathom.ai/articles/deep-fathom-appoints-former-national-security-council-director-rob-bair-to-advisory-board	GC5034.html	2026-12-24	c11490e835885df7a720fe52abd19ff117d9d9c2d7f7da0b0abe745925d8940d
+S29	calcalistech.com, on Rob Bair	https://www.calcalistech.com/ctechnews/article/hjbya6d0fg	T1559.html	2026-12-24	d5cd464bd4950bfea2c176d63eaefa7a476b7a350c30568c64c1f5751bac67ba
+S30	cmu.edu, on Andrew Scott	https://www.cmu.edu/cmist/about-us/people/non-resident-fellows/scott-andrew.html	GC5037.html	2026-12-24	e627df86933e9b757b308460365e478b49ac9da021daa650c6883959012f6460
+S31	thestack.technology, on Andrew Scott	https://www.thestack.technology/cia-cyber-chief-national-security-anthropic/	T0744.html	2026-12-24	93cf4da15c778e8159b2f03c34a07488a1576f1b9959964e827703455f0781d7
+S32	sans.org, on Travis Berent	https://www.sans.org/profiles/travis-berent	GC5038.html	2026-12-24	c0d7abfb8c1e1684abf0b724f26c252cd3d31ad11e7649c650aa0f566b08a7f6
+S33	cisac.fsi.stanford.edu, on Anne Neuberger	https://cisac.fsi.stanford.edu/node/37699	GC5044.html	2026-12-24	41121b5fd876a6e61c9748db6bc97fd4050f9bcd055968eb3fd8ba96f23aac8d
+S34	a16z.com, on Anne Neuberger	https://a16z.com/author/anne-neuberger/	GC5043.html	2026-12-24	39987fc468ccf050e221522ae08d2b50a55e22219f2fa39d157565399657f811
+S35	securityandtechnology.org, on Steven M. Kelly	https://securityandtechnology.org/person/steve-kelly/	GC5046.html	2026-12-24	e153eae687f1c417801c2f0dc3d711b2f78838b9ff7bf8bbc127b19516f87336
+S36	meritalk.com, on Amit Mital	https://www.meritalk.com/articles/white-house-appoints-amit-mital-nsc-senior-director-for-cybersecurity-and-policy/	GC5052.html	2026-12-24	8df757213f850bd943da5f823afa3ae74385274498a135abdd20175b87e0e193
+S37	verific.ai, on Amit Mital	https://verific.ai/team	GC5053.html	2026-12-24	ed2a42ee7f6b1ccaec4d29538158f0a0d2cf9f3894911ceae8682c015551b55f
+S38	docs.house.gov, on Teddy Nemeroff	https://docs.house.gov/meetings/FA/FA14/20250429/118161/HHRG-119-FA14-Bio-NemeroffT-20250429.pdf	GC5050.pdf	2026-12-24	e58f0cd6b0cdae75a43b77e3455a0b9bafdce61f5cc6bc2703aec396242c27a2
+S39	insaonline.org, on John Keefe	https://www.insaonline.org/detail-pages/person/john-keefe	GC5060.html	2026-12-24	ff28b9125f6f11d17d473bbfc3aa27c513b7343fc6cffe53c24de618e7c60d83
+S40	cyberscoop.com, on John Keefe	https://cyberscoop.com/google-cybersecurity-disruption-unit-active-defense-hack-back/	GC5061.html	2026-12-24	5dd7ec0dc262890833455c91916ac9a1a84b45c58a4975b11e72bf5cb25e2991
+S41	bidenwhitehouse.archives.gov, on Caitlin Clarke	https://bidenwhitehouse.archives.gov/wp-content/uploads/2024/05/Speaker-Bios_Public-Sessions.pdf	GC5056.pdf	2026-12-24	a46a1de547d58234bacbd7b34c632535177a678ae9b3268329f63918ea5e920e
+S42	venable.com, on Caitlin Clarke	https://www.venable.com/professionals/c/clarke-caitlin	GC5057.html	2026-12-24	99eded905f28225ef32f9d22a9330f8391fb92ff194dcb75ac23edf61a368678
+S43	cnas.org, on Alicia Romano	https://www.cnas.org/people/alicia-romano	GC5042.html	2026-12-24	fb23dfdc879e2138bd43959cccf0914664d000f5c19b57a2c9be2b364f525ed0
+S44	securityandtechnology.org, on Jonah Force Hill	https://securityandtechnology.org/person/jonah-force-hill/	GC5048.html	2026-12-24	224d4b8813a4ea57327879a47a4a63bcf7ca7f76eb581ac418ec930b5a95da16
+S45	congress.gov, on Carole House	https://www.congress.gov/119/meeting/house/118320/witnesses/HHRG-119-BA00-Bio-HouseC-20250604.pdf	GC5054.pdf	2026-12-24	71b2c808f574dd5010267e64967cf212add8db6f3b2e46d969dac10109d3f59b
+S46	rusi.org, on Sezaneh Seymour	https://www.rusi.org/people/seymour	GC5058.html	2026-12-24	9bb6de1b2749731fc49f0fff638b59d74de91653d624ccfa45bd5ae15c8b6ed5
+S47	therecord.media, on Jeff Greene	https://therecord.media/cisa-jeff-greene-cyber-policy-top-role	GC5070.html	2026-12-24	bc08f1efdf48d1127ab975a4866b7888b49cea81e86c5b63f0947492a1bcebb4
+S48	csl.illinois.edu, on Lav Varshney	https://csl.illinois.edu/news-and-media/a-year-as-a-white-house-fellow	GC5062.html	2026-12-24	aa1bc32e25055d81a1f94c44fec43d287a2431b499b5ba0c669e1a56cdd38ff8
+S49	stonybrook.edu, on Lav Varshney	https://www.stonybrook.edu/experts/profile/Lav-Varshney	GC5063.html	2026-12-24	fbf56b3d4a37a0978e70b3c0225c67c3b51017b7948d7de50b187719fcccbbcb
+S50	csis.org, on Matt Pearl	https://www.csis.org/people/matt-pearl	GC5066.html	2026-12-24	6df7a4a9635cfbf728db3372a0e0c5dc4aad47f76a24bb042952f6dbe7b843f5
+S51	cybersecurityatduke.com, on Elke Sobieraj	https://www.cybersecurityatduke.com/2024-conference/presenters/elke-sobieraj-2/	GC5068.html	2026-12-24	6ec9882b93b90204e19ae6678500a0c821cb306a398fe8f66575aff6163bbe8a
+S52	cyberscoop.com, on Jonathan Murphy	https://cyberscoop.com/critical-infrastructure-policy-rewrite-expected-to-emphasize-cisa-nsc-official-says/	GC5069.html	2026-12-24	f5ce55c33a6c4bb82a2d2605627961ed8c15ca791c470e2c5afeeb7273108968
+S53	globalsecurity.org, on Sasha Baker	https://www.globalsecurity.org/military/library/news/2024/03/mil-240326-dod05.htm	T1705.html	2026-12-24	939dcfa034d2bb7c2154478ec524504bde9d63fd3883b31f3b632af27fbfb36d
+S54	defenseone.com, on Sasha Baker	https://www.defenseone.com/technology/2025/05/dod-future-large-language-models-smaller/405539/	T1731.html	2026-12-24	0f2286b2e3def8b5141bb4ffb9e5696fc604b445b1ac5ec9f906451f0d49d707
+S55	sercuarc.org, on Morgan Dwyer	https://sercuarc.org/wp-content/uploads/2025/07/Morgan_Dwyer_Biography.pdf	T0679.pdf	2026-12-24	b8898744efa3d79d0aa7fdfebefd48f0e26b42e899f614c6659308ad6731e238
+S56	aspensecurityforum.org, on Katrina Mulligan	https://www.aspensecurityforum.org/mulligan-katrina/	T0646.html	2026-12-24	fab257fb3841223330af6d16a1f80d7f1345bf7be93ecd278bc079de6af3b0d3

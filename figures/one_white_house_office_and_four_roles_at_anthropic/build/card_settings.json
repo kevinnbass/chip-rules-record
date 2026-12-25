@@ -1,0 +1,81 @@
+{
+ "card": {
+  "title": [
+   "The man who led the work on the chip rules in Biden's",
+   "White House went to Anthropic. Three more from his office",
+   "have had a role there. At OpenAI we found none of them."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The White House doesn't say who worked in these offices, so there may be more than",
+   "we found, and the numbers are small. The Commerce Department signed the rules.",
+   "People go from the government to companies all the time, and OpenAI has hired from",
+   "other parts of that government. Saif Khan, by his own page the lead architect of the",
+   "rules on chip machines, runs a think tank now."
+  ]
+ },
+ "picture": {
+  "kind": "officecount",
+  "table": "the_count",
+  "tables": [
+   "the_count"
+  ],
+  "high": 3040,
+  "title_size": 98,
+  "over": "Two offices of Biden's National Security Council",
+  "columns": [
+   [
+    "a role at",
+    "Anthropic"
+   ],
+   [
+    "a job at",
+    "OpenAI"
+   ]
+  ],
+  "offices": [
+   "Technology and national security, 16 people found",
+   "Cybersecurity, 18 people found"
+  ],
+  "four": "The four from the technology office:",
+  "people": [
+   [
+    "Tarun Chhabra",
+    "ran the office",
+    "Anthropic's head of national",
+    "security policy, now an",
+    "adviser there"
+   ],
+   [
+    "Benjamin Della Rocca",
+    "a director in it",
+    "Anthropic's national security",
+    "lead, by Yale's law school",
+    "in October 2026"
+   ],
+   [
+    "Ben Buchanan",
+    "a director in it",
+    "advises Anthropic from",
+    "outside, by his testimony",
+    "of July 2026"
+   ],
+   [
+    "Jason Matheny",
+    "ran it before Chhabra",
+    "a trustee of Anthropic",
+    "in 2023"
+   ]
+  ],
+  "led": "Chhabra's page at the Hoover Institution:",
+  "print": "CUT_led",
+  "size": 0.58,
+  "tail": 66,
+  "band": [
+   "Sept. 12, 2026. What Anthropic's CEO wants from Washington:",
+   "\"Do not sell powerful AI chips or semiconductor",
+   "manufacturing equipment to China\""
+  ]
+ }
+}

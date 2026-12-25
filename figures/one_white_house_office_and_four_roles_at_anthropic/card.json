@@ -1,0 +1,928 @@
+{
+ "card": {
+  "band": [
+   "Sept. 12, 2026. What Anthropic’s CEO wants from Washington:",
+   "“Do not sell powerful AI chips or semiconductor",
+   "manufacturing equipment to China”"
+  ],
+  "columns": [
+   [
+    "a role at",
+    "Anthropic"
+   ],
+   [
+    "a job at",
+    "OpenAI"
+   ]
+  ],
+  "foot": [
+   "The White House doesn’t say who worked in these offices, so there may be more than",
+   "we found, and the numbers are small. The Commerce Department signed the rules.",
+   "People go from the government to companies all the time, and OpenAI has hired from",
+   "other parts of that government. Saif Khan, by his own page the lead architect of the",
+   "rules on chip machines, runs a think tank now."
+  ],
+  "four": "The four from the technology office:",
+  "high": 3040,
+  "kind": "officecount",
+  "led": "Chhabra’s page at the Hoover Institution:",
+  "offices": [
+   [
+    "Technology and national security, 16 people found",
+    16,
+    4,
+    0
+   ],
+   [
+    "Cybersecurity, 18 people found",
+    18,
+    2,
+    0
+   ]
+  ],
+  "over": "Two offices of Biden’s National Security Council",
+  "people": [
+   {
+    "now": [
+     "Anthropic’s head of national",
+     "security policy, now an",
+     "adviser there"
+    ],
+    "then": "ran the office",
+    "who": "Tarun Chhabra"
+   },
+   {
+    "now": [
+     "Anthropic’s national security",
+     "lead, by Yale’s law school",
+     "in October 2026"
+    ],
+    "then": "a director in it",
+    "who": "Benjamin Della Rocca"
+   },
+   {
+    "now": [
+     "advises Anthropic from",
+     "outside, by his testimony",
+     "of July 2026"
+    ],
+    "then": "a director in it",
+    "who": "Ben Buchanan"
+   },
+   {
+    "now": [
+     "a trustee of Anthropic",
+     "in 2023"
+    ],
+    "then": "ran it before Chhabra",
+    "who": "Jason Matheny"
+   }
+  ],
+  "print": {
+   "cut": "CUT_led",
+   "last": [
+    0,
+    0,
+    4378,
+    147
+   ],
+   "marks": [
+    [
+     647,
+     0,
+     4373,
+     147
+    ]
+   ],
+   "paper": [
+    248,
+    248,
+    248
+   ],
+   "size": 0.58,
+   "tail": 66,
+   "words": "Chhabra led the development of US policy on export controls, [...]"
+  },
+  "title": [
+   "The man who led the work on the chip rules in Biden’s",
+   "White House went to Anthropic. Three more from his office",
+   "have had a role there. At OpenAI we found none of them."
+  ],
+  "title_size": 98,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2525,
+    218
+   ],
+   "text": "The man who led the work on the chip rules in Biden’s"
+  },
+  {
+   "box": [
+    130,
+    252,
+    2778,
+    345
+   ],
+   "text": "White House went to Anthropic. Three more from his office"
+  },
+  {
+   "box": [
+    130,
+    379,
+    2655,
+    472
+   ],
+   "text": "have had a role there. At OpenAI we found none of them."
+  },
+  {
+   "box": [
+    130,
+    2858,
+    1558,
+    2925
+   ],
+   "text": "rules on chip machines, runs a think tank now."
+  },
+  {
+   "box": [
+    130,
+    2764,
+    2713,
+    2832
+   ],
+   "text": "other parts of that government. Saif Khan, by his own page the lead architect of the"
+  },
+  {
+   "box": [
+    130,
+    2670,
+    2786,
+    2738
+   ],
+   "text": "People go from the government to companies all the time, and OpenAI has hired from"
+  },
+  {
+   "box": [
+    130,
+    2576,
+    2724,
+    2644
+   ],
+   "text": "we found, and the numbers are small. The Commerce Department signed the rules."
+  },
+  {
+   "box": [
+    130,
+    2483,
+    2800,
+    2550
+   ],
+   "text": "The White House doesn’t say who worked in these offices, so there may be more than"
+  },
+  {
+   "box": [
+    130,
+    574,
+    1489,
+    633
+   ],
+   "text": "Two offices of Biden’s National Security Council"
+  },
+  {
+   "box": [
+    2441,
+    561,
+    2600,
+    595
+   ],
+   "text": "a role at"
+  },
+  {
+   "box": [
+    2423,
+    615,
+    2617,
+    657
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    2721,
+    561,
+    2867,
+    603
+   ],
+   "text": "a job at"
+  },
+  {
+   "box": [
+    2718,
+    615,
+    2869,
+    657
+   ],
+   "text": "OpenAI"
+  },
+  {
+   "box": [
+    130,
+    676,
+    1339,
+    730
+   ],
+   "text": "Technology and national security, 16 people found"
+  },
+  {
+   "box": [
+    2458,
+    737,
+    2582,
+    874
+   ],
+   "text": "4"
+  },
+  {
+   "box": [
+    2732,
+    735,
+    2856,
+    876
+   ],
+   "text": "0"
+  },
+  {
+   "box": [
+    130,
+    925,
+    883,
+    980
+   ],
+   "text": "Cybersecurity, 18 people found"
+  },
+  {
+   "box": [
+    2458,
+    985,
+    2582,
+    1128
+   ],
+   "text": "2"
+  },
+  {
+   "box": [
+    2732,
+    985,
+    2856,
+    1126
+   ],
+   "text": "0"
+  },
+  {
+   "box": [
+    130,
+    1214,
+    1157,
+    1273
+   ],
+   "text": "The four from the technology office:"
+  },
+  {
+   "box": [
+    158,
+    1321,
+    539,
+    1363
+   ],
+   "text": "Tarun Chhabra"
+  },
+  {
+   "box": [
+    158,
+    1393,
+    418,
+    1427
+   ],
+   "text": "ran the office"
+  },
+  {
+   "box": [
+    157,
+    1494,
+    725,
+    1535
+   ],
+   "text": "Anthropic’s head of national"
+  },
+  {
+   "box": [
+    158,
+    1556,
+    618,
+    1597
+   ],
+   "text": "security policy, now an"
+  },
+  {
+   "box": [
+    158,
+    1618,
+    425,
+    1651
+   ],
+   "text": "adviser there"
+  },
+  {
+   "box": [
+    850,
+    1321,
+    1405,
+    1374
+   ],
+   "text": "Benjamin Della Rocca"
+  },
+  {
+   "box": [
+    850,
+    1393,
+    1120,
+    1427
+   ],
+   "text": "a director in it"
+  },
+  {
+   "box": [
+    849,
+    1494,
+    1432,
+    1535
+   ],
+   "text": "Anthropic’s national security"
+  },
+  {
+   "box": [
+    850,
+    1556,
+    1354,
+    1597
+   ],
+   "text": "lead, by Yale’s law school"
+  },
+  {
+   "box": [
+    850,
+    1618,
+    1180,
+    1651
+   ],
+   "text": "in October 2026"
+  },
+  {
+   "box": [
+    1542,
+    1321,
+    1915,
+    1363
+   ],
+   "text": "Ben Buchanan"
+  },
+  {
+   "box": [
+    1542,
+    1393,
+    1812,
+    1427
+   ],
+   "text": "a director in it"
+  },
+  {
+   "box": [
+    1542,
+    1494,
+    2017,
+    1535
+   ],
+   "text": "advises Anthropic from"
+  },
+  {
+   "box": [
+    1542,
+    1556,
+    2046,
+    1597
+   ],
+   "text": "outside, by his testimony"
+  },
+  {
+   "box": [
+    1542,
+    1618,
+    1797,
+    1659
+   ],
+   "text": "of July 2026"
+  },
+  {
+   "box": [
+    2234,
+    1321,
+    2632,
+    1374
+   ],
+   "text": "Jason Matheny"
+  },
+  {
+   "box": [
+    2234,
+    1393,
+    2656,
+    1427
+   ],
+   "text": "ran it before Chhabra"
+  },
+  {
+   "box": [
+    2234,
+    1494,
+    2678,
+    1535
+   ],
+   "text": "a trustee of Anthropic"
+  },
+  {
+   "box": [
+    2234,
+    1556,
+    2389,
+    1589
+   ],
+   "text": "in 2023"
+  },
+  {
+   "box": [
+    130,
+    1732,
+    1113,
+    1786
+   ],
+   "text": "Chhabra’s page at the Hoover Institution:"
+  },
+  {
+   "box": [
+    2729,
+    1862,
+    2792,
+    1909
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    174,
+    2040,
+    1796,
+    2097
+   ],
+   "text": "Sept. 12, 2026. What Anthropic’s CEO wants from Washington:"
+  },
+  {
+   "box": [
+    170,
+    2124,
+    2554,
+    2227
+   ],
+   "text": "“Do not sell powerful AI chips or semiconductor"
+  },
+  {
+   "box": [
+    170,
+    2236,
+    1980,
+    2341
+   ],
+   "text": "manufacturing equipment to China”"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    536,
+    2870,
+    542
+   ],
+   "name": "the line 0"
+  },
+  {
+   "box": [
+    130,
+    742,
+    226,
+    882
+   ],
+   "name": "the figure 1.1"
+  },
+  {
+   "box": [
+    248,
+    742,
+    344,
+    882
+   ],
+   "name": "the figure 1.2"
+  },
+  {
+   "box": [
+    366,
+    742,
+    462,
+    882
+   ],
+   "name": "the figure 1.3"
+  },
+  {
+   "box": [
+    484,
+    742,
+    580,
+    882
+   ],
+   "name": "the figure 1.4"
+  },
+  {
+   "box": [
+    602,
+    742,
+    698,
+    882
+   ],
+   "name": "the figure 1.5"
+  },
+  {
+   "box": [
+    720,
+    742,
+    816,
+    882
+   ],
+   "name": "the figure 1.6"
+  },
+  {
+   "box": [
+    838,
+    742,
+    934,
+    882
+   ],
+   "name": "the figure 1.7"
+  },
+  {
+   "box": [
+    956,
+    742,
+    1052,
+    882
+   ],
+   "name": "the figure 1.8"
+  },
+  {
+   "box": [
+    1074,
+    742,
+    1170,
+    882
+   ],
+   "name": "the figure 1.9"
+  },
+  {
+   "box": [
+    1192,
+    742,
+    1288,
+    882
+   ],
+   "name": "the figure 1.10"
+  },
+  {
+   "box": [
+    1310,
+    742,
+    1406,
+    882
+   ],
+   "name": "the figure 1.11"
+  },
+  {
+   "box": [
+    1428,
+    742,
+    1524,
+    882
+   ],
+   "name": "the figure 1.12"
+  },
+  {
+   "box": [
+    1546,
+    742,
+    1642,
+    882
+   ],
+   "name": "the figure 1.13"
+  },
+  {
+   "box": [
+    1664,
+    742,
+    1760,
+    882
+   ],
+   "name": "the figure 1.14"
+  },
+  {
+   "box": [
+    1782,
+    742,
+    1878,
+    882
+   ],
+   "name": "the figure 1.15"
+  },
+  {
+   "box": [
+    1900,
+    742,
+    1996,
+    882
+   ],
+   "name": "the figure 1.16"
+  },
+  {
+   "box": [
+    130,
+    992,
+    226,
+    1132
+   ],
+   "name": "the figure 2.1"
+  },
+  {
+   "box": [
+    248,
+    992,
+    344,
+    1132
+   ],
+   "name": "the figure 2.2"
+  },
+  {
+   "box": [
+    366,
+    992,
+    462,
+    1132
+   ],
+   "name": "the figure 2.3"
+  },
+  {
+   "box": [
+    484,
+    992,
+    580,
+    1132
+   ],
+   "name": "the figure 2.4"
+  },
+  {
+   "box": [
+    602,
+    992,
+    698,
+    1132
+   ],
+   "name": "the figure 2.5"
+  },
+  {
+   "box": [
+    720,
+    992,
+    816,
+    1132
+   ],
+   "name": "the figure 2.6"
+  },
+  {
+   "box": [
+    838,
+    992,
+    934,
+    1132
+   ],
+   "name": "the figure 2.7"
+  },
+  {
+   "box": [
+    956,
+    992,
+    1052,
+    1132
+   ],
+   "name": "the figure 2.8"
+  },
+  {
+   "box": [
+    1074,
+    992,
+    1170,
+    1132
+   ],
+   "name": "the figure 2.9"
+  },
+  {
+   "box": [
+    1192,
+    992,
+    1288,
+    1132
+   ],
+   "name": "the figure 2.10"
+  },
+  {
+   "box": [
+    1310,
+    992,
+    1406,
+    1132
+   ],
+   "name": "the figure 2.11"
+  },
+  {
+   "box": [
+    1428,
+    992,
+    1524,
+    1132
+   ],
+   "name": "the figure 2.12"
+  },
+  {
+   "box": [
+    1546,
+    992,
+    1642,
+    1132
+   ],
+   "name": "the figure 2.13"
+  },
+  {
+   "box": [
+    1664,
+    992,
+    1760,
+    1132
+   ],
+   "name": "the figure 2.14"
+  },
+  {
+   "box": [
+    1782,
+    992,
+    1878,
+    1132
+   ],
+   "name": "the figure 2.15"
+  },
+  {
+   "box": [
+    1900,
+    992,
+    1996,
+    1132
+   ],
+   "name": "the figure 2.16"
+  },
+  {
+   "box": [
+    2018,
+    992,
+    2114,
+    1132
+   ],
+   "name": "the figure 2.17"
+  },
+  {
+   "box": [
+    2136,
+    992,
+    2232,
+    1132
+   ],
+   "name": "the figure 2.18"
+  },
+  {
+   "box": [
+    130,
+    1176,
+    2870,
+    1182
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    1288,
+    794,
+    1686
+   ],
+   "holds": [
+    "Tarun Chhabra",
+    "ran the office",
+    "Anthropic’s head of national",
+    "security policy, now an",
+    "adviser there"
+   ],
+   "name": "the box Tarun Chhabra"
+  },
+  {
+   "box": [
+    822,
+    1288,
+    1486,
+    1686
+   ],
+   "holds": [
+    "Benjamin Della Rocca",
+    "a director in it",
+    "Anthropic’s national security",
+    "lead, by Yale’s law school",
+    "in October 2026"
+   ],
+   "name": "the box Benjamin Della Rocca"
+  },
+  {
+   "box": [
+    1514,
+    1288,
+    2178,
+    1686
+   ],
+   "holds": [
+    "Ben Buchanan",
+    "a director in it",
+    "advises Anthropic from",
+    "outside, by his testimony",
+    "of July 2026"
+   ],
+   "name": "the box Ben Buchanan"
+  },
+  {
+   "box": [
+    2206,
+    1288,
+    2870,
+    1686
+   ],
+   "holds": [
+    "Jason Matheny",
+    "ran it before Chhabra",
+    "a trustee of Anthropic",
+    "in 2023"
+   ],
+   "name": "the box Jason Matheny"
+  },
+  {
+   "box": [
+    130,
+    1800,
+    2870,
+    1957
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_led"
+  },
+  {
+   "box": [
+    130,
+    1997,
+    2870,
+    2357
+   ],
+   "holds": [
+    "Sept. 12, 2026. What Anthropic’s CEO wants from Washington:",
+    "“Do not sell powerful AI chips or semiconductor",
+    "manufacturing equipment to China”"
+   ],
+   "name": "the band"
+  }
+ ],
+ "size": 1
+}

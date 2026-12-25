@@ -1,0 +1,10 @@
+The man who led the work on the chip rules in Biden’s White House went to Anthropic. Three more from his office have had a role there. At OpenAI we found none of them.
+Two offices of Biden’s National Security Council Technology and national security, 16 people found, a role at Anthropic 4, a job at OpenAI 0; Cybersecurity, 18 people found, a role at Anthropic 2, a job at OpenAI 0
+The four from the technology office: Tarun Chhabra, ran the office, Anthropic’s head of national security policy, now an adviser there; Benjamin Della Rocca, a director in it, Anthropic’s national security lead, by Yale’s law school in October 2026; Ben Buchanan, a director in it, advises Anthropic from outside, by his testimony of July 2026; Jason Matheny, ran it before Chhabra, a trustee of Anthropic in 2023
+Chhabra’s page at the Hoover Institution: Chhabra led the development of US policy on export controls, [...]
+Sept. 12, 2026. What Anthropic’s CEO wants from Washington: “Do not sell powerful AI chips or semiconductor manufacturing equipment to China”
+The White House doesn’t say who worked in these offices, so there may be more than
+we found, and the numbers are small. The Commerce Department signed the rules.
+People go from the government to companies all the time, and OpenAI has hired from
+other parts of that government. Saif Khan, by his own page the lead architect of the
+rules on chip machines, runs a think tank now.

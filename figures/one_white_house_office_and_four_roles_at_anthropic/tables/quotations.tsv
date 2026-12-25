@@ -1,0 +1,80 @@
+id	source_id	who	page	words
+Q1	S1	Federal Register	-	In this rule, the Bureau of Industry and Security (BIS) is amending the Export Administration Regulations (EAR) to implement necessary controls on advanced computing integrated circuits (ICs), computer commodities that contain such ICs, and certain semiconductor manufacturing items.
+Q2	S1	Federal Register	-	Thea D. Rozman Kendler, Assistant Secretary for Export Administration.
+Q3	S2	Hoover Institution	-	From 2021 to 2025, Chhabra coordinated US strategies for technology competition with the People's Republic of China
+Q4	S2	Hoover Institution	-	Chhabra led the development of US policy on export controls, industrial strategies, inbound and outbound investment controls, data security, and information and communication technology and services restrictions.
+Q5	S3	Center for Technology & Statecraft	-	He was the lead NSC director for semiconductor policy, including serving as the lead NSC architect of the 2022–2023 semiconductor manufacturing export controls
+Q6	S7	Anthropic	-	In December 2023, Jason Matheny stepped down from the Trust to preempt any potential conflicts of interest that might arise with RAND Corporation's policy-related initiatives.
+Q7	S8	RAND	-	Nikita Lalwani is an adjunct technology and security policy fellow at RAND and a nonresident scholar at the Carnegie Endowment for International Peace.
+Q8	S9	pulse2.com	-	OpenAI's researchers provided input on the study design
+Q9	S10	Dario Amodei	-	Do not sell powerful AI chips or semiconductor manufacturing equipment to China, and crack down on chip smuggling operations and remote access to data centers outside China.
+Q10	S2	hoover.org	-	He previously served as deputy assistant to the president and coordinator for technology and national security on the US National Security Council (NSC).
+Q11	S4	cgci.org	-	Tarun Chhabra is a special advisor at Anthropic.
+Q12	S5	law.yale.edu	-	Previously, he worked at the White House, where he served on the National Security Council as a Director for Technology & National Security and on the National Economic Council.
+Q13	S5	law.yale.edu	-	Speakers include Ben Della Rocca '22, Anthropic's national security lead
+Q14	S11	emergingtech.sais.jhu.edu	-	He held key roles as Director for Technology and National Security and Assistant Director at the White House Office of Science and Technology Policy.
+Q15	S6	congress.gov	1	I am now a professor at Johns Hopkins University, the author of four books on cybersecurity and AI, and an outside advisor to AI and cybersecurity companies, such as Anthropic.
+Q16	S12	cset.georgetown.edu	-	CSET Founding Director Jason Matheny now serves as the Deputy Assistant to the President for Technology and National Security, Deputy Director for National Security in the Office of Science and Technology Policy, and Coordinator for Technology and National Security at the National Security Council.
+Q17	S13	rand.org	-	Jason Matheny is president and chief executive officer of RAND
+Q18	S3	techstatecraft.org	-	Saif served in the White House as Director for Technology and National Security at the National Security Council from 2021 to 2023.
+Q19	S3	techstatecraft.org	-	Saif is the Founding Director of the Center for Technology & Statecraft (CTS).
+Q20	S14	cfr.org	-	McGuire served as a career government official for over a decade, including as the deputy senior director for technology and national security at the National Security Council (NSC), where he served from 2022 to 2024.
+Q21	S14	cfr.org	-	Chris McGuire is a senior fellow for China and emerging technologies at the Council on Foreign Relations.
+Q22	S15	penguinrandomhouse.com	-	As Director for Technology and National Security, Tantum Collins handled AI issues at the National Security Council during the Biden administration.
+Q23	S15	penguinrandomhouse.com	-	He is currently the CEO of an AI research startup.
+Q24	S16	energy.gov	-	She previously served as Director for Technology and National Security at the White House National Security Council
+Q25	S16	energy.gov	-	Helena Fu is the Director of the Office of Critical and Emerging Technologies.
+Q26	S17	meritalk.com	-	The White House's National Security Council (NSC) tapped Garrett Berntsen this month to serve as director for technology and national security.
+Q27	S18	cdomagazine.tech	-	Accenture Federal Services has appointed Garrett Berntsen as Chief Artificial Intelligence Officer
+Q28	S19	scai.gov.sg	-	His government service includes time at the White House as Director for Technology and National Security at the National Security Council
+Q29	S20	cyber.harvard.edu	-	Jeff is also also a senior information scientist and professor of policy analysis at RAND
+Q30	S21	china.ucsd.edu	-	From 2021 to 2022 she was director of technology and national security at the U.S. National Security Council
+Q31	S21	china.ucsd.edu	-	She is also vice president of technical capabilities at In-Q-Tel.
+Q32	S22	euresearchsecurityconference.service-facility.eu	-	While at State Department, Ms. Stalker-Lehoux spent a one-year detail from February 2021 through March 2022 at the National Security Council (NSC) as a Director for Technology and National Security.
+Q33	S22	euresearchsecurityconference.service-facility.eu	-	Ms. Sarah Stalker-Lehoux is the Acting Chief of Research Security Strategy and Policy at the National Science Foundation (NSF).
+Q34	S23	compete.org	-	Previously, Baron was Director for Technology and National Security for 19 months in the Trump and Biden White House National Security Councils.
+Q35	S23	compete.org	-	Dr. Joshua Baron is Deputy Chief Strategy Officer in the Office of the Under Secretary of War for Research and Engineering (R&E).
+Q36	S24	carnegieendowment.org	-	During the Biden administration, she was a director for technology and national security at the White House National Security Council
+Q37	S24	carnegieendowment.org	-	She is also an associate at Jenner & Block
+Q38	S25	ascend.events	-	From 2023 to 2024, Dr. Cheever served at the White House on the National Security Council as Director for Technology and National Security
+Q39	S25	ascend.events	-	She currently holds multiple advisory and research roles, including in the commercial space sector, as an Adjunct Staff Member at RAND, and Founder of Vela Scientific, LLC
+Q40	S26	tunny-yellow-recy.squarespace.com	-	Kristine Lee is currently serving as a Director for Technology and National Security at the National Security Council
+Q41	S27	revolvingdoorproject.substack.com	-	former National Security Council staffers Tarun Chhabra, Benjamin Della Rocca, and Kristine Lee
+Q42	S28	deepfathom.ai	-	Previously, he served as a Director on the National Security Council responsible for cybersecurity, operations policy, and intelligence programs.
+Q43	S29	calcalistech.com	-	Rob Bair, Head of Industry Transformation for Cybersecurity at artificial intelligence company Anthropic
+Q44	S30	cmu.edu	-	Across two tours at the National Security Council, most recently as Special Assistant to the President and Senior Director for Cyber Policy, he shaped national cyber strategy
+Q45	S31	thestack.technology	-	Anthropic hires ex-CIA cyber chief to lead national security
+Q46	S32	sans.org	-	Prior to joining Microsoft, Travis served as the National Security Council director for cybersecurity policy and cyber incident response at the White House.
+Q47	S32	sans.org	-	Travis Berent is a director for security business strategy at Microsoft
+Q48	S33	cisac.fsi.stanford.edu	-	Ms. Neuberger served as Deputy Assistant to the President and Deputy National Security Advisor in the Biden Administration.
+Q49	S34	a16z.com	-	Anne Neuberger is a general partner and Head of Global Affairs at Andreessen Horowitz.
+Q50	S35	securityandtechnology.org	-	Steve comes to IST after serving on the National Security Council (NSC) staff as Special Assistant to the President and Senior Director for Cybersecurity and Emerging Technology
+Q51	S35	securityandtechnology.org	-	Steven M. Kelly serves as President of the Perry-Shultz Center for Technology & Strategic Stability at the Institute for Security and Technology.
+Q52	S36	meritalk.com	-	President Biden appointed Amit Mital, a cybersecurity industry veteran, to the National Security Council (NSC) as the senior director for cybersecurity strategy and policy
+Q53	S37	verific.ai	-	Amit Mital Chief Executive Officer
+Q54	S38	docs.house.gov	1	Previously, he served as a member of the Secretary of State's Policy Planning Staff and as Director for International Cyber Policy on the National Security Council Staff.
+Q55	S38	docs.house.gov	1	is Co-Founder and Vice President for Data and Compliance at Verific AI.
+Q56	S39	insaonline.org	-	John P. Keefe assumed duties as Special Assistant to the President and Senior Director for Cyber Policy in June 2022.
+Q57	S40	cyberscoop.com	-	said Keefe, now founder of Ex Astris Scientia
+Q58	S41	bidenwhitehouse.archives.gov	6	Caitlin McCarthy Clarke serves as the Special Assistant to the President and Senior Director for Cyber and Emerging Technology on the National Security Council.
+Q59	S42	venable.com	-	Caitlin Clarke Senior Director of Cybersecurity Services
+Q60	S43	cnas.org	-	Prior to this assignment Alicia served on the Security Council as the Senior Advisor and Chief of Staff to the Deputy National Security Advisor for Cyber and Emerging Technologies
+Q61	S44	securityandtechnology.org	-	Previously, he served as Director for Cyber and Emerging Tech on the National Security Council Staff at the White House
+Q62	S44	securityandtechnology.org	-	He is currently Head of U.S. Business Development & Government Affairs at Xanadu Quantum Technologies, Inc.
+Q63	S45	congress.gov	1	She recently departed the White House National Security Council (NSC) as Special Advisor for Cybersecurity and Critical Infrastructure
+Q64	S45	congress.gov	1	Senior Fellow at the Atlantic Council GeoEconomics Center
+Q65	S46	rusi.org	-	She served as senior advisor for cyber and emerging technology on the US National Security Council staff
+Q66	S46	rusi.org	-	Sezaneh Seymour is vice president and head of regulatory risk and policy at Coalition
+Q67	S47	therecord.media	-	Greene was previously the chief of cyber response and policy in the National Security Council's Cyber Directorate
+Q68	S48	csl.illinois.edu	-	Varshney was placed at the National Security Council under the Deputy Advisor for Cyber and Emerging Technology.
+Q69	S49	stonybrook.edu	-	Lav Varshney is the Della Pietra Infinity Professor and Director of the AI Innovation Institute at Stony Brook University.
+Q70	S50	csis.org	-	Prior to joining CSIS in 2025, Mr. Pearl served on the White House National Security Council as director for emerging technologies and special adviser to the deputy national security adviser.
+Q71	S50	csis.org	-	Matt Pearl is director of the Strategic Technologies Program at the Center for Strategic and International Studies
+Q72	S51	cybersecurityatduke.com	-	She was previously the Director for Critical Infrastructure Cybersecurity at the NSC
+Q73	S52	cyberscoop.com	-	Jonathan Murphy, the National Security Council's director of critical infrastructure cybersecurity
+Q74	S53	globalsecurity.org	-	Acting Under Secretary of Defense for Policy Sasha Baker will step down at the end of April.
+Q75	S54	defenseone.com	-	said Sasha Baker, OpenAI's head of national security policy
+Q76	S55	sercuarc.org	1	Prior to joining OpenAI, Dr. Dwyer served in multiple senior U.S. government roles, including at the White House, the Department of Commerce, and the Department of Defense.
+Q77	S55	sercuarc.org	1	Dr. Morgan Dwyer is the Head of Policy Operations at OpenAI
+Q78	S56	aspensecurityforum.org	-	Prior to her current role, Katrina spent over 15 years in senior roles in the Department of Defense, Department of Justice, the Intelligence Community, and on the National Security Council Staff.
+Q79	S56	aspensecurityforum.org	-	Katrina Mulligan leads National Security for OpenAI for Government.
