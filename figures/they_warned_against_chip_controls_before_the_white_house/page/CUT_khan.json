@@ -1,0 +1,101 @@
+{
+ "sha256": "d257b18402e0bd84d1a957fefb0dce083f5cfb064c48a908d918482323cec917",
+ "box": null,
+ "document": "Saif M. Khan and Carrick Flynn, Brookings, April 2020, page 8",
+ "words": "Importantly, to avoid import substitution by China’s domestic chip fabs, these states should export chips to China for peaceful commercial purposes, with exceptions for the CCP’s military and authoritarian surveillance apparatus.",
+ "marked_words": "should export chips to China",
+ "marks": [
+  [
+   1497,
+   113,
+   2013,
+   200
+  ],
+  [
+   5,
+   226,
+   542,
+   313
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1643,
+   87
+  ],
+  [
+   0,
+   113,
+   2018,
+   200
+  ],
+  [
+   0,
+   226,
+   2018,
+   313
+  ],
+  [
+   0,
+   339,
+   2018,
+   426
+  ],
+  [
+   0,
+   452,
+   876,
+   539
+  ]
+ ],
+ "row_words": [
+  "Importantly, to avoid import substitution by",
+  "China’s domestic chip fabs, these states should export",
+  "chips to China for peaceful commercial purposes, with",
+  "exceptions for the CCP’s military and authoritarian",
+  "surveillance apparatus."
+ ],
+ "places": [
+  [
+   441,
+   58,
+   2084,
+   145
+  ],
+  [
+   66,
+   164,
+   2084,
+   251
+  ],
+  [
+   66,
+   269,
+   2084,
+   356
+  ],
+  [
+   66,
+   375,
+   2084,
+   462
+  ],
+  [
+   66,
+   480,
+   942,
+   567
+  ]
+ ],
+ "address": "https://www.brookings.edu/wp-content/uploads/2020/04/FP_20200427_computer_chips_khan_flynn.pdf",
+ "page_sha256": "4d5194615f8980c127f229bc27b4f9f0081ce87c41f35869c076d8c7e1792397",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew, what stands beside the sentence in its first and last line is left out",
+ "seen": "2026-12-25T10:20:19Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

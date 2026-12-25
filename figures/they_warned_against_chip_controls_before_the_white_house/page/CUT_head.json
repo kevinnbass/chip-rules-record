@@ -1,0 +1,43 @@
+{
+ "sha256": "e1b9c0221a802d0e524a2382cc36e22dc53d8322e17f17fa48871cde95b69464",
+ "box": null,
+ "document": "Jason Matheny, Center for Security and Emerging Technology, letter to the Commerce Department, January 10, 2019, page 3",
+ "words": "Export controls on AI chips and AI chip designs are likely to be counter-productive",
+ "marked_words": "likely to be counter-productive",
+ "marks": [
+  [
+   2155,
+   0,
+   3432,
+   96
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3437,
+   96
+  ]
+ ],
+ "row_words": [
+  "Export controls on AI chips and AI chip designs are likely to be counter-productive"
+ ],
+ "places": [
+  [
+   66,
+   55,
+   3503,
+   151
+  ]
+ ],
+ "address": "https://cset.georgetown.edu/wp-content/uploads/2019-01-10-Dept-of-Commerce-GU-CSET-ANPRM-on-Export-Controls-for-AI-2.pdf",
+ "page_sha256": "7f12e26a77bfabc9c00353880f33c8ac3748c474316b05818dc097ed330a8fd0",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew, what stands beside the sentence in its first and last line is left out",
+ "seen": "2026-12-25T10:20:10Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

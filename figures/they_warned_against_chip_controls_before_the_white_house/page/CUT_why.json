@@ -1,0 +1,75 @@
+{
+ "sha256": "c860ac2e9fc859c161489ff4355efeac5e914b3f31891a9410607b338dd3d821",
+ "box": null,
+ "document": "Jason Matheny, Center for Security and Emerging Technology, letter to the Commerce Department, January 10, 2019, page 1",
+ "words": "While AI chips are increasingly important to US competitiveness and security, export controls are likely to prompt other states to invest in domestic manufacturing capacity, achieve import substitution, and erode a US supply chain advantage.",
+ "marked_words": "prompt other states to invest in domestic manufacturing capacity,",
+ "marks": [
+  [
+   1090,
+   124,
+   3247,
+   222
+  ],
+  [
+   5,
+   248,
+   365,
+   346
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3047,
+   98
+  ],
+  [
+   0,
+   124,
+   3252,
+   222
+  ],
+  [
+   0,
+   248,
+   3025,
+   346
+  ]
+ ],
+ "row_words": [
+  "While AI chips are increasingly important to US competitiveness and security,",
+  "export controls are likely to prompt other states to invest in domestic manufacturing",
+  "capacity, achieve import substitution, and erode a US supply chain advantage."
+ ],
+ "places": [
+  [
+   391,
+   53,
+   3438,
+   151
+  ],
+  [
+   66,
+   172,
+   3318,
+   270
+  ],
+  [
+   66,
+   289,
+   3091,
+   387
+  ]
+ ],
+ "address": "https://cset.georgetown.edu/wp-content/uploads/2019-01-10-Dept-of-Commerce-GU-CSET-ANPRM-on-Export-Controls-for-AI-2.pdf",
+ "page_sha256": "7f12e26a77bfabc9c00353880f33c8ac3748c474316b05818dc097ed330a8fd0",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew, what stands beside the sentence in its first and last line is left out",
+ "seen": "2026-12-25T10:22:10Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

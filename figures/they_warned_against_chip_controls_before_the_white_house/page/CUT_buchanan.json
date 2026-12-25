@@ -1,0 +1,101 @@
+{
+ "sha256": "b24e5c33264102734889f3adedded67f466bc4ae9b3d4c08947fbfca9034eaaf",
+ "box": null,
+ "document": "Ben Buchanan, The AI Triad and What It Means for National Security Strategy, August 2020, page 15",
+ "words": "For example, a decision to place export controls on comput- er chips might provide a benefit for a number of years, but risks China developing its own chip manufacturing industry uninhibited by Western competition—probably a net negative in the long run for U.S. policymak- ers.",
+ "marked_words": "risks China developing its own chip manufacturing industry",
+ "marks": [
+  [
+   2175,
+   129,
+   2592,
+   232
+  ],
+  [
+   5,
+   258,
+   1767,
+   361
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2256,
+   103
+  ],
+  [
+   0,
+   129,
+   2597,
+   232
+  ],
+  [
+   0,
+   258,
+   2649,
+   361
+  ],
+  [
+   0,
+   387,
+   2714,
+   490
+  ],
+  [
+   0,
+   516,
+   155,
+   619
+  ]
+ ],
+ "row_words": [
+  "For example, a decision to place export controls on comput-",
+  "er chips might provide a benefit for a number of years, but risks China",
+  "developing its own chip manufacturing industry uninhibited by Western",
+  "competition—probably a net negative in the long run for U.S. policymak-",
+  "ers."
+ ],
+ "places": [
+  [
+   499,
+   53,
+   2755,
+   156
+  ],
+  [
+   66,
+   181,
+   2663,
+   284
+  ],
+  [
+   66,
+   309,
+   2715,
+   412
+  ],
+  [
+   66,
+   437,
+   2780,
+   540
+  ],
+  [
+   66,
+   565,
+   221,
+   668
+  ]
+ ],
+ "address": "https://cset.georgetown.edu/wp-content/uploads/CSET-AI-Triad-Report.pdf",
+ "page_sha256": "e7911e660daf85ecd0aba63aa3929853debf83e6be862bb49debc6e876f2fdba",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew, what stands beside the sentence in its first and last line is left out",
+ "seen": "2026-12-25T10:20:21Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

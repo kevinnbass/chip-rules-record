@@ -1,0 +1,444 @@
+{
+ "card": {
+  "dated": [
+   {
+    "date": "January 2019",
+    "more": "Later one of Anthropic’s first trustees",
+    "prints": [
+     {
+      "cut": "CUT_head",
+      "marks": [
+       [
+        2155,
+        0,
+        3432,
+        96
+       ]
+      ],
+      "size": 0.76,
+      "words": "Export controls on AI chips and AI chip designs are likely to be counter-productive"
+     },
+     {
+      "cut": "CUT_why",
+      "marks": [
+       [
+        1090,
+        124,
+        3247,
+        222
+       ],
+       [
+        5,
+        248,
+        365,
+        346
+       ]
+      ],
+      "size": 0.72,
+      "words": "While AI chips are increasingly important to US competitiveness and security, export controls are likely to prompt other states to invest in domestic manufacturing capacity, achieve import substitution, and erode a US supply chain advantage."
+     }
+    ],
+    "who": "Jason Matheny, in a letter to the Commerce Department"
+   },
+   {
+    "date": "April 2020",
+    "more": "“These states” are the U.S., Taiwan and South Korea",
+    "prints": [
+     {
+      "cut": "CUT_khan",
+      "marks": [
+       [
+        1497,
+        113,
+        2013,
+        200
+       ],
+       [
+        5,
+        226,
+        542,
+        313
+       ]
+      ],
+      "size": 0.76,
+      "words": "Importantly, to avoid import substitution by China’s domestic chip fabs, these states should export chips to China for peaceful commercial purposes, with exceptions for the CCP’s military and authoritarian surveillance apparatus."
+     }
+    ],
+    "who": "Saif Khan and a colleague, in a paper for Brookings"
+   },
+   {
+    "date": "August 2020",
+    "more": "Today an adviser to Anthropic",
+    "prints": [
+     {
+      "cut": "CUT_buchanan",
+      "marks": [
+       [
+        2175,
+        129,
+        2592,
+        232
+       ],
+       [
+        5,
+        258,
+        1767,
+        361
+       ]
+      ],
+      "size": 0.73,
+      "words": "For example, a decision to place export controls on comput- er chips might provide a benefit for a number of years, but risks China developing its own chip manufacturing industry uninhibited by Western competition—probably a net negative in the long run for U.S. policymak- ers."
+     }
+    ],
+    "who": "Ben Buchanan, in a paper on AI and national security"
+   }
+  ],
+  "foot": [
+   "All three thought it was better to go after the machines that make chips. Buchanan also",
+   "wrote that chip controls could slow China down, and said in 2025 that the argument",
+   "isn’t right. Matheny left before the rule came out, and asked for chip controls in 2023.",
+   "Amodei meant such arguments in general. He says China will make its own chips either",
+   "way. “Import substitution” means making at home what you used to buy."
+  ],
+  "high": 3730,
+  "kind": "datedprints",
+  "next_": [
+   {
+    "date": "After that",
+    "what": "Matheny, Khan and Buchanan go to the White House"
+   },
+   {
+    "date": "October 2022",
+    "what": "The chip rule comes out, on machines and on AI chips"
+   }
+  ],
+  "title": [
+   "Three people from Biden’s White House had warned that",
+   "chip controls could push China to build its own chips"
+  ],
+  "title_size": 96,
+  "today": {
+   "date": "February 2026",
+   "what": [
+    "Anthropic’s CEO, Dario Amodei, on the arguments",
+    "against chip controls: “I’ll politely call them fishy.”"
+   ]
+  },
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2614,
+    216
+   ],
+   "text": "Three people from Biden’s White House had warned that"
+  },
+  {
+   "box": [
+    130,
+    250,
+    2443,
+    342
+   ],
+   "text": "chip controls could push China to build its own chips"
+  },
+  {
+   "box": [
+    130,
+    3548,
+    2367,
+    3615
+   ],
+   "text": "way. “Import substitution” means making at home what you used to buy."
+  },
+  {
+   "box": [
+    130,
+    3454,
+    2838,
+    3522
+   ],
+   "text": "Amodei meant such arguments in general. He says China will make its own chips either"
+  },
+  {
+   "box": [
+    130,
+    3360,
+    2764,
+    3428
+   ],
+   "text": "isn’t right. Matheny left before the rule came out, and asked for chip controls in 2023."
+  },
+  {
+   "box": [
+    130,
+    3266,
+    2735,
+    3334
+   ],
+   "text": "wrote that chip controls could slow China down, and said in 2025 that the argument"
+  },
+  {
+   "box": [
+    130,
+    3173,
+    2828,
+    3240
+   ],
+   "text": "All three thought it was better to go after the machines that make chips. Buchanan also"
+  },
+  {
+   "box": [
+    132,
+    450,
+    854,
+    555
+   ],
+   "text": "January 2019"
+  },
+  {
+   "box": [
+    910,
+    436,
+    2504,
+    495
+   ],
+   "text": "Jason Matheny, in a letter to the Commerce Department"
+  },
+  {
+   "box": [
+    910,
+    510,
+    1799,
+    564
+   ],
+   "text": "Later one of Anthropic’s first trustees"
+  },
+  {
+   "box": [
+    131,
+    1171,
+    708,
+    1277
+   ],
+   "text": "April 2020"
+  },
+  {
+   "box": [
+    910,
+    1158,
+    2350,
+    1217
+   ],
+   "text": "Saif Khan and a colleague, in a paper for Brookings"
+  },
+  {
+   "box": [
+    910,
+    1232,
+    2169,
+    1282
+   ],
+   "text": "“These states” are the U.S., Taiwan and South Korea"
+  },
+  {
+   "box": [
+    131,
+    1894,
+    809,
+    2000
+   ],
+   "text": "August 2020"
+  },
+  {
+   "box": [
+    910,
+    1880,
+    2402,
+    1939
+   ],
+   "text": "Ben Buchanan, in a paper on AI and national security"
+  },
+  {
+   "box": [
+    910,
+    1955,
+    1631,
+    2008
+   ],
+   "text": "Today an adviser to Anthropic"
+  },
+  {
+   "box": [
+    166,
+    2649,
+    457,
+    2698
+   ],
+   "text": "After that"
+  },
+  {
+   "box": [
+    910,
+    2650,
+    2404,
+    2709
+   ],
+   "text": "Matheny, Khan and Buchanan go to the White House"
+  },
+  {
+   "box": [
+    166,
+    2777,
+    591,
+    2827
+   ],
+   "text": "October 2022"
+  },
+  {
+   "box": [
+    910,
+    2778,
+    2433,
+    2837
+   ],
+   "text": "The chip rule comes out, on machines and on AI chips"
+  },
+  {
+   "box": [
+    166,
+    2914,
+    578,
+    2970
+   ],
+   "text": "February 2026"
+  },
+  {
+   "box": [
+    910,
+    2914,
+    2156,
+    2970
+   ],
+   "text": "Anthropic’s CEO, Dario Amodei, on the arguments"
+  },
+  {
+   "box": [
+    910,
+    2991,
+    2120,
+    3046
+   ],
+   "text": "against chip controls: “I’ll politely call them fishy.”"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    406,
+    2870,
+    412
+   ],
+   "name": "the row January 2019"
+  },
+  {
+   "box": [
+    130,
+    582,
+    2870,
+    727
+   ],
+   "name": "the print CUT_head"
+  },
+  {
+   "box": [
+    130,
+    743,
+    2870,
+    1064
+   ],
+   "name": "the print CUT_why"
+  },
+  {
+   "box": [
+    130,
+    1128,
+    2870,
+    1134
+   ],
+   "name": "the row April 2020"
+  },
+  {
+   "box": [
+    130,
+    1304,
+    2870,
+    1786
+   ],
+   "name": "the print CUT_khan"
+  },
+  {
+   "box": [
+    130,
+    1850,
+    2870,
+    1856
+   ],
+   "name": "the row August 2020"
+  },
+  {
+   "box": [
+    130,
+    2026,
+    2870,
+    2550
+   ],
+   "name": "the print CUT_buchanan"
+  },
+  {
+   "box": [
+    130,
+    2614,
+    2870,
+    2734
+   ],
+   "holds": [
+    "After that",
+    "Matheny, Khan and Buchanan go to the White House"
+   ],
+   "name": "the line After that"
+  },
+  {
+   "box": [
+    130,
+    2742,
+    2870,
+    2862
+   ],
+   "holds": [
+    "October 2022",
+    "The chip rule comes out, on machines and on AI chips"
+   ],
+   "name": "the line October 2022"
+  },
+  {
+   "box": [
+    130,
+    2882,
+    2870,
+    3078
+   ],
+   "holds": [
+    "February 2026",
+    "Anthropic’s CEO, Dario Amodei, on the arguments",
+    "against chip controls: “I’ll politely call them fishy.”"
+   ],
+   "name": "the line February 2026"
+  }
+ ],
+ "size": 1
+}

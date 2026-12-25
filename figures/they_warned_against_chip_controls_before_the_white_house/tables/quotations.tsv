@@ -1,0 +1,31 @@
+id	source_id	who	page	words
+Q1	S1	Jason Matheny	3	Export controls on AI chips and AI chip designs are likely to be counter-productive
+Q2	S1	Jason Matheny	1	While AI chips are increasingly important to US competitiveness and security, export controls are likely to prompt other states to invest in domestic manufacturing capacity, achieve import substitution, and erode a US supply chain advantage.
+Q3	S1	Jason Matheny	3	Export controls on AI chips are likely to prompt import substitution.
+Q4	S2	Saif Khan and Carrick Flynn	8	Importantly, to avoid import substitution by China’s domestic chip fabs, these states should export chips to China for peaceful commercial purposes, with exceptions for the CCP’s military and authoritarian surveillance apparatus.
+Q5	S2	Saif Khan and Carrick Flynn	13	To avoid import substitution by China’s domestic chip fabs, export controls on chips may be inadvisable until strict SME export controls succeed in limiting China’s chip fab capacity.
+Q6	S3	Ben Buchanan	25	For example, a decision to place export controls on computer chips might provide a benefit for a number of years, but risks China developing its own chip manufacturing industry uninhibited by Western competition—probably a net negative in the long run for U.S. policymakers.
+Q7	S4	Ben Buchanan	-	A lack of competition from Western technology could simply help China build its industry in the long run.
+Q8	S1	Jason Matheny	1	Equipment for manufacturing AI chips is likely to be an effective point of export control.
+Q9	S2	Saif Khan and Carrick Flynn	8	The United States, Japan, the Netherlands, and other allies with SME market share can and should apply export controls on SME
+Q10	S4	Ben Buchanan	-	Limiting access to chip-manufacturing equipment may therefore be the most promising approach, as China is less likely to be able to develop that equipment on its own.
+Q11	S5	RAND on Jason Matheny	1	led White House policy on technology and national security at the National Security Council and the Office of Science and Technology Policy
+Q12	S6	the Institute for Progress on Saif Khan	-	From 2021–2023, he served in the White House as Director for Technology and National Security at the National Security Council, as lead director on semiconductor policy
+Q13	S7	the host of Machine Gods	-	the first White House special advisor for AI under President Biden
+Q14	S7	the host of Machine Gods	-	He was the architect of the original chip controls that went into effect in 2022.
+Q15	S7	Ben Buchanan	-	I was a big advocate, and there was a small group of us that basically came to the White House to put this policy in place.
+Q16	S8	the Commerce Department	1	First, BIS imposes additional export controls on certain advanced computing semiconductor chips
+Q17	S8	the Commerce Department	1	Second, BIS adopts additional controls on certain semiconductor manufacturing items
+Q18	S9	Jason Matheny	10	ensure strong export controls of leading-edge AI chips and chip-making equipment while licensing benign uses of chips that can be remotely throttled if need be
+Q19	S10	Ben Buchanan	-	And sometimes I hear the argument [that] China can make a lot of chips, or if we control chips with them, China will indigenize their chip production faster, and therefore we should take a different course than you guys did. I just don’t think, as a factual matter, that’s right. I think as a factual matter, China in 2014 recognized that chip making was hugely important for national security. They began spending $200 billion of public and private capital to try to indigenize their chip-making industry, essentially put the pedal to the metal on that.
+Q20	S10	Ben Buchanan	-	So, we are really outperforming the Chinese on chip making, probably by a factor of ten to 100x, depending on how you want to measure it.
+Q21	S4	Ben Buchanan	-	In 2014, however, a dozen leading engineers urged the Chinese government to try again.
+Q22	S11	Ben Buchanan	1	I am an outside advisor to Anthropic
+Q23	S12	Anthropic	-	Previous Trustees, with the dates they stepped down, are Jason Matheny (December 2023)
+Q24	S13	Dario Amodei	-	We cannot get the Chinese “addicted” to American chips—they are determined to develop their native chip industry one way or another.
+Q25	S13	Dario Amodei	-	I don’t think anything more than a few years is possible: on longer timescales, they will build their own chips.
+Q26	S14	Dario Amodei	-	The case is very clear. The counterarguments against it, I’ll politely call them fishy. Yet it doesn’t happen and we sell the chips because there’s so much money riding on it.
+Q27	S15	the Commerce Department	-	the TianHe-1A and TianHe-2 supercomputers
+Q28	S4	Ben Buchanan	-	could slow China’s AI development
+Q29	S4	Ben Buchanan	-	restricting the export of certain processors or manufacturing equipment
+Q30	S10	Ben Buchanan	-	really didn’t make a lot of headway

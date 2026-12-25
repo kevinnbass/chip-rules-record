@@ -1,0 +1,16 @@
+Three people from Biden’s White House had warned that chip controls could push China to build its own chips
+January 2019. Jason Matheny, in a letter to the Commerce Department. Later one of Anthropic’s first trustees.
+Export controls on AI chips and AI chip designs are likely to be counter-productive
+While AI chips are increasingly important to US competitiveness and security, export controls are likely to prompt other states to invest in domestic manufacturing capacity, achieve import substitution, and erode a US supply chain advantage.
+April 2020. Saif Khan and a colleague, in a paper for Brookings. “These states” are the U.S., Taiwan and South Korea.
+Importantly, to avoid import substitution by China’s domestic chip fabs, these states should export chips to China for peaceful commercial purposes, with exceptions for the CCP’s military and authoritarian surveillance apparatus.
+August 2020. Ben Buchanan, in a paper on AI and national security. Today an adviser to Anthropic.
+For example, a decision to place export controls on comput- er chips might provide a benefit for a number of years, but risks China developing its own chip manufacturing industry uninhibited by Western competition—probably a net negative in the long run for U.S. policymak- ers.
+After that. Matheny, Khan and Buchanan go to the White House.
+October 2022. The chip rule comes out, on machines and on AI chips.
+February 2026. Anthropic’s CEO, Dario Amodei, on the arguments against chip controls: “I’ll politely call them fishy.”
+All three thought it was better to go after the machines that make chips. Buchanan also
+wrote that chip controls could slow China down, and said in 2025 that the argument
+isn’t right. Matheny left before the rule came out, and asked for chip controls in 2023.
+Amodei meant such arguments in general. He says China will make its own chips either
+way. “Import substitution” means making at home what you used to buy.

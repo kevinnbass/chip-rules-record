@@ -1,0 +1,82 @@
+{
+ "card": {
+  "title": [
+   "Three people from Biden's White House had warned that",
+   "chip controls could push China to build its own chips"
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "All three thought it was better to go after the machines that make chips. Buchanan also",
+   "wrote that chip controls could slow China down, and said in 2025 that the argument",
+   "isn't right. Matheny left before the rule came out, and asked for chip controls in 2023.",
+   "Amodei meant such arguments in general. He says China will make its own chips either",
+   "way. \"Import substitution\" means making at home what you used to buy."
+  ]
+ },
+ "picture": {
+  "kind": "datedprints",
+  "table": "the_three_warnings",
+  "tables": [
+   "the_three_warnings"
+  ],
+  "high": 3730,
+  "title_size": 96,
+  "dated": [
+   {
+    "date": "January 2019",
+    "who": "Jason Matheny, in a letter to the Commerce Department",
+    "more": "Later one of Anthropic's first trustees",
+    "prints": [
+     {
+      "cut": "CUT_head",
+      "size": 0.76
+     },
+     {
+      "cut": "CUT_why",
+      "size": 0.72
+     }
+    ]
+   },
+   {
+    "date": "April 2020",
+    "who": "Saif Khan and a colleague, in a paper for Brookings",
+    "more": "\"These states\" are the U.S., Taiwan and South Korea",
+    "prints": [
+     {
+      "cut": "CUT_khan",
+      "size": 0.76
+     }
+    ]
+   },
+   {
+    "date": "August 2020",
+    "who": "Ben Buchanan, in a paper on AI and national security",
+    "more": "Today an adviser to Anthropic",
+    "prints": [
+     {
+      "cut": "CUT_buchanan",
+      "size": 0.73
+     }
+    ]
+   }
+  ],
+  "next_": [
+   {
+    "date": "After that",
+    "what": "Matheny, Khan and Buchanan go to the White House"
+   },
+   {
+    "date": "October 2022",
+    "what": "The chip rule comes out, on machines and on AI chips"
+   }
+  ],
+  "today": {
+   "date": "February 2026",
+   "what": [
+    "Anthropic's CEO, Dario Amodei, on the arguments",
+    "against chip controls: \"I'll politely call them fishy.\""
+   ]
+  }
+ }
+}
