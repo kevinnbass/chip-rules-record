@@ -1,0 +1,22 @@
+{
+ "sha256": "43f1cda4998ec1dfbe72e1849c3a6b34172ca728394fe68efd2978b3f51b8d2b",
+ "who": "Anna Eshoo",
+ "page": 5,
+ "box": [
+  808,
+  1123,
+  1187,
+  1272
+ ],
+ "marks": [],
+ "words": "the signature of Anna Eshoo",
+ "document": "Eight members of Congress to Governor Gavin Newsom, August 15, 2024, page 5",
+ "address": "https://democrats-science.house.gov/imo/media/doc/2024-08-15%20to%20Gov%20Newsom_SB1047.pdf",
+ "page_sha256": "89b86052eddc9fbdfe6add9654bcc216fe719f0045e16fd52293216db5075152",
+ "how": "the signature as it stands on the scanned page, nothing set anew",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "sha256": "ec68771633281e10f33e2cddc686565980f0a663713e85a77b1774dc5df24932",
+ "box": null,
+ "document": "Eight members of Congress to Governor Gavin Newsom, August 15, 2024, page 4",
+ "words": "Further, the bill would require developers to add kill switches to their AI systems, which would allow them to turn off the AI system at any time.",
+ "marked_words": "add kill switches",
+ "marks": [
+  [
+   2377,
+   0,
+   2789,
+   140
+  ],
+  [
+   5,
+   166,
+   465,
+   306
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2794,
+   140
+  ],
+  [
+   0,
+   166,
+   4870,
+   306
+  ]
+ ],
+ "row_words": [
+  "Further, the bill would require developers to add kill",
+  "switches to their AI systems, which would allow them to turn off the AI system at any time."
+ ],
+ "places": [
+  [
+   1942,
+   40,
+   4736,
+   180
+  ],
+  [
+   38,
+   208,
+   4908,
+   348
+  ]
+ ],
+ "address": "https://democrats-science.house.gov/imo/media/doc/2024-08-15%20to%20Gov%20Newsom_SB1047.pdf",
+ "page_sha256": "89b86052eddc9fbdfe6add9654bcc216fe719f0045e16fd52293216db5075152",
+ "how": "two lines out of the scan, enlarged four times, nothing set anew, the words read by eye",
+ "seen": "2026-12-25T12:55:09Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

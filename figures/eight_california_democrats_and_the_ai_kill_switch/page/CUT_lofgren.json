@@ -1,0 +1,22 @@
+{
+ "sha256": "38749868dd0b096cb511187416615947255cb7939ee0a5c812a028b8b152ea4f",
+ "who": "Zoe Lofgren",
+ "page": 5,
+ "box": [
+  176,
+  1142,
+  645,
+  1276
+ ],
+ "marks": [],
+ "words": "the signature of Zoe Lofgren",
+ "document": "Eight members of Congress to Governor Gavin Newsom, August 15, 2024, page 5",
+ "address": "https://democrats-science.house.gov/imo/media/doc/2024-08-15%20to%20Gov%20Newsom_SB1047.pdf",
+ "page_sha256": "89b86052eddc9fbdfe6add9654bcc216fe719f0045e16fd52293216db5075152",
+ "how": "the signature as it stands on the scanned page, nothing set anew",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

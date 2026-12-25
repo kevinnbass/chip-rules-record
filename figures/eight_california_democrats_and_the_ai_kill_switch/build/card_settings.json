@@ -1,0 +1,109 @@
+{
+ "card": {
+  "title": [
+   "Five California Democrats in Congress back a bill or a",
+   "plan that could stop an AI. In 2024 all five signed a letter",
+   "against a bill with a kill switch in it."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The switch was one of several reasons in the letter, and Newsom's veto had another",
+   "one. The bill was changed after the letter. The switch got narrower, but it stayed in. The",
+   "FRONTIER Act is by a Republican and works by an order of the government. Khanna's",
+   "bill is known from the press, and he has said \"I was wrong.\" The switches are for",
+   "emergencies with the strongest AIs, and none of it is law."
+  ]
+ },
+ "picture": {
+  "kind": "signatures",
+  "table": "the_eight",
+  "tables": [
+   "the_eight"
+  ],
+  "high": 2935,
+  "title_size": 98,
+  "date": "Aug. 15, 2024",
+  "who": "Eight California Democrats write to Governor Newsom",
+  "more": "They'd back a veto of the state's AI bill as it was. One reason:",
+  "over": "The eight who signed, and what they back today:",
+  "sentence": "CUT_switch",
+  "sentence_size": 0.52,
+  "size": 1.25,
+  "cells": [
+   {
+    "cut": "CUT_lofgren",
+    "who": "Zoe Lofgren",
+    "on": true,
+    "lines": [
+     "House Democrats' AI plan",
+     "since Dec. 16, 2026"
+    ]
+   },
+   {
+    "cut": "CUT_khanna",
+    "who": "Ro Khanna",
+    "on": true,
+    "lines": [
+     "an AI bill of his own",
+     "since Sept. 28, 2026"
+    ]
+   },
+   {
+    "cut": "CUT_peters",
+    "who": "Scott Peters",
+    "on": true,
+    "lines": [
+     "the FRONTIER Act",
+     "since July 23, 2026"
+    ]
+   },
+   {
+    "cut": "CUT_bera",
+    "who": "Ami Bera",
+    "on": true,
+    "lines": [
+     "the AI Kill Switch Act",
+     "since Oct. 1, 2026"
+    ]
+   },
+   {
+    "cut": "CUT_correa",
+    "who": "Lou Correa",
+    "on": true,
+    "lines": [
+     "the FRONTIER Act",
+     "since Sept. 21, 2026"
+    ]
+   },
+   {
+    "cut": "CUT_barragan",
+    "who": "Nanette Barragán",
+    "on": false,
+    "lines": [
+     "we found no such bill"
+    ]
+   },
+   {
+    "cut": "CUT_eshoo",
+    "who": "Anna Eshoo",
+    "on": false,
+    "lines": [
+     "left Congress"
+    ]
+   },
+   {
+    "cut": "CUT_cardenas",
+    "who": "Tony Cárdenas",
+    "on": false,
+    "lines": [
+     "left Congress"
+    ]
+   }
+  ],
+  "band": [
+   "Gavin Newsom vetoed that bill in 2024. Now he wants the state to be able to order",
+   "\"an immediate shutdown in an emergency\""
+  ]
+ }
+}

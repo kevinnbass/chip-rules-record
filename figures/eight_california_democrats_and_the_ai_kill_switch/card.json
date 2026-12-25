@@ -1,0 +1,696 @@
+{
+ "card": {
+  "band": [
+   "Gavin Newsom vetoed that bill in 2024. Now he wants the state to be able to order",
+   "“an immediate shutdown in an emergency”"
+  ],
+  "cells": [
+   {
+    "cut": "CUT_lofgren",
+    "lines": [
+     "House Democrats’ AI plan",
+     "since Dec. 16, 2026"
+    ],
+    "on": true,
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "who": "Zoe Lofgren"
+   },
+   {
+    "cut": "CUT_khanna",
+    "lines": [
+     "an AI bill of his own",
+     "since Sept. 28, 2026"
+    ],
+    "on": true,
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "who": "Ro Khanna"
+   },
+   {
+    "cut": "CUT_peters",
+    "lines": [
+     "the FRONTIER Act",
+     "since July 23, 2026"
+    ],
+    "on": true,
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "who": "Scott Peters"
+   },
+   {
+    "cut": "CUT_bera",
+    "lines": [
+     "the AI Kill Switch Act",
+     "since Oct. 1, 2026"
+    ],
+    "on": true,
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "who": "Ami Bera"
+   },
+   {
+    "cut": "CUT_correa",
+    "lines": [
+     "the FRONTIER Act",
+     "since Sept. 21, 2026"
+    ],
+    "on": true,
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "who": "Lou Correa"
+   },
+   {
+    "cut": "CUT_barragan",
+    "lines": [
+     "we found no such bill"
+    ],
+    "on": false,
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "who": "Nanette Barragán"
+   },
+   {
+    "cut": "CUT_eshoo",
+    "lines": [
+     "left Congress"
+    ],
+    "on": false,
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "who": "Anna Eshoo"
+   },
+   {
+    "cut": "CUT_cardenas",
+    "lines": [
+     "left Congress"
+    ],
+    "on": false,
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "who": "Tony Cárdenas"
+   }
+  ],
+  "date": "Aug. 15, 2024",
+  "foot": [
+   "The switch was one of several reasons in the letter, and Newsom’s veto had another",
+   "one. The bill was changed after the letter. The switch got narrower, but it stayed in. The",
+   "FRONTIER Act is by a Republican and works by an order of the government. Khanna’s",
+   "bill is known from the press, and he has said “I was wrong.” The switches are for",
+   "emergencies with the strongest AIs, and none of it is law."
+  ],
+  "high": 2935,
+  "kind": "signatures",
+  "more": "They’d back a veto of the state’s AI bill as it was. One reason:",
+  "over": "The eight who signed, and what they back today:",
+  "sentence": {
+   "cut": "CUT_switch",
+   "marks": [
+    [
+     2377,
+     0,
+     2789,
+     140
+    ],
+    [
+     5,
+     166,
+     465,
+     306
+    ]
+   ],
+   "paper": [
+    255,
+    255,
+    255
+   ],
+   "size": 0.52,
+   "words": "Further, the bill would require developers to add kill switches to their AI systems, which would allow them to turn off the AI system at any time."
+  },
+  "size": 1.25,
+  "title": [
+   "Five California Democrats in Congress back a bill or a",
+   "plan that could stop an AI. In 2024 all five signed a letter",
+   "against a bill with a kill switch in it."
+  ],
+  "title_size": 98,
+  "under": "",
+  "who": "Eight California Democrats write to Governor Newsom"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2517,
+    219
+   ],
+   "text": "Five California Democrats in Congress back a bill or a"
+  },
+  {
+   "box": [
+    130,
+    253,
+    2636,
+    347
+   ],
+   "text": "plan that could stop an AI. In 2024 all five signed a letter"
+  },
+  {
+   "box": [
+    130,
+    381,
+    1668,
+    475
+   ],
+   "text": "against a bill with a kill switch in it."
+  },
+  {
+   "box": [
+    130,
+    2753,
+    1895,
+    2820
+   ],
+   "text": "emergencies with the strongest AIs, and none of it is law."
+  },
+  {
+   "box": [
+    130,
+    2660,
+    2603,
+    2727
+   ],
+   "text": "bill is known from the press, and he has said “I was wrong.” The switches are for"
+  },
+  {
+   "box": [
+    130,
+    2566,
+    2789,
+    2634
+   ],
+   "text": "FRONTIER Act is by a Republican and works by an order of the government. Khanna’s"
+  },
+  {
+   "box": [
+    130,
+    2473,
+    2821,
+    2540
+   ],
+   "text": "one. The bill was changed after the letter. The switch got narrower, but it stayed in. The"
+  },
+  {
+   "box": [
+    130,
+    2385,
+    2725,
+    2447
+   ],
+   "text": "The switch was one of several reasons in the letter, and Newsom’s veto had another"
+  },
+  {
+   "box": [
+    131,
+    582,
+    862,
+    689
+   ],
+   "text": "Aug. 15, 2024"
+  },
+  {
+   "box": [
+    990,
+    569,
+    2537,
+    628
+   ],
+   "text": "Eight California Democrats write to Governor Newsom"
+  },
+  {
+   "box": [
+    990,
+    643,
+    2458,
+    697
+   ],
+   "text": "They’d back a veto of the state’s AI bill as it was. One reason:"
+  },
+  {
+   "box": [
+    130,
+    982,
+    1519,
+    1041
+   ],
+   "text": "The eight who signed, and what they back today:"
+  },
+  {
+   "box": [
+    158,
+    1296,
+    494,
+    1352
+   ],
+   "text": "Zoe Lofgren"
+  },
+  {
+   "box": [
+    158,
+    1370,
+    696,
+    1414
+   ],
+   "text": "House Democrats’ AI plan"
+  },
+  {
+   "box": [
+    158,
+    1428,
+    564,
+    1468
+   ],
+   "text": "since Dec. 16, 2026"
+  },
+  {
+   "box": [
+    850,
+    1296,
+    1148,
+    1341
+   ],
+   "text": "Ro Khanna"
+  },
+  {
+   "box": [
+    850,
+    1370,
+    1248,
+    1405
+   ],
+   "text": "an AI bill of his own"
+  },
+  {
+   "box": [
+    850,
+    1428,
+    1279,
+    1472
+   ],
+   "text": "since Sept. 28, 2026"
+  },
+  {
+   "box": [
+    1542,
+    1296,
+    1883,
+    1341
+   ],
+   "text": "Scott Peters"
+  },
+  {
+   "box": [
+    1542,
+    1370,
+    1929,
+    1405
+   ],
+   "text": "the FRONTIER Act"
+  },
+  {
+   "box": [
+    1542,
+    1428,
+    1951,
+    1472
+   ],
+   "text": "since July 23, 2026"
+  },
+  {
+   "box": [
+    2234,
+    1296,
+    2485,
+    1341
+   ],
+   "text": "Ami Bera"
+  },
+  {
+   "box": [
+    2234,
+    1370,
+    2664,
+    1405
+   ],
+   "text": "the AI Kill Switch Act"
+  },
+  {
+   "box": [
+    2234,
+    1428,
+    2606,
+    1468
+   ],
+   "text": "since Oct. 1, 2026"
+  },
+  {
+   "box": [
+    158,
+    1752,
+    465,
+    1797
+   ],
+   "text": "Lou Correa"
+  },
+  {
+   "box": [
+    158,
+    1826,
+    545,
+    1861
+   ],
+   "text": "the FRONTIER Act"
+  },
+  {
+   "box": [
+    158,
+    1884,
+    578,
+    1928
+   ],
+   "text": "since Sept. 21, 2026"
+  },
+  {
+   "box": [
+    850,
+    1752,
+    1337,
+    1808
+   ],
+   "text": "Nanette Barragán"
+  },
+  {
+   "box": [
+    850,
+    1826,
+    1289,
+    1861
+   ],
+   "text": "we found no such bill"
+  },
+  {
+   "box": [
+    1542,
+    1752,
+    1874,
+    1797
+   ],
+   "text": "Anna Eshoo"
+  },
+  {
+   "box": [
+    1542,
+    1826,
+    1818,
+    1870
+   ],
+   "text": "left Congress"
+  },
+  {
+   "box": [
+    2234,
+    1752,
+    2647,
+    1808
+   ],
+   "text": "Tony Cárdenas"
+  },
+  {
+   "box": [
+    2234,
+    1826,
+    2510,
+    1870
+   ],
+   "text": "left Congress"
+  },
+  {
+   "box": [
+    174,
+    2037,
+    2310,
+    2083
+   ],
+   "text": "Gavin Newsom vetoed that bill in 2024. Now he wants the state to be able to order"
+  },
+  {
+   "box": [
+    168,
+    2120,
+    2752,
+    2243
+   ],
+   "text": "“an immediate shutdown in an emergency”"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    539,
+    2870,
+    545
+   ],
+   "name": "the line 0"
+  },
+  {
+   "box": [
+    130,
+    715,
+    2870,
+    938
+   ],
+   "name": "the print CUT_switch"
+  },
+  {
+   "box": [
+    130,
+    1060,
+    794,
+    1270
+   ],
+   "name": "the signature Zoe Lofgren"
+  },
+  {
+   "box": [
+    130,
+    1270,
+    794,
+    1488
+   ],
+   "holds": [
+    "Zoe Lofgren",
+    "House Democrats’ AI plan",
+    "since Dec. 16, 2026"
+   ],
+   "name": "the box Zoe Lofgren"
+  },
+  {
+   "box": [
+    822,
+    1060,
+    1486,
+    1270
+   ],
+   "name": "the signature Ro Khanna"
+  },
+  {
+   "box": [
+    822,
+    1270,
+    1486,
+    1488
+   ],
+   "holds": [
+    "Ro Khanna",
+    "an AI bill of his own",
+    "since Sept. 28, 2026"
+   ],
+   "name": "the box Ro Khanna"
+  },
+  {
+   "box": [
+    1514,
+    1060,
+    2178,
+    1270
+   ],
+   "name": "the signature Scott Peters"
+  },
+  {
+   "box": [
+    1514,
+    1270,
+    2178,
+    1488
+   ],
+   "holds": [
+    "Scott Peters",
+    "the FRONTIER Act",
+    "since July 23, 2026"
+   ],
+   "name": "the box Scott Peters"
+  },
+  {
+   "box": [
+    2206,
+    1060,
+    2870,
+    1270
+   ],
+   "name": "the signature Ami Bera"
+  },
+  {
+   "box": [
+    2206,
+    1270,
+    2870,
+    1488
+   ],
+   "holds": [
+    "Ami Bera",
+    "the AI Kill Switch Act",
+    "since Oct. 1, 2026"
+   ],
+   "name": "the box Ami Bera"
+  },
+  {
+   "box": [
+    130,
+    1516,
+    794,
+    1726
+   ],
+   "name": "the signature Lou Correa"
+  },
+  {
+   "box": [
+    130,
+    1726,
+    794,
+    1944
+   ],
+   "holds": [
+    "Lou Correa",
+    "the FRONTIER Act",
+    "since Sept. 21, 2026"
+   ],
+   "name": "the box Lou Correa"
+  },
+  {
+   "box": [
+    822,
+    1516,
+    1486,
+    1726
+   ],
+   "name": "the signature Nanette Barragán"
+  },
+  {
+   "box": [
+    822,
+    1726,
+    1486,
+    1944
+   ],
+   "holds": [
+    "Nanette Barragán",
+    "we found no such bill"
+   ],
+   "name": "the box Nanette Barragán"
+  },
+  {
+   "box": [
+    1514,
+    1516,
+    2178,
+    1726
+   ],
+   "name": "the signature Anna Eshoo"
+  },
+  {
+   "box": [
+    1514,
+    1726,
+    2178,
+    1944
+   ],
+   "holds": [
+    "Anna Eshoo",
+    "left Congress"
+   ],
+   "name": "the box Anna Eshoo"
+  },
+  {
+   "box": [
+    2206,
+    1516,
+    2870,
+    1726
+   ],
+   "name": "the signature Tony Cárdenas"
+  },
+  {
+   "box": [
+    2206,
+    1726,
+    2870,
+    1944
+   ],
+   "holds": [
+    "Tony Cárdenas",
+    "left Congress"
+   ],
+   "name": "the box Tony Cárdenas"
+  },
+  {
+   "box": [
+    130,
+    1988,
+    2870,
+    2268
+   ],
+   "holds": [
+    "Gavin Newsom vetoed that bill in 2024. Now he wants the state to be able to order",
+    "“an immediate shutdown in an emergency”"
+   ],
+   "name": "the band"
+  }
+ ],
+ "size": 1
+}

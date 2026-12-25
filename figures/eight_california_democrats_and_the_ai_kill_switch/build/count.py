@@ -1,0 +1,82 @@
+"""Holds this page against its tables.  python3 -IB build/count.py --check
+With copies of the sources in a folder: python3 -IB build/count.py --papers FOLDER  (needs pdftotext)"""
+import hashlib,html,json,re,subprocess,sys
+from pathlib import Path
+O=Path(__file__).resolve().parent.parent; F=[]; bad=F.append
+def rows(n):
+    L=[l.split('\t') for l in (O/n).read_text(encoding='utf-8').rstrip('\n').split('\n')]
+    if any(len(r)!=len(L[0]) for r in L): bad(n+': a line with too few or too many cells'); return []
+    return [dict(zip(L[0],r)) for r in L[1:]]
+# the sentences of the page and of its limits, in their order
+README=['# Eight California Democrats in Congress signed a letter in 2024 against a bill with an AI kill switch in it. Six are still in Congress, and five of them now back a bill or a plan that could stop an AI', 'The bill was California\'s SB 1047. It would\'ve told the makers of the biggest AI models: "', '" That\'s from [its text', '. Governor Gavin Newsom vetoed it on September 29, 2024.', '| Signed in 2024 | Still in Congress | Backs today | Since |', '| Zoe Lofgren | yes | [the House Democrats\' "AI Bill of Rights"', '| December 16, 2026 |', '| Ro Khanna | yes | [a bill of his own, the Human Control Over AI Act', '| September 28, 2026 |', '| Scott Peters | yes | [the FRONTIER Act', '| July 23, 2026 |', '| Ami Bera | yes | [the AI Kill Switch Act', '| October 1, 2026 |', '| Lou Correa | yes | [the FRONTIER Act', '| September 21, 2026 |', '| Nanette Barragán | yes | nothing found | - |', '| Anna Eshoo | no | - | - |', '| Tony Cárdenas | no | - | - |', '## The letter', "It's [from August 15, 2024", ', to Gavin Newsom, and has six pages. The file is a picture without text, so these sentences and the eight names were [copied by eye', ', by two readers, both of them Claude, each alone. Page 1:', 'Page 4, in the part on open models:', 'Page 5:', 'So the kill switch was one of several reasons. And on page 3: "', 'A week before that, on August 7, 2024, Zoe Lofgren had sent [a letter of her own', 'to the senator who wrote the bill, also in the part on open models:', 'After the veto [she wrote', '" And that it should be a matter for Washington: "', '## The bill was changed after the letter, and the switch stayed in', "The state printed the bill anew on August 19 and on August 22, 2024, and once more as passed. These are the state's own files, they stand on [our page about that bill", '. The print of July 3 is the one that was out when the eight wrote.', '| Print of the bill | The sentence on the switch is in it | What has to stop | The sentence on critical infrastructure is in it |', '| [July 3, 2024', '| yes | A covered model. | no |', '| [August 19, 2024', '| yes |', '| yes |', '| [August 22, 2024', '| yes |', '| yes |', '| [September 3, 2024', '| yes |', '| yes |', "So the switch got narrower four days after the letter: since then it has only been about AIs that the company controls itself. By the letter, supporters of the bill had said that before, that's the second sentence from page 4. The new sentence on critical infrastructure is this one:", '## What the five back today', '**Zoe Lofgren.** On December 16, 2026 the House Democrats put out [an "AI Bill of Rights"', ". It's a plan, not a bill. Its first right:", 'She was one of two co-chairs by office of the group behind it. With Frank Pallone, who was the other one, she said of it [that day', '" The sentence is about the companies. It doesn\'t say that the government holds the switch.', '**Ami Bera** is on [the AI Kill Switch Act', ", H.R. 9917, since October 1, 2026. It's by Ted Lieu, a Democrat. [Its text", 'on what a company must be able to do:', "And on what the government can do, that's the Secretary of Homeland Security:", 'It\'s for companies that make $500 million a year with such an AI, and for AIs that cost more than $100 million in computing power. For the users it has this: "', '" And the secretary has to think about "', '**Scott Peters** and **Lou Correa** are on [the FRONTIER Act', ", H.R. 9925, Peters since the first day, July 23, 2026, and Correa since September 21. It's by Jay Obernolte, a Republican. [Its text", ", section 8, that's the Secretary of Commerce:", "That isn't a switch at the company, it's an order.", '**Ro Khanna** announced a bill of his own on September 28, 2026, the Human Control Over AI Act. We only know it from the press. [Common Dreams', ', after CNBC, on who could be punished:', "He says himself that he'd been wrong, [in Transformer", 'on September 11, 2026:', "Eight signed it, that isn't the bulk of the California Democrats in the House. In August 2024 [he had written", 'on his own that the bill "', "**Nanette Barragán** is on neither of the two bills, and no other one was found. That doesn't say that she's against such a thing. **Anna Eshoo** and **Tony Cárdenas** have left Congress.", '## Gavin Newsom', '[His veto letter', 'doesn\'t have the words "shut", "switch" or "kill". His reason was another one:', 'On December 11, 2026 [he asked for', "The report that he'd ordered came out on November 16, 2026. [Page 9 of it", 'In the whole report:', '| Paper | Word | Times |', '| the report to Newsom | shutdown | 54 |', '| the report to Newsom | small business | 0 |', '| the report to Newsom | entrepreneur | 0 |', '| the veto letter | shut | 0 |', '| the veto letter | switch | 0 |', '| the veto letter | kill | 0 |', '| the "AI Bill of Rights" | small business | 0 |', 'A bill on that is in, [AB 1', '. His time as governor ends in January 2027. The next governor, Xavier Becerra, [says', 'that he wants "', '## What happened in between', '[Lofgren', ', September 15, 2026: "', '" And the report to Newsom, page 3: "', '## What speaks for them', '- **They were against that bill as it was,** and they said that they want rules for AI.', '- **The AIs have become stronger,** and by the report to Newsom some have got out of control since. A person can change a view when the facts change.', '- **Both letters name the switch in the part on open models,** where somebody else runs the AI.', '- **They wanted it done in Washington,** and these bills are for Washington.', "- **The powers are for emergencies** and for the strongest AIs, and California's plan has a way to court.", '- **Khanna takes it back himself.**', '- **The switch got narrower after their letter.** In the bill as passed it was only for this: "', '## What is in this folder', '- **The tables:** [the eight', ', [the words counted', ', [the four prints of the bill', ', [every quotation', '- **The sources:** [sources.tsv', ', with addresses and SHA-256.', '- **What this page does not show:** [LIMITS.md', '> **Who wrote this.** Claude, which is made by Anthropic, read these papers and wrote this. Bills like these would cover Anthropic, too. Please open the letter and the bills yourself.', '## Check it', 'python3 -IB build/count.py --check', 'python3 -I data/recount.py FOLDER', "The first program holds this page against its tables. Its last line is `count: PASS`. `--papers FOLDER` looks up every quotation in your own copies of the sources. The second one takes the same folder, reads the names and the days under the two bills out of the government's own files, looks into the four prints and counts the words again. Its last line is `recount: PASS`."]
+LIMITS=['# What this page does not show', '- **That the eight were against the bill because of the kill switch.** It was one of several reasons.', "- **What the eight thought of the bill after the changes.** We only found that Zoe Lofgren praised the veto, and that Ro Khanna says today that he should've supported the bill.", "- **That Newsom vetoed it because of the switch.** His letter doesn't mention it.", '- **That anybody changed sides for money, or for a company.**', '- **That one of these powers exists today.** None of it is law.', '- **That Lofgren wants the government to hold the switch.** The sentence in the plan is about the companies.', "- **What stands in Khanna's bill.** We haven't read it, and we don't know if it has been filed.", '- **What Barragán thinks today.** We found nothing.', "- **What stands in California's AB 1.** We read the release and not the bill.", "- **Who is on the two bills today.** The government's files are from December 12 and December 15, 2026.", "- **That nobody has written about this before.** The letter of 2024, Newsom's change and Khanna's words were all in the news."]
+# who says each quotation, in which source, on which page, and the first 12 signs of the SHA-256 of its words
+PLACES=[('S8', 'SB 1047', '-', 'fd76904874cb'), ('S8', 'SB 1047', '-', '047c3418c3af'), ('S22', 'SB 1047', '-', '48fbd306acba'), ('S1', 'Eight members of Congress', '-', '3750bfe6c35b'), ('S1', 'Eight members of Congress', '-', 'cbaed547ef48'), ('S1', 'Eight members of Congress', '-', 'bf1c27a87af0'), ('S1', 'Eight members of Congress', '-', 'f5dcf33f210f'), ('S1', 'Eight members of Congress', '-', '5f5926e8a4c4'), ('S1', 'Eight members of Congress', '-', '8cc4aab8524a'), ('S9', 'Zoe Lofgren', '2', '9f3212bdf49a'), ('S9', 'Zoe Lofgren', '2', '8dfae8b622c4'), ('S9', 'Zoe Lofgren', '2', '0bc2e8ad3da3'), ('S10', 'Zoe Lofgren', '-', '94b6b59d4a74'), ('S10', 'Zoe Lofgren', '-', 'cdf242ea717e'), ('S11', 'House Democrats', '2', '9036b670583e'), ('S11', 'House Democrats', '2', '170db3fdf228'), ('S12', 'Zoe Lofgren and Frank Pallone', '-', '7ba289ff27c0'), ('S6', 'H.R. 9917', '-', '5bcca1a2d268'), ('S6', 'H.R. 9917', '-', '6f7aff4dcdca'), ('S6', 'H.R. 9917', '-', 'b354fc2cfcc0'), ('S6', 'H.R. 9917', '-', '1aa0b7e93283'), ('S6', 'H.R. 9917', '-', '77bf3e93c288'), ('S7', 'H.R. 9925', '-', '34a592f6bd6d'), ('S13', 'Common Dreams', '-', 'e7c5043e6091'), ('S14', 'Ro Khanna', '-', 'c17853b6944a'), ('S14', 'Ro Khanna', '-', 'ffbed4f52c3a'), ('S15', 'Ro Khanna', '-', 'df5420fdeb33'), ('S4', 'Gavin Newsom', '2', '629ac00bc832'), ('S16', 'Gavin Newsom', '-', 'cfa5457f69d1'), ('S5', 'California Government Operations Agency', '10', '06bb3348d256'), ('S5', 'California Government Operations Agency', '10', '313942cc3da5'), ('S5', 'California Government Operations Agency', '10', 'f4ee91afac5a'), ('S5', 'California Government Operations Agency', '10', 'd821d465b5a3'), ('S5', 'California Government Operations Agency', '4', 'c5df455b379c'), ('S18', 'Xavier Becerra', '-', 'e2db51d46b1e'), ('S19', 'Zoe Lofgren', '-', '7794de823b10')]
+# the other tables, cell by cell, and the columns that stand on the page
+TABLES={'the_eight.tsv': [('Zoe Lofgren', 'yes', 'the House Democrats\' "AI Bill of Rights"', 'December 16, 2026', 'S11'), ('Ro Khanna', 'yes', 'a bill of his own, the Human Control Over AI Act', 'September 28, 2026', 'S13'), ('Scott Peters', 'yes', 'the FRONTIER Act', 'July 23, 2026', 'S3'), ('Ami Bera', 'yes', 'the AI Kill Switch Act', 'October 1, 2026', 'S2'), ('Lou Correa', 'yes', 'the FRONTIER Act', 'September 21, 2026', 'S3'), ('Nanette Barragán', 'yes', 'nothing found', '-', '-'), ('Anna Eshoo', 'no', '-', '-', '-'), ('Tony Cárdenas', 'no', '-', '-', '-')], 'the_prints.tsv': [('July 3, 2024', 'yes', 'A covered model.', 'no', 'S21'), ('August 19, 2024', 'yes', 'A covered model controlled by a developer.', 'yes', 'S22'), ('August 22, 2024', 'yes', 'A covered model controlled by a developer.', 'yes', 'S23'), ('September 3, 2024', 'yes', 'A covered model controlled by a developer.', 'yes', 'S24')], 'the_words.tsv': [('the report to Newsom', 'shutdown', '54'), ('the report to Newsom', 'small business', '0'), ('the report to Newsom', 'entrepreneur', '0'), ('the veto letter', 'shut', '0'), ('the veto letter', 'switch', '0'), ('the veto letter', 'kill', '0'), ('the "AI Bill of Rights"', 'small business', '0')]}
+SHOWN={'the_eight.tsv': ['name', 'still_in_congress'], 'the_prints.tsv': ['print', 'has_the_sentence_on_the_switch', 'what_has_to_stop', 'has_the_sentence_on_critical_infrastructure'], 'the_words.tsv': ['paper', 'word', 'times']}
+# files with their hashes
+DATA={'data/recount.py': '7dff45a7a152f1f7f7c9e4127fd3cf63fe67d90689e36dd0122085dc6e8a3eed'}
+S=rows('sources.tsv'); Q=rows('tables/quotations.tsv'); T,LI=((O/n).read_text(encoding='utf-8') for n in('README.md','LIMITS.md')); Y=T+LI; AD={z['source_id']:z['address'] for z in S}
+fix=str.maketrans({'\u2019':"'",'\u2018':"'",'\u201c':'"','\u201d':'"'}); norm=lambda t:re.sub(r'[\W_]+','',t.translate(fix)).lower()
+for name,t,W in(('README.md',T,README),('LIMITS.md',LI,LIMITS)):
+    p=0
+    for w in W:
+        q=t.find(w,p)
+        if q<0: bad(name+': missing or out of order: '+w[:90])
+        else: p=q+len(w)
+try:
+    if [z['source_id'] for z in S]!=[f'S{i+1}' for i in range(24)] or [z['id'] for z in Q]!=[f'Q{i+1}' for i in range(36)] or any(z['source_id'] not in AD for z in Q): bad('ids')
+    if [(z['source_id'],z['who'],z['page'],hashlib.sha256(z['words'].encode()).hexdigest()[:12]) for z in Q]!=PLACES: bad('who, the page, or the words of a quotation')
+    for n,W in TABLES.items():
+        G=rows('tables/'+n)
+        if [tuple(r.values()) for r in G]!=W: bad('tables/'+n)
+        for r in G:
+            for c in SHOWN[n]:
+                if norm(r[c]) not in norm(Y): bad('tables/'+n+': not on the page: '+r[c][:60])
+    if sorted(p.name for p in (O/'tables').iterdir())!=sorted(list(TABLES)+['quotations.tsv']): bad('the list of tables')
+    for n,x in DATA.items():
+        if hashlib.sha256((O/n).read_bytes()).hexdigest()!=x: bad('changed: '+n)
+    pass
+except (KeyError,ValueError,IndexError,TypeError,StopIteration,OSError) as x: bad('a cell: '+repr(x)[:90])
+for z in Q:
+    if z['words'] not in Y: bad(z['id']+' does not stand on the page')
+for z in S:
+    if z['address']!='-' and '('+z['address']+')' not in Y: bad('source without a link: '+z['source_id'])
+    if not re.fullmatch('[0-9a-f]{64}',z['sha256_of_the_saved_file']): bad('hash of '+z['source_id'])
+for a in re.findall(r'\]\(([^)\s]+)\)',Y):
+    if a.startswith('http'):
+        if a not in AD.values() and a not in ['https://github.com/kevinnbass/nvidia-doj-letter-network/tree/main/figures/SL13-sb-1047-anthropics-17-asks-and-the-next-print']: bad('address '+a)
+    elif a!='CARD.png' and not (O/a).exists(): bad('no file '+a)
+if '--papers' in sys.argv:
+    have={hashlib.sha256(p.read_bytes()).hexdigest():p for p in Path(sys.argv[sys.argv.index('--papers')+1]).rglob('*') if p.is_file()}; G={z['source_id']:have.get(z['sha256_of_the_saved_file']) for z in S}
+    for i,p in G.items():
+        if not p: bad('no copy of '+i)
+    if all(G.values()):
+     try:
+        def read(i):  # {page: text}; '-' is the whole paper
+            b=G[i].read_bytes()
+            if b[:4]==b'%PDF':
+                r=subprocess.run(['pdftotext','-raw',str(G[i]),'-'],capture_output=True,check=True).stdout.decode('utf-8','replace').split('\f')
+                d={str(k+1):norm(x) for k,x in enumerate(r)}; d['-']=norm(''.join(r)); return d
+            t=b.decode('utf-8','replace')
+            if b[:1]==b'{':
+                out=[]
+                def walk(o):
+                    if isinstance(o,dict): [out.append(v) if k=='text' and isinstance(v,str) else walk(v) for k,v in o.items()]
+                    elif isinstance(o,list): [walk(v) for v in o]
+                walk(json.loads(t)); return {'-':norm(' '.join(out))}
+            s=re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',re.sub(r'(?is)<(script|style)\b.*?</\1>',' ',t)))); d={'-':norm(s)}
+            m=[(x.start(),x[1]) for x in re.finditer(r'(\d{1,3}) Table of Contents',s)]
+            if len(m)>200:  # the prospectus: a page's number stands before the page
+                for k,(a,q) in enumerate(m): d[q]=d.get(q,'')+norm(s[a:m[k+1][0] if k+1<len(m) else None])
+            return d
+        R={i:read(i) for i in G}
+        for z in Q:
+            d=R[z['source_id']]; a=z['page'].split('-') if z['page']!='-' else ['-']; where=''.join(d.get(str(k),'') for k in range(int(a[0]),int(a[-1])+1)) if a[0].isdigit() else d['-']
+            if norm(z['words']) not in where: bad(z['id']+' is not in the copy of '+z['source_id']+' as the table says')
+        print(len(Q),'quotations looked up in',len(S),'papers')
+     except (KeyError,ValueError,TypeError,IndexError,AttributeError,OSError,subprocess.SubprocessError) as x: bad('a paper: '+repr(x)[:120])
+print(len(Q),'quotations,',len(TABLES),'other tables,',len(S),'sources')
+for x in F[:30]: print('FAULT',x)
+print('count: FAIL' if F else 'count: PASS'); sys.exit(1 if F else 0)

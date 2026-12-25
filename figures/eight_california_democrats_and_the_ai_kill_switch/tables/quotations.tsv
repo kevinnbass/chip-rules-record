@@ -1,0 +1,37 @@
+id	source_id	who	page	words
+Q1	S8	SB 1047	-	Implement the capability to promptly enact a full shutdown.
+Q2	S8	SB 1047	-	A covered model controlled by a developer.
+Q3	S22	SB 1047	-	When enacting a full shutdown, the developer shall take into account, as appropriate, the risk that a shutdown of the covered model, or particular covered model derivatives, could cause disruptions to critical infrastructure.
+Q4	S1	Eight members of Congress	-	Based our experience, we are concerned that SB 1047 creates unnecessary risks for California's economy with very little public safety benefit, and because of this, if the bill were to pass the State Assembly in its current form, we would support you vetoing the measure.
+Q5	S1	Eight members of Congress	-	Further, the bill would require developers to add kill switches to their AI systems, which would allow them to turn off the AI system at any time.
+Q6	S1	Eight members of Congress	-	Proponents of SB 1047 say this requirement is only placed on an AI model if it is in the developer's possession, but by applying liability to the downstream use of model derivatives, the bill would effectively force developers to maintain possession.
+Q7	S1	Eight members of Congress	-	These types of polices that force closed development, while they may sound good in theory, would decimate the ecosystems that spring up around AI models.
+Q8	S1	Eight members of Congress	-	While we are confident of the good intentions of the bill's proponents, we are equally confident that this bill would not be good for our state, for the start-up community, for scientific development, or even for protection against possible harm associated with AI development.
+Q9	S1	Eight members of Congress	-	To be clear, we firmly support AI governance to guard against demonstrable risks to public safety.
+Q10	S9	Zoe Lofgren	2	Kill switches, while they sound good in theory, would decimate the ecosystems that spring up around AI models.
+Q11	S9	Zoe Lofgren	2	No entrepreneur would want to build a product around an AI system if the developer could pull the plug at any time.
+Q12	S9	Zoe Lofgren	2	Maybe it is the case that the risks posed by open sourcing models with potentially dangerous capabilities justify this precaution. But current evidence suggests otherwise.
+Q13	S10	Zoe Lofgren	-	I commend Governor Newsom for his decision to veto SB 1047
+Q14	S10	Zoe Lofgren	-	I also believe this is an issue that should be handled at the federal level.
+Q15	S11	House Democrats	2	The Right to Be Safe from AI Threats with Systems That Can Be Turned Off, and Models That Are Transparent, Accountable, and Trustworthy.
+Q16	S11	House Democrats	2	Developers must maintain the ability to safely control, slow down, pause or shut down models and agents that pose unacceptable risks or behave in unintended ways that can cause catastrophic harm.
+Q17	S12	Zoe Lofgren and Frank Pallone	-	These are important principles which will guide the Caucus as House Democrats work to enact strong, enforceable AI safety legislation next year.
+Q18	S6	H.R. 9917	-	Maintain a technical capability to carry out the following actions
+Q19	S6	H.R. 9917	-	Shut down such technology.
+Q20	S6	H.R. 9917	-	the Secretary may order the covered entity at issue to take action proportionate to the nature and immediacy of such incident, which may include any of the actions described in subsection (b)(1)(A).
+Q21	S6	H.R. 9917	-	Notify to the extent practicable each operator or user of such technology
+Q22	S6	H.R. 9917	-	Transitioning an operation dependent on such technology to a backup system or an earlier version of such technology.
+Q23	S7	H.R. 9925	-	The Secretary may issue an emergency order suspending or restricting a frontier developer's development, deployment, or internal use of a frontier model upon finding that such development, deployment, or internal use of that model presents an imminent catastrophic risk.
+Q24	S13	Common Dreams	-	The legislation wouldn't just create regulations for the AI industry, but also criminal penalties for AI developers who "disable safeguards, kill switches, logging or containment systems, or who knowingly deploy an unauthorized system," CNBC reported.
+Q25	S14	Ro Khanna	-	The truth is for too long, too many of us did not give enough weight to the warnings of AI safety activists, thinking the extreme scenarios were science fiction. I was one of those many, and I was wrong.
+Q26	S14	Ro Khanna	-	I should have in retrospect supported [Scott Wiener's] SB 1047 which would have established state liability. The bulk of the California delegation was mistaken in writing a letter opposing that bill.
+Q27	S15	Ro Khanna	-	as currently written would be ineffective, punishing of individual entrepreneurs and small businesses, and hurt California's spirit of innovation
+Q28	S4	Gavin Newsom	2	By focusing only on the most expensive and large-scale models, SB 1047 establishes a regulatory framework that could give the public a false sense of security about controlling this fast-moving technology.
+Q29	S16	Gavin Newsom	-	giving the state authority to order an immediate shutdown in an emergency.
+Q30	S5	California Government Operations Agency	10	If the danger from a model is imminent and the developer refuses to take action to contain the danger, the state should have authority to order an immediate emergency shutdown.
+Q31	S5	California Government Operations Agency	10	State officials can issue such an order if they have credible reason to believe there is an imminent threat of a catastrophic risk or major loss-of-control event.
+Q32	S5	California Government Operations Agency	10	The developer can challenge this decision and seek a temporary restraining order, but the government's order should go into effect immediately and remain in effect pending judicial review.
+Q33	S5	California Government Operations Agency	10	The state should order the narrowest workable intervention to address the danger and should remove the order when the danger is no longer imminent.
+Q34	S5	California Government Operations Agency	4	Loss-of-control incidents, once the stuff of AI theory, now occur with disturbing frequency.
+Q35	S18	Xavier Becerra	-	real shutdown authority into the law
+Q36	S19	Zoe Lofgren	-	I am concerned about recent loss-of-control incidents at OpenAI, Anthropic, and Meta

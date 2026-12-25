@@ -1,0 +1,22 @@
+{
+ "sha256": "60257fee5d27f31156a8a60ca979427b8b4dc78729ab54037113b3f7add32c3b",
+ "who": "Tony Cárdenas",
+ "page": 6,
+ "box": [
+  166,
+  342,
+  584,
+  464
+ ],
+ "marks": [],
+ "words": "the signature of Tony Cárdenas",
+ "document": "Eight members of Congress to Governor Gavin Newsom, August 15, 2024, page 6",
+ "address": "https://democrats-science.house.gov/imo/media/doc/2024-08-15%20to%20Gov%20Newsom_SB1047.pdf",
+ "page_sha256": "89b86052eddc9fbdfe6add9654bcc216fe719f0045e16fd52293216db5075152",
+ "how": "the signature as it stands on the scanned page, nothing set anew",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
