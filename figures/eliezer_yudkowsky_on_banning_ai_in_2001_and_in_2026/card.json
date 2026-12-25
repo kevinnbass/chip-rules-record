@@ -1,0 +1,293 @@
+{
+ "card": {
+  "foot": [
+   "In 2001 he still wanted to build a friendly version of it himself. Later he changed his",
+   "mind. The missile is for “the last extremity of failed diplomacy,” and only states should",
+   "have it. It isn’t in the bill that his group endorsed in September 2026."
+  ],
+  "high": 3230,
+  "kind": "stackedprints",
+  "sheets": [
+   {
+    "color": "#3b4a5e",
+    "cut": "CUT_hand",
+    "line": true,
+    "marks": [
+     [
+      5,
+      0,
+      1877,
+      128
+     ],
+     [
+      5,
+      154,
+      967,
+      282
+     ]
+    ],
+    "more": "In a paper, on what banning AI would do",
+    "over": "Eliezer Yudkowsky, June 15, 2001",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.8,
+    "words": "hand the advantage to noncompliant nations or factions"
+   },
+   {
+    "color": "#3b4a5e",
+    "cut": "CUT_test",
+    "line": false,
+    "marks": [
+     [
+      332,
+      308,
+      2257,
+      436
+     ],
+     [
+      5,
+      462,
+      501,
+      590
+     ]
+    ],
+    "more": "And before anybody claims to stop better computers all over the world",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.8,
+    "words": "I would first like to see them implement - just as a test case - planetwide relinquishment of nuclear weapons,"
+   },
+   {
+    "color": "#3b4a5e",
+    "cut": "CUT_missile",
+    "line": true,
+    "marks": [
+     [
+      924,
+      308,
+      3049,
+      436
+     ]
+    ],
+    "more": "In an essay, on a data center that breaks the ban",
+    "over": "Eliezer Yudkowsky, April 13, 2026",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.8,
+    "words": "there is absolutely no reason to nuke a noncompliant datacenter. In the last extremity of failed diplomacy, a conventional missile will do quite well."
+   },
+   {
+    "color": "#3b4a5e",
+    "cut": "CUT_korea",
+    "line": false,
+    "marks": [
+     [
+      829,
+      0,
+      2232,
+      128
+     ],
+     [
+      5,
+      154,
+      803,
+      282
+     ]
+    ],
+    "more": "His example. First comes a warning, and if that fails, the strike",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.8,
+    "words": "If North Korea, believed to have around 50 nuclear bombs, were to steal chips and build an unmonitored datacenter,"
+   }
+  ],
+  "title": [
+   "The man who wants superhuman AI banned all over the",
+   "world once wrote that banning AI would “hand the",
+   "advantage to noncompliant nations or factions.”"
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2571,
+    215
+   ],
+   "text": "The man who wants superhuman AI banned all over the"
+  },
+  {
+   "box": [
+    130,
+    249,
+    2336,
+    340
+   ],
+   "text": "world once wrote that banning AI would “hand the"
+  },
+  {
+   "box": [
+    130,
+    374,
+    2245,
+    465
+   ],
+   "text": "advantage to noncompliant nations or factions.”"
+  },
+  {
+   "box": [
+    130,
+    3047,
+    2238,
+    3115
+   ],
+   "text": "have it. It isn’t in the bill that his group endorsed in September 2026."
+  },
+  {
+   "box": [
+    130,
+    2954,
+    2777,
+    3021
+   ],
+   "text": "mind. The missile is for “the last extremity of failed diplomacy,” and only states should"
+  },
+  {
+   "box": [
+    130,
+    2860,
+    2680,
+    2928
+   ],
+   "text": "In 2001 he still wanted to build a friendly version of it himself. Later he changed his"
+  },
+  {
+   "box": [
+    130,
+    567,
+    1074,
+    626
+   ],
+   "text": "Eliezer Yudkowsky, June 15, 2001"
+  },
+  {
+   "box": [
+    130,
+    640,
+    994,
+    687
+   ],
+   "text": "In a paper, on what banning AI would do"
+  },
+  {
+   "box": [
+    130,
+    1032,
+    1647,
+    1079
+   ],
+   "text": "And before anybody claims to stop better computers all over the world"
+  },
+  {
+   "box": [
+    130,
+    1689,
+    1079,
+    1748
+   ],
+   "text": "Eliezer Yudkowsky, April 13, 2026"
+  },
+  {
+   "box": [
+    130,
+    1762,
+    1176,
+    1809
+   ],
+   "text": "In an essay, on a data center that breaks the ban"
+  },
+  {
+   "box": [
+    130,
+    2277,
+    1455,
+    2324
+   ],
+   "text": "His example. First comes a warning, and if that fails, the strike"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    529,
+    2870,
+    535
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    701,
+    2870,
+    983
+   ],
+   "name": "the print CUT_hand"
+  },
+  {
+   "box": [
+    130,
+    1093,
+    2870,
+    1621
+   ],
+   "name": "the print CUT_test"
+  },
+  {
+   "box": [
+    130,
+    1651,
+    2870,
+    1657
+   ],
+   "name": "the line 3"
+  },
+  {
+   "box": [
+    130,
+    1823,
+    2870,
+    2228
+   ],
+   "name": "the print CUT_missile"
+  },
+  {
+   "box": [
+    130,
+    2338,
+    2870,
+    2743
+   ],
+   "name": "the print CUT_korea"
+  }
+ ],
+ "size": 1
+}

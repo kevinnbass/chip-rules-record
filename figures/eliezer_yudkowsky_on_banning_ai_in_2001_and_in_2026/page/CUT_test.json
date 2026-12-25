@@ -1,0 +1,88 @@
+{
+ "sha256": "f82f19c34fbf2e847511393141ebe12bf01e3986da84cbfc3e8d73408f63fef5",
+ "box": null,
+ "document": "Eliezer Yudkowsky, Creating Friendly AI, June 15, 2001, web page of November 21, 2001",
+ "words": "I would first like to see them implement - just as a test case - planetwide relinquishment of nuclear weapons,",
+ "marked_words": "planetwide relinquishment of nuclear weapons,",
+ "marks": [
+  [
+   332,
+   308,
+   2257,
+   436
+  ],
+  [
+   5,
+   462,
+   501,
+   590
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   659,
+   128
+  ],
+  [
+   0,
+   154,
+   2141,
+   282
+  ],
+  [
+   0,
+   308,
+   2262,
+   436
+  ],
+  [
+   0,
+   462,
+   506,
+   590
+  ]
+ ],
+ "row_words": [
+  "I would first",
+  "like to see them implement - just as a test",
+  "case - planetwide relinquishment of nuclear",
+  "weapons,"
+ ],
+ "places": [
+  [
+   1535,
+   49,
+   2194,
+   177
+  ],
+  [
+   50,
+   193,
+   2191,
+   321
+  ],
+  [
+   50,
+   337,
+   2312,
+   465
+  ],
+  [
+   50,
+   481,
+   556,
+   609
+  ]
+ ],
+ "address": "https://web.archive.org/web/20011121173352/http://singinst.org/CFAI/policy.html",
+ "page_sha256": "faee524617cb91e6648a2f92725597fb4ad252957404d2dc200fc48111d2ba2a",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:17:41Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

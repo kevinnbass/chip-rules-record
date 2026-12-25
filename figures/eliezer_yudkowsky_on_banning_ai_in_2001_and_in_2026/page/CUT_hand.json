@@ -1,0 +1,62 @@
+{
+ "sha256": "4381d4f13ebaa98a7cd4309c395cd30cbeb1a4b73c185de25263a96d736a31c7",
+ "box": null,
+ "document": "Eliezer Yudkowsky, Creating Friendly AI, June 15, 2001, web page of November 21, 2001",
+ "words": "hand the advantage to noncompliant nations or factions",
+ "marked_words": "hand the advantage to noncompliant nations or factions",
+ "marks": [
+  [
+   5,
+   0,
+   1877,
+   128
+  ],
+  [
+   5,
+   154,
+   967,
+   282
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1882,
+   128
+  ],
+  [
+   0,
+   154,
+   972,
+   282
+  ]
+ ],
+ "row_words": [
+  "hand the advantage to noncompliant",
+  "nations or factions"
+ ],
+ "places": [
+  [
+   50,
+   49,
+   1932,
+   177
+  ],
+  [
+   50,
+   193,
+   1022,
+   321
+  ]
+ ],
+ "address": "https://web.archive.org/web/20011121173352/http://singinst.org/CFAI/policy.html",
+ "page_sha256": "faee524617cb91e6648a2f92725597fb4ad252957404d2dc200fc48111d2ba2a",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:18:00Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "sha256": "7648530138dbde62ffe054e61ebc49df571d3c22eae582a8a3462dbb165f4858",
+ "box": null,
+ "document": "Eliezer Yudkowsky, Only Law Can Prevent Extinction, April 13, 2026, LessWrong's text file",
+ "words": "there is absolutely no reason to nuke a noncompliant datacenter. In the last extremity of failed diplomacy, a conventional missile will do quite well.",
+ "marked_words": "a conventional missile will do quite well.",
+ "marks": [
+  [
+   924,
+   308,
+   3049,
+   436
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1483,
+   128
+  ],
+  [
+   0,
+   154,
+   3012,
+   282
+  ],
+  [
+   0,
+   308,
+   3054,
+   436
+  ]
+ ],
+ "row_words": [
+  "there is absolutely no reason",
+  "to nuke a noncompliant datacenter. In the last extremity of",
+  "failed diplomacy, a conventional missile will do quite well."
+ ],
+ "places": [
+  [
+   1589,
+   49,
+   3072,
+   177
+  ],
+  [
+   50,
+   193,
+   3062,
+   321
+  ],
+  [
+   50,
+   337,
+   3104,
+   465
+  ]
+ ],
+ "address": "https://www.lesswrong.com/posts/5CfBDiQNg9upfipWk/only-law-can-prevent-extinction",
+ "page_sha256": "12987e9061993508fbf8b1bc2537335bb8ef8aa664583fa49cdc355c0df7fbf7",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:18:21Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

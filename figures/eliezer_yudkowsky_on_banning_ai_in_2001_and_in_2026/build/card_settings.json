@@ -1,0 +1,71 @@
+{
+ "card": {
+  "title": [
+   "The man who wants superhuman AI banned all over the",
+   "world once wrote that banning AI would \"hand the",
+   "advantage to noncompliant nations or factions.\""
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "In 2001 he still wanted to build a friendly version of it himself. Later he changed his",
+   "mind. The missile is for \"the last extremity of failed diplomacy,\" and only states should",
+   "have it. It isn't in the bill that his group endorsed in September 2026."
+  ]
+ },
+ "picture": {
+  "kind": "stackedprints",
+  "table": "what_he_wrote",
+  "tables": [
+   "what_he_wrote"
+  ],
+  "high": 3230,
+  "title_size": 96,
+  "sheets": [
+   {
+    "day": "June 15, 2001",
+    "over": "Eliezer Yudkowsky, June 15, 2001",
+    "more": "In a paper, on what banning AI would do",
+    "line": true,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_hand",
+     0.8
+    ]
+   },
+   {
+    "day": "June 15, 2001",
+    "over": "",
+    "more": "And before anybody claims to stop better computers all over the world",
+    "line": false,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_test",
+     0.8
+    ]
+   },
+   {
+    "day": "April 13, 2026",
+    "over": "Eliezer Yudkowsky, April 13, 2026",
+    "more": "In an essay, on a data center that breaks the ban",
+    "line": true,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_missile",
+     0.8
+    ]
+   },
+   {
+    "day": "April 13, 2026",
+    "over": "",
+    "more": "His example. First comes a warning, and if that fails, the strike",
+    "line": false,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_korea",
+     0.8
+    ]
+   }
+  ]
+ }
+}

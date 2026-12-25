@@ -1,0 +1,75 @@
+{
+ "sha256": "0f3bf8ef1dd9204448db5b89ca6f803e19627bb8f261803e003dcf67592f4915",
+ "box": null,
+ "document": "Eliezer Yudkowsky, Only Law Can Prevent Extinction, April 13, 2026, LessWrong's text file",
+ "words": "If North Korea, believed to have around 50 nuclear bombs, were to steal chips and build an unmonitored datacenter,",
+ "marked_words": "believed to have around 50 nuclear bombs,",
+ "marks": [
+  [
+   829,
+   0,
+   2232,
+   128
+  ],
+  [
+   5,
+   154,
+   803,
+   282
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2237,
+   128
+  ],
+  [
+   0,
+   154,
+   2454,
+   282
+  ],
+  [
+   0,
+   308,
+   1265,
+   436
+  ]
+ ],
+ "row_words": [
+  "If North Korea, believed to have around 50",
+  "nuclear bombs, were to steal chips and build an",
+  "unmonitored datacenter,"
+ ],
+ "places": [
+  [
+   306,
+   49,
+   2543,
+   177
+  ],
+  [
+   50,
+   193,
+   2504,
+   321
+  ],
+  [
+   50,
+   337,
+   1315,
+   465
+  ]
+ ],
+ "address": "https://www.lesswrong.com/posts/5CfBDiQNg9upfipWk/only-law-can-prevent-extinction",
+ "page_sha256": "12987e9061993508fbf8b1bc2537335bb8ef8aa664583fa49cdc355c0df7fbf7",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:21:08Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
