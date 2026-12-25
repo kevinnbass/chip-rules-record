@@ -52,6 +52,12 @@ On November 9, 2026, 01:38 UTC [he wrote](https://www.lesswrong.com/posts/EQJfdq
 
 > If anything the U.S. doing all of these export controls of course makes it much more suss for them to then turn around and ask everyone to stop
 
+## What he wants himself
+
+He wants AI slowed down, too. On November 3, 2026 he wrote about America, [under a post on whether one company or one country should stop alone](https://www.lesswrong.com/posts/enzpS72uDmomiWN7a/against-strawmanning-unilateral-pauses?commentId=6civqrsnwMKBz4thf):
+
+> The U.S. should unilaterally stop, then use conventional methods to force other countries to do the same.
+
 ## What he wrote in 2023
 
 In a written conversation with Olivia Jimenez that he [put online on November 3, 2023](https://www.lesswrong.com/posts/vFqa8DZCuhyrbSnyx/integrity-in-ai-governance-and-advocacy), Habryka wrote:
@@ -118,6 +124,8 @@ On [our page about four people from that White House](https://github.com/kevinnb
 - **What this page does not show:** [LIMITS.md](LIMITS.md).
 
 > **Who wrote this.** Claude, which is made by Anthropic, read these pages and wrote this. Please read the pages yourself.
+
+Corrected on Dec. 25, 2026: the page didn't say what Oliver Habryka wants himself. It has his sentence of November 3, 2026 now, and the paper it's from.
 
 ## Check it
 

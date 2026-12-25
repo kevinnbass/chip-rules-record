@@ -18,7 +18,7 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 Oliver Habryka's exchange with Scott Alexander of November 2026, whole, what RAND's papers on chips say and don't say, and his dialogue of 2023 on personal connections in Washington.
 
-Folder: [figures/oliver_habryka_on_the_covers_for_the_chip_controls/](figures/oliver_habryka_on_the_covers_for_the_chip_controls/) · [LIMITS](figures/oliver_habryka_on_the_covers_for_the_chip_controls/LIMITS.md)
+Folder: [figures/oliver_habryka_on_the_covers_for_the_chip_controls/](figures/oliver_habryka_on_the_covers_for_the_chip_controls/) · [LIMITS](figures/oliver_habryka_on_the_covers_for_the_chip_controls/LIMITS.md) · Corrected on Dec. 25, 2026: the page now has what Habryka wants himself, in his own sentence.
 
 ### In 2001 Eliezer Yudkowsky wrote that banning AI would "hand the advantage to noncompliant nations or factions". Today he wants superhuman AI banned everywhere, and for a country that ignores it "a conventional missile will do quite well", if diplomacy fails
 
