@@ -1,0 +1,367 @@
+{
+ "card": {
+  "band": [
+   "For having the wrong AI, under that bill",
+   "Up to 20 years in prison"
+  ],
+  "foot": [
+   "MIRI is the Machine Intelligence Research Institute. It turned away from speed around",
+   "2003, and in 2016 it already warned about AI and asked for research. It has given its",
+   "reasons for turning to the government. Its statement on the bill doesn’t speak of prison.",
+   "That’s for breaking the rules recklessly, for the people in charge at a company with a",
+   "charter and for anybody outside of one. The bill hasn’t left committee."
+  ],
+  "high": 3352,
+  "kind": "threeyears",
+  "title": [
+   "The people behind “If Anyone Builds It, Everyone Dies”",
+   "back a bill with prison for having the wrong AI.",
+   "Their institute once wanted it “as quickly as possible.”"
+  ],
+  "title_size": 100,
+  "under": "",
+  "years": [
+   {
+    "prints": [
+     {
+      "cut": "CUT_start",
+      "marks": [
+       [
+        5,
+        154,
+        3989,
+        282
+       ]
+      ],
+      "over": "The institute on its own beginning, in 2024",
+      "wide": 2040,
+      "words": "When MIRI was first founded by Eliezer Yudkowsky and Brian and Sabine Atkins in 2000, its goal was to try to accelerate to smarter-than-human AI as quickly as possible, on the assumption that greater-than-human intelligence entails greater-than-human morality."
+     }
+    ],
+    "word": "Full speed",
+    "year": "2000"
+   },
+   {
+    "prints": [
+     {
+      "cut": "CUT_letter",
+      "marks": [
+       [
+        287,
+        118,
+        1251,
+        210
+       ],
+       [
+        905,
+        354,
+        3228,
+        446
+       ]
+      ],
+      "over": "The institute’s letter to the White House",
+      "wide": 2040,
+      "words": "In light of high levels of uncertainty about the future of AI among experts, and in light of the large potential of AI research to save lives, solve social problems, and serve the common good in the near future, we recommend against broad regulatory interventions in this space."
+     }
+    ],
+    "word": "No broad rules",
+    "year": "2016"
+   },
+   {
+    "prints": [
+     {
+      "cut": "CUT_state",
+      "marks": [
+       [
+        2418,
+        0,
+        3611,
+        128
+       ]
+      ],
+      "over": "The institute backs Bernie Sanders’s bill, September 23",
+      "wide": 2040,
+      "words": "This is a reasonable stop-gap measure because nobody knows for sure that continued AI development at the current frontier will not soon constitute a point of no return ."
+     },
+     {
+      "cut": "CUT_prison",
+      "marks": [
+       [
+        5,
+        556,
+        2400,
+        669
+       ]
+      ],
+      "over": "That bill, section 13(b)",
+      "wide": 1900,
+      "words": "(b) Criminal Penalties for Policymaking Individuals or Rogue Actors.--Any covered policymaking individual or rogue actor who recklessly violates section 8, 9, or 12 or a rule promulgated thereunder shall be fined under title 18, United States Code, and imprisoned for not more than 20 years."
+     }
+    ],
+    "word": "Stop",
+    "year": "2026"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2621,
+    220
+   ],
+   "text": "The people behind “If Anyone Builds It, Everyone Dies”"
+  },
+  {
+   "box": [
+    130,
+    254,
+    2241,
+    349
+   ],
+   "text": "back a bill with prison for having the wrong AI."
+  },
+  {
+   "box": [
+    130,
+    383,
+    2601,
+    478
+   ],
+   "text": "Their institute once wanted it “as quickly as possible.”"
+  },
+  {
+   "box": [
+    130,
+    3170,
+    2281,
+    3237
+   ],
+   "text": "charter and for anybody outside of one. The bill hasn’t left committee."
+  },
+  {
+   "box": [
+    130,
+    3077,
+    2737,
+    3144
+   ],
+   "text": "That’s for breaking the rules recklessly, for the people in charge at a company with a"
+  },
+  {
+   "box": [
+    130,
+    2984,
+    2823,
+    3051
+   ],
+   "text": "reasons for turning to the government. Its statement on the bill doesn’t speak of prison."
+  },
+  {
+   "box": [
+    130,
+    2890,
+    2736,
+    2958
+   ],
+   "text": "2003, and in 2016 it already warned about AI and asked for research. It has given its"
+  },
+  {
+   "box": [
+    130,
+    2797,
+    2783,
+    2864
+   ],
+   "text": "MIRI is the Machine Intelligence Research Institute. It turned away from speed around"
+  },
+  {
+   "box": [
+    132,
+    598,
+    718,
+    767
+   ],
+   "text": "2000"
+  },
+  {
+   "box": [
+    134,
+    820,
+    415,
+    876
+   ],
+   "text": "Full speed"
+  },
+  {
+   "box": [
+    750,
+    585,
+    1884,
+    640
+   ],
+   "text": "The institute on its own beginning, in 2024"
+  },
+  {
+   "box": [
+    132,
+    988,
+    718,
+    1160
+   ],
+   "text": "2016"
+  },
+  {
+   "box": [
+    134,
+    1213,
+    537,
+    1258
+   ],
+   "text": "No broad rules"
+  },
+  {
+   "box": [
+    750,
+    978,
+    1805,
+    1022
+   ],
+   "text": "The institute’s letter to the White House"
+  },
+  {
+   "box": [
+    132,
+    1546,
+    718,
+    1718
+   ],
+   "text": "2026"
+  },
+  {
+   "box": [
+    134,
+    1771,
+    266,
+    1827
+   ],
+   "text": "Stop"
+  },
+  {
+   "box": [
+    750,
+    1536,
+    2220,
+    1591
+   ],
+   "text": "The institute backs Bernie Sanders’s bill, September 23"
+  },
+  {
+   "box": [
+    750,
+    1886,
+    1330,
+    1940
+   ],
+   "text": "That bill, section 13(b)"
+  },
+  {
+   "box": [
+    174,
+    2419,
+    1236,
+    2475
+   ],
+   "text": "For having the wrong AI, under that bill"
+  },
+  {
+   "box": [
+    168,
+    2487,
+    2222,
+    2663
+   ],
+   "text": "Up to 20 years in prison"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    552,
+    2870,
+    558
+   ],
+   "name": "the line 2000"
+  },
+  {
+   "box": [
+    750,
+    656,
+    2870,
+    891
+   ],
+   "name": "the print CUT_start"
+  },
+  {
+   "box": [
+    130,
+    945,
+    2870,
+    951
+   ],
+   "name": "the line 2016"
+  },
+  {
+   "box": [
+    750,
+    1049,
+    2870,
+    1449
+   ],
+   "name": "the print CUT_letter"
+  },
+  {
+   "box": [
+    130,
+    1503,
+    2870,
+    1509
+   ],
+   "name": "the line 2026"
+  },
+  {
+   "box": [
+    750,
+    1607,
+    2870,
+    1855
+   ],
+   "name": "the print CUT_state"
+  },
+  {
+   "box": [
+    750,
+    1959,
+    2870,
+    2325
+   ],
+   "name": "the print CUT_prison"
+  },
+  {
+   "box": [
+    130,
+    2379,
+    2870,
+    2679
+   ],
+   "holds": [
+    "For having the wrong AI, under that bill",
+    "Up to 20 years in prison"
+   ],
+   "name": "the band"
+  }
+ ],
+ "size": 1
+}

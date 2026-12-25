@@ -1,0 +1,71 @@
+{
+ "card": {
+  "title": [
+   "The people behind \"If Anyone Builds It, Everyone Dies\"",
+   "back a bill with prison for having the wrong AI.",
+   "Their institute once wanted it \"as quickly as possible.\""
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "MIRI is the Machine Intelligence Research Institute. It turned away from speed around",
+   "2003, and in 2016 it already warned about AI and asked for research. It has given its",
+   "reasons for turning to the government. Its statement on the bill doesn't speak of prison.",
+   "That's for breaking the rules recklessly, for the people in charge at a company with a",
+   "charter and for anybody outside of one. The bill hasn't left committee."
+  ]
+ },
+ "picture": {
+  "kind": "threeyears",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3352,
+  "title_size": 100,
+  "years": [
+   {
+    "year": "2000",
+    "word": "Full speed",
+    "prints": [
+     {
+      "over": "The institute on its own beginning, in 2024",
+      "cut": "CUT_start",
+      "wide": 2040
+     }
+    ]
+   },
+   {
+    "year": "2016",
+    "word": "No broad rules",
+    "prints": [
+     {
+      "over": "The institute's letter to the White House",
+      "cut": "CUT_letter",
+      "wide": 2040
+     }
+    ]
+   },
+   {
+    "year": "2026",
+    "word": "Stop",
+    "prints": [
+     {
+      "over": "The institute backs Bernie Sanders's bill, September 23",
+      "cut": "CUT_state",
+      "wide": 2040
+     },
+     {
+      "over": "That bill, section 13(b)",
+      "cut": "CUT_prison",
+      "wide": 1900
+     }
+    ]
+   }
+  ],
+  "band": [
+   "For having the wrong AI, under that bill",
+   "Up to 20 years in prison"
+  ]
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "sha256": "7f4716748d3f3f213076d70e030203d8c023d60d26aad228aa68b8f515a870d6",
+ "box": null,
+ "document": "Machine Intelligence Research Institute, statement on the bill, September 23, 2026",
+ "words": "This is a reasonable stop-gap measure because nobody knows for sure that continued AI development at the current frontier will not soon constitute a point of no return .",
+ "marked_words": "nobody knows for sure",
+ "marks": [
+  [
+   2418,
+   0,
+   3611,
+   128
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3616,
+   128
+  ],
+  [
+   0,
+   154,
+   4644,
+   282
+  ],
+  [
+   0,
+   308,
+   364,
+   436
+  ]
+ ],
+ "row_words": [
+  "This is a reasonable stop-gap measure because nobody knows for sure",
+  "that continued AI development at the current frontier will not soon constitute a point of no",
+  "return ."
+ ],
+ "places": [
+  [
+   1124,
+   50,
+   4740,
+   178
+  ],
+  [
+   66,
+   194,
+   4710,
+   322
+  ],
+  [
+   66,
+   338,
+   430,
+   466
+  ]
+ ],
+ "address": "https://intelligence.org/2026/09/23/miris-position-on-the-ban-artificial-superintelligence-act-of-2026/",
+ "page_sha256": "0f33ea0217bad4d5d9dd46e94fa4e328f3b1e2df85c2bde64f6bb3d56d61d56c",
+ "how": "as a browser shows the saved page without its fonts, nothing set anew, what stands beside the sentence in its lines is left out",
+ "seen": "2026-12-25T11:15:30Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

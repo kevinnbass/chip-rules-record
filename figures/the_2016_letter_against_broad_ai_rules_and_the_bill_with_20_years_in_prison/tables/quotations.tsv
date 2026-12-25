@@ -1,0 +1,28 @@
+id	source_id	who	page	words
+Q1	S3	the institute, 2024	-	When MIRI was first founded by Eliezer Yudkowsky and Brian and Sabine Atkins in 2000, its goal was to try to accelerate to smarter-than-human AI as quickly as possible, on the assumption that greater-than-human intelligence entails greater-than-human morality.
+Q2	S3	the institute, 2024	-	In the course of looking into the alignment problem for the first time (initially called "the Friendly AI problem"), Eliezer came to the conclusion that he was completely wrong about "greater intelligence implies greater morality", and MIRI shifted its focus to the alignment problem around 2003.
+Q3	S1	the collection	270	executive director of the Machine Intelligence Research Institute
+Q4	S1	Nate Soares, for the institute, 2016	274	In light of high levels of uncertainty about the future of AI among experts, and in light of the large potential of AI research to save lives, solve social problems, and serve the common good in the near future, we recommend against broad regulatory interventions in this space.
+Q5	S1	Nate Soares, for the institute, 2016	274	We recommend that effort instead be put towards encouraging interdisciplinary technical research into the AI safety and control challenges that we have outlined above.
+Q6	S1	Nate Soares, for the institute, 2016	270	a growing subset of the research community expects that advanced AI systems will give rise to a number of foreseeable safety and control difficulties
+Q7	S1	Nate Soares, for the institute, 2016	271	Given that researchers don't know when breakthroughs will occur
+Q8	S1	Nate Soares, for the institute, 2016	274	first and foremost ensure that transformative AI systems are deployed with careful consideration, rather than in fear or haste
+Q9	S6	S. 5493, section 9(a)	-	No person may develop, deploy (either internally or externally), acquire, possess, fund, import, or transfer artificial superintelligence or artificial intelligence systems that display one or more superintelligence precursor characteristics
+Q10	S6	S. 5493, section 3(6)(D)	-	The capacity to uplift the design, production, modification, or procurement of nuclear, chemical, or biological weapons
+Q11	S6	S. 5493, section 13(b)	-	Any covered policymaking individual or rogue actor who recklessly violates section 8, 9, or 12 or a rule promulgated thereunder shall be fined under title 18, United States Code, and imprisoned for not more than 20 years.
+Q12	S4	the institute, 2026	-	endorsed by Bourgon, Soares, and Yudkowsky on behalf of MIRI
+Q13	S4	the institute, 2026	-	We hereby endorse the Ban Artificial Superintelligence Act of 2026 because it directly confronts the extinction threat that humanity is facing and would codify the primary policy goal we think the world needs: a ban on the development of superintelligence
+Q14	S4	the institute, 2026	-	This is a reasonable stop-gap measure because nobody knows for sure that continued AI development at the current frontier will not soon constitute a point of no return
+Q15	S4	the institute, 2026	-	Ways in which the Act falls short of perfection
+Q16	S4	the institute, 2026	-	The bill lacks tracking and monitoring of AI chips.
+Q17	S4	the institute, 2026	-	In the long run, preventing the creation of superintelligence may involve restrictions on certain research (rather than just on the development of advanced AIs).
+Q18	S4	the institute, 2026	-	a reasonable choice
+Q19	S4	the institute, 2026	-	For example, if sufficient safety, security, and access controls were in place and developers were licensed, we could imagine it being a good tradeoff for DeepMind to create non-ASI, specialized medical AIs, even if unauthorized access could uplift biological weapons.
+Q20	S4	the institute, 2026	-	will be tricky
+Q21	S4	the institute, 2026	-	it may be the correct decision for this bill to avoid trying to solve that problem.
+Q22	S4	the institute, 2026	-	excellent but not perfect
+Q23	S4	the institute, 2026	-	the near term requires a complete, flat ASI ban
+Q24	S9	Nate Soares, 2023	-	And if you ask bureaucrats to distinguish which teams should be allowed to move forward (and how far) in that kind of circus, full of claims, promises, and hunches and poor in theory, then I expect that they basically just can't.
+Q25	S3	the institute, 2024	-	GPT-3.5 and GPT-4 were more impressive than some of us expected.
+Q26	S3	the institute, 2024	-	First, our hope in anyone finding technical solutions in time has declined
+Q27	S3	the institute, 2024	-	it now appears more likely that governments could enact meaningful regulations to forestall the development of unaligned, smarter-than-human AI systems

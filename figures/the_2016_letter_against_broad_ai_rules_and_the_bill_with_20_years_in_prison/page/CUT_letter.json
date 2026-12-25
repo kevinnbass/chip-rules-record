@@ -1,0 +1,101 @@
+{
+ "sha256": "11c634051ee3cb76964e89625c7af76579801a001e4a0a6d82dfa7b1a12725ca",
+ "box": null,
+ "document": "Nate Soares, Machine Intelligence Research Institute, to the White House, 2016, page 274 of the government's copy",
+ "words": "In light of high levels of uncertainty about the future of AI among experts, and in light of the large potential of AI research to save lives, solve social problems, and serve the common good in the near future, we recommend against broad regulatory interventions in this space.",
+ "marked_words": "high levels of uncertainty we recommend against broad regulatory interventions in this",
+ "marks": [
+  [
+   287,
+   118,
+   1251,
+   210
+  ],
+  [
+   905,
+   354,
+   3228,
+   446
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   104,
+   92
+  ],
+  [
+   0,
+   118,
+   3349,
+   210
+  ],
+  [
+   0,
+   236,
+   3324,
+   328
+  ],
+  [
+   0,
+   354,
+   3233,
+   446
+  ],
+  [
+   0,
+   472,
+   255,
+   564
+  ]
+ ],
+ "row_words": [
+  "In",
+  "light of high levels of uncertainty about the future of AI among experts, and in light of the",
+  "large potential of AI research to save lives, solve social problems, and serve the common",
+  "good in the near future, we recommend against broad regulatory interventions in this",
+  "space."
+ ],
+ "places": [
+  [
+   3405,
+   56,
+   3509,
+   148
+  ],
+  [
+   66,
+   175,
+   3415,
+   267
+  ],
+  [
+   66,
+   294,
+   3390,
+   386
+  ],
+  [
+   66,
+   412,
+   3299,
+   504
+  ],
+  [
+   66,
+   531,
+   321,
+   623
+  ]
+ ],
+ "address": "https://obamawhitehouse.archives.gov/sites/default/files/microsites/ostp/OSTP-AI-RFI-Responses.pdf",
+ "page_sha256": "c39b30db086d26fdfafa36aaec8470224655b86e6d3102e460531e88dac27f61",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew, what stands beside the sentence in its first and last line is left out",
+ "seen": "2026-12-25T11:16:02Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

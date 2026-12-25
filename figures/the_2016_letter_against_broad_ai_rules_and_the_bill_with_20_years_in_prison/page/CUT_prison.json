@@ -1,0 +1,95 @@
+{
+ "sha256": "8489f2f2c6b67e8b3aeac76ee41484f8f2e053235a14a0fcb03e43c63d8bbf36",
+ "box": null,
+ "document": "S. 5493, section 13(b)",
+ "words": "(b) Criminal Penalties for Policymaking Individuals or Rogue Actors.--Any covered policymaking individual or rogue actor who recklessly violates section 8, 9, or 12 or a rule promulgated thereunder shall be fined under title 18, United States Code, and imprisoned for not more than 20 years.",
+ "marked_words": "imprisoned for not more than 20 years.",
+ "marks": [
+  [
+   5,
+   556,
+   2400,
+   669
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3783,
+   113
+  ],
+  [
+   0,
+   139,
+   3971,
+   252
+  ],
+  [
+   0,
+   278,
+   3846,
+   391
+  ],
+  [
+   0,
+   417,
+   4096,
+   530
+  ],
+  [
+   0,
+   556,
+   2405,
+   669
+  ]
+ ],
+ "row_words": [
+  "(b) Criminal Penalties for Policymaking Individuals or Rogue",
+  "Actors.--Any covered policymaking individual or rogue actor who",
+  "recklessly violates section 8, 9, or 12 or a rule promulgated",
+  "thereunder shall be fined under title 18, United States Code, and",
+  "imprisoned for not more than 20 years."
+ ],
+ "places": [
+  [
+   300,
+   43,
+   4083,
+   156
+  ],
+  [
+   50,
+   163,
+   4021,
+   276
+  ],
+  [
+   50,
+   283,
+   3896,
+   396
+  ],
+  [
+   50,
+   403,
+   4146,
+   516
+  ],
+  [
+   50,
+   523,
+   2455,
+   636
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s5493is/html/BILLS-119s5493is.htm",
+ "page_sha256": "b648b313f1874d503b1c9170909057ddc2ea2c36a1c9bc4fb7873e657efc8f01",
+ "how": "as a browser shows the saved page without its fonts, nothing set anew, what stands beside the sentence in its lines is left out",
+ "seen": "2026-12-25T09:17:03Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "sha256": "07d013eda29b7e5cf6a6c6a03ff49682e6f16d13fdba5811e1763a30e5e4e3cf",
+ "box": null,
+ "document": "Machine Intelligence Research Institute, strategy update of January 4, 2024",
+ "words": "When MIRI was first founded by Eliezer Yudkowsky and Brian and Sabine Atkins in 2000, its goal was to try to accelerate to smarter-than-human AI as quickly as possible, on the assumption that greater-than-human intelligence entails greater-than-human morality.",
+ "marked_words": "goal was to try to accelerate to smarter-than-human AI as quickly as possible,",
+ "marks": [
+  [
+   5,
+   154,
+   3989,
+   282
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4856,
+   128
+  ],
+  [
+   0,
+   154,
+   4957,
+   282
+  ],
+  [
+   0,
+   308,
+   3780,
+   436
+  ]
+ ],
+ "row_words": [
+  "When MIRI was first founded by Eliezer Yudkowsky and Brian and Sabine Atkins in 2000, its",
+  "goal was to try to accelerate to smarter-than-human AI as quickly as possible, on the assumption",
+  "that greater-than-human intelligence entails greater-than-human morality."
+ ],
+ "places": [
+  [
+   66,
+   49,
+   4922,
+   177
+  ],
+  [
+   66,
+   193,
+   5023,
+   321
+  ],
+  [
+   66,
+   337,
+   3846,
+   465
+  ]
+ ],
+ "address": "https://intelligence.org/2024/01/04/miri-2024-mission-and-strategy-update/",
+ "page_sha256": "0f391296de7c3dd882c3acfeb3b001585c3df5b42e8f4f49f700459918f79cd4",
+ "how": "as a browser shows the saved page without its fonts, nothing set anew, what stands beside the sentence in its lines is left out",
+ "seen": "2026-12-25T11:18:37Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
