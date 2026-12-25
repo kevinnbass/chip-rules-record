@@ -1,0 +1,43 @@
+{
+ "sha256": "a9127207c41ede76f6fdfd8ca39a4f2ebe01500f1a9ffdea1b9239c8f697f961",
+ "box": null,
+ "document": "Council on Foreign Relations, A Conversation With Senator Elizabeth Warren, December 9, 2026, transcript",
+ "words": "But first we got to create the pause,",
+ "marked_words": "create the pause,",
+ "marks": [
+  [
+   1241,
+   0,
+   2326,
+   179
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2331,
+   179
+  ]
+ ],
+ "row_words": [
+  "But first we got to create the pause,"
+ ],
+ "places": [
+  [
+   474,
+   33,
+   2805,
+   212
+  ]
+ ],
+ "address": "https://www.cfr.org/event/a-conversation-with-senator-elizabeth-warren",
+ "page_sha256": "7e2404ecef74a17ea4506dbf1fe025bb88ce0ee4f8dec5638c3394d6f9ad8708",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T13:28:37Z",
+ "paper": [
+  0,
+  0,
+  0
+ ]
+}

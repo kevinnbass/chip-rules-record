@@ -1,0 +1,469 @@
+{
+ "card": {
+  "days": [
+   [
+    "Dec. 9, 2026",
+    "Sen. Elizabeth Warren (D-Mass.) on why she wants the chip controls",
+    "At the Council on Foreign Relations. She has two reasons, from its transcript:"
+   ],
+   [
+    "Dec. 20",
+    "The Senate passes the chip bill without a vote by name",
+    "Her name is on it. One part, from Jim Banks (R) and her, orders a strategy:"
+   ],
+   [
+    "Dec. 21",
+    "The House passes it",
+    "The votes by party, from the clerk’s list"
+   ]
+  ],
+  "foot": [
+   "The bill doesn’t order any American company to slow down, it’s about what gets sold",
+   "abroad. She says that she wants America to keep leading the world in technology, and",
+   "that the brake only buys “a little time.” A week later she said on CNBC that the bills are",
+   "“not about developing the United States.”"
+  ],
+  "high": 3600,
+  "kind": "brakeandvote",
+  "prints": [
+   {
+    "base": 132,
+    "cut": "CUT_slows",
+    "last": [
+     0,
+     207,
+     2018,
+     388
+    ],
+    "marks": [
+     [
+      594,
+      207,
+      2013,
+      388
+     ]
+    ],
+    "paper": [
+     0,
+     0,
+     0
+    ],
+    "size": 1.0,
+    "tail": 0,
+    "words": "It slows down not just what China is doing, but what we’re doing."
+   },
+   {
+    "base": 132,
+    "cut": "CUT_pause",
+    "last": [
+     0,
+     0,
+     2331,
+     179
+    ],
+    "marks": [
+     [
+      1241,
+      0,
+      2326,
+      179
+     ]
+    ],
+    "paper": [
+     0,
+     0,
+     0
+    ],
+    "size": 1.0,
+    "tail": 1,
+    "words": "But first we got to create the pause,"
+   },
+   {
+    "base": 88,
+    "cut": "CUT_race",
+    "last": [
+     0,
+     139,
+     1154,
+     252
+    ],
+    "marks": [
+     [
+      1883,
+      0,
+      3214,
+      113
+     ],
+     [
+      5,
+      139,
+      1149,
+      252
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.7,
+    "tail": 0,
+    "words": "whole-of-government framework to win the artificial intelligence race;"
+   }
+  ],
+  "reasons": [
+   [
+    "“One is, let’s not give these things to China so they get better at",
+    "things that are threatening to us.”"
+   ],
+   [
+    "“But the second is think of the export control as like a brake on the system.”"
+   ]
+  ],
+  "result": "331 to 0",
+  "stayed": "101 members didn’t vote",
+  "title": [
+   "Elizabeth Warren says that the chip controls on China will",
+   "slow down America’s AI, too. Twelve days after she said it",
+   "the House passed them 331 to 0."
+  ],
+  "title_size": 100,
+  "under": "",
+  "yes": [
+   166,
+   165
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2762,
+    220
+   ],
+   "text": "Elizabeth Warren says that the chip controls on China will"
+  },
+  {
+   "box": [
+    130,
+    254,
+    2748,
+    349
+   ],
+   "text": "slow down America’s AI, too. Twelve days after she said it"
+  },
+  {
+   "box": [
+    130,
+    383,
+    1626,
+    479
+   ],
+   "text": "the House passed them 331 to 0."
+  },
+  {
+   "box": [
+    130,
+    3417,
+    1410,
+    3485
+   ],
+   "text": "“not about developing the United States.”"
+  },
+  {
+   "box": [
+    130,
+    3323,
+    2799,
+    3391
+   ],
+   "text": "that the brake only buys “a little time.” A week later she said on CNBC that the bills are"
+  },
+  {
+   "box": [
+    130,
+    3229,
+    2800,
+    3297
+   ],
+   "text": "abroad. She says that she wants America to keep leading the world in technology, and"
+  },
+  {
+   "box": [
+    130,
+    3136,
+    2751,
+    3203
+   ],
+   "text": "The bill doesn’t order any American company to slow down, it’s about what gets sold"
+  },
+  {
+   "box": [
+    132,
+    586,
+    781,
+    685
+   ],
+   "text": "Dec. 9, 2026"
+  },
+  {
+   "box": [
+    850,
+    568,
+    2789,
+    632
+   ],
+   "text": "Sen. Elizabeth Warren (D-Mass.) on why she wants the chip controls"
+  },
+  {
+   "box": [
+    850,
+    647,
+    2696,
+    701
+   ],
+   "text": "At the Council on Foreign Relations. She has two reasons, from its transcript:"
+  },
+  {
+   "box": [
+    136,
+    747,
+    207,
+    825
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    240,
+    766,
+    2044,
+    829
+   ],
+   "text": "“One is, let’s not give these things to China so they get better at"
+  },
+  {
+   "box": [
+    240,
+    851,
+    1181,
+    913
+   ],
+   "text": "things that are threatening to us.”"
+  },
+  {
+   "box": [
+    136,
+    953,
+    207,
+    1035
+   ],
+   "text": "2"
+  },
+  {
+   "box": [
+    240,
+    975,
+    2383,
+    1037
+   ],
+   "text": "“But the second is think of the export control as like a brake on the system.”"
+  },
+  {
+   "box": [
+    210,
+    1541,
+    280,
+    1593
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    2565,
+    1725,
+    2635,
+    1777
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    132,
+    1950,
+    520,
+    2032
+   ],
+   "text": "Dec. 20"
+  },
+  {
+   "box": [
+    850,
+    1936,
+    2411,
+    1995
+   ],
+   "text": "The Senate passes the chip bill without a vote by name"
+  },
+  {
+   "box": [
+    850,
+    2005,
+    2631,
+    2064
+   ],
+   "text": "Her name is on it. One part, from Jim Banks (R) and her, orders a strategy:"
+  },
+  {
+   "box": [
+    170,
+    2148,
+    235,
+    2196
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    132,
+    2436,
+    520,
+    2518
+   ],
+   "text": "Dec. 21"
+  },
+  {
+   "box": [
+    850,
+    2422,
+    1426,
+    2481
+   ],
+   "text": "The House passes it"
+  },
+  {
+   "box": [
+    850,
+    2496,
+    1778,
+    2550
+   ],
+   "text": "The votes by party, from the clerk’s list"
+  },
+  {
+   "box": [
+    130,
+    2600,
+    1348,
+    2822
+   ],
+   "text": "331 to 0"
+  },
+  {
+   "box": [
+    2285,
+    2776,
+    2870,
+    2819
+   ],
+   "text": "101 members didn’t vote"
+  },
+  {
+   "box": [
+    170,
+    2908,
+    666,
+    2970
+   ],
+   "text": "166 Republicans"
+  },
+  {
+   "box": [
+    1547,
+    2908,
+    2003,
+    2958
+   ],
+   "text": "165 Democrats"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    543,
+    2870,
+    549
+   ],
+   "name": "the row Dec. 9, 2026"
+  },
+  {
+   "box": [
+    130,
+    1109,
+    2870,
+    1856
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the panel CUT_slows"
+  },
+  {
+   "box": [
+    130,
+    1906,
+    2870,
+    1912
+   ],
+   "name": "the row Dec. 20"
+  },
+  {
+   "box": [
+    130,
+    2086,
+    2870,
+    2342
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the panel CUT_race"
+  },
+  {
+   "box": [
+    130,
+    2392,
+    2870,
+    2398
+   ],
+   "name": "the row Dec. 21"
+  },
+  {
+   "box": [
+    130,
+    2868,
+    1501,
+    2998
+   ],
+   "holds": [
+    "166 Republicans"
+   ],
+   "name": "the bar Republicans"
+  },
+  {
+   "box": [
+    1507,
+    2868,
+    2870,
+    2998
+   ],
+   "holds": [
+    "165 Democrats"
+   ],
+   "name": "the bar Democrats"
+  }
+ ],
+ "size": 1
+}

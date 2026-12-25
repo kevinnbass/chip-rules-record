@@ -1,0 +1,62 @@
+{
+ "sha256": "e7175656311581b9058ccfb2ac72e2e40fd6b27957161ef5792dbd36d9235a17",
+ "box": null,
+ "document": "S. 6088, Export Controls Modernization Act of 2026, as passed by both chambers",
+ "words": "whole-of-government framework to win the artificial intelligence race;",
+ "marked_words": "to win the artificial intelligence race;",
+ "marks": [
+  [
+   1883,
+   0,
+   3214,
+   113
+  ],
+  [
+   5,
+   139,
+   1149,
+   252
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3219,
+   113
+  ],
+  [
+   0,
+   139,
+   1154,
+   252
+  ]
+ ],
+ "row_words": [
+  "whole-of-government framework to win the artificial",
+  "intelligence race;"
+ ],
+ "places": [
+  [
+   1052,
+   43,
+   4271,
+   156
+  ],
+  [
+   300,
+   163,
+   1454,
+   276
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+ "page_sha256": "730f9237e04d41411303a73fc331c3a4c6adda027e11cc9444d0f2fc602e2232",
+ "how": "the saved page, plain text of the government's printing office, nothing set anew",
+ "seen": "2026-12-25T13:28:33Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

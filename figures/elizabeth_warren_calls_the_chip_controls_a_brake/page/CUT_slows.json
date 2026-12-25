@@ -1,0 +1,56 @@
+{
+ "sha256": "a036467fdf59e3ec84b13f13fe720f9b173c66169d6396eb33f8a1ffc7062325",
+ "box": null,
+ "document": "Council on Foreign Relations, A Conversation With Senator Elizabeth Warren, December 9, 2026, transcript",
+ "words": "It slows down not just what China is doing, but what we’re doing.",
+ "marked_words": "but what we’re doing.",
+ "marks": [
+  [
+   594,
+   207,
+   2013,
+   388
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2296,
+   181
+  ],
+  [
+   0,
+   207,
+   2018,
+   388
+  ]
+ ],
+ "row_words": [
+  "It slows down not just what China",
+  "is doing, but what we’re doing."
+ ],
+ "places": [
+  [
+   66,
+   33,
+   2362,
+   214
+  ],
+  [
+   66,
+   268,
+   2084,
+   449
+  ]
+ ],
+ "address": "https://www.cfr.org/event/a-conversation-with-senator-elizabeth-warren",
+ "page_sha256": "7e2404ecef74a17ea4506dbf1fe025bb88ce0ee4f8dec5638c3394d6f9ad8708",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T13:28:39Z",
+ "paper": [
+  0,
+  0,
+  0
+ ]
+}
