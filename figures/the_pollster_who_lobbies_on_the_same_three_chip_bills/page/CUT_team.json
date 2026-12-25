@@ -1,0 +1,62 @@
+{
+ "sha256": "cbe48d7c0b7c0595bde9f326bd3c9dc9857cd5bb96146e0bee3ce69ee95fdb5e",
+ "box": null,
+ "document": "AI Policy Institute, page on its team",
+ "words": "He separately is the founder and executive director of the AI Policy Network , an advocacy and lobbying non-profit.",
+ "marked_words": "AI Policy Network an advocacy and lobbying non-profit.",
+ "marks": [
+  [
+   4398,
+   0,
+   5797,
+   187
+  ],
+  [
+   5,
+   213,
+   2892,
+   400
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   5880,
+   187
+  ],
+  [
+   0,
+   213,
+   2897,
+   400
+  ]
+ ],
+ "row_words": [
+  "He separately is the founder and executive director of the AI Policy Network ,",
+  "an advocacy and lobbying non-profit."
+ ],
+ "places": [
+  [
+   66,
+   59,
+   5946,
+   246
+  ],
+  [
+   66,
+   379,
+   2963,
+   566
+  ]
+ ],
+ "address": "https://theaipi.org/about/",
+ "page_sha256": "54befbf211c2e345f6f875226569c137c032981489d283279bec84f3137bacf4",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside the sentence in its lines is left out",
+ "seen": "2026-12-25T11:08:34Z",
+ "paper": [
+  240,
+  244,
+  239
+ ]
+}

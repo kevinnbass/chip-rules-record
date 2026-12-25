@@ -1,0 +1,107 @@
+{
+ "sha256": "1b534fd03b0a6287621e80107dfee8248cedbf7beaa1d47bcc36ea7bc1083b45",
+ "box": null,
+ "document": "The AI Policy Network Inc., lobbying report, April to June 2026, line 16",
+ "words": "Chip Security Act(S. 1705H.R. 3447), BIS IT Modernization Act (H.R. 4920), Stop Stealing our Chips Act (S. 1473H.R. 6322), AI-Related Job Impacts Clarity Act (S.3108), BIS STRENGTH Act (H.R. 7003), Export Controls Enforcement Act (H.R. 4505), Remote Access Security Act (S.3519, H.R.2683), Overwatch (H.R. 6875, S.4456), MATCH Act (H.R. 8170, S. 4281).",
+ "marked_words": "Chip Security Act(S. 1705H.R. 3447), Overwatch (H.R. 6875, S.4456), MATCH Act (H.R. 8170,",
+ "marks": [
+  [
+   0,
+   0,
+   1474,
+   99
+  ],
+  [
+   1591,
+   375,
+   2855,
+   474
+  ],
+  [
+   2863,
+   375,
+   3849,
+   474
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2749,
+   99
+  ],
+  [
+   0,
+   125,
+   3537,
+   224
+  ],
+  [
+   0,
+   250,
+   3884,
+   349
+  ],
+  [
+   0,
+   375,
+   3854,
+   474
+  ],
+  [
+   0,
+   500,
+   361,
+   599
+  ]
+ ],
+ "row_words": [
+  "Chip Security Act(S. 1705H.R. 3447), BIS IT Modernization Act (H.R.",
+  "4920), Stop Stealing our Chips Act (S. 1473H.R. 6322), AI-Related Job Impacts Clarity Act",
+  "(S.3108), BIS STRENGTH Act (H.R. 7003), Export Controls Enforcement Act (H.R. 4505), Remote",
+  "Access Security Act (S.3519, H.R.2683), Overwatch (H.R. 6875, S.4456), MATCH Act (H.R. 8170,",
+  "S. 4281)."
+ ],
+ "places": [
+  [
+   1064,
+   57,
+   3813,
+   156
+  ],
+  [
+   72,
+   177,
+   3609,
+   276
+  ],
+  [
+   72,
+   297,
+   3956,
+   396
+  ],
+  [
+   72,
+   417,
+   3926,
+   516
+  ],
+  [
+   72,
+   537,
+   433,
+   636
+  ]
+ ],
+ "address": "https://lda.gov/filings/public/filing/706c7878-74ba-415d-8e05-9b2dcf2668e7/print/",
+ "page_sha256": "ad2e61fc1c21cb7c8ea85ad1ee1b6490f96e61d28a68a26f4acc1b01d5f45401",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside the sentence in its lines is left out",
+ "seen": "2026-12-25T11:09:12Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

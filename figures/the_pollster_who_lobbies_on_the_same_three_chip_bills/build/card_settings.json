@@ -1,0 +1,70 @@
+{
+ "card": {
+  "title": [
+   "The man who polls voters on AI chip bills also runs a group",
+   "that lobbies Congress on the very same bills.",
+   "His poll doesn't tell you."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The report says what the Network lobbies on, not if it's for or against, and Colson isn't",
+   "one of its lobbyists. His other job stands on the institute's website, but in none of the",
+   "poll's four papers. In December 2026 the institute polled another bill and told people",
+   "both sides. The page with what people read about Nvidia in 2023 isn't open to us."
+  ]
+ },
+ "picture": {
+  "kind": "asktrack",
+  "table": "the_nvidia_poll",
+  "tables": [
+   "the_nvidia_poll"
+  ],
+  "high": 3510,
+  "title_size": 98,
+  "band": "Same man. Same three bills.",
+  "prints": [
+   {
+    "over": "What the voters heard about the Chip Security Act, June 2026",
+    "cut": "CUT_ask",
+    "wide": 2620
+   },
+   {
+    "over": "The same bill in the two-pager that his institute made out of the poll",
+    "cut": "CUT_brief",
+    "wide": 2400
+   },
+   {
+    "over": "Daniel Colson, head of the AI Policy Institute, on its own website",
+    "cut": "CUT_team",
+    "wide": 2540
+   },
+   {
+    "over": "What the Network told Congress it lobbied on, April to June 2026",
+    "cut": "CUT_report",
+    "wide": 2640
+   }
+  ],
+  "bars": {
+   "over": "Nvidia in 2023, before and after his institute gave people something to read about it",
+   "names": [
+    "before",
+    "after"
+   ],
+   "keys": [
+    "before",
+    "after"
+   ],
+   "groups": [
+    [
+     "They like Nvidia",
+     "favorable"
+    ],
+    [
+     "They don't",
+     "unfavorable"
+    ]
+   ]
+  }
+ }
+}

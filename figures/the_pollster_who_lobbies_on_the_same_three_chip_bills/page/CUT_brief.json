@@ -1,0 +1,56 @@
+{
+ "sha256": "2ed8261f861d2e63241e294c65630e4a3afab7b24895d1762a7abb25a7cc9812",
+ "box": null,
+ "document": "AI Policy Institute, two-pager on the poll, page 1",
+ "words": "Chip Security Act Requires exporters to track advanced AI chips and flag diversion to banned buyers",
+ "marked_words": "track advanced AI chips",
+ "marks": [
+  [
+   689,
+   130,
+   1444,
+   201
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   807,
+   96
+  ],
+  [
+   0,
+   130,
+   2557,
+   201
+  ]
+ ],
+ "row_words": [
+  "Chip Security Act",
+  "Requires exporters to track advanced AI chips and flag diversion to banned buyers"
+ ],
+ "places": [
+  [
+   66,
+   78,
+   873,
+   174
+  ],
+  [
+   66,
+   207,
+   2623,
+   278
+  ]
+ ],
+ "address": "https://theaipi.org/wp-content/uploads/2026/09/AIPI_Export_Controls_Brief.pdf",
+ "page_sha256": "f33eea8197f042e80413a072901d22b18a4e4e8b5c36353a159249a0eade1fd6",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew",
+ "seen": "2026-12-25T11:07:51Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

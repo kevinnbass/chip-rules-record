@@ -1,0 +1,69 @@
+{
+ "sha256": "393225c2ec0c3fe691b79841e1c729df69b1f3a8f17578b30595333e279599e6",
+ "box": null,
+ "document": "AI Policy Institute, questions of the poll of June 18, 2026, question 8, page 2",
+ "words": "Congress is considering the Chip Security Act. The bill would require companies exporting advanced AI chips to add checks and report signs that chips are being sent to banned countries or users.",
+ "marked_words": "add checks",
+ "marks": [
+  [
+   1307,
+   128,
+   1779,
+   230
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3328,
+   102
+  ],
+  [
+   0,
+   128,
+   3621,
+   230
+  ],
+  [
+   0,
+   256,
+   1126,
+   358
+  ]
+ ],
+ "row_words": [
+  "Congress is considering the Chip Security Act. The bill would require companies",
+  "exporting advanced AI chips to add checks and report signs that chips are being sent to",
+  "banned countries or users."
+ ],
+ "places": [
+  [
+   161,
+   104,
+   3489,
+   206
+  ],
+  [
+   66,
+   212,
+   3687,
+   314
+  ],
+  [
+   66,
+   320,
+   1192,
+   422
+  ]
+ ],
+ "address": "https://theaipi.org/wp-content/uploads/2026/06/Toplines-AIPI-National-Export-Controls.pdf",
+ "page_sha256": "5c69586a0f9755858f1e323af56524ff17bd4f216e8ceb30f2153692733e4507",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew, its number left out",
+ "seen": "2026-12-25T11:07:50Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

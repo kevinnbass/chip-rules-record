@@ -1,0 +1,28 @@
+id	source_id	who	page	words
+Q1	S5	the AI Policy Institute	-	He separately is the founder and executive director of the AI Policy Network, an advocacy and lobbying non-profit.
+Q2	S1	the AI Policy Institute	-	Bipartisan Majorities Back Three AI Chip Security Bills
+Q3	S1	the AI Policy Institute	-	independent research and polling
+Q4	S6	the lobbying report	-	Chip Security Act(S. 1705H.R. 3447)
+Q5	S6	the lobbying report	-	MATCH Act (H.R. 8170, S. 4281)
+Q6	S6	the lobbying report	-	Overwatch (H.R. 6875, S.4456)
+Q7	S6	the lobbying report, the signature	-	Jeffrey H. Starr
+Q8	S6	the lobbying report	-	Former U.S. Congressman 2013-2023
+Q9	S6	the lobbying report	-	Former US Congressman 2017-2025
+Q10	S8	the AI Policy Institute	-	Jeff Starr (Chief Operating Officer & Director of Development)
+Q11	S2	question 8	2	The bill would require companies exporting advanced AI chips to add checks and report signs that chips are being sent to banned countries or users.
+Q12	S4	the two-pager	1	Requires exporters to track advanced AI chips and flag diversion to banned buyers
+Q13	S9	S. 1705	-	chip security mechanisms that implement location verification
+Q14	S10	H.R. 3447, section 3(2)	3	periodic on-site audits or inventories
+Q15	S10	H.R. 3447, section 3(2)	3	periodic attestations
+Q16	S10	H.R. 3447, section 3(2)	4	ping-based location verification
+Q17	S10	H.R. 3447, section 3(2)	4	has not been illegally diverted
+Q18	S11	the AI Policy Institute	-	Voters also heard both sides of the debate
+Q19	S12	the AI Policy Institute	-	The AI space lacks an organization to both gauge and shape public opinion on the issues—as well as to recommend legislation on the matter— and AIPI will fill that role.
+Q20	S12	the AI Policy Institute	-	AIPI's mission is about being able to channel how Americans feel about artificial intelligence and pressure lawmakers to take action.
+Q21	S12	the AI Policy Institute	-	After reading information about Nvidia, favorability for Nvidia drops from 32% favorable 10% unfavorable to 22% favorable 44% unfavorable
+Q22	S12	the AI Policy Institute	-	circumvents American limitations on exports of chips to China
+Q23	S8	the AI Policy Institute	-	AIPI focuses on informing policymakers and helping align political incentives — through media engagement that increases voter awareness and polling that demonstrates voter preferences to elected officials.
+Q24	S8	the AI Policy Institute	-	has received approximately $2.3M in C3 funding from the Survival and Flourishing Fund (a $200K Speculation Grant and a $1.435M S-Process Grant)
+Q25	S13	Daniel Colson	-	Policymakers shouldn't take the specifics of how to solve these problems from voters or the contents of polls
+Q26	S13	Daniel Colson	-	The place where I think voters are the right people to ask, though, is: What do you want out of policy? And what direction do you want society to go in?
+Q27	S16	Dario Amodei	-	I urge Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security acts as part of the National Defense Authorization Act, which would strengthen chip and semiconductor equipment controls.

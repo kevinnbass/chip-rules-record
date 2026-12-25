@@ -1,0 +1,415 @@
+{
+ "card": {
+  "band": "Same man. Same three bills.",
+  "bars": {
+   "groups": [
+    [
+     "They like Nvidia",
+     [
+      32,
+      22
+     ]
+    ],
+    [
+     "They don’t",
+     [
+      10,
+      44
+     ]
+    ]
+   ],
+   "names": [
+    "before",
+    "after"
+   ],
+   "over": "Nvidia in 2023, before and after his institute gave people something to read about it"
+  },
+  "foot": [
+   "The report says what the Network lobbies on, not if it’s for or against, and Colson isn’t",
+   "one of its lobbyists. His other job stands on the institute’s website, but in none of the",
+   "poll’s four papers. In December 2026 the institute polled another bill and told people",
+   "both sides. The page with what people read about Nvidia in 2023 isn’t open to us."
+  ],
+  "high": 3510,
+  "kind": "asktrack",
+  "prints": [
+   {
+    "cut": "CUT_ask",
+    "marks": [
+     [
+      1307,
+      128,
+      1779,
+      230
+     ]
+    ],
+    "over": "What the voters heard about the Chip Security Act, June 2026",
+    "wide": 2620,
+    "words": "Congress is considering the Chip Security Act. The bill would require companies exporting advanced AI chips to add checks and report signs that chips are being sent to banned countries or users."
+   },
+   {
+    "cut": "CUT_brief",
+    "marks": [
+     [
+      689,
+      130,
+      1444,
+      201
+     ]
+    ],
+    "over": "The same bill in the two-pager that his institute made out of the poll",
+    "wide": 2400,
+    "words": "Chip Security Act Requires exporters to track advanced AI chips and flag diversion to banned buyers"
+   },
+   {
+    "cut": "CUT_team",
+    "marks": [
+     [
+      4398,
+      0,
+      5797,
+      187
+     ],
+     [
+      5,
+      213,
+      2892,
+      400
+     ]
+    ],
+    "over": "Daniel Colson, head of the AI Policy Institute, on its own website",
+    "wide": 2540,
+    "words": "He separately is the founder and executive director of the AI Policy Network , an advocacy and lobbying non-profit."
+   },
+   {
+    "cut": "CUT_report",
+    "marks": [
+     [
+      0,
+      0,
+      1474,
+      99
+     ],
+     [
+      1591,
+      375,
+      2855,
+      474
+     ],
+     [
+      2863,
+      375,
+      3849,
+      474
+     ]
+    ],
+    "over": "What the Network told Congress it lobbied on, April to June 2026",
+    "wide": 2640,
+    "words": "Chip Security Act(S. 1705H.R. 3447), BIS IT Modernization Act (H.R. 4920), Stop Stealing our Chips Act (S. 1473H.R. 6322), AI-Related Job Impacts Clarity Act (S.3108), BIS STRENGTH Act (H.R. 7003), Export Controls Enforcement Act (H.R. 4505), Remote Access Security Act (S.3519, H.R.2683), Overwatch (H.R. 6875, S.4456), MATCH Act (H.R. 8170, S. 4281)."
+   }
+  ],
+  "title": [
+   "The man who polls voters on AI chip bills also runs a group",
+   "that lobbies Congress on the very same bills.",
+   "His poll doesn’t tell you."
+  ],
+  "title_size": 98,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2747,
+    219
+   ],
+   "text": "The man who polls voters on AI chip bills also runs a group"
+  },
+  {
+   "box": [
+    130,
+    253,
+    2141,
+    347
+   ],
+   "text": "that lobbies Congress on the very same bills."
+  },
+  {
+   "box": [
+    130,
+    381,
+    1188,
+    474
+   ],
+   "text": "His poll doesn’t tell you."
+  },
+  {
+   "box": [
+    130,
+    3327,
+    2666,
+    3395
+   ],
+   "text": "both sides. The page with what people read about Nvidia in 2023 isn’t open to us."
+  },
+  {
+   "box": [
+    130,
+    3233,
+    2732,
+    3301
+   ],
+   "text": "poll’s four papers. In December 2026 the institute polled another bill and told people"
+  },
+  {
+   "box": [
+    130,
+    3140,
+    2732,
+    3207
+   ],
+   "text": "one of its lobbyists. His other job stands on the institute’s website, but in none of the"
+  },
+  {
+   "box": [
+    130,
+    3046,
+    2774,
+    3114
+   ],
+   "text": "The report says what the Network lobbies on, not if it’s for or against, and Colson isn’t"
+  },
+  {
+   "box": [
+    130,
+    545,
+    1791,
+    600
+   ],
+   "text": "What the voters heard about the Chip Security Act, June 2026"
+  },
+  {
+   "box": [
+    130,
+    978,
+    1930,
+    1033
+   ],
+   "text": "The same bill in the two-pager that his institute made out of the poll"
+  },
+  {
+   "box": [
+    174,
+    1383,
+    2165,
+    1499
+   ],
+   "text": "Same man. Same three bills."
+  },
+  {
+   "box": [
+    130,
+    1605,
+    1825,
+    1660
+   ],
+   "text": "Daniel Colson, head of the AI Policy Institute, on its own website"
+  },
+  {
+   "box": [
+    130,
+    1952,
+    1865,
+    2007
+   ],
+   "text": "What the Network told Congress it lobbied on, April to June 2026"
+  },
+  {
+   "box": [
+    130,
+    2567,
+    2347,
+    2622
+   ],
+   "text": "Nvidia in 2023, before and after his institute gave people something to read about it"
+  },
+  {
+   "box": [
+    130,
+    2653,
+    529,
+    2706
+   ],
+   "text": "They like Nvidia"
+  },
+  {
+   "box": [
+    130,
+    2749,
+    270,
+    2787
+   ],
+   "text": "before"
+  },
+  {
+   "box": [
+    906,
+    2742,
+    1061,
+    2797
+   ],
+   "text": "32%"
+  },
+  {
+   "box": [
+    130,
+    2853,
+    227,
+    2891
+   ],
+   "text": "after"
+  },
+  {
+   "box": [
+    736,
+    2846,
+    890,
+    2899
+   ],
+   "text": "22%"
+  },
+  {
+   "box": [
+    1530,
+    2652,
+    1798,
+    2706
+   ],
+   "text": "They don’t"
+  },
+  {
+   "box": [
+    1530,
+    2749,
+    1670,
+    2787
+   ],
+   "text": "before"
+  },
+  {
+   "box": [
+    1932,
+    2742,
+    2074,
+    2796
+   ],
+   "text": "10%"
+  },
+  {
+   "box": [
+    1530,
+    2853,
+    1627,
+    2891
+   ],
+   "text": "after"
+  },
+  {
+   "box": [
+    2510,
+    2846,
+    2672,
+    2899
+   ],
+   "text": "44%"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    616,
+    2870,
+    935
+   ],
+   "name": "the print CUT_ask"
+  },
+  {
+   "box": [
+    130,
+    1049,
+    2870,
+    1298
+   ],
+   "name": "the print CUT_brief"
+  },
+  {
+   "box": [
+    130,
+    1338,
+    2870,
+    1558
+   ],
+   "holds": [
+    "Same man. Same three bills."
+   ],
+   "name": "the band"
+  },
+  {
+   "box": [
+    130,
+    1676,
+    2870,
+    1909
+   ],
+   "name": "the print CUT_team"
+  },
+  {
+   "box": [
+    130,
+    2023,
+    2870,
+    2490
+   ],
+   "name": "the print CUT_report"
+  },
+  {
+   "box": [
+    340,
+    2724,
+    884,
+    2812
+   ],
+   "name": "the bar 0 0"
+  },
+  {
+   "box": [
+    340,
+    2828,
+    714,
+    2916
+   ],
+   "name": "the bar 0 1"
+  },
+  {
+   "box": [
+    1740,
+    2724,
+    1910,
+    2812
+   ],
+   "name": "the bar 1 0"
+  },
+  {
+   "box": [
+    1740,
+    2828,
+    2488,
+    2916
+   ],
+   "name": "the bar 1 1"
+  }
+ ],
+ "size": 1
+}
