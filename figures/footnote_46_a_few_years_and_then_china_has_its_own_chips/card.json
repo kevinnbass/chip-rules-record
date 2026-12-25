@@ -1,0 +1,629 @@
+{
+ "card": {
+  "clock": [
+   "the day it’s law",
+   "360 days",
+   "a report on every chip control on China"
+  ],
+  "days": 360,
+  "foot": [
+   "In footnote 35 Amodei says it of China by name, and there it takes “many years.” He",
+   "wouldn’t sell even if powerful AI took a lot longer, and he wants to use the years to build",
+   "AI more carefully. Huang says that China builds its own because America isn’t there",
+   "anymore. The report isn’t written yet."
+  ],
+  "heads": [
+   "Dario Amodei, essay of January 2026, on selling AI chips to China",
+   "The last of its 46 footnotes",
+   "Two others on the same question"
+  ],
+  "high": 3384,
+  "kind": "noteandclock",
+  "others": [
+   {
+    "day": "Dec. 3, 2025",
+    "note": "He wants to be there and sell.",
+    "who": "Jensen Huang, Nvidia",
+    "words": [
+     "“they’re going to go build",
+     "their own complete stack.”"
+    ]
+   },
+   {
+    "day": "March 9, 2026",
+    "note": "He wrote a book on how humanity could end.",
+    "who": "Toby Ord, Oxford",
+    "words": [
+     "“By 2035, export controls",
+     "may well have backfired [...]”"
+    ]
+   }
+  ],
+  "prints": [
+   {
+    "base": 113,
+    "cut": "CUT_korea",
+    "first": 1,
+    "last": [
+     0,
+     179,
+     1558,
+     332
+    ],
+    "marks": [
+     [
+      405,
+      0,
+      1613,
+      153
+     ],
+     [
+      5,
+      179,
+      1553,
+      332
+     ]
+    ],
+    "paper": [
+     245,
+     244,
+     238
+    ],
+    "size": 0.8,
+    "tail": 1,
+    "tone": "#dd9474",
+    "words": "this is like selling nuclear weapons to North Korea"
+   },
+   {
+    "base": 132,
+    "cut": "CUT_note",
+    "first": 0,
+    "last": [
+     0,
+     231,
+     3331,
+     402
+    ],
+    "marks": [
+     [
+      1565,
+      0,
+      2969,
+      205
+     ],
+     [
+      1366,
+      231,
+      3326,
+      402
+     ]
+    ],
+    "paper": [
+     245,
+     244,
+     238
+    ],
+    "size": 0.67,
+    "tail": 0,
+    "tone": "#dd9474",
+    "words": "46 I don’t think anything more than a few years is possible: on longer timescales, they will build their own chips."
+   },
+   {
+    "base": 88,
+    "cut": "CUT_report",
+    "first": 0,
+    "last": [
+     0,
+     278,
+     1216,
+     391
+    ],
+    "marks": [
+     [
+      1383,
+      0,
+      2839,
+      113
+     ],
+     [
+      5,
+      139,
+      1649,
+      252
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.7,
+    "tail": 0,
+    "tone": "#3b4a5e",
+    "words": "a determination as to whether the control has been and remains effective in achieving its stated national security objective."
+   }
+  ],
+  "result": "331 to 0",
+  "title": [
+   "Selling AI chips to China is “like selling nuclear weapons to",
+   "North Korea,” Anthropic’s CEO wrote. In a footnote he wrote",
+   "that not selling them buys us a few years and no more."
+  ],
+  "title_size": 94,
+  "under": "",
+  "vote": [
+   "Dec. 21, 2026",
+   "The House passes a bill",
+   "with more chip controls"
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2648,
+    215
+   ],
+   "text": "Selling AI chips to China is “like selling nuclear weapons to"
+  },
+  {
+   "box": [
+    130,
+    249,
+    2699,
+    338
+   ],
+   "text": "North Korea,” Anthropic’s CEO wrote. In a footnote he wrote"
+  },
+  {
+   "box": [
+    130,
+    372,
+    2470,
+    462
+   ],
+   "text": "that not selling them buys us a few years and no more."
+  },
+  {
+   "box": [
+    130,
+    3202,
+    1266,
+    3269
+   ],
+   "text": "anymore. The report isn’t written yet."
+  },
+  {
+   "box": [
+    130,
+    3108,
+    2715,
+    3176
+   ],
+   "text": "AI more carefully. Huang says that China builds its own because America isn’t there"
+  },
+  {
+   "box": [
+    130,
+    3015,
+    2835,
+    3082
+   ],
+   "text": "wouldn’t sell even if powerful AI took a lot longer, and he wants to use the years to build"
+  },
+  {
+   "box": [
+    130,
+    2921,
+    2728,
+    2989
+   ],
+   "text": "In footnote 35 Amodei says it of China by name, and there it takes “many years.” He"
+  },
+  {
+   "box": [
+    130,
+    560,
+    1988,
+    619
+   ],
+   "text": "Dario Amodei, essay of January 2026, on selling AI chips to China"
+  },
+  {
+   "box": [
+    196,
+    716,
+    261,
+    764
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    1592,
+    859,
+    1657,
+    907
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    1002,
+    899,
+    1049
+   ],
+   "text": "The last of its 46 footnotes"
+  },
+  {
+   "box": [
+    130,
+    1487,
+    1076,
+    1546
+   ],
+   "text": "Two others on the same question"
+  },
+  {
+   "box": [
+    166,
+    1595,
+    705,
+    1646
+   ],
+   "text": "Jensen Huang, Nvidia"
+  },
+  {
+   "box": [
+    1165,
+    1597,
+    1444,
+    1642
+   ],
+   "text": "Dec. 3, 2025"
+  },
+  {
+   "box": [
+    166,
+    1678,
+    1027,
+    1750
+   ],
+   "text": "“they’re going to go build"
+  },
+  {
+   "box": [
+    166,
+    1760,
+    1076,
+    1831
+   ],
+   "text": "their own complete stack.”"
+  },
+  {
+   "box": [
+    166,
+    1866,
+    832,
+    1906
+   ],
+   "text": "He wants to be there and sell."
+  },
+  {
+   "box": [
+    1556,
+    1595,
+    1977,
+    1646
+   ],
+   "text": "Toby Ord, Oxford"
+  },
+  {
+   "box": [
+    2516,
+    1597,
+    2834,
+    1642
+   ],
+   "text": "March 9, 2026"
+  },
+  {
+   "box": [
+    1556,
+    1679,
+    2451,
+    1750
+   ],
+   "text": "“By 2035, export controls"
+  },
+  {
+   "box": [
+    1556,
+    1760,
+    2525,
+    1832
+   ],
+   "text": "may well have backfired [...]”"
+  },
+  {
+   "box": [
+    1556,
+    1866,
+    2577,
+    1916
+   ],
+   "text": "He wrote a book on how humanity could end."
+  },
+  {
+   "box": [
+    130,
+    2039,
+    1145,
+    2224
+   ],
+   "text": "331 to 0"
+  },
+  {
+   "box": [
+    1260,
+    2031,
+    1640,
+    2086
+   ],
+   "text": "Dec. 21, 2026"
+  },
+  {
+   "box": [
+    1260,
+    2115,
+    1896,
+    2174
+   ],
+   "text": "The House passes a bill"
+  },
+  {
+   "box": [
+    1260,
+    2199,
+    1888,
+    2258
+   ],
+   "text": "with more chip controls"
+  },
+  {
+   "box": [
+    130,
+    2387,
+    472,
+    2438
+   ],
+   "text": "the day it’s law"
+  },
+  {
+   "box": [
+    1384,
+    2387,
+    1616,
+    2438
+   ],
+   "text": "360 days"
+  },
+  {
+   "box": [
+    1961,
+    2386,
+    2870,
+    2438
+   ],
+   "text": "a report on every chip control on China"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    526,
+    2870,
+    532
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    634,
+    2870,
+    964
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_korea"
+  },
+  {
+   "box": [
+    130,
+    1076,
+    2870,
+    1409
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_note"
+  },
+  {
+   "box": [
+    130,
+    1453,
+    2870,
+    1459
+   ],
+   "name": "the line 2"
+  },
+  {
+   "box": [
+    130,
+    1561,
+    1480,
+    1941
+   ],
+   "name": "the box 1",
+   "under": true
+  },
+  {
+   "box": [
+    1520,
+    1561,
+    2870,
+    1941
+   ],
+   "name": "the box 2",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1985,
+    2870,
+    1991
+   ],
+   "name": "the line 3"
+  },
+  {
+   "box": [
+    130,
+    2305,
+    352,
+    2365
+   ],
+   "name": "the month 1",
+   "under": true
+  },
+  {
+   "box": [
+    358,
+    2305,
+    581,
+    2365
+   ],
+   "name": "the month 2",
+   "under": true
+  },
+  {
+   "box": [
+    587,
+    2305,
+    809,
+    2365
+   ],
+   "name": "the month 3",
+   "under": true
+  },
+  {
+   "box": [
+    815,
+    2305,
+    1037,
+    2365
+   ],
+   "name": "the month 4",
+   "under": true
+  },
+  {
+   "box": [
+    1043,
+    2305,
+    1266,
+    2365
+   ],
+   "name": "the month 5",
+   "under": true
+  },
+  {
+   "box": [
+    1272,
+    2305,
+    1494,
+    2365
+   ],
+   "name": "the month 6",
+   "under": true
+  },
+  {
+   "box": [
+    1500,
+    2305,
+    1722,
+    2365
+   ],
+   "name": "the month 7",
+   "under": true
+  },
+  {
+   "box": [
+    1728,
+    2305,
+    1951,
+    2365
+   ],
+   "name": "the month 8",
+   "under": true
+  },
+  {
+   "box": [
+    1957,
+    2305,
+    2179,
+    2365
+   ],
+   "name": "the month 9",
+   "under": true
+  },
+  {
+   "box": [
+    2185,
+    2305,
+    2407,
+    2365
+   ],
+   "name": "the month 10",
+   "under": true
+  },
+  {
+   "box": [
+    2413,
+    2305,
+    2636,
+    2365
+   ],
+   "name": "the month 11",
+   "under": true
+  },
+  {
+   "box": [
+    2642,
+    2305,
+    2864,
+    2365
+   ],
+   "name": "the month 12",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2461,
+    2870,
+    2799
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_report"
+  }
+ ],
+ "size": 1
+}

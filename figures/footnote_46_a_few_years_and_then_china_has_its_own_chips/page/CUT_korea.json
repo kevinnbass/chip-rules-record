@@ -1,0 +1,62 @@
+{
+ "sha256": "44a8f053992fe4f2cbea198e1ecf2d13b3cc9ee0a1cceb1c8efcd05d1a380dc6",
+ "box": null,
+ "document": "Dario Amodei, The Adolescence of Technology, January 2026",
+ "words": "this is like selling nuclear weapons to North Korea",
+ "marked_words": "like selling nuclear weapons to North Korea",
+ "marks": [
+  [
+   405,
+   0,
+   1613,
+   153
+  ],
+  [
+   5,
+   179,
+   1553,
+   332
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1618,
+   153
+  ],
+  [
+   0,
+   179,
+   1558,
+   332
+  ]
+ ],
+ "row_words": [
+  "this is like selling nuclear",
+  "weapons to North Korea"
+ ],
+ "places": [
+  [
+   422,
+   63,
+   2040,
+   216
+  ],
+  [
+   66,
+   308,
+   1624,
+   461
+  ]
+ ],
+ "address": "https://darioamodei.com/essay/the-adolescence-of-technology",
+ "page_sha256": "76d0dc48774075ac85dd612569cbba561893cd22b29f3d71e411da7c1ee2770e",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T13:39:07Z",
+ "paper": [
+  245,
+  244,
+  238
+ ]
+}

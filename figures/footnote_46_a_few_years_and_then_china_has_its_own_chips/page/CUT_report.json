@@ -1,0 +1,75 @@
+{
+ "sha256": "5c7b863a84fb86ad8f21885b37cabb27a3eeeda41e57872463c2f845664750d0",
+ "box": null,
+ "document": "S. 6088, Export Controls Modernization Act of 2026, as passed by both chambers, section 5(e)",
+ "words": "a determination as to whether the control has been and remains effective in achieving its stated national security objective.",
+ "marked_words": "whether the control has been and remains effective",
+ "marks": [
+  [
+   1383,
+   0,
+   2839,
+   113
+  ],
+  [
+   5,
+   139,
+   1649,
+   252
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2844,
+   113
+  ],
+  [
+   0,
+   139,
+   3721,
+   252
+  ],
+  [
+   0,
+   278,
+   1216,
+   391
+  ]
+ ],
+ "row_words": [
+  "a determination as to whether the control has",
+  "been and remains effective in achieving its stated national",
+  "security objective."
+ ],
+ "places": [
+  [
+   1490,
+   43,
+   4334,
+   156
+  ],
+  [
+   801,
+   163,
+   4522,
+   276
+  ],
+  [
+   801,
+   283,
+   2017,
+   396
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+ "page_sha256": "730f9237e04d41411303a73fc331c3a4c6adda027e11cc9444d0f2fc602e2232",
+ "how": "the saved page, plain text of the government's printing office, nothing set anew",
+ "seen": "2026-12-25T13:39:04Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

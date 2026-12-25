@@ -1,0 +1,27 @@
+id	source_id	who	page	words
+Q1	S1	Dario Amodei	-	In my view, this is like selling nuclear weapons to North Korea and then bragging that the missile casings are made by Boeing and so the US is "winning."
+Q2	S1	Dario Amodei	-	That path involves slowing down the march of autocracies towards powerful AI for a few years by denying them the resources they need to build it,
+Q3	S1	Dario Amodei	-	by denying them the resources they need to build it
+Q4	S1	Dario Amodei	-	I don't think anything more than a few years is possible: on longer timescales, they will build their own chips.
+Q5	S1	Dario Amodei	-	This in turn gives democratic countries a buffer that they can "spend" on building powerful AI more carefully, with more attention to its risks, while still proceeding fast enough to comfortably beat the autocracies.
+Q6	S1	Dario Amodei	-	To be clear, I would believe it is the right strategy not to sell chips to China, even if the timeline to powerful AI were substantially longer.
+Q7	S1	Dario Amodei	-	We cannot get the Chinese "addicted" to American chips—they are determined to develop their native chip industry one way or another.
+Q8	S1	Dario Amodei	-	It will take them many years to do so, and all we are doing by selling them chips is giving them a big boost during that time.
+Q9	S1	Dario Amodei	-	China is several years behind the US in their ability to produce frontier chips in quantity, and the critical period for building the country of geniuses in a datacenter is very likely to be within those next several years.
+Q10	S1	Dario Amodei	-	a simple but extremely effective measure, perhaps the most important single action we can take.
+Q11	S1	Dario Amodei	-	They are simple and appear to mostly just work.
+Q12	S2	Jensen Huang	-	because the United States is no longer participating in China; we've left China, we evacuated that market, we've conceded that market, and so now they've got to go build their own.
+Q13	S2	Jensen Huang	-	and they're going to go build their own complete stack.
+Q14	S3	Toby Ord	-	No-one knows when AI will begin having transformative impacts upon the world.
+Q15	S3	Toby Ord	-	By 2035, export controls may well have backfired, helping China get ahead on chips by incentivising them to build out their own chip industry and giving them 13 years to get good at it.
+Q16	S5	Bill Huizenga	65	If we are deciding not to sell China the advanced chips needed to overtake America in this AI arms race, we should not sell them the tools they need to scale their own indigenous chip production industry either.
+Q17	S7	Toby Ord	-	Toby Ord is a Senior Researcher at Oxford University's AI Governance Initiative
+Q18	S7	Toby Ord	-	He also co-founded the wider effective altruism movement
+Q19	S6	S. 6088	-	Not later than 360 days after the date of the enactment of this Act
+Q20	S6	S. 6088	-	a report on the impact and effectiveness of United States semiconductor export controls on the PRC.
+Q21	S6	S. 6088	-	the impact of the control on the broader PRC indigenous semiconductor industry, its revenue, and global market share;
+Q22	S6	S. 6088	-	a determination as to whether the control has been and remains effective in achieving its stated national security objective.
+Q23	S6	S. 6088	-	a list of controls, if any, that have failed to constrain the PRC and disproportionately harm United States industry without a corresponding advancement in United States national security and foreign policy, and the reason for why the control has failed to constrain the PRC;
+Q24	S6	S. 6088	-	controls that have been the most successful in constraining the PRC's strategic capabilities;
+Q25	S8	Government Publishing Office	-	Presented to President.
+Q26	S6	S. 6088	-	shall be submitted in unclassified form and posted on the Department's website.

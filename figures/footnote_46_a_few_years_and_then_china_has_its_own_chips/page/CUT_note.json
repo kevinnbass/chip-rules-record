@@ -1,0 +1,62 @@
+{
+ "sha256": "07d5fa97f96068572773cdf361cbf847bc45c81f95ff4193aef1d7be61fc54ce",
+ "box": null,
+ "document": "Dario Amodei, The Adolescence of Technology, January 2026, footnote 46, whole",
+ "words": "46 I don’t think anything more than a few years is possible: on longer timescales, they will build their own chips.",
+ "marked_words": "more than a few years they will build their own chips.",
+ "marks": [
+  [
+   1565,
+   0,
+   2969,
+   205
+  ],
+  [
+   1366,
+   231,
+   3326,
+   402
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3689,
+   205
+  ],
+  [
+   0,
+   231,
+   3331,
+   402
+  ]
+ ],
+ "row_words": [
+  "46 I don’t think anything more than a few years is possible:",
+  "on longer timescales, they will build their own chips."
+ ],
+ "places": [
+  [
+   66,
+   29,
+   3755,
+   234
+  ],
+  [
+   66,
+   333,
+   3397,
+   504
+  ]
+ ],
+ "address": "https://darioamodei.com/essay/the-adolescence-of-technology",
+ "page_sha256": "76d0dc48774075ac85dd612569cbba561893cd22b29f3d71e411da7c1ee2770e",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T13:41:21Z",
+ "paper": [
+  245,
+  244,
+  238
+ ]
+}

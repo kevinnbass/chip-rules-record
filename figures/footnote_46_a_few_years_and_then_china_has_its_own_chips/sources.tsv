@@ -1,0 +1,9 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	Dario Amodei, "The Adolescence of Technology", January 2026	https://darioamodei.com/essay/the-adolescence-of-technology	adol.html	2026-12-25	76d0dc48774075ac85dd612569cbba561893cd22b29f3d71e411da7c1ee2770e
+S2	Center for Strategic and International Studies, transcript of Jensen Huang's talk of December 3, 2025 (text of the file)	https://csis-website-prod.s3.amazonaws.com/s3fs-public/2025-12/251203_Huang_Securing_Leadership_0.pdf?VersionId=HVs.UxqXndkSU5eiUKJ_T9fsBqh2UnmN	huang_csis_20251203.txt	2026-12-06	263be1c4d1b721e8a85d3e75a6907b17cad50912a3958120e7b3e99a6a35fea6
+S3	Toby Ord, "Broad Timelines", March 9, 2026	https://www.tobyord.com/writing/broad-timelines	ord_live.html	2026-12-25	0685ef1d2c11f45770f4e4e5fb88b95059ae338913003fb99505fe8d61a49153
+S4	Clerk of the House, roll call 382 of December 21, 2026, on S. 6088	https://clerk.house.gov/evs/2026/roll382.xml	roll382.xml	2026-12-25	4780cc380d5347cdab94895bb7516e396e3bf51933435df771b1dc7e4373fe1c
+S5	Congressional Record, December 21, 2026	https://www.govinfo.gov/content/pkg/CREC-2026-12-21/pdf/CREC-2026-12-21.pdf	CREC-2026-12-21.pdf	2026-12-25	00e7034bcdc6d3910ede6a2abe783988a85fcd58eb741d7baaf588e6a945f603
+S6	S. 6088, Export Controls Modernization Act of 2026, as passed by both chambers	https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm	enr.htm	2026-12-25	730f9237e04d41411303a73fc331c3a4c6adda027e11cc9444d0f2fc602e2232
+S7	Toby Ord, page about himself, read on December 25, 2026	https://www.tobyord.com/	ord_home.html	2026-12-25	9dbd7907c55cb69aceb3547594400b42a11306f01fd194aa0f3ea54c02b3b0eb
+S8	Government Publishing Office, bill status of S. 6088	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml	BILLSTATUS-119s6088.xml	2026-12-25	44f0e0720ed731e060c8575c436f5c4352b837257af060ac71ae9b1de899b383

@@ -1,0 +1,93 @@
+{
+ "card": {
+  "title": [
+   "Selling AI chips to China is \"like selling nuclear weapons to",
+   "North Korea,\" Anthropic's CEO wrote. In a footnote he wrote",
+   "that not selling them buys us a few years and no more."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "In footnote 35 Amodei says it of China by name, and there it takes \"many years.\" He",
+   "wouldn't sell even if powerful AI took a lot longer, and he wants to use the years to build",
+   "AI more carefully. Huang says that China builds its own because America isn't there",
+   "anymore. The report isn't written yet."
+  ]
+ },
+ "picture": {
+  "kind": "noteandclock",
+  "table": "the_vote",
+  "quoted": "quotations",
+  "tables": [
+   "the_vote",
+   "quotations"
+  ],
+  "high": 3384,
+  "title_size": 94,
+  "heads": [
+   "Dario Amodei, essay of January 2026, on selling AI chips to China",
+   "The last of its 46 footnotes",
+   "Two others on the same question"
+  ],
+  "others": [
+   {
+    "id": "Q13",
+    "who": "Jensen Huang, Nvidia",
+    "day": "Dec. 3, 2025",
+    "words": [
+     "\"they're going to go build",
+     "their own complete stack.\""
+    ],
+    "note": "He wants to be there and sell."
+   },
+   {
+    "id": "Q15",
+    "who": "Toby Ord, Oxford",
+    "day": "March 9, 2026",
+    "words": [
+     "\"By 2035, export controls",
+     "may well have backfired [...]\""
+    ],
+    "note": "He wrote a book on how humanity could end."
+   }
+  ],
+  "vote": [
+   "Dec. 21, 2026",
+   "The House passes a bill",
+   "with more chip controls"
+  ],
+  "days": 360,
+  "order": "Q19",
+  "clock": [
+   "the day it's law",
+   "360 days",
+   "a report on every chip control on China"
+  ],
+  "prints": [
+   [
+    "CUT_korea",
+    0.8,
+    "#dd9474",
+    1,
+    1,
+    113
+   ],
+   [
+    "CUT_note",
+    0.67,
+    "#dd9474",
+    0,
+    0,
+    132
+   ],
+   [
+    "CUT_report",
+    0.7,
+    "#3b4a5e",
+    0,
+    0,
+    88
+   ]
+  ]
+ }
+}
