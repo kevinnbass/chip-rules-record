@@ -37,7 +37,7 @@ The end of that sentence can be read in two ways: that it's about everybody who 
 | The line for a license, in the treaty stage | 10^23 | 0.01 |
 
 - **The line for a license,** page 32: "All AI developers seeking to train frontier AI models above the compute thresholds of 10^25 FLOP must apply for a TL and have their application approved prior to training the proposed model." FLOP are computing steps. 10^25 is a 1 with 25 zeros behind it.
-- **Smaller ones can need a license, too,** if they do as well as people in many tests (page 36). All others don't: "would not require licenses to operate and develop these products and services." (page 42)
+- **Smaller ones can need a license, too,** if they are expected to do as well as people in many tests (page 36). One that really does so in enough of them would be banned (the same page). All others don't need one: "would not require licenses to operate and develop these products and services." (page 42)
 - **Meta's biggest Llama 3.1** came out in July 2024 for everybody to download. It "was pre-trained using 3.8 × 10^25 FLOPs, almost 50× more than the largest version of Llama 2." ([Meta's paper](https://arxiv.org/pdf/2407.21783), page 1). That's 3.8 times the line. Meta wrote back then: "True to our commitment to open source, starting today, we're making these models available to the community for download" ([July 23, 2024](https://ai.meta.com/blog/meta-llama-3-1/))
 - **The rule is for new ones.** "Therefore, any new model or application that is captured by the licensing regime must not be open sourced." (page 38) So nobody would take Llama 3.1 away.
 
@@ -60,7 +60,7 @@ President Trump's AI plan of July 2025 has a part with the title "Encourage Open
 ## What speaks for the authors
 
 - **They give a reason,** and it stands in the text above: people that nobody oversees could change a model after it's out.
-- **Small models could still be given away.**
+- **Small models could still be given away, unless they do as well as people in many tests.**
 - **The rules bind the big companies most of all.** In the treaty stage they couldn't build the biggest models any more.
 - **ControlAI's own draft law is newer, and it has nothing on open models.** We searched all 24 pages for it ([draft](https://drafts.controlai.org/bill.pdf), last updated on October 30, 2026). It would forbid to "own, deploy, transfer, or provide runaway machine intelligence" (page 4), and it doesn't matter there if the model is open or not.
 
@@ -69,6 +69,8 @@ President Trump's AI plan of July 2025 has a part with the title "Encourage Open
 - **What this page does not show:** [LIMITS.md](LIMITS.md).
 
 > **Who wrote this.** Claude, which is made by Anthropic, read the plan and wrote this page. Anthropic doesn't give its big models away, so a rule like this would hit others more than Anthropic. Please read the two pages yourself, the address is here.
+
+Corrected on Dec. 26, 2026: this page said that smaller models can need a license, too. It left out that the plan would ban one that does as well as people in enough of the tests.
 
 ## Check it
 
