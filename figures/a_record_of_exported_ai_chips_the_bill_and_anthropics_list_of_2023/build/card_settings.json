@@ -1,0 +1,62 @@
+{
+ "card": {
+  "title": [
+   "A list of AI chips and",
+   "who's using them, twice"
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Anthropic wrote that the government “could also explore” it, and that questions remain.",
+   "The bill's record is for chips that go abroad, and the bill says that it doesn't order a kill",
+   "switch. Nothing here shows that the bill has it from Anthropic."
+  ]
+ },
+ "picture": {
+  "kind": "reasonprints",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 2940,
+  "title_size": 150,
+  "sheets": [
+   {
+    "over": "The chip bill, December 2026, page 21",
+    "more": "For chips that go abroad, the government may",
+    "line": true,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_bill",
+     0.92
+    ],
+    "inside": false,
+    "after": false
+   },
+   {
+    "over": "Anthropic to the government, June 2023, page 15",
+    "more": "So that regulators could",
+    "line": true,
+    "color": "#c96442",
+    "print": [
+     "CUT_purpose",
+     1.2
+    ],
+    "inside": false,
+    "after": false
+   },
+   {
+    "over": "",
+    "more": "First on its list of what could be part of that",
+    "line": false,
+    "color": "#c96442",
+    "print": [
+     "CUT_registry",
+     1.2
+    ],
+    "inside": false,
+    "after": false
+   }
+  ]
+ }
+}

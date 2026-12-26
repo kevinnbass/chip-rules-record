@@ -1,0 +1,57 @@
+{
+ "sha256": "85552b1f658bb36be3e0e2a1f41b49bf6e835dd0d7b1e8184274c2a9b38238d7",
+ "box": null,
+ "document": "Anthropic, comment to the Commerce Department (NTIA-2023-0005-0640), June 2023, page 15",
+ "words": "verify that model developers were complying with safety standards.",
+ "marked_words": "verify that model developers",
+ "marks": [
+  [
+   5,
+   0,
+   1541,
+   134
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1546,
+   134
+  ],
+  [
+   0,
+   160,
+   2060,
+   294
+  ]
+ ],
+ "row_words": [
+  "verify that model developers",
+  "were complying with safety standards."
+ ],
+ "places": [
+  [
+   803,
+   528,
+   2349,
+   662
+  ],
+  [
+   2345,
+   528,
+   4405,
+   662
+  ]
+ ],
+ "address": "https://www.regulations.gov/comment/NTIA-2023-0005-0640",
+ "page_sha256": "a4c331eb85fb0527d2d06a41606012a527d9b0527f8903458dfbf466c0698e3b",
+ "page": 15,
+ "how": "whole words of the PDF page, rendered at 864 dots an inch, nothing set anew; long lines are cut between two words",
+ "seen": "2026-12-26T22:37:49Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

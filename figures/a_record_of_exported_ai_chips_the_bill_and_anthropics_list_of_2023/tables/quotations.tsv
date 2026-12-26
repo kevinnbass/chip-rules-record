@@ -1,0 +1,26 @@
+id	source_id	who	page	words
+Q1	S1	S. 6088	20	in carrying out this subsection, the Under Secretary may
+Q2	S1	S. 6088	20	verify, in a manner the Under Secretary determines appropriate, the ownership and location of a covered integrated circuit product that has been exported, reexported, or in-country transferred to or in a foreign country
+Q3	S1	S. 6088	21	maintain a record of covered integrated circuit products and include in the record the location and current end-user of each such product
+Q4	S1	S. 6088	21	require any person involved in the design, manufacture, sale, physical security, oversight, distribution, export, or licensed transfer of a covered integrated circuit product being exported, re-exported, or in-country-transferred to a foreign country to provide the information needed to maintain the record (such as essential information relating to the chip security mechanisms, or the end-user of covered integrated circuit products located outside of the United States).
+Q5	S1	S. 6088	16	shall require any covered integrated circuit product that is exported, reexported, or in-country transferred to or within a foreign country to be secured by a chip security mechanism that enables reliable verification of whether the product has been illegally diverted to destinations of concern
+Q6	S1	S. 6088	15	Nothing in this section may be construed to direct the Under Secretary
+Q7	S1	S. 6088	15	to require any chip security mechanisms that
+Q8	S1	S. 6088	15	may hinder the capability or functionality of a covered integrated circuit product, such as a kill switch or geofencing mechanism
+Q9	S1	S. 6088	15	to apply any requirements or regulations under this section to any covered integrated circuit products in the United States.
+Q10	S1	S. 6088	14	to ensure only integrated circuits, computers, electronic assembly, or components designed or marketed for datacenter use are subject to the requirements of this section.
+Q11	S2	the status file	-	Presented to President.
+Q12	S3	Anthropic	15	Alongside pre-registration, the government could also explore tracking and regulating advanced models and the components required to develop them. This would provide the regulatory structure to allow regulators to verify that model developers were complying with safety standards. Questions remain on how to make such a system robust, privacy-preserving, and minimally burdensome so that it does not compromise US competitiveness.
+Q13	S3	Anthropic	15	Possible components include:
+Q14	S3	Anthropic	15	A registry tracking transfers and uses of cutting-edge AI chips
+Q15	S3	Anthropic	15	Pre-registration and safety verification of large new model runs
+Q16	S3	Anthropic	15	Compliance auditing (e.g., remote or on-site monitoring)
+Q17	S3	Anthropic	15	Enforcement actions against non compliant developers
+Q18	S3	Anthropic	15	Tracking the export of model weights and code for models above a certain capability threshold
+Q19	S3	Anthropic	15	Consider more stringent measures for ensuring adherence to safety standards, including controlling and monitoring access to advanced AI models and the components required to develop them.
+Q20	S3	Anthropic	14	we propose that AI developers pre-register large training runs (i.e., the compute-intensive process that results in a new model) with an appropriate organization, and under appropriate confidentiality restrictions, within their home country's government before they begin.
+Q21	S3	Anthropic	13	Broad regulations based primarily on compute power or dataset size alone are likely to be either over- or under-inclusive.
+Q22	S4	MIT Technology Review	-	Foster told MIT Technology Review he intends to introduce new, stricter legislation in the new year that would offer a workaround.
+Q23	S4	MIT Technology Review	-	The new rule would require licenses to operate advanced GPUs, and before a GPU could connect, its valid license would need to be verified.
+Q24	S5	Yonadav Shavit	6	Keeping track of chip-ownership is viable because the cutting-edge data-center chip supply chain is highly concentrated, meaning that chips originate from a few initial chokepoints and can be monitored thereafter.
+Q25	S6	Center for AI Safety	12	further work on tracking the flow of cutting-edge chips could be important to maintain an updated list of actors that are capable of engaging in advanced AI development (Shavit, 2023).

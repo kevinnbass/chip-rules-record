@@ -1,0 +1,303 @@
+{
+ "card": {
+  "foot": [
+   "Anthropic wrote that the government “could also explore” it, and that questions remain.",
+   "The bill’s record is for chips that go abroad, and the bill says that it doesn’t order a kill",
+   "switch. Nothing here shows that the bill has it from Anthropic."
+  ],
+  "high": 2940,
+  "kind": "reasonprints",
+  "sheets": [
+   {
+    "after": false,
+    "color": "#3b4a5e",
+    "cut": "CUT_bill",
+    "inside": false,
+    "line": true,
+    "marks": [
+     [
+      5,
+      0,
+      1103,
+      128
+     ],
+     [
+      5,
+      308,
+      1381,
+      436
+     ],
+     [
+      5,
+      462,
+      1703,
+      590
+     ]
+    ],
+    "more": "For chips that go abroad, the government may",
+    "over": "The chip bill, December 2026, page 21",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      2876,
+      128
+     ],
+     [
+      0,
+      154,
+      1962,
+      282
+     ],
+     [
+      0,
+      308,
+      1386,
+      436
+     ],
+     [
+      0,
+      462,
+      1708,
+      590
+     ]
+    ],
+    "size": 0.92,
+    "words": "maintain a record of covered integrated circuit products and include in the record the location and current end-user of each such product;"
+   },
+   {
+    "after": false,
+    "color": "#c96442",
+    "cut": "CUT_purpose",
+    "inside": false,
+    "line": true,
+    "marks": [
+     [
+      5,
+      0,
+      1541,
+      134
+     ]
+    ],
+    "more": "So that regulators could",
+    "over": "Anthropic to the government, June 2023, page 15",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      1546,
+      134
+     ],
+     [
+      0,
+      160,
+      2060,
+      294
+     ]
+    ],
+    "size": 1.2,
+    "words": "verify that model developers were complying with safety standards."
+   },
+   {
+    "after": false,
+    "color": "#c96442",
+    "cut": "CUT_registry",
+    "inside": false,
+    "line": false,
+    "marks": [
+     [
+      5,
+      0,
+      2131,
+      134
+     ],
+     [
+      5,
+      160,
+      1157,
+      294
+     ]
+    ],
+    "more": "First on its list of what could be part of that",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      2136,
+      134
+     ],
+     [
+      0,
+      160,
+      1162,
+      294
+     ]
+    ],
+    "size": 1.2,
+    "words": "A registry tracking transfers and uses of cutting-edge AI chips"
+   }
+  ],
+  "title": [
+   "A list of AI chips and",
+   "who’s using them, twice"
+  ],
+  "title_size": 150,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1531,
+    266
+   ],
+   "text": "A list of AI chips and"
+  },
+  {
+   "box": [
+    130,
+    300,
+    1781,
+    442
+   ],
+   "text": "who’s using them, twice"
+  },
+  {
+   "box": [
+    130,
+    2758,
+    2034,
+    2825
+   ],
+   "text": "switch. Nothing here shows that the bill has it from Anthropic."
+  },
+  {
+   "box": [
+    130,
+    2665,
+    2753,
+    2732
+   ],
+   "text": "The bill’s record is for chips that go abroad, and the bill says that it doesn’t order a kill"
+  },
+  {
+   "box": [
+    130,
+    2572,
+    2820,
+    2639
+   ],
+   "text": "Anthropic wrote that the government “could also explore” it, and that questions remain."
+  },
+  {
+   "box": [
+    130,
+    544,
+    1206,
+    603
+   ],
+   "text": "The chip bill, December 2026, page 21"
+  },
+  {
+   "box": [
+    130,
+    618,
+    1450,
+    680
+   ],
+   "text": "For chips that go abroad, the government may"
+  },
+  {
+   "box": [
+    129,
+    1361,
+    1535,
+    1420
+   ],
+   "text": "Anthropic to the government, June 2023, page 15"
+  },
+  {
+   "box": [
+    130,
+    1434,
+    811,
+    1497
+   ],
+   "text": "So that regulators could"
+  },
+  {
+   "box": [
+    130,
+    1970,
+    1346,
+    2032
+   ],
+   "text": "First on its list of what could be part of that"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    506,
+    2870,
+    512
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    694,
+    2870,
+    1293
+   ],
+   "name": "the print CUT_bill"
+  },
+  {
+   "box": [
+    130,
+    1323,
+    2870,
+    1329
+   ],
+   "name": "the line 2"
+  },
+  {
+   "box": [
+    130,
+    1511,
+    2870,
+    1920
+   ],
+   "name": "the print CUT_purpose"
+  },
+  {
+   "box": [
+    130,
+    2046,
+    2870,
+    2455
+   ],
+   "name": "the print CUT_registry"
+  }
+ ],
+ "size": 1
+}

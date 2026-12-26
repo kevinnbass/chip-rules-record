@@ -1,0 +1,7 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	S. 6088, Export Controls Modernization Act of 2026, as passed by both houses, December 2026	https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf	s6088enr.pdf	2026-12-26	3208ea0aa99ed0724ed432de73f2ebeaebae62a6f3b8cc55af510b235e719e9d
+S2	S. 6088, status file of the bill, version of December 24, 2026	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml	s6088_status.xml	2026-12-26	44f0e0720ed731e060c8575c436f5c4352b837257af060ac71ae9b1de899b383
+S3	Anthropic, AI Accountability Policy Comment, NTIA-2023-0005-0640, June 2023	https://www.regulations.gov/comment/NTIA-2023-0005-0640	anthropic_ntia_2023.pdf	2026-12-26	a4c331eb85fb0527d2d06a41606012a527d9b0527f8903458dfbf466c0698e3b
+S4	MIT Technology Review, November 12, 2026, by James O'Donnell	https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/	mit_technology_review_20261112.html	2026-12-22	7bffe76fd9fe57bfbbce7e15855e0e4e081269b6fd071ad81617e0476e14d1c1
+S5	Yonadav Shavit, What does it take to catch a Chinchilla?, version of May 30, 2023	https://arxiv.org/pdf/2303.11341	shavit_2023.pdf	2026-12-26	b52ecbffd463cb9d9f732ce4dcf473fb28078054b076a148bcb54ddc72fcdb51
+S6	Center for AI Safety, A Regulatory Framework for Advanced Artificial Intelligence, NTIA-2023-0005-1416, June 2023	https://www.regulations.gov/comment/NTIA-2023-0005-1416	cais_ntia_2023.pdf	2026-12-26	3c43f2ef7c7317273e5fcdcb84c8ddc20275217ffc93e29881ac3ec0a32384bd

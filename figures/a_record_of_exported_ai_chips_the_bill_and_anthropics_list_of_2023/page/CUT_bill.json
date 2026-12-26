@@ -1,0 +1,95 @@
+{
+ "sha256": "ca029a4c4b68cc3b25656db63e020081a1e0703eb07ca9790b62a1a9ec23b2aa",
+ "box": null,
+ "document": "S. 6088, Export Controls Modernization Act of 2026, as passed by both houses, page 21",
+ "words": "maintain a record of covered integrated circuit products and include in the record the location and current end-user of each such product;",
+ "marked_words": "maintain a record ... the location and current ... end-user of each such product;",
+ "marks": [
+  [
+   5,
+   0,
+   1103,
+   128
+  ],
+  [
+   5,
+   308,
+   1381,
+   436
+  ],
+  [
+   5,
+   462,
+   1703,
+   590
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2876,
+   128
+  ],
+  [
+   0,
+   154,
+   1962,
+   282
+  ],
+  [
+   0,
+   308,
+   1386,
+   436
+  ],
+  [
+   0,
+   462,
+   1708,
+   590
+  ]
+ ],
+ "row_words": [
+  "maintain a record of covered integrated circuit",
+  "products and include in the record",
+  "the location and current",
+  "end-user of each such product;"
+ ],
+ "places": [
+  [
+   591,
+   52,
+   3467,
+   180
+  ],
+  [
+   106,
+   177,
+   2068,
+   305
+  ],
+  [
+   2082,
+   177,
+   3468,
+   305
+  ],
+  [
+   106,
+   302,
+   1814,
+   430
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf",
+ "page_sha256": "3208ea0aa99ed0724ed432de73f2ebeaebae62a6f3b8cc55af510b235e719e9d",
+ "page": 21,
+ "how": "whole words of the PDF page, rendered at 864 dots an inch, nothing set anew; long lines are cut between two words",
+ "seen": "2026-12-26T22:37:51Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### A bill that both houses have passed lets the government keep a record of exported AI chips and who uses them. In 2023 a registry of AI chips and their uses stood on Anthropic's list for checking AI developers
+
+![A list of AI chips and who's using them, twice. The chip bill, December 2026, page 21. For chips that go abroad, the government may: maintain a record of covered integrated circuit products and include in the record the location and current end-user of each such product. Anthropic to the government, June 2023, page 15. So that regulators could: verify that model developers were complying with safety standards. First on its list of what could be part of that: A registry tracking transfers and uses of cutting-edge AI chips. Anthropic wrote that the government could also explore it, and that questions remain. The bill's record is for chips that go abroad, and the bill says that it doesn't order a kill switch. Nothing here shows that the bill has it from Anthropic.](figures/a_record_of_exported_ai_chips_the_bill_and_anthropics_list_of_2023/CARD.png)
+
+Page 21 of S. 6088 and page 15 of Anthropic's comment to the Commerce Department of June 2023 side by side, whole passages, with what the bill says it doesn't order.
+
+Folder: [figures/a_record_of_exported_ai_chips_the_bill_and_anthropics_list_of_2023/](figures/a_record_of_exported_ai_chips_the_bill_and_anthropics_list_of_2023/) · [LIMITS](figures/a_record_of_exported_ai_chips_the_bill_and_anthropics_list_of_2023/LIMITS.md)
+
 ### The man who runs the forum where the AI safety world talks writes that friends of his in Washington push the chip controls on China "under covers", and that they told him so
 
 ![The man who runs the forum where the AI safety world talks says his friends in Washington push the chip controls "under covers." They told him so themselves, he says. Oliver Habryka, who runs the forum LessWrong, November 2, 2026. On the chip controls on China. "DC" is Washington: Indeed the chip sanctions are my standard go-to example of how our friends in DC are building policy coalitions under covers that are completely disconnected from a huge fraction of their true beliefs (and they have also just told me they are doing that). Some lines before, in the same argument: if your plan is "me and my coalition just need to get as much lead as possible" then of course you don't want to wake up the world to what's happening. Habryka gives no names. The writer Scott Alexander, whom he's answering, says that they're honest about why they want the chip controls. Habryka himself is more skeptical of the chip controls than most people in AI safety, he wrote a week later.](figures/oliver_habryka_on_the_covers_for_the_chip_controls/CARD.png)

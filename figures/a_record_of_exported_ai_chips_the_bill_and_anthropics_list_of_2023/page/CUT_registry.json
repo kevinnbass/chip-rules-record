@@ -1,0 +1,63 @@
+{
+ "sha256": "244d325bb345268b1a773237ff10b4b27b2234b4dc590db560de00ba58f49370",
+ "box": null,
+ "document": "Anthropic, comment to the Commerce Department (NTIA-2023-0005-0640), June 2023, page 15",
+ "words": "A registry tracking transfers and uses of cutting-edge AI chips",
+ "marked_words": "A registry tracking transfers and uses of ... cutting-edge AI chips",
+ "marks": [
+  [
+   5,
+   0,
+   2131,
+   134
+  ],
+  [
+   5,
+   160,
+   1157,
+   294
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2136,
+   134
+  ],
+  [
+   0,
+   160,
+   1162,
+   294
+  ]
+ ],
+ "row_words": [
+  "A registry tracking transfers and uses of",
+  "cutting-edge AI chips"
+ ],
+ "places": [
+  [
+   538,
+   1575,
+   2674,
+   1709
+  ],
+  [
+   2670,
+   1575,
+   3832,
+   1709
+  ]
+ ],
+ "address": "https://www.regulations.gov/comment/NTIA-2023-0005-0640",
+ "page_sha256": "a4c331eb85fb0527d2d06a41606012a527d9b0527f8903458dfbf466c0698e3b",
+ "page": 15,
+ "how": "whole words of the PDF page, rendered at 864 dots an inch, nothing set anew; long lines are cut between two words",
+ "seen": "2026-12-26T22:37:49Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
