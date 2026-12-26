@@ -1,0 +1,81 @@
+{
+ "sha256": "fd6a459876800c0c23aeb96ea5bf2656dfbb38c060e308bd4fd326486adfd078",
+ "box": null,
+ "document": "Dario Amodei, ChinaTalk, February 5, 2025",
+ "words": "impose these export controls because they widen the gap and give us a larger buffer that we can use to govern the technology ourselves.",
+ "marked_words": "export controls larger buffer govern the technology ourselves.",
+ "marks": [
+  [
+   702,
+   0,
+   1489,
+   128
+  ],
+  [
+   1711,
+   154,
+   2366,
+   282
+  ],
+  [
+   549,
+   308,
+   2257,
+   436
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1931,
+   128
+  ],
+  [
+   0,
+   154,
+   2776,
+   282
+  ],
+  [
+   0,
+   308,
+   2262,
+   436
+  ]
+ ],
+ "row_words": [
+  "impose these export controls because",
+  "they widen the gap and give us a larger buffer that we",
+  "can use to govern the technology ourselves."
+ ],
+ "places": [
+  [
+   946,
+   45,
+   2877,
+   173
+  ],
+  [
+   50,
+   189,
+   2826,
+   317
+  ],
+  [
+   50,
+   333,
+   2312,
+   461
+  ]
+ ],
+ "address": "https://www.chinatalk.media/p/anthropics-dario-amodei-on-ai-competition",
+ "page_sha256": "5fb905e2272664c79d2ba546a3547fcf63e1b6b5898bd97d4ef2d0022c0bf943",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-26T22:57:40Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "card": {
+  "title": [
+   "First the chips, then the rules.",
+   "Dario Amodei, four years in a row"
+  ],
+  "foot_size": 77,
+  "foot": [
+   "Amodei runs Anthropic. Staying ahead of rivals comes first each time.",
+   "The 2026 essay proposes \"a slight moderation\" and calls stopping",
+   "or even substantially slowing AI \"fundamentally untenable.\"",
+   "All four statements were public."
+  ]
+ },
+ "picture": {
+  "kind": "reasonprints",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3465,
+  "title_size": 141,
+  "sheets": [
+   {
+    "year": "2023",
+    "label": "U.S. Senate, July 25, on the AI supply chain, chips included",
+    "inside": true,
+    "after": true,
+    "cut": "CUT_senate",
+    "size": 0.645
+   },
+   {
+    "year": "2024",
+    "label": "Econ 102, a podcast, August 29",
+    "inside": false,
+    "after": false,
+    "audio": [
+     [
+      "chips and semiconductor equipment",
+      "some breathing room"
+     ],
+     [
+      "if the situation gets dire enough"
+     ],
+     [
+      "a common legal framework"
+     ]
+    ]
+   },
+   {
+    "year": "2025",
+    "label": "ChinaTalk interview, February 5",
+    "inside": true,
+    "after": false,
+    "cut": "CUT_china",
+    "size": 0.915
+   },
+   {
+    "year": "2026",
+    "label": "Amodei’s essay The Adolescence of Technology, January 26",
+    "inside": false,
+    "after": true,
+    "cut": "CUT_essay",
+    "size": 1.035
+   }
+  ]
+ }
+}

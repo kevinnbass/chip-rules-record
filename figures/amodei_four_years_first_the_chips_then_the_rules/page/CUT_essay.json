@@ -1,0 +1,81 @@
+{
+ "sha256": "70b372cf13a2a75beb6d2551913a9a2174b1f374db1eb50357a004b3bf501c98",
+ "box": null,
+ "document": "Dario Amodei, The Adolescence of Technology, January 26, 2026",
+ "words": "Anthropic has advocated very hard for this path, by pushing for chip export controls and judicious regulation of AI,",
+ "marked_words": "chip export controls judicious regulation of AI,",
+ "marks": [
+  [
+   784,
+   154,
+   1823,
+   282
+  ],
+  [
+   2056,
+   154,
+   2541,
+   282
+  ],
+  [
+   5,
+   308,
+   871,
+   436
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2500,
+   128
+  ],
+  [
+   0,
+   154,
+   2546,
+   282
+  ],
+  [
+   0,
+   308,
+   876,
+   436
+  ]
+ ],
+ "row_words": [
+  "Anthropic has advocated very hard for this path,",
+  "by pushing for chip export controls and judicious",
+  "regulation of AI,"
+ ],
+ "places": [
+  [
+   50,
+   51,
+   2550,
+   179
+  ],
+  [
+   50,
+   195,
+   2596,
+   323
+  ],
+  [
+   50,
+   339,
+   926,
+   467
+  ]
+ ],
+ "address": "https://www.darioamodei.com/essay/the-adolescence-of-technology",
+ "page_sha256": "8966bd145fac7a554f1f1626d8e1708eaf1c2e1936a7759bc0a560cd27054301",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-26T22:42:29Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

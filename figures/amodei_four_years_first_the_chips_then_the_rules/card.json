@@ -1,0 +1,475 @@
+{
+ "card": {
+  "foot": [
+   "Amodei runs Anthropic. Staying ahead of rivals comes first each time.",
+   "The 2026 essay proposes “a slight moderation” and calls stopping",
+   "or even substantially slowing AI “fundamentally untenable.”",
+   "All four statements were public."
+  ],
+  "foot_size": 77,
+  "high": 3465,
+  "kind": "reasonprints",
+  "sheets": [
+   {
+    "after": true,
+    "cut": "CUT_senate",
+    "inside": true,
+    "label": "U.S. Senate, July 25, on the AI supply chain, chips included",
+    "marks": [
+     [
+      2948,
+      0,
+      3841,
+      113
+     ],
+     [
+      631,
+      139,
+      3089,
+      252
+     ]
+    ],
+    "more": "",
+    "over": "2023   U.S. Senate, July 25, on the AI supply chain, chips included",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      3846,
+      113
+     ],
+     [
+      0,
+      139,
+      3595,
+      252
+     ],
+     [
+      0,
+      278,
+      2531,
+      391
+     ]
+    ],
+    "size": 0.645,
+    "words": "supply chain policies help give America enough breathing room to impose rigorous standards on our own companies without ceding our national lead to adversaries,",
+    "year": "2023"
+   },
+   {
+    "after": false,
+    "audio": [
+     [
+      "chips and semiconductor equipment",
+      "some breathing room"
+     ],
+     [
+      "if the situation gets dire enough"
+     ],
+     [
+      "a common legal framework"
+     ]
+    ],
+    "inside": false,
+    "label": "Econ 102, a podcast, August 29",
+    "lines": [
+     "“chips and semiconductor equipment”  ...  “some breathing room”",
+     "Then on the companies, “if the situation gets dire enough”:",
+     "“a common legal framework”"
+    ],
+    "more": "",
+    "over": "2024   Econ 102, a podcast, August 29",
+    "words": "“chips and semiconductor equipment” ... “some breathing room” Then on the companies, “if the situation gets dire enough”: “a common legal framework”",
+    "year": "2024"
+   },
+   {
+    "after": false,
+    "cut": "CUT_china",
+    "inside": true,
+    "label": "ChinaTalk interview, February 5",
+    "marks": [
+     [
+      702,
+      0,
+      1489,
+      128
+     ],
+     [
+      1711,
+      154,
+      2366,
+      282
+     ],
+     [
+      549,
+      308,
+      2257,
+      436
+     ]
+    ],
+    "more": "",
+    "over": "2025   ChinaTalk interview, February 5",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      1931,
+      128
+     ],
+     [
+      0,
+      154,
+      2776,
+      282
+     ],
+     [
+      0,
+      308,
+      2262,
+      436
+     ]
+    ],
+    "size": 0.915,
+    "words": "impose these export controls because they widen the gap and give us a larger buffer that we can use to govern the technology ourselves.",
+    "year": "2025"
+   },
+   {
+    "after": true,
+    "cut": "CUT_essay",
+    "inside": false,
+    "label": "Amodei’s essay The Adolescence of Technology, January 26",
+    "marks": [
+     [
+      784,
+      154,
+      1823,
+      282
+     ],
+     [
+      2056,
+      154,
+      2541,
+      282
+     ],
+     [
+      5,
+      308,
+      871,
+      436
+     ]
+    ],
+    "more": "",
+    "over": "2026   Amodei’s essay The Adolescence of Technology, January 26",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      2500,
+      128
+     ],
+     [
+      0,
+      154,
+      2546,
+      282
+     ],
+     [
+      0,
+      308,
+      876,
+      436
+     ]
+    ],
+    "size": 1.035,
+    "words": "Anthropic has advocated very hard for this path, by pushing for chip export controls and judicious regulation of AI,",
+    "year": "2026"
+   }
+  ],
+  "title": [
+   "First the chips, then the rules.",
+   "Dario Amodei, four years in a row"
+  ],
+  "title_size": 141,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2041,
+    257
+   ],
+   "text": "First the chips, then the rules."
+  },
+  {
+   "box": [
+    130,
+    291,
+    2263,
+    423
+   ],
+   "text": "Dario Amodei, four years in a row"
+  },
+  {
+   "box": [
+    130,
+    3277,
+    1177,
+    3350
+   ],
+   "text": "All four statements were public."
+  },
+  {
+   "box": [
+    130,
+    3178,
+    2084,
+    3251
+   ],
+   "text": "or even substantially slowing AI “fundamentally untenable.”"
+  },
+  {
+   "box": [
+    130,
+    3079,
+    2326,
+    3152
+   ],
+   "text": "The 2026 essay proposes “a slight moderation” and calls stopping"
+  },
+  {
+   "box": [
+    130,
+    2980,
+    2440,
+    3053
+   ],
+   "text": "Amodei runs Anthropic. Staying ahead of rivals comes first each time."
+  },
+  {
+   "box": [
+    130,
+    509,
+    424,
+    599
+   ],
+   "text": "2023"
+  },
+  {
+   "box": [
+    484,
+    542,
+    2409,
+    609
+   ],
+   "text": "U.S. Senate, July 25, on the AI supply chain, chips included"
+  },
+  {
+   "box": [
+    180,
+    683,
+    238,
+    725
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    1943,
+    863,
+    2001,
+    905
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    1019,
+    426,
+    1109
+   ],
+   "text": "2024"
+  },
+  {
+   "box": [
+    484,
+    1052,
+    1521,
+    1119
+   ],
+   "text": "Econ 102, a podcast, August 29"
+  },
+  {
+   "box": [
+    185,
+    1177,
+    2845,
+    1262
+   ],
+   "text": "“chips and semiconductor equipment”  ...  “some breathing room”"
+  },
+  {
+   "box": [
+    185,
+    1295,
+    1744,
+    1354
+   ],
+   "text": "Then on the companies, “if the situation gets dire enough”:"
+  },
+  {
+   "box": [
+    185,
+    1397,
+    1380,
+    1482
+   ],
+   "text": "“a common legal framework”"
+  },
+  {
+   "box": [
+    130,
+    1575,
+    421,
+    1665
+   ],
+   "text": "2025"
+  },
+  {
+   "box": [
+    484,
+    1608,
+    1517,
+    1675
+   ],
+   "text": "ChinaTalk interview, February 5"
+  },
+  {
+   "box": [
+    180,
+    1774,
+    238,
+    1816
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    2232,
+    423,
+    2322
+   ],
+   "text": "2026"
+  },
+  {
+   "box": [
+    484,
+    2265,
+    2478,
+    2332
+   ],
+   "text": "Amodei’s essay The Adolescence of Technology, January 26"
+  },
+  {
+   "box": [
+    1109,
+    2776,
+    1167,
+    2818
+   ],
+   "text": "[...]"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    477,
+    2870,
+    482
+   ],
+   "name": "rule 2023"
+  },
+  {
+   "box": [
+    130,
+    631,
+    2870,
+    941
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "print 2023"
+  },
+  {
+   "box": [
+    130,
+    987,
+    2870,
+    992
+   ],
+   "name": "rule 2024"
+  },
+  {
+   "box": [
+    130,
+    1543,
+    2870,
+    1548
+   ],
+   "name": "rule 2025"
+  },
+  {
+   "box": [
+    130,
+    1697,
+    2870,
+    2154
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "print 2025"
+  },
+  {
+   "box": [
+    130,
+    2200,
+    2870,
+    2205
+   ],
+   "name": "rule 2026"
+  },
+  {
+   "box": [
+    130,
+    2354,
+    2870,
+    2863
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "print 2026"
+  }
+ ],
+ "size": 1
+}

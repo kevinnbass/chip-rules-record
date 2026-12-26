@@ -1,0 +1,7 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	Dario Amodei, Senate hearing, July 25, 2023	https://www.govinfo.gov/content/pkg/CHRG-118shrg53503/html/CHRG-118shrg53503.htm	hearing.html	2026-12-26	e139f665eb08ac6ce25423b0abf011ff6ab3065b5d69d691ec5afa4ff12a461e
+S2	Dario Amodei, written testimony, July 25, 2023	https://www.judiciary.senate.gov/imo/media/doc/2023-07-26_-_testimony_-_amodei.pdf	amodei_written.pdf	2026-12-26	2f76f9360f8dc743aa83bc1e621777bcd7151622cb45fa91f1d90a13b7ca23b0
+S3	Econ 102, August 29, 2024, timed machine transcript	https://podcasts.apple.com/us/podcast/anthropic-ceo-dario-amodei-on-ais-moat-risk-and-sb-1047/id1696419056?i=1000667000126	4f2dd8f22529.tsv	2026-12-23	d8e78259b5c15d838c3812c57cf798c85d900a9694ebb7fc38337812e9edbca5
+S4	ChinaTalk, interview with Dario Amodei, February 5, 2025	https://www.chinatalk.media/p/anthropics-dario-amodei-on-ai-competition	chinatalk.html	2026-12-26	5fb905e2272664c79d2ba546a3547fcf63e1b6b5898bd97d4ef2d0022c0bf943
+S5	Dario Amodei, The Adolescence of Technology, January 26, 2026	https://www.darioamodei.com/essay/the-adolescence-of-technology	adolescence.html	2026-12-26	8966bd145fac7a554f1f1626d8e1708eaf1c2e1936a7759bc0a560cd27054301
+S6	Econ 102, alternate machine transcript for comparison	https://www.usetranscribe.io/yt/7xij6SoCClI/ai-risk-and-regulation	econ102_ut.html	2026-12-26	5f31b14a3ac24ed8746f8389e210df02ca2c532bdba6cb384612c304bf859e67

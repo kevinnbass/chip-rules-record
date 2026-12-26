@@ -1,0 +1,9 @@
+First the chips, then the rules. Dario Amodei, four years in a row
+2023   U.S. Senate, July 25, on the AI supply chain, chips included. [...] supply chain policies help give America enough breathing room to impose rigorous standards on our own companies without ceding our national lead to adversaries, [...]
+2024   Econ 102, a podcast, August 29. “chips and semiconductor equipment” ... “some breathing room” Then on the companies, “if the situation gets dire enough”: “a common legal framework”
+2025   ChinaTalk interview, February 5. [...] impose these export controls because they widen the gap and give us a larger buffer that we can use to govern the technology ourselves.
+2026   Amodei’s essay The Adolescence of Technology, January 26. Anthropic has advocated very hard for this path, by pushing for chip export controls and judicious regulation of AI, [...]
+Amodei runs Anthropic. Staying ahead of rivals comes first each time.
+The 2026 essay proposes “a slight moderation” and calls stopping
+or even substantially slowing AI “fundamentally untenable.”
+All four statements were public.

@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### First the chips, then the rules at home: Dario Amodei has said it four years in a row
+
+![First the chips, then the rules. Dario Amodei, four years in a row. 2023, U.S. Senate, on the AI supply chain, chips included: supply chain policies help give America enough breathing room to impose rigorous standards on our own companies without ceding our national lead to adversaries. 2024, Econ 102, a podcast: chips and semiconductor equipment ... some breathing room. Then on the companies, if the situation gets dire enough: a common legal framework. 2025, ChinaTalk: impose these export controls because they widen the gap and give us a larger buffer that we can use to govern the technology ourselves. 2026, the essay The Adolescence of Technology: Anthropic has advocated very hard for this path, by pushing for chip export controls and judicious regulation of AI. Staying ahead of rivals comes first each time. The essay proposes a slight moderation and calls stopping or even substantially slowing AI fundamentally untenable. All four statements were public.](figures/amodei_four_years_first_the_chips_then_the_rules/CARD.png)
+
+Amodei's words before the Senate in 2023, on Econ 102 in 2024, on ChinaTalk in 2025 and in the essay of January 2026, whole passages, with what speaks against it.
+
+Folder: [figures/amodei_four_years_first_the_chips_then_the_rules/](figures/amodei_four_years_first_the_chips_then_the_rules/) · [LIMITS](figures/amodei_four_years_first_the_chips_then_the_rules/LIMITS.md)
+
 ### A bill that both houses have passed lets the government keep a record of exported AI chips and who uses them. In 2023 a registry of AI chips and their uses stood on Anthropic's list for checking AI developers
 
 ![A list of AI chips and who's using them, twice. The chip bill, December 2026, page 21. For chips that go abroad, the government may: maintain a record of covered integrated circuit products and include in the record the location and current end-user of each such product. Anthropic to the government, June 2023, page 15. So that regulators could: verify that model developers were complying with safety standards. First on its list of what could be part of that: A registry tracking transfers and uses of cutting-edge AI chips. Anthropic wrote that the government could also explore it, and that questions remain. The bill's record is for chips that go abroad, and the bill says that it doesn't order a kill switch. Nothing here shows that the bill has it from Anthropic.](figures/a_record_of_exported_ai_chips_the_bill_and_anthropics_list_of_2023/CARD.png)

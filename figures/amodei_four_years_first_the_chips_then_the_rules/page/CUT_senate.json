@@ -1,0 +1,75 @@
+{
+ "sha256": "d85b90cd8bca509d1b2c52858436659d0a8bc10b1c7345405dff26b396c75539",
+ "box": null,
+ "document": "Dario Amodei, Senate hearing, July 25, 2023",
+ "words": "supply chain policies help give America enough breathing room to impose rigorous standards on our own companies without ceding our national lead to adversaries,",
+ "marked_words": "breathing room rigorous standards on our own companies",
+ "marks": [
+  [
+   2948,
+   0,
+   3841,
+   113
+  ],
+  [
+   631,
+   139,
+   3089,
+   252
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3846,
+   113
+  ],
+  [
+   0,
+   139,
+   3595,
+   252
+  ],
+  [
+   0,
+   278,
+   2531,
+   391
+  ]
+ ],
+ "row_words": [
+  "supply chain policies help give America enough breathing room",
+  "to impose rigorous standards on our own companies without",
+  "ceding our national lead to adversaries,"
+ ],
+ "places": [
+  [
+   50,
+   163,
+   3896,
+   276
+  ],
+  [
+   50,
+   283,
+   3645,
+   396
+  ],
+  [
+   50,
+   403,
+   2581,
+   516
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/CHRG-118shrg53503/html/CHRG-118shrg53503.htm",
+ "page_sha256": "e139f665eb08ac6ce25423b0abf011ff6ab3065b5d69d691ec5afa4ff12a461e",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-26T23:01:23Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

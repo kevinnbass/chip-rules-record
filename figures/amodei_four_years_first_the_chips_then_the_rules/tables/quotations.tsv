@@ -1,0 +1,53 @@
+id	source_id	who	page	words	location
+Q1	S1	Dario Amodei	-	First, the U.S. must secure the AI supply chain in order to maintain its lead while keeping these technologies out of the hands of bad actors. This supply chain runs from semiconductor manufacturing equipment to chips and even the security of AI models stored on the servers of companies like ours.	testimony starting on p. 6, first recommendation
+Q2	S1	Dario Amodei	-	The three directions above are synergistic. Responsible supply chain policies help give America enough breathing room to impose rigorous standards on our own companies without ceding our national lead to adversaries, and funding measurement, in turn, makes these rigorous standards meaningful.	testimony starting on p. 6, final paragraph
+Q3	S2	Dario Amodei	5	It is worth stating clearly that given the current difficulty of controlling AI systems even where safety is prioritized, there is a real possibility that these rigorous standards would lead to a substantial slowdown in AI development, and that this may be a necessary outcome. Ideally, however, the standards would catalyze innovation in safety rather than slowing progress, as companies race to become the first company technologically capable of safely deploying tomorrow's AI systems.	5
+Q4	S3	Erik Torenberg	-	How much do you worry about arms races? How much of a contributor are they to your overall AI risk picture, and do you worry more about US versus China or competition between firms?	seconds 1640-1649
+Q5	S3	Dario Amodei	-	One of the policies I really like is what the US has done with chips and semiconductor equipment. I think holding back the the autocracies has has been uh has been an effective strategy because it does two things. One, it gives us an advantage, but it gives us more time to attend to the risks. It it basically gives us some breathing room, right?	seconds 1800-1841
+Q6	S3	Dario Amodei	-	Companies, if the situation gets dire enough, can be can be brought under a, you know, a common legal framework, right? We can argue about what regulation is appropriate.	seconds 1841-1877
+Q7	S4	Jordan Schneider	-	The AI safety community, yourself included, warned for years about the risks of racing dynamics. I'm curious if you could talk me through how you got to your current view on export controls.	export controls question
+Q8	S4	Dario Amodei	-	In particular, a worry I have is about legislation in the United States.	export controls answer
+Q9	S4	Dario Amodei	-	One argument that's been given against the legislation is, "Hey, if we slow ourselves down, China will just jump ahead and beat us." That argument is absolutely correct.	export controls answer
+Q10	S4	Dario Amodei	-	My guess is the best way to do this, and it may be futile, it may not work out, but my guess is that the best way to do this is with something like export controls. We can create a margin between us and China. Let's say we're two years ahead. Maybe we can spend six months of those two years to ensure that the things we build ourselves are safe.	export controls answer
+Q11	S4	Dario Amodei	-	But I think one way to get around the trade-off to some extent is to impose these export controls because they widen the gap and give us a larger buffer that we can use to govern the technology ourselves. It's tough though. It's a tough situation. It's hard to have both. There are real trade-offs.	export controls answer
+Q12	S4	Dario Amodei	-	The nice thing about the other companies in the West is that there's a coordination mechanism between them. They can all be brought under the same law. If someone passes a law, we have to follow it.	the answer on companies in the West
+Q13	S5	Dario Amodei	-	I do see a path to a slight moderation in AI development that is compatible with a realist view of geopolitics.	Humanity's test
+Q14	S5	Dario Amodei	-	That path involves slowing down the march of autocracies towards powerful AI for a few years by denying them the resources they need to build it,	Humanity's test
+Q15	S5	Dario Amodei	-	namely chips and semiconductor manufacturing equipment.	Humanity's test
+Q16	S5	Dario Amodei	-	This in turn gives democratic countries a buffer that they can "spend" on building powerful AI more carefully, with more attention to its risks, while still proceeding fast enough to comfortably beat the autocracies. The race between AI companies within democracies can then be handled under the umbrella of a common legal framework, via a mixture of industry standards and regulation.	Humanity's test
+Q17	S5	Dario Amodei	-	Anthropic has advocated very hard for this path, by pushing for chip export controls and judicious regulation of AI, but even these seemingly common-sense proposals have largely been rejected by policymakers in the United States (which is the country where it's most important to have them).	Humanity's test
+Q18	S4	Dario Amodei	-	For a long time — this is not anything new, this is just the first time I'm talking about it — I've felt that keeping the US ahead of China is very important.	export controls answer
+Q19	S5	Dario Amodei	-	Furthermore, the last few years should make clear that the idea of stopping or even substantially slowing the technology is fundamentally untenable.	Humanity's test
+Q20	S2	Dario Amodei	5	Ideally, however, the standards would catalyze innovation in safety rather than slowing progress, as companies race to become the first company technologically capable of safely deploying tomorrow's AI systems.	5
+Q21	S4	Dario Amodei	-	The only way that I see that we can kind of do both — we have to make sure that we're ahead of China and other authoritarian countries both because I don't think they would use powerful AI very well and because if we're not ahead, there's this racing dynamic — yet somehow we have to also protect against the dangers of AI systems we ourselves build.	export controls answer
+Q22	S3	Dario Amodei	-	If If evidence really started to to emerge, where I think there, you know, there is some now and there may be much, much more in the future, that that these things are are dangerous either in the misuse or autonomy direction, the coordination problem can be solved, right? That's what government is for. That's what regulation can be for. But the international coordination problem is extremely difficult to solve.	seconds 1841-1877
+Q23	S3	Dario Amodei	-	One of the policies I really like is what the US has done with chips and semiconductor equipment.	seconds 1800-1841
+Q24	S3	Dario Amodei	-	it gives us more time to attend to the risks	seconds 1800-1841
+Q25	S3	Dario Amodei	-	some breathing room	seconds 1800-1841
+Q26	S3	Dario Amodei	-	a common legal framework	seconds 1841-1877
+Q27	S1	Dario Amodei	-	out of the hands of bad actors	testimony starting on p. 6, first recommendation
+Q28	S1	Dario Amodei	-	help give America enough breathing room to impose rigorous standards on our own companies without ceding our national lead to adversaries	testimony starting on p. 6, final paragraph
+Q29	S2	Dario Amodei	5	a real possibility	5
+Q30	S2	Dario Amodei	5	a substantial slowdown in AI development, and that this may be a necessary outcome	5
+Q31	S4	Dario Amodei	-	That argument is absolutely correct	export controls answer
+Q32	S4	Dario Amodei	-	widen the gap and give us a larger buffer that we can use to govern the technology ourselves	export controls answer
+Q33	S5	Dario Amodei	-	a slight moderation in AI development	Humanity's test
+Q34	S5	Dario Amodei	-	buffer	Humanity's test
+Q35	S5	Dario Amodei	-	spend	Humanity's test
+Q36	S5	Dario Amodei	-	more carefully	Humanity's test
+Q37	S5	Dario Amodei	-	under the umbrella of a common legal framework, via a mixture of industry standards and regulation	Humanity's test
+Q38	S5	Dario Amodei	-	Anthropic has advocated very hard for this path	Humanity's test
+Q39	S3	Dario Amodei	-	It gives us an advantage, but it gives us more time to attend to the risks.	seconds 1800-1841
+Q40	S4	Dario Amodei	-	Hey, if we slow ourselves down, China will just jump ahead and beat us.	export controls answer
+Q41	S1	Dario Amodei	-	enough breathing room to impose rigorous standards on our own companies	testimony starting on p. 6, final paragraph
+Q42	S4	Dario Amodei	-	give us a larger buffer that we can use to govern the technology ourselves.	export controls answer
+Q43	S5	Dario Amodei	-	Anthropic has advocated very hard for this path, by pushing for chip export controls and judicious regulation of AI,	Humanity's test
+Q44	S5	Dario Amodei	-	a slight moderation	Humanity's test
+Q45	S5	Dario Amodei	-	fundamentally untenable	Humanity's test
+Q46	S1	Dario Amodei	-	adversaries	testimony starting on p. 6, final paragraph
+Q47	S1	Dario Amodei	-	supply chain policies help give America enough breathing room to impose rigorous standards on our own companies without ceding our national lead to adversaries	testimony starting on p. 6, final paragraph
+Q48	S3	Dario Amodei	-	if the situation gets dire enough	seconds 1841-1877
+Q49	S3	Dario Amodei	-	dire enough	seconds 1841-1877
+Q50	S1	Dario Amodei	-	Responsible supply chain policies help give America enough breathing room to impose rigorous standards on our own companies	testimony starting on p. 6, final paragraph
+Q51	S4	Dario Amodei	-	impose these export controls because they widen the gap and give us a larger buffer that we can use to govern the technology ourselves.	export controls answer
+Q52	S3	Dario Amodei	-	what the US has done with chips and semiconductor equipment	seconds 1800-1841
