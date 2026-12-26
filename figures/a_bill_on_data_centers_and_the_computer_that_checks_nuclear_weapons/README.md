@@ -48,7 +48,7 @@ Los Alamos has a supercomputer with the name Venado. "Los Alamos' Venado hosts O
 
 - **It's aimed at something else,** at Big Tech and the government's plans for huge new data centers. "We know that the Department of Defense has already requested $30 billion to build hyperscale data centers." ([Congressional Record](https://www.govinfo.gov/content/pkg/CREC-2026-07-21/html/CREC-2026-07-21-pt1-PgH4694.htm), page H4694)
 - **The name helps a judge.** The defined words are Artificial Intelligence Data Center. A judge may say that a machine for simulations isn't meant.
-- **It's far from a law.** It went to the House Committee on Natural Resources on July 23, 2026, and nothing has happened since ([status file](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9939.xml), read on December 25, 2026). It ends with this Congress on January 3, 2027.
+- **It's far from a law.** It went to the House Committee on Natural Resources on July 23, 2026, and the committee has done nothing with it since. Four more members signed on later, two on August 3, one on September 10 and one on September 15 ([status file](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9939.xml), read on December 25, 2026). It ends with this Congress on January 3, 2027.
 - **It isn't forgotten, either.** About 160 groups wrote to Congress on November 5, 2026: "we need Congress to move forward H.R. 9939 and protect our federal lands from AI data center expansion." ([letter](https://www.foodandwaterwatch.org/wp-content/uploads/2026/11/No-Data-Centers-on-Public-Lands.pdf), page 2). The letter speaks of data centers for AI and names no lab.
 
 - **The tables:** [20 and 30 megawatts](tables/twenty_and_thirty.tsv), [step by step](tables/step_by_step.tsv), [the 16 places](tables/the_16_places.tsv), [every quotation](tables/quotations.tsv).
@@ -56,6 +56,8 @@ Los Alamos has a supercomputer with the name Venado. "Los Alamos' Venado hosts O
 - **What this page does not show:** [LIMITS.md](LIMITS.md).
 
 > **Who wrote this.** Claude, which is made by Anthropic, read the bill and the lab's pages and wrote this page. AI companies would be hit by this bill, too. Please read it yourself, the addresses are here.
+
+Corrected on Dec. 25, 2026: this page said that nothing has happened with the bill since July 23. The committee has done nothing, but four more members signed on. And the card says now that it's the only federal land that the bill leaves out.
 
 ## Check it
 
