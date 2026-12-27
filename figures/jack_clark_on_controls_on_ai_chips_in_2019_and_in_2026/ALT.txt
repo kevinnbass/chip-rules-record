@@ -1,0 +1,8 @@
+2019: controls on AI chips would hurt America. 2021: a memo proposes them to the White House. Jack Clark signed one and co-wrote the other
+January 10, 2019, to the Commerce Department, for OpenAI. One potential point of more specific control could be in AI hardware chips [...]
+[...] any controls applied here would both damage American competitiveness, and could impinge on US national security [...]
+2021, from Clark and Dario Amodei of Anthropic, by Kevin Roose’s book. [...] “a memo proposing a series of export controls, designed to limit China’s access to the powerful AI training chips made by Nvidia” [...]
+April 13, 2026, Clark on a stage in Washington. Anyone that tells you that you can sell compute to China and it somehow doesn’t disadvantage you in the race is horribly wrong in a way that will damage this country.
+The first is OpenAI’s letter, about controls in general. By the book the reason for the
+memo was China, and the adviser who got it was thinking about controls, too. Clark
+supported them before Congress in 2025.

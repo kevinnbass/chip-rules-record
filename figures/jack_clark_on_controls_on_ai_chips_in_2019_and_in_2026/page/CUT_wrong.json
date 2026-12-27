@@ -1,0 +1,94 @@
+{
+ "sha256": "31de3741cca8b1ceb5dbcb5effa0b07cdea5ff9dd82aeab6f6897b762b748013",
+ "box": null,
+ "document": "Rev, transcript of the Semafor World Economy summit, April 13, 2026",
+ "words": "Anyone that tells you that you can sell compute to China and it somehow doesn't disadvantage you in the race is horribly wrong in a way that will damage this country.",
+ "marked_words": "horribly wrong damage this country.",
+ "marks": [
+  [
+   657,
+   320,
+   1537,
+   454
+  ],
+  [
+   2569,
+   320,
+   3065,
+   454
+  ],
+  [
+   5,
+   480,
+   753,
+   614
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2980,
+   134
+  ],
+  [
+   0,
+   160,
+   3049,
+   294
+  ],
+  [
+   0,
+   320,
+   3070,
+   454
+  ],
+  [
+   0,
+   480,
+   758,
+   614
+  ]
+ ],
+ "row_words": [
+  "Anyone that tells you that you can sell compute to",
+  "China and it somehow doesn't disadvantage you in",
+  "the race is horribly wrong in a way that will damage",
+  "this country."
+ ],
+ "places": [
+  [
+   66,
+   70,
+   3046,
+   204
+  ],
+  [
+   66,
+   262,
+   3115,
+   396
+  ],
+  [
+   66,
+   454,
+   3136,
+   588
+  ],
+  [
+   66,
+   646,
+   824,
+   780
+  ]
+ ],
+ "address": "https://www.rev.com/transcripts/semafor-world-economy-forum-2026",
+ "page_sha256": "ffdc620a50f54e12b20fc4aa94c339017d481b223766c69154a6b1d292d8acbd",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-26T22:58:34Z",
+ "paper": [
+  239,
+  237,
+  231
+ ]
+}

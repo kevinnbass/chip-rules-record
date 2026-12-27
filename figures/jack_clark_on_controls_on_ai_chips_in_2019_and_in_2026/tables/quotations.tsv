@@ -1,0 +1,38 @@
+id	source_id	who	page	words
+Q1	S1	Commerce Department	1	seeks public comment on criteria for identifying emerging technologies that are essential to U.S. national security
+Q2	S1	Commerce Department	2	AI chipsets.
+Q3	S2	OpenAI, signed by Jack Clark	1	we are submitting a response advising a cautious approach.
+Q4	S2	OpenAI, signed by Jack Clark	1	makes the potential expansion of controls around any such technology premature and risky.
+Q5	S2	OpenAI, signed by Jack Clark	4	However, if we look internationally we find that there are a large number of AI semiconductor startups with competitive offerings operating in a multitude of countries, ranging from Graphcore
+Q6	S2	OpenAI, signed by Jack Clark	5	One potential point of more specific control could be in AI hardware chips themselves, but we'd note that a variety of existing control regimes exist around these hardware platforms, and the international development of them means that any controls applied here would both damage American competitiveness, and could impinge on US national security by leading to the dominance of other commercial platforms in these controlled areas which could increase threats against the US.
+Q7	S2	OpenAI, signed by Jack Clark	5	Jack Clark Policy Director, OpenAI
+Q8	S4	Google	9	We are concerned that broad unilateral controls over commercial technologies for commercial applications will harm the U.S. reputation in this regard. This would cause talented U.S. and non-U.S. experts to choose instead to work for foreign companies uninhibited by such controls, which will ultimately harm the U.S. science and industrial base.
+Q9	S5	IBM	1	We believe any new controls should be narrowly focused, because broad application of new controls could significantly harm U.S. industries and put American businesses at a competitive
+Q10	S6	Amazon	2	Broad and overly burdensome controls restricting U.S. companies from full participation in the vibrant global exchange of technologies would undermine U.S. technological leadership
+Q11	S6	Amazon	8	BIS should not control microprocessor technology as an "emerging technology"
+Q12	S6	Amazon	8	BIS should not further regulate microprocessor technology as "emerging technology" because additional controls would not limit global proliferation, but would harm U.S. leadership, businesses, and jobs related to this technology.
+Q13	S12	Jack Clark	-	Recent trade policy moves by the US have encouraged China to invest further in developing its own semiconductor architectures (see: the RISC-V move, as a symptom of this), but have not – yet – led to it pumping resources into inventing the technologies needed to fabricate chips.
+Q14	S17	Kevin Roose	-	They decided to write a memo proposing a series of export controls, designed to limit China's access to the powerful AI training chips made by Nvidia and other American companies.
+Q15	S17	Kevin Roose	-	If compute was the key ingredient in AI capabilities, they thought, it made sense to keep it out of the hands of America's biggest adversary.
+Q16	S17	Kevin Roose	-	who was also thinking about export controls.
+Q17	S17	Jack Clark	-	"We had access to the scarce information," Clark later recalled. "And the scarce information at that time was just how much compute mattered, and how companies like ours were structured around the bet that compute mattered more than anything else in the world.
+Q18	S17	Jack Clark	-	And I just remember once we sent that memo being like, 'Oh, guess we're off to the races.'
+Q19	S17	Kevin Roose	-	He wrote his own formal proposal, pushed it through the bureaucracy, and got it approved.
+Q20	S13	Jack Clark	-	US officials have forced NVIDIA to stop selling A100, H100, and future chips with equivalent (or better) capabilities to China.
+Q21	S13	Jack Clark	-	Some people in the US government think AI training chips are important and shouldn't be freely sold to a rivalrous nation.
+Q22	S14	Jack Clark	-	These sanctions are a huge deal and the Chinese government will likely be responding
+Q23	S15	Jack Clark	1	Securing U.S. Leadership in Emerging Compute Technologies.
+Q24	S7	Commerce Department	1	is amending the Export Administration Regulations (EAR) to implement necessary controls on advanced computing integrated circuits (ICs)
+Q25	S8	Jack Clark	1	Co-Founder and Head of Policy, Anthropic
+Q26	S8	Jack Clark	2	First, the U.S. government should control the proliferation of powerful AI systems by maintaining and strengthening export controls of advanced semiconductors to China.
+Q27	S8	Jack Clark	3	we strongly recommend that Congress take steps to strengthen export controls on computational resources and implement appropriate export restrictions on certain model weights.
+Q28	S9	the host	-	What is the one thing the US government and maybe policy makers in this room should not allow if America is going to maintain its way?
+Q29	S9	Jack Clark	-	Anyone that tells you that you can sell compute to China and it somehow doesn't disadvantage you in the race is horribly wrong in a way that will damage this country.
+Q30	S9	Jack Clark	-	You must maintain export controls because it is the fundamental resource we use to build this technology.
+Q31	S9	the host	-	How does Jensen Huang feel about that?
+Q32	S9	Jack Clark	-	Well, he might take the other side of that argument and I would say, "I think that you're completely categorically wrong about this."
+Q33	S10	caption of the photo	-	speaks on stage during Semafor World Economy 2026 on April 13, 2026 in Washington, DC.
+Q34	S11	Jensen Huang	-	It is beneficial to the United States for the American technology stack to be the foundation by which the world builds its industry upon wherever it is.
+Q35	S11	Jensen Huang	-	The opposite of that would be decoupling. When you decouple against a country like China, we immediately concede 40, 50, 60% of the world to China.
+Q36	S11	Senator Katie Britt	-	And then the opposite of that would be?
+Q37	S11	Jensen Huang	-	Conceding half of the world to China will never allow you to win it back.

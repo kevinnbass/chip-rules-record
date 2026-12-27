@@ -1,0 +1,87 @@
+{
+ "sha256": "5c6436fc88f41ecbc9f978b53f25bf26a2453eebff6bef3a04d29971b8232b7d",
+ "box": null,
+ "document": "OpenAI, letter to the Commerce Department, January 10, 2019, BIS-2018-0024-0195, page 5",
+ "words": "any controls applied here would both damage American competitiveness, and could impinge on US national security",
+ "marked_words": "any controls would both damage American competitiveness, could impinge on US national security",
+ "marks": [
+  [
+   5,
+   0,
+   612,
+   117
+  ],
+  [
+   1235,
+   0,
+   1786,
+   117
+  ],
+  [
+   5,
+   143,
+   1741,
+   260
+  ],
+  [
+   5,
+   286,
+   1827,
+   403
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1791,
+   117
+  ],
+  [
+   0,
+   143,
+   1953,
+   260
+  ],
+  [
+   0,
+   286,
+   1832,
+   403
+  ]
+ ],
+ "row_words": [
+  "any controls applied here would both",
+  "damage American competitiveness, and",
+  "could impinge on US national security"
+ ],
+ "places": [
+  [
+   86,
+   514,
+   1877,
+   631
+  ],
+  [
+   1878,
+   514,
+   3831,
+   631
+  ],
+  [
+   86,
+   664,
+   1918,
+   781
+  ]
+ ],
+ "address": "https://www.regulations.gov/comment/BIS-2018-0024-0195",
+ "page_sha256": "23988ecc4d8551dabbe7d7b4b1a51823f2a4089422c95bef12348f97b558387a",
+ "how": "lines of the PDF page, nothing set anew, the first line in two pieces",
+ "seen": "2026-12-26T22:59:49Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

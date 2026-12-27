@@ -1,0 +1,43 @@
+{
+ "sha256": "41fbb559a2058309adb9410515c9b4e43edd95062a4d20f445645a9050e79261",
+ "box": null,
+ "document": "OpenAI, letter to the Commerce Department, January 10, 2019, BIS-2018-0024-0195, page 5",
+ "words": "One potential point of more specific control could be in AI hardware chips",
+ "marked_words": "AI hardware chips",
+ "marks": [
+  [
+   2652,
+   0,
+   3530,
+   117
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3535,
+   117
+  ]
+ ],
+ "row_words": [
+  "One potential point of more specific control could be in AI hardware chips"
+ ],
+ "places": [
+  [
+   86,
+   63,
+   3621,
+   180
+  ]
+ ],
+ "address": "https://www.regulations.gov/comment/BIS-2018-0024-0195",
+ "page_sha256": "23988ecc4d8551dabbe7d7b4b1a51823f2a4089422c95bef12348f97b558387a",
+ "how": "lines of the PDF page, nothing set anew",
+ "seen": "2026-12-26T22:59:49Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

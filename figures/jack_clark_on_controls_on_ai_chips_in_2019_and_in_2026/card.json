@@ -1,0 +1,390 @@
+{
+ "card": {
+  "foot": [
+   "The first is OpenAI’s letter, about controls in general. By the book the reason for the",
+   "memo was China, and the adviser who got it was thinking about controls, too. Clark",
+   "supported them before Congress in 2025."
+  ],
+  "high": 3150,
+  "kind": "reasonprints",
+  "sheets": [
+   {
+    "after": true,
+    "color": "#3b4a5e",
+    "cut": "CUT_chips",
+    "inside": false,
+    "line": true,
+    "marks": [
+     [
+      2652,
+      0,
+      3530,
+      117
+     ]
+    ],
+    "more": "",
+    "over": "January 10, 2019, to the Commerce Department, for OpenAI",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      3535,
+      117
+     ]
+    ],
+    "size": 0.71,
+    "words": "One potential point of more specific control could be in AI hardware chips"
+   },
+   {
+    "after": true,
+    "color": "#3b4a5e",
+    "cut": "CUT_letter",
+    "inside": true,
+    "line": false,
+    "marks": [
+     [
+      5,
+      0,
+      612,
+      117
+     ],
+     [
+      1235,
+      0,
+      1786,
+      117
+     ],
+     [
+      5,
+      143,
+      1741,
+      260
+     ],
+     [
+      5,
+      286,
+      1827,
+      403
+     ]
+    ],
+    "more": "",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      1791,
+      117
+     ],
+     [
+      0,
+      143,
+      1953,
+      260
+     ],
+     [
+      0,
+      286,
+      1832,
+      403
+     ]
+    ],
+    "size": 1.24,
+    "words": "any controls applied here would both damage American competitiveness, and could impinge on US national security"
+   },
+   {
+    "after": false,
+    "color": "#c96442",
+    "inside": false,
+    "line": true,
+    "more": "",
+    "over": "2021, from Clark and Dario Amodei of Anthropic, by Kevin Roose’s book",
+    "type": [
+     "[...] “a memo proposing a series of export controls,",
+     "designed to limit China’s access to the powerful",
+     "AI training chips made by Nvidia” [...]"
+    ],
+    "words": "[...] “a memo proposing a series of export controls, designed to limit China’s access to the powerful AI training chips made by Nvidia” [...]"
+   },
+   {
+    "after": false,
+    "color": "#c96442",
+    "cut": "CUT_wrong",
+    "inside": false,
+    "line": true,
+    "marks": [
+     [
+      657,
+      320,
+      1537,
+      454
+     ],
+     [
+      2569,
+      320,
+      3065,
+      454
+     ],
+     [
+      5,
+      480,
+      753,
+      614
+     ]
+    ],
+    "more": "",
+    "over": "April 13, 2026, Clark on a stage in Washington",
+    "paper": [
+     239,
+     237,
+     231
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      2980,
+      134
+     ],
+     [
+      0,
+      160,
+      3049,
+      294
+     ],
+     [
+      0,
+      320,
+      3070,
+      454
+     ],
+     [
+      0,
+      480,
+      758,
+      614
+     ]
+    ],
+    "size": 0.84,
+    "words": "Anyone that tells you that you can sell compute to China and it somehow doesn’t disadvantage you in the race is horribly wrong in a way that will damage this country."
+   }
+  ],
+  "title": [
+   "2019: controls on AI chips would hurt America.",
+   "2021: a memo proposes them to the White House.",
+   "Jack Clark signed one and co-wrote the other"
+  ],
+  "title_size": 118,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2648,
+    236
+   ],
+   "text": "2019: controls on AI chips would hurt America."
+  },
+  {
+   "box": [
+    130,
+    270,
+    2822,
+    381
+   ],
+   "text": "2021: a memo proposes them to the White House."
+  },
+  {
+   "box": [
+    130,
+    415,
+    2608,
+    527
+   ],
+   "text": "Jack Clark signed one and co-wrote the other"
+  },
+  {
+   "box": [
+    130,
+    2967,
+    1438,
+    3035
+   ],
+   "text": "supported them before Congress in 2025."
+  },
+  {
+   "box": [
+    130,
+    2873,
+    2720,
+    2941
+   ],
+   "text": "memo was China, and the adviser who got it was thinking about controls, too. Clark"
+  },
+  {
+   "box": [
+    130,
+    2779,
+    2702,
+    2847
+   ],
+   "text": "The first is OpenAI’s letter, about controls in general. By the book the reason for the"
+  },
+  {
+   "box": [
+    130,
+    629,
+    1824,
+    688
+   ],
+   "text": "January 10, 2019, to the Commerce Department, for OpenAI"
+  },
+  {
+   "box": [
+    2718,
+    755,
+    2778,
+    798
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    186,
+    1026,
+    246,
+    1069
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    2594,
+    1343,
+    2654,
+    1386
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    1512,
+    2149,
+    1571
+   ],
+   "text": "2021, from Clark and Dario Amodei of Anthropic, by Kevin Roose’s book"
+  },
+  {
+   "box": [
+    186,
+    1613,
+    2360,
+    1704
+   ],
+   "text": "[...] “a memo proposing a series of export controls,"
+  },
+  {
+   "box": [
+    186,
+    1731,
+    2256,
+    1822
+   ],
+   "text": "designed to limit China’s access to the powerful"
+  },
+  {
+   "box": [
+    185,
+    1850,
+    1812,
+    1940
+   ],
+   "text": "AI training chips made by Nvidia” [...]"
+  },
+  {
+   "box": [
+    129,
+    2022,
+    1428,
+    2081
+   ],
+   "text": "April 13, 2026, Clark on a stage in Washington"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    591,
+    2870,
+    597
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    701,
+    2870,
+    840
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_chips"
+  },
+  {
+   "box": [
+    130,
+    888,
+    2870,
+    1444
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_letter"
+  },
+  {
+   "box": [
+    130,
+    1474,
+    2870,
+    1480
+   ],
+   "name": "the line 3"
+  },
+  {
+   "box": [
+    130,
+    1984,
+    2870,
+    1990
+   ],
+   "name": "the line 4"
+  },
+  {
+   "box": [
+    130,
+    2094,
+    2870,
+    2666
+   ],
+   "name": "the print CUT_wrong"
+  }
+ ],
+ "size": 1
+}
