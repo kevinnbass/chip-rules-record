@@ -1,0 +1,36 @@
+id	source_id	who	page	words
+Q1	S5	Anthropic	-	The organization will work with Republicans, Democrats, and Independents who share the same policy priorities:
+Q2	S5	Anthropic	-	Insisting on AI model transparency safeguards that give the public more visibility into—and thus, greater confidence that—frontier AI companies are responsibly managing risks
+Q3	S5	Anthropic	-	Supporting a robust federal AI governance framework — and opposing preemption of state laws unless Congress enacts stronger safeguards
+Q4	S5	Anthropic	-	Supporting smart export controls on AI chips that will keep America ahead of its authoritarian adversaries
+Q5	S5	Anthropic	-	Pursuing targeted regulation focused on the nearest-term high risks: AI-enabled biological weapons and cyberattacks
+Q6	S5	Anthropic	-	These policies aren't partisan. Nor are they for the benefit of Anthropic as an AI developer—effective AI governance means more scrutiny of companies like ours, not less.
+Q7	S6	Anthropic	-	We're contributing an additional $20 million to Public First Action, bringing our total support to $40 million.
+Q8	S6	Anthropic	-	Both of our donations were made exclusively to support Public First Action's public education and policy mission, and cannot be used to influence the election of any candidate for federal, state, or local office.
+Q9	S6	Anthropic	-	To ensure continued American AI leadership, we support policy efforts to tighten export controls on advanced chips and semiconductor manufacturing equipment and to curb illicit model access and distillation attacks, so that democracies' best technologies are not used to advance authoritarian AI.
+Q10	S2	Public First Action	-	a $15 million effort to elevate the broad and growing support among Republican and conservative Americans for common sense safeguards on artificial intelligence
+Q11	S2	Public First Action	-	the strong records of 12 Republican members of Congress who are leading on AI security and accountability
+Q12	S2	Public First Action	-	Their records include authorship, sponsorship, and support of the AI OVERWATCH Act, the Chip Security Act, the GAIN AI Act, the MATCH Act, and the ADVERSARIES Act, as well as work to keep federal preemption of state AI laws out of the National Defense Authorization Act
+Q13	S2	Chris Stewart	-	Conservatives built this country's technological edge, and conservatives are not going to hand it over to Beijing or to a handful of companies that answer to no one
+Q14	S1	Brad Carson	-	America is the world's leader in AI, but that leadership is at risk if we allow competitors like China to access our most advanced AI chips and semiconductor equipment
+Q15	S3	Anthropic	-	H.R.8170 - MATCH Act; matters related to export controls
+Q16	S3	Anthropic	-	H.R.6875 - AI OVERWATCH Act; matters related to export controls and distillation
+Q17	S3	Anthropic	-	S.1705 - Chip Security Act; provisions related to Artificial Intelligence
+Q18	S7	Dario Amodei	-	We can get the best of both worlds by combining carefully designed domestic regulation of AI with strong export controls blocking the shipment of chips and semiconductor equipment to China, blocks on remote access to datacenters by China, and strong security to protect model weights and algorithmic secrets and crack down on distillation
+Q19	S7	Dario Amodei	-	Export controls and improved security will increase the lead of the US and its democratic allies, giving us a larger "buffer" that we can partially spend on building more slowly and carefully, and strengthening our hand in negotiations on reducing risks.
+Q20	S7	Dario Amodei	-	I urge Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security acts as part of the National Defense Authorization Act, which would strengthen chip and semiconductor equipment controls.
+Q21	S8	the status file of S. 6088	-	On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 331 - 0 (Roll no. 382).
+Q22	S9	Rep. Gregory Meeks	67	Mr. Speaker, S. 6088 would codify critical national security protections that will safeguard America's technological advantage and strengthen our export control regime.
+Q23	S9	Rep. Gregory Meeks	67	We were told that if we regulated AI, China will win the AI race.
+Q24	S9	Rep. Gregory Meeks	67	We were told that if we slowed down to address AI risks, then China will speed ahead.
+Q25	S9	Rep. Gregory Meeks	67	We were told that we had to accept some level of catastrophic risk to humanity because beating China was more important.
+Q26	S9	Rep. Gregory Meeks	67	This is a false choice. The status quo has failed, and inaction is no longer an option.
+Q27	S9	Rep. Gregory Meeks	67	By passing this bill, Congress removes the but-China justification for inaction.
+Q28	S9	Rep. Gregory Meeks	67	I believe this package would create a foundation for Congress to pursue commonsense AI regulations.
+Q29	S9	Rep. Gregory Meeks	67	The 120th Congress should continue to work in a bipartisan and bicameral way, as we have done with this, to urgently address the AI risks.
+Q30	S9	Rep. Gregory Meeks	67	For the past year, we have been told by this administration and tech billionaires that we cannot regulate the development of artificial intelligence because of China.
+Q31	S9	Rep. Brian Mast	63	This package includes the AI OVERWATCH Act, the Chip Security Act, the MATCH Act, the Remote Access Security Act, the BLADE Act
+Q32	S9	Rep. Gregory Meeks	64	Section 2 is the AI Overwatch Act
+Q33	S9	Rep. Gregory Meeks	64	Section 3 is the MATCH Act
+Q34	S9	Rep. Gregory Meeks	64	Section 4 is the Chip Security Act
+Q35	S16	S. 6088	-	any foreign country listed in Country Group D:5 under Supplement No. 1 to part 740 of the Export Administration Regulations on the date of the enactment of this section or otherwise subject to a comprehensive arms embargo, including the Hong Kong and Macau Special Administrative Regions
