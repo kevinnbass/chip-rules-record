@@ -1,0 +1,54 @@
+{
+ "card": {
+  "title": [
+   "We were told the half about China.",
+   "This is the other half."
+  ],
+  "under": "",
+  "foot_size": 69,
+  "foot": [
+   "Buchanan gave the military reason in office and stands by both reasons.",
+   "The rule of January 2025 comes closest: safety work before top models spread abroad.",
+   "Buchanan disclosed an advisory role at Anthropic in July 2026."
+  ]
+ },
+ "picture": {
+  "kind": "reasonprints",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "papers_that_give_a_reason",
+   "papers_without_a_reason"
+  ],
+  "high": 3031,
+  "title_size": 159,
+  "sheets": [
+   {
+    "over": "Biden's AI adviser Ben Buchanan on chip controls, June 22, 2024",
+    "more": "",
+    "line": true,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_june",
+     1.04
+    ],
+    "inside": false,
+    "after": false
+   }
+  ],
+  "label": "Buchanan, heard on the CSIS AI Policy Podcast, November 25, 2026",
+  "context": [
+   "\"Our belief, as far back as 2021, was we had to have a big",
+   "lead so that we could spend the lead on safety.\""
+  ],
+  "speech": [
+   "\"There would be no appetite to slow down",
+   "or regulate in the United States if we",
+   "were neck and neck with China.\""
+  ],
+  "count": [
+   "82 papers and talks from Biden's years.",
+   "0 say the lead was for slowing down."
+  ]
+ }
+}

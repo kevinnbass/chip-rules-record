@@ -1,0 +1,94 @@
+{
+ "sha256": "26b331d7fbadefa329f67867fd4429f8f635a5cf11bfd083af4d5f8c691dfe5d",
+ "box": null,
+ "document": "Ben Buchanan, Washington AI Network, June 22, 2024",
+ "words": "So the controls on advanced semiconductors and the like because of the way China’s using that to modernize their military and perpetuate human rights abuses.",
+ "marked_words": "modernize their military perpetuate human rights abuses.",
+ "marks": [
+  [
+   5,
+   308,
+   1265,
+   436
+  ],
+  [
+   1498,
+   308,
+   2427,
+   436
+  ],
+  [
+   5,
+   462,
+   718,
+   590
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2521,
+   128
+  ],
+  [
+   0,
+   154,
+   2504,
+   282
+  ],
+  [
+   0,
+   308,
+   2432,
+   436
+  ],
+  [
+   0,
+   462,
+   723,
+   590
+  ]
+ ],
+ "row_words": [
+  "So the controls on advanced semiconductors and",
+  "the like because of the way China’s using that to",
+  "modernize their military and perpetuate human",
+  "rights abuses."
+ ],
+ "places": [
+  [
+   50,
+   49,
+   2571,
+   177
+  ],
+  [
+   50,
+   193,
+   2554,
+   321
+  ],
+  [
+   50,
+   337,
+   2482,
+   465
+  ],
+  [
+   50,
+   481,
+   773,
+   609
+  ]
+ ],
+ "address": "https://washingtonainetwork.com/2024/06/22/exclusive-interview-white-house-special-advisor-for-ai-ben-buchanan-on-the-u-s-governments-progress-on-ai-innovation-and-regulation/",
+ "page_sha256": "7dc8e88dd3edf98846d2f76760813ffc4091ae03eb2bea1c84174d65cde5e5a0",
+ "how": "Four browser lines from the saved transcript, one whole sentence.",
+ "seen": "2026-12-26T23:06:57Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

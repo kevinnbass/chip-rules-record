@@ -1,0 +1,263 @@
+{
+ "card": {
+  "context": [
+   "“Our belief, as far back as 2021, was we had to have a big",
+   "lead so that we could spend the lead on safety.”"
+  ],
+  "count": [
+   "82 papers and talks from Biden’s years.",
+   "0 say the lead was for slowing down."
+  ],
+  "foot": [
+   "Buchanan gave the military reason in office and stands by both reasons.",
+   "The rule of January 2025 comes closest: safety work before top models spread abroad.",
+   "Buchanan disclosed an advisory role at Anthropic in July 2026."
+  ],
+  "foot_size": 69,
+  "high": 3031,
+  "kind": "reasonprints",
+  "label": "Buchanan, heard on the CSIS AI Policy Podcast, November 25, 2026",
+  "sheets": [
+   {
+    "after": false,
+    "color": "#3b4a5e",
+    "cut": "CUT_june",
+    "inside": false,
+    "line": true,
+    "marks": [
+     [
+      5,
+      308,
+      1265,
+      436
+     ],
+     [
+      1498,
+      308,
+      2427,
+      436
+     ],
+     [
+      5,
+      462,
+      718,
+      590
+     ]
+    ],
+    "more": "",
+    "over": "Biden’s AI adviser Ben Buchanan on chip controls, June 22, 2024",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      2521,
+      128
+     ],
+     [
+      0,
+      154,
+      2504,
+      282
+     ],
+     [
+      0,
+      308,
+      2432,
+      436
+     ],
+     [
+      0,
+      462,
+      723,
+      590
+     ]
+    ],
+    "size": 1.04,
+    "words": "So the controls on advanced semiconductors and the like because of the way China’s using that to modernize their military and perpetuate human rights abuses."
+   }
+  ],
+  "speech": [
+   "“There would be no appetite to slow down",
+   "or regulate in the United States if we",
+   "were neck and neck with China.”"
+  ],
+  "title": [
+   "We were told the half about China.",
+   "This is the other half."
+  ],
+  "title_size": 159,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2636,
+    245
+   ],
+   "text": "We were told the half about China."
+  },
+  {
+   "box": [
+    130,
+    279,
+    1646,
+    398
+   ],
+   "text": "This is the other half."
+  },
+  {
+   "box": [
+    130,
+    2850,
+    2006,
+    2916
+   ],
+   "text": "Buchanan disclosed an advisory role at Anthropic in July 2026."
+  },
+  {
+   "box": [
+    130,
+    2758,
+    2741,
+    2824
+   ],
+   "text": "The rule of January 2025 comes closest: safety work before top models spread abroad."
+  },
+  {
+   "box": [
+    130,
+    2667,
+    2274,
+    2732
+   ],
+   "text": "Buchanan gave the military reason in office and stands by both reasons."
+  },
+  {
+   "box": [
+    130,
+    500,
+    1966,
+    559
+   ],
+   "text": "Biden’s AI adviser Ben Buchanan on chip controls, June 22, 2024"
+  },
+  {
+   "box": [
+    130,
+    1313,
+    2273,
+    1378
+   ],
+   "text": "Buchanan, heard on the CSIS AI Policy Podcast, November 25, 2026"
+  },
+  {
+   "box": [
+    135,
+    1416,
+    2796,
+    1515
+   ],
+   "text": "“Our belief, as far back as 2021, was we had to have a big"
+  },
+  {
+   "box": [
+    134,
+    1529,
+    2330,
+    1626
+   ],
+   "text": "lead so that we could spend the lead on safety.”"
+  },
+  {
+   "box": [
+    135,
+    1685,
+    2864,
+    1817
+   ],
+   "text": "“There would be no appetite to slow down"
+  },
+  {
+   "box": [
+    135,
+    1846,
+    2502,
+    1978
+   ],
+   "text": "or regulate in the United States if we"
+  },
+  {
+   "box": [
+    134,
+    2006,
+    2238,
+    2110
+   ],
+   "text": "were neck and neck with China.”"
+  },
+  {
+   "box": [
+    135,
+    2253,
+    2759,
+    2391
+   ],
+   "text": "82 papers and talks from Biden’s years."
+  },
+  {
+   "box": [
+    135,
+    2411,
+    2591,
+    2550
+   ],
+   "text": "0 say the lead was for slowing down."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    462,
+    2870,
+    468
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    572,
+    2870,
+    1242
+   ],
+   "name": "the print CUT_june"
+  },
+  {
+   "box": [
+    130,
+    1272,
+    2870,
+    1278
+   ],
+   "name": "the rule over the podcast"
+  },
+  {
+   "box": [
+    130,
+    2171,
+    2870,
+    2177
+   ],
+   "name": "the rule over the count"
+  }
+ ],
+ "size": 1
+}

@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### Biden's AI adviser Ben Buchanan says the belief "as far back as 2021" was that America needed a big lead over China to spend on safety, with "no appetite to slow down or regulate" at home if the two were neck and neck
+
+![We were told the half about China. This is the other half. Biden's AI adviser Ben Buchanan on chip controls, June 22, 2024: So the controls on advanced semiconductors and the like because of the way China's using that to modernize their military and perpetuate human rights abuses. Buchanan on the CSIS AI Policy Podcast, November 25, 2026: Our belief, as far back as 2021, was we had to have a big lead so that we could spend the lead on safety. There would be no appetite to slow down or regulate in the United States if we were neck and neck with China. 82 papers and talks from Biden's years. 0 say the lead was for slowing down. Buchanan gave the military reason in office and stands by both reasons. The rule of January 2025 comes closest: safety work before top models spread abroad. Buchanan disclosed an advisory role at Anthropic in July 2026.](figures/buchanan_no_appetite_to_slow_down_if_neck_and_neck_with_china/CARD.png)
+
+Buchanan's words of June 2024 and November 2026, and 82 papers and talks from Biden's years, each with the reason it gives for the chip controls or the lead. None says that the lead is for slowing down.
+
+Folder: [figures/buchanan_no_appetite_to_slow_down_if_neck_and_neck_with_china/](figures/buchanan_no_appetite_to_slow_down_if_neck_and_neck_with_china/) · [LIMITS](figures/buchanan_no_appetite_to_slow_down_if_neck_and_neck_with_china/LIMITS.md)
+
 ### First the chips, then the rules at home: Dario Amodei has said it four years in a row
 
 ![First the chips, then the rules. Dario Amodei, four years in a row. 2023, U.S. Senate, on the AI supply chain, chips included: supply chain policies help give America enough breathing room to impose rigorous standards on our own companies without ceding our national lead to adversaries. 2024, Econ 102, a podcast: chips and semiconductor equipment ... some breathing room. Then on the companies, if the situation gets dire enough: a common legal framework. 2025, ChinaTalk: impose these export controls because they widen the gap and give us a larger buffer that we can use to govern the technology ourselves. 2026, the essay The Adolescence of Technology: Anthropic has advocated very hard for this path, by pushing for chip export controls and judicious regulation of AI. Staying ahead of rivals comes first each time. The essay proposes a slight moderation and calls stopping or even substantially slowing AI fundamentally untenable. All four statements were public.](figures/amodei_four_years_first_the_chips_then_the_rules/CARD.png)
