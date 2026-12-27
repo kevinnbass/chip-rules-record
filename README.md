@@ -18,7 +18,7 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 Page 5 of OpenAI's letter to the Commerce Department of January 2019, the memo of 2021 as Kevin Roose's book has it, Clark's newsletters of September and October 2022 and Clark's words of April 2026, with what speaks against the comparison.
 
-Folder: [figures/jack_clark_on_controls_on_ai_chips_in_2019_and_in_2026/](figures/jack_clark_on_controls_on_ai_chips_in_2019_and_in_2026/) · [LIMITS](figures/jack_clark_on_controls_on_ai_chips_in_2019_and_in_2026/LIMITS.md)
+Folder: [figures/jack_clark_on_controls_on_ai_chips_in_2019_and_in_2026/](figures/jack_clark_on_controls_on_ai_chips_in_2019_and_in_2026/) · [LIMITS](figures/jack_clark_on_controls_on_ai_chips_in_2019_and_in_2026/LIMITS.md) · Corrected on Dec. 26, 2026: the page began with the letter of January 2019. It now has Clark's answer on export controls for AI before Congress on April 18, 2018, and the White House's visitor log of July 14, 2021.
 
 ### Biden's AI adviser Ben Buchanan says the belief "as far back as 2021" was that America needed a big lead over China to spend on safety, with "no appetite to slow down or regulate" at home if the two were neck and neck
 

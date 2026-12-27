@@ -36,3 +36,22 @@ Q34	S11	Jensen Huang	-	It is beneficial to the United States for the American te
 Q35	S11	Jensen Huang	-	The opposite of that would be decoupling. When you decouple against a country like China, we immediately concede 40, 50, 60% of the world to China.
 Q36	S11	Senator Katie Britt	-	And then the opposite of that would be?
 Q37	S11	Jensen Huang	-	Conceding half of the world to China will never allow you to win it back.
+Q38	S18	Chairman Will Hurd	7	pursuant to committee rules, all witnesses will be sworn in before you testify
+Q39	S18	Darrell Issa	52	Now, when that happened in satellites, nuclear capability, and a myriad of data processing, we put stringent export control procedures on those things which may have a dual use. We've done no such thing in artificial intelligence. Would you say today that that is an area in which the Commerce Department's export assistant secretary doesn't have specific authority but needs it?
+Q40	S18	Jack Clark	52	Thank you. I think this is a question of existential importance to, basically, the world. The issue with AI is that it runs on consumer hardware, it's embodied in software, it's based on math that you can learn in high school. You can't really regulate a lot of aspects of fundamental AI development because it comes from technology which 17-year-olds are taught in every country of the world, and every country is developing this. So while the U.S. economy favors the development of AI here and we have certain advantages, other countries are working on this.
+Q41	S18	Jack Clark	52	So I think for export controls, arms controls, do not really apply here. We're in a new kind of regime, because you can't control a specific thing with this AI technology. Instead, you need to develop norms around what is acceptable. You need to develop shared norms around what we think of an AI as safety, which is about being able to offer guarantees about how the systems work and how they behave, and we need to track those capabilities.
+Q42	S18	Jack Clark	52	So I think that your question's a really important one, and I think it touches an area where much more work needs to be done because we don't have the right tool today to let us approach the problem.
+Q43	S18	Jack Clark	16	traditional arms control regimes or other policy tools are insufficient, so we need to think creatively here.
+Q44	S19	the White House's log	-	CLARK,JACK,A,U27691,182637,VA,7/14/2021 15:04,,,D03,7/6/2021 2:19,7/14/2021 0:00,7/14/2021 11:59,,1,GD,WIN,7/6/2021 2:19,GD,Matheny,Jason,OEOB,210
+Q45	S23	Ben Buchanan and Tantum Collins	-	Six people—Matheny, Chhabra, Khan, Chris McGuire, and the two of us—spent years digging into the technical particulars of the chip supply chain and the subtle distinctions among different legal tools for governing access to such technologies.
+Q46	S23	Ben Buchanan and Tantum Collins	-	In summer 2021, our small group launched an effort to place controls on chips.
+Q47	S20	the White House's log	-	CLARK,JACK,A,U43463
+Q48	S21	the White House's log	-	CLARK,JACK,A,U33548
+Q49	S21	the White House's log	-	CLARK,JACK,A,U36994
+Q50	S22	the White House's log	-	CLARK,JACK,A,U66145
+Q51	S24	Georgetown's center	-	Jack Clark was a Non-Resident Research Fellow at Georgetown's Center for Security and Emerging Technology (CSET).
+Q52	S24	Georgetown's center	-	In addition to his work with CSET, Jack is co-founder of Anthropic
+Q53	S23	Ben Buchanan and Tantum Collins	-	founded the Center for Security and Emerging Technology at Georgetown University
+Q54	S19	the White House's log	-	SU,LISA,T,U28041
+Q55	S18	Jack Clark	21	because these capabilities are embodied in software, proliferate widely, run on standard compute hardware, and are developed by a global set of actors, then traditional control regimes and other policy tools don't seem to apply.
+Q56	S18	Ben Buchanan	41	And while we've seen remarkable advances on the computing and learning algorithm side, I think for policymakers such as yourselves, it's data that's most important to understand.

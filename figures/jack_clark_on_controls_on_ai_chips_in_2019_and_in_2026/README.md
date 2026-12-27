@@ -4,12 +4,41 @@
 
 | Day | For whom | To whom | What it says |
 |---|---|---|---|
+| April 18, 2018 | OpenAI, as strategy and communications director | a House subcommittee, under oath | On AI: "So I think for export controls, arms controls, do not really apply here." |
 | January 10, 2019 | OpenAI, as policy director | the Commerce Department | On AI chips: "any controls applied here would both damage American competitiveness, and could impinge on US national security" |
 | 2021 | Anthropic, as co-founder | Ben Buchanan, in the White House's science office | With Dario Amodei, by Kevin Roose's book: "a memo proposing a series of export controls, designed to limit China's access to the powerful AI training chips made by Nvidia and other American companies" |
 | June 25, 2025 | Anthropic, as co-founder | a House committee | "First, the U.S. government should control the proliferation of powerful AI systems by maintaining and strengthening export controls of advanced semiconductors to China." |
 | April 13, 2026 | Anthropic, as co-founder | an audience in Washington | "Anyone that tells you that you can sell compute to China and it somehow doesn't disadvantage you in the race is horribly wrong in a way that will damage this country. You must maintain export controls because it is the fundamental resource we use to build this technology." |
 
-**The first one is OpenAI's letter, with Clark's name under it.** Clark was the policy director there. In 2021 Clark was one of the founders of Anthropic.
+**In 2018 Clark was asked about AI itself. The letter of 2019 takes up the chips.** It's OpenAI's letter, with Clark's name under it. Clark was the policy director there. In 2021 Clark was one of the founders of Anthropic.
+
+Corrected on Dec. 26, 2026: the page began with the letter of January 2019. It now has Clark's answer on export controls for AI before Congress on April 18, 2018, and the White House's visitor log of July 14, 2021.
+
+## April 18, 2018: before Congress, under oath
+
+A House subcommittee held a hearing on AI and public policy. It had four witnesses, and "pursuant to committee rules, all witnesses will be sworn in before you testify". One was Jack Clark, for OpenAI. Another was Ben Buchanan, then at Harvard. Darrell Issa, a Republican from California, asked Clark. From the [printed record](https://www.govinfo.gov/content/pkg/CHRG-115hhrg31118/pdf/CHRG-115hhrg31118.pdf), page 48:
+
+> **Issa:** Now, when that happened in satellites, nuclear capability, and a myriad of data processing, we put stringent export control procedures on those things which may have a dual use. We've done no such thing in artificial intelligence. Would you say today that that is an area in which the Commerce Department's export assistant secretary doesn't have specific authority but needs it?
+>
+> **Clark:** Thank you. I think this is a question of existential importance to, basically, the world. The issue with AI is that it runs on consumer hardware, it's embodied in software, it's based on math that you can learn in high school. You can't really regulate a lot of aspects of fundamental AI development because it comes from technology which 17-year-olds are taught in every country of the world, and every country is developing this. So while the U.S. economy favors the development of AI here and we have certain advantages, other countries are working on this.
+>
+> So I think for export controls, arms controls, do not really apply here. We're in a new kind of regime, because you can't control a specific thing with this AI technology. Instead, you need to develop norms around what is acceptable. You need to develop shared norms around what we think of an AI as safety, which is about being able to offer guarantees about how the systems work and how they behave, and we need to track those capabilities.
+>
+> So I think that your question's a really important one, and I think it touches an area where much more work needs to be done because we don't have the right tool today to let us approach the problem.
+
+The question was about AI itself. The hardware is one of Clark's reasons: AI runs on the kind that anybody can buy. The word "chip" doesn't stand in the record. In the opening statement, page 12, Clark had said much the same:
+
+> traditional arms control regimes or other policy tools are insufficient, so we need to think creatively here.
+
+And in the written statement, page 17:
+
+> because these capabilities are embodied in software, proliferate widely, run on standard compute hardware, and are developed by a global set of actors, then traditional control regimes and other policy tools don't seem to apply.
+
+Buchanan told the same members, page 37, that of data, computing power and algorithms one thing matters most to them:
+
+> And while we've seen remarkable advances on the computing and learning algorithm side, I think for policymakers such as yourselves, it's data that's most important to understand.
+
+Three years later, by Kevin Roose's book, the memo on chips that Clark wrote with Dario Amodei went to Ben Buchanan.
 
 ## November 2018: the government asks
 
@@ -93,6 +122,31 @@ On Buchanan the book says:
 
 The controls came out on [October 7, 2022](https://www.govinfo.gov/content/pkg/FR-2022-10-13/pdf/2022-21658.pdf). The Commerce Department wrote that it "is amending the Export Administration Regulations (EAR) to implement necessary controls on advanced computing integrated circuits (ICs)".
 
+## July 14, 2021: a visit to the White House
+
+The Biden White House put its visitor logs on the web. This line stands in the [log for 2021](https://bidenwhitehouse.archives.gov/wp-content/uploads/2022/04/2021_WAVES-ACCESS-RECORDS.csv), and it goes on with the name of the person who made the appointment:
+
+> CLARK,JACK,A,U27691,182637,VA,7/14/2021 15:04,,,D03,7/6/2021 2:19,7/14/2021 0:00,7/14/2021 11:59,,1,GD,WIN,7/6/2021 2:19,GD,Matheny,Jason,OEOB,210
+
+Jack A. Clark came in at 3:04 PM, as the only visitor, to see Jason Matheny in the Eisenhower building, room 210. Matheny worked in the White House on technology and national security. Ben Buchanan and Tantum Collins write in their book, [The Bitter Struggle](https://www.penguinrandomhouse.com/books/821154/the-bitter-struggle-by-ben-buchanan-and-tantum-collins/), page 42:
+
+> Six people—Matheny, Chhabra, Khan, Chris McGuire, and the two of us—spent years digging into the technical particulars of the chip supply chain and the subtle distinctions among different legal tools for governing access to such technologies.
+
+And on page 43:
+
+> In summer 2021, our small group launched an effort to place controls on chips.
+
+The log prints no employer. That this is Anthropic's Clark we take from the other visits. The same name with the same initial stands in the logs on four more days, each time with Michael Sellitto or Dario Amodei under the same number. On the three days of 2023 they came from Anthropic:
+
+| Day | To see | Who else came | In the log |
+|---|---|---|---|
+| April 7, 2022 | Lynne Parker | Michael Sellitto and three others | [CLARK,JACK,A,U43463](https://bidenwhitehouse.archives.gov/wp-content/uploads/2022/08/2022.04_WAVES-ACCESS-RECORDS.csv) |
+| March 2, 2023 | Jake Sullivan | Dario Amodei and Michael Sellitto | [CLARK,JACK,A,U33548](https://bidenwhitehouse.archives.gov/wp-content/uploads/2023/06/2023.03_WAVES-ACCESS-RECORDS.csv) |
+| March 9, 2023 | Maher Bitar | Michael Sellitto | [CLARK,JACK,A,U36994](https://bidenwhitehouse.archives.gov/wp-content/uploads/2023/06/2023.03_WAVES-ACCESS-RECORDS.csv) |
+| May 4, 2023 | Arati Prabhakar | Dario Amodei and ten others | [CLARK,JACK,A,U66145](https://bidenwhitehouse.archives.gov/wp-content/uploads/2023/08/2023.05_WAVES-ACCESS-RECORDS.csv) |
+
+What Clark and Matheny talked about the log doesn't say.
+
 ## September and October 2022: the controls come out
 
 On September 6, 2022 Clark wrote in [Import AI 301](https://jack-clark.net/2022/09/06/import-ai-301-stablediffusion-chipxodus-microsoft-makes-a-big-bet-on-pre-training/), the newsletter:
@@ -155,6 +209,9 @@ The letter of 2019 was afraid of "the dominance of other commercial platforms". 
 
 ## What speaks against it
 
+- **In 2018 the question was AI, and not the chips built for it.** Customs can't stop software and math, but it can stop a chip. So one can hold both views.
+- **There's a simple reason for the visit, too.** By the book Matheny "founded the Center for Security and Emerging Technology at Georgetown University", and the [center's page](https://cset.georgetown.edu/staff/jack-clark/) says: "Jack Clark was a Non-Resident Research Fellow at Georgetown's Center for Security and Emerging Technology (CSET)." It goes on: "In addition to his work with CSET, Jack is co-founder of Anthropic", so for a time Clark was at both. By Roose's book the memo went to Buchanan, not to Matheny.
+- **Others came as well.** The day before Clark, July 13, 2021, the log has Lisa Su, the head of the chip maker AMD, with four others at Saif Khan's, another of the six (SU,LISA,T,U28041).
 - **It was OpenAI's letter.** It says "we", and Clark signed it as the policy director: "Jack Clark Policy Director, OpenAI".
 - **People can change their minds.** Two years lie between the letter and the memo. The book gives a reason for the memo, and it's China.
 - **Buchanan was thinking about controls, too.** By the book Buchanan "was also thinking about export controls" when the memo came, and wrote a formal proposal. Nothing here shows that the rule of October 2022 has its words from Anthropic's memo.

@@ -1,5 +1,10 @@
 # What this page does not show
 
+- **What Clark and Matheny talked about on July 14, 2021.** The log has a name, a time and a host. It doesn't say that anybody brought a memo.
+- **That the log means Anthropic's Clark.** It prints no employer. We take it from the name, the initial and the four other days.
+- **Everybody who came.** The log has only visits to the White House's own buildings. We looked for some names in it, not for every company.
+- **That Clark spoke about AI chips in 2018.** Clark spoke about AI, and named "consumer hardware" and "standard compute hardware" among the reasons why controls don't fit. We searched the text of the printed record for "chip" and "semiconductor" and found neither.
+- **The sound of April 18, 2018.** We have the printed record and haven't heard the recording.
 - **That the letter was only Clark's own view.** It speaks for OpenAI.
 - **When and why Clark's view changed.** In the book Clark says what they knew in 2021: "just how much compute mattered". We have no paper in which Clark speaks of the letter of 2019 and the memo together. A second letter, of November 9, 2020 (BIS-2020-0029-0056 at regulations.gov), from Microsoft and OpenAI with Clark's name under it, wanted controls on users and uses. It isn't quoted on this page.
 - **That Clark kept the memo a secret.** Clark told Roose about it. We looked at two issues of the newsletter and one hearing, not at everything that Clark said in 2021 and 2022.
