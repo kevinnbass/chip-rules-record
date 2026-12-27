@@ -26,7 +26,7 @@ Folder: [figures/jack_clark_on_controls_on_ai_chips_in_2019_and_in_2026/](figure
 
 Buchanan's words of June 2024 and November 2026, and 82 papers and talks from Biden's years, each with the reason it gives for the chip controls or the lead. None says that the lead is for slowing down.
 
-Folder: [figures/buchanan_no_appetite_to_slow_down_if_neck_and_neck_with_china/](figures/buchanan_no_appetite_to_slow_down_if_neck_and_neck_with_china/) · [LIMITS](figures/buchanan_no_appetite_to_slow_down_if_neck_and_neck_with_china/LIMITS.md)
+Folder: [figures/buchanan_no_appetite_to_slow_down_if_neck_and_neck_with_china/](figures/buchanan_no_appetite_to_slow_down_if_neck_and_neck_with_china/) · [LIMITS](figures/buchanan_no_appetite_to_slow_down_if_neck_and_neck_with_china/LIMITS.md) · Corrected on Dec. 26, 2026: The Bitter Struggle is quoted from its own pages now, not only as it was read aloud on a podcast, with what its chapter on the chip controls and pages 238 and 250 say.
 
 ### First the chips, then the rules at home: Dario Amodei has said it four years in a row
 

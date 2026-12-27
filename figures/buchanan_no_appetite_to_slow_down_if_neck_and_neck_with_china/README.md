@@ -11,6 +11,8 @@
 
 The reasons are China's military, national security, human rights, and staying ahead itself. An 83rd paper, a speech by Alan Estevez of March 27, 2024, is missing. Its address now opens a homepage.
 
+Corrected on Dec. 26, 2026: The Bitter Struggle is quoted from its own pages now, not only as it was read aloud on a podcast, with what its chapter on the chip controls and pages 238 and 250 say.
+
 ## What was said, in order of time
 
 **2021.** This is from Kevin Roose's book The AGI Chronicles, chapter 20. In 2021 Dario Amodei and Jack Clark of Anthropic talked about AI in China. [A page of the book](https://geopoliticaleconomy.com/2026/12/03/ai-arms-race-usa-china-anthropic/), shown as a picture in an article of December 3, 2026, goes on:
@@ -89,6 +91,32 @@ And a little later:
 
 > Now we call spending lead on safety "pacing the frontier"
 
+**November 10, 2026.** [The Bitter Struggle](https://www.penguinrandomhouse.com/books/821154/the-bitter-struggle-by-ben-buchanan-and-tantum-collins/), the book by Buchanan and Tantum Collins, who also worked in Biden's White House, came out. The page numbers are those of the Kindle edition. Chapter 3, pages 38 to 55, tells how the chip controls came about. The reasons there are China's military and surveillance, and a lead for democracies. Page 42:
+
+> We wanted to create enduring difficulties that would slow China's efforts to develop world-leading AI and apply those capabilities to strengthening its military and domestic surveillance apparatus.
+
+Page 43:
+
+> Of course, our group had its own perspective: that in the years to come, AI would become one of the most strategically important issues of the era, with deep and then-underappreciated national security implications, and that democratic leadership on AI invention was an overriding priority.
+
+Page 48, on the reasons that the Commerce Department gave on October 7, 2022:
+
+> All of that was true. It did not mention the belief, shared within our small group of staffers, about the growing importance of compute to more powerful general-purpose AI systems that we expected to arrive before long.
+
+So that belief was about computing power and stronger AI. The chapter doesn't say that the lead is for safety, for slowing down or for rules at home. The end of the book does. Page 250:
+
+> The chip controls gave democracies a lead in invention, but policy backsliding now risks surrendering that edge.
+
+> Democracies must gain a decisive lead and then use it wisely.
+
+> Guardrails will be discarded, and the lead meant to buy space for caution will instead become an accelerant toward catastrophe.
+
+Page 238 asks what rules at home would cost:
+
+> Would such regulations slow down progress? The honest answer is yes, in some cases, they might. But that fact should underscore the value of democratic preeminence. If democracies can avoid an existential neck-and-neck struggle with autocracies on AI - in other words, if they can establish a healthy lead in capabilities - they will be able to approach AI development more deliberately and enact judicious regulation when appropriate.
+
+The next paragraph begins: "Any slowdown is likely to be limited and may even reverse over time with smart policy". Page 309 says that Buchanan is "an advisor to Anthropic".
+
 **November 13, 2026.** Buchanan on [GZERO World, carried by PBS](https://www.pbs.org/video/the-battle-for-ai-supremacy-8yqs4g/).
 
 > And I fully believe that the posture for the United States should be to build a big lead over China, so that we are not in an arms race with China on AI. And then the phrase we used to use in the White House was spend that lead on safety. Slow down more than you otherwise would to make sure you're doing the technological development in a way that's safe and secure and trustworthy. But that slowdown for safety is something that functionally needs to happen now.
@@ -113,7 +141,8 @@ Later in the answer, in the passage starting at 49:18, Buchanan described what a
 - **Three papers come close.** Estevez wanted time to build capacity here. The October memorandum connected leadership with reducing risks. The January rule allowed for safety work before models spread abroad. Each stops short of saying the lead is for slowing development or imposing new rules at home.
 - **The government did set rules at home.** The [October 2023 executive order](https://bidenwhitehouse.archives.gov/briefing-room/presidential-actions/2023/10/30/executive-order-on-the-safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence/) directed the Commerce Secretary to require information from certain model developers. The question is what purpose the lead served.
 - **Buchanan wants a bigger American lead first.** On PBS, Buchanan called for a big lead over China, so that there is no arms race.
-- **Buchanan was thinking about controls, too.** By the book Buchanan "was also thinking about export controls" when the memo came, and wrote a formal proposal. Nothing here shows that the rule of October 2022 has its words from Anthropic's memo.
+- **The book says it, too.** A chapter needn't give every reason, and the same book has the thought near its end, on pages 238 and 250. The two authors argue there for today. They don't say outright that the controls of 2022 were made for it. Page 250 comes closest.
+- **Buchanan was thinking about controls, too.** By Roose's book Buchanan "was also thinking about export controls" when the memo came, and wrote a formal proposal. And on page 40 of The Bitter Struggle the authors say that before the White House, also in an article in Foreign Affairs, they "argued that hampering China's access to AI chips and chipmaking equipment on a nationwide scale, rather than merely blocking particular companies, merited serious consideration". Nothing here shows that the rule of October 2022 has its words from Anthropic's memo.
 - **These are the papers we hold, not every paper there is.** We went through 82. Another speech, or a paper that was never published, could say it.
 
 ## The 50 papers and talks that give a reason
