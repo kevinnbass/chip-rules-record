@@ -18,6 +18,8 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 Would the chip bill that Congress passed in December 2026, S. 6088, save American lives? A report in seven chapters on the bill's text, the chips and their buyers, the license records, China's military, Iran, Russia and North Korea, and the 11 hostile deaths in two Pentagon series of 2026 through December 21. The case for a large, direct military effect is dubious on the public evidence, and no reliable count of lives is possible. The report leaves aside the argument that stronger civilian innovation helps an army in the end. The chips in Iran's drones have a page of their own: [the chip bill's own rules leave them out](figures/chip_bill_own_rules_leave_out_the_chips_in_irans_drones/).
 
+**[Read the report as a web page](https://kevinnbass.github.io/chip-rules-record/would-the-chip-bill-save-american-lives/)**
+
 Folder: [figures/would_the_chip_bill_save_american_lives/](figures/would_the_chip_bill_save_american_lives/) · [PDF](figures/would_the_chip_bill_save_american_lives/report.pdf) · [What it would take to save one, ten or a hundred lives](figures/would_the_chip_bill_save_american_lives/lives.md) · [Sources](figures/would_the_chip_bill_save_american_lives/sources.md)
 
 ### Anthropic's list had 4 points. Congress passed one, the chip bill. The other three are rules for AI at home

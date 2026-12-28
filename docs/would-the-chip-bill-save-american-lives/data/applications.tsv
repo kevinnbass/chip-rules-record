@@ -1,0 +1,55 @@
+page	row_on_page	date_submitted	exporter	data_center_operator_or_ultimate_consignee	chip_count	status	ultimate_chip_location
+1	1	12/16/2025	Nvidia	Alibaba Group	75000	Approved, not shipped	China
+1	2	12/9/2025	Nvidia	Beijing Bytedance Technology Co. Ltd.	75000	Approved, not shipped	China
+1	3	12/22/2025	AMD	Beijing Zitiao Network Technology Co., Ltd., a wholly owned subsidiary of ByteDance	75000	Approved, not shipped	China
+1	4	12/23/2025	Nvidia	Ubiquant Investment (Beijing) Co., Ltd.	8660	Approved, not shipped	China
+1	5	12/19/2025	Nvidia	Tencent Technology (Shenzhen) Co. Ltd.	75000	Approved, not shipped	China
+1	6	12/19/2025	Nvidia	Jingdong(JD)	41300	Approved, not shipped	China
+1	7	12/21/2025	Nvidia	Beijing Didi Infinity Technology and Development Co. Ltd.	24780	Approved, not shipped	China
+1	8	12/22/2025	AMD	Oriental Power Holdings Limited, a wholly owned subsidiary of Tencent Holdings Limited	75000	Approved, not shipped	China
+1	9	12/24/2025	Nvidia	Shanghai Mihoyo Tianming Technology Co., Ltd.	57810	Approved, not shipped	China
+1	10	12/27/2025	Nvidia	Shanghai Yovole Cloud Computing Co., Ltd.	4250	Approved, not shipped	China
+2	1	12/28/2025	Nvidia	VNET Group Limited	75000	Approved, not shipped	China
+2	2	12/30/2025	Nvidia	Li Auto Inc.	8260	Approved, not shipped	China
+2	3	12/27/2025	Nvidia	Linkwise Digital Tech	75000	Approved, not shipped	China
+2	4	4/16/2026	Nvidia	Nvidia	8	Approved, not shipped	China
+2	5	3/16/2026	Nvidia	Tesla (Shanghai)	4000	Approved, not shipped	China
+2	6	3/16/2026	Nvidia	BYD	4000	Approved, not shipped	China
+2	7	3/16/2026	Nvidia	Shanghai Jiatang	4000	Approved, not shipped	China
+2	8	3/16/2026	Nvidia	Great Wall Motor	4800	Approved, not shipped	China
+2	9	3/10/2026	Nvidia	Baidu	43000	Approved, not shipped	China
+2	10	3/9/2026	AMD	Kuaishou	75000	Approved, not shipped	China
+2	11	3/9/2026	AMD	Beijing DiDi	75000	Approved, not shipped	China
+2	12	12/23/2025	Nvidia	Alibaba	10450	RWA	China
+2	13	3/9/2026	AMD	JD.Com	75000	RWA	China
+2	14	3/9/2026	AMD	Huaxia	75000	RWA	China
+2	15	2/6/2026	Nvidia	Alibaba Group	610000	RWA	China
+2	16	12/11/2025	Nvidia	Bytedance System SDN BHD	508000	RWA	Malaysia
+3	1	12/13/2025	Nvidia	PT Byteplus Technologies Indonesia	203000	RWA	Indonesia
+3	2	12/15/2025	Nvidia	Alibaba Cloud	50500	RWA	Malaysia
+3	3	12/15/2025	Nvidia	Alibaba Cloud	203000	RWA	Malaysia
+3	4	12/19/2025	Nvidia	TikTok (System) Thailand Ltd.	154000	RWA	Thailand
+3	5	3/9/2026	AMD	UCloud	75000	Rejected	China
+3	6	3/9/2026	AMD	Kingsoft	75000	Submitted	China
+3	7	3/16/2026	Nvidia	High-Flyer Asset Management (Zhejiang) Co., Ltd.	75000	Submitted	China
+3	8	3/16/2026	Nvidia	Redbook Technology Limited	40800	Submitted	China
+3	9	3/16/2026	Nvidia	Nio	4800	Submitted	China
+3	10	3/17/2026	Nvidia	Geely	2280	Submitted	China
+3	11	3/17/2026	Nvidia	Mingshi	1160	Submitted	China
+3	12	3/17/2026	Nvidia	Syscloud	2280	Submitted	China
+3	13	3/17/2026	Nvidia	Funde Holding	75000	Submitted	China
+3	14	3/18/2026	Nvidia	Kuaishou	40800	Submitted	China
+3	15	3/18/2026	Nvidia	Meituan	75000	Submitted	China
+3	16	4/6/2026	Nvidia	New Century Lettall Data Service Co., Ltd.	40800	Submitted	China
+3	17	4/14/2026	Nvidia	Chongqing Afari Intelligent Drive Co., Ltd.	8160	Submitted	China
+3	18	4/14/2026	Nvidia	Shanghai Yanfu Investments, LLC	8360	Submitted	China
+4	1	4/14/2026	Nvidia	Intelliture Technology (Beijing) Co., Ltd.	4176	Submitted	China
+4	2	4/15/2026	Nvidia	Beijing Huapin Borui Network Technology Co., Ltd	10200	Submitted	China
+4	3	4/6/2026	Nvidia	The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon	12240	Submitted	China
+4	4	4/6/2026	Nvidia	Guangzhou FCloud Technology Co. Ltd.	41776	Submitted	China
+4	5	4/6/2026	Nvidia	Chiyi (Beijing) Technology Co., Ltd.	8360	Submitted	China
+4	6	12/23/2025	Nvidia	Yi Tunnel Sandstar	41300	Submitted	China
+4	7	1/5/2026	Semsotai USA	Sharetronic Data Technology Co, Ltd.	150	Submitted	China
+4	8	1/23/2026	Semsotai USA	Sharetronic Data Technology Co, Ltd.	32000	Submitted	China
+4	9	2/27/2026	Semsotai USA	Sharetronic Data Technology Co, Ltd.	200	Submitted	China
+4	10	3/23/2026	Semsotai USA	Sharetronic Data Technology Co, Ltd.	500	Submitted	China

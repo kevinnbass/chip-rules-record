@@ -8,7 +8,7 @@
 - [README.md](README.md): the figures
 
 ## Figures
-- [figures/would_the_chip_bill_save_american_lives/README.md](figures/would_the_chip_bill_save_american_lives/README.md): Would the chip bill, S. 6088, save American lives? Report in seven chapters
+- [figures/would_the_chip_bill_save_american_lives/README.md](figures/would_the_chip_bill_save_american_lives/README.md): Would the chip bill, S. 6088, save American lives? Report in seven chapters. The same report as a web page: https://kevinnbass.github.io/chip-rules-record/would-the-chip-bill-save-american-lives/ (its files are in docs/)
 - [figures/chipmaking_tools_what_left_america/REPRODUCE.md](figures/chipmaking_tools_what_left_america/REPRODUCE.md): Chipmaking tools: what left America
 - [figures/what_the_chip_rules_bought/REPRODUCE.md](figures/what_the_chip_rules_bought/REPRODUCE.md): What the chip rules bought
 - [figures/military_ai_which_program/REPRODUCE.md](figures/military_ai_which_program/REPRODUCE.md): Military AI: which program did the chip rules slow?
