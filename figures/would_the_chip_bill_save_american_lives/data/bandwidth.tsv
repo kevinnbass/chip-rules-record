@@ -1,0 +1,9 @@
+product	peak_memory_GB_per_s	kind	specification
+Jetson AGX Orin 64GB	204.8	Embedded module	https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/
+Jetson Thor T5000	273	Embedded module	https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/
+L4	300	Data-center GPU	https://www.nvidia.com/en-us/data-center/l4/
+A100 PCIe 40GB	1555	Data-center GPU	https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/a100/pdf/nvidia-a100-datasheet-us-nvidia-1758950-r4-web.pdf
+H100 SXM	3350	Data-center GPU	https://docs.nvidia.com/reference-architectures/hgx-ai-factory-h100-h200-b200/components.html
+H200 SXM	4800	Data-center GPU	https://docs.nvidia.com/reference-architectures/hgx-ai-factory-h100-h200-b200/components.html
+AMD MI325X	6000	Data-center GPU	https://www.amd.com/en/products/accelerators/instinct/mi300/mi325x.html
+B200 SXM	8000	Data-center GPU	https://docs.nvidia.com/reference-architectures/hgx-ai-factory-h100-h200-b200/components.html
