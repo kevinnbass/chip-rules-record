@@ -2,7 +2,7 @@
 
 **A plan.** These are the words of one expert who no longer works in the government. The page sets them beside a bill and an old question to the public. It doesn't show that anybody in Congress follows this order, or that McGuire speaks for others.
 
-**The sound.** The words of the podcast come from the Council's own transcript. We didn't check them against the recording.
+**The sound.** The words of the podcast come from the Council's own transcript. We didn't check all of them against the recording. Right after "domestically" the transcript prints one more short sentence under McGuire's name, "To regulate open source." In the recording it may be the host's voice, so we left it out on December 29, 2026.
 
 **The second step.** McGuire says "the first step" and never "the second." What we call step two begins with "But then we have to ask ourselves," and its sentence on laws begins with "if we believe."
 

@@ -73,6 +73,10 @@ def draw():
                 if h:
                     to = l[a+1][1] if a+1 < len(l) and l[a+1][3] else xx+z+4
                     g.rectangle((x+xx-4, yy-round(n*.8), x+to, yy+round(n*.27)), fill=yellow)
+            box = (x, yy-round(n*.6), x+l[-1][1]+l[-1][2], yy)
+            for o in boxes:
+                need(box[2] <= o[0] or box[0] >= o[2] or box[3] <= o[1] or box[1] >= o[3], 'overlap '+l[0][0])
+            boxes.append(box)
             for w, xx, z, h in l:
                 g.text((x+xx, yy), w, font=f, anchor='ls', fill=ink)
         return y+round((len(lines)-1)*n*gap)
@@ -98,10 +102,11 @@ def draw():
     text(mid+68, y+92, 'Step two: America', 72, 740, rust)
     a = quote(L+44, y+190, 'the first step is making sure that we maintain the lead and that the countries also that are developing those open source models struggle to do so.', 66, mid-24-L-88, ('the first step',))
     need(a < y+440, 'step one too long')
-    b = quote(mid+68, y+190, 'if we believe this is actually such a big international security issue and also domestic security issue, then we should have our own laws to regulate that domestically. To regulate open source.', 66, R-mid-112, ('we should have our own laws to regulate that domestically. To regulate open source.',))
+    b = quote(mid+68, y+190, 'if we believe this is actually such a big international security issue and also domestic security issue, then we should have our own laws to regulate that domestically.', 66, R-mid-112, ('if we believe', 'we should have our own laws to regulate that domestically.'))
     need(b < y+h-20, 'step two too long')
     text(L+44, y+510, 'What is the lead good for? (July 31)', 46, 640, sec)
     quote(L+44, y+584, 'it buys the United States the time and space it needs to develop smart regulations that do not hinder innovation', 56, mid-24-L-88, ('the time and space it needs to develop smart regulations',))
+    text(mid+68, y+584, 'What is “that”? Open source.', 46, 640, sec)
     y += h+100
     text(L, y, 'How it goes on', 72, 730)
     text(R, y, 'The bill: Rep. Rob Menendez, H.R. 11453. A commission of five, three votes are enough.', 47, 520, sec, align='r')
@@ -115,6 +120,9 @@ def draw():
         text(L, y+62, when, 52, 720, c)
         text(L, y+112, who, 42, 520, sec, limit=560)
         z = quote(700, y+66, s, 58, R-700, mark)
+        if when == 'July 31':
+            text(700, z+78, 'These rules', 46, 520, sec)
+            z = quote(975, z+78, 'would not apply to U.S. open-weight models', 58, R-975, ('would not apply to U.S. open-weight models',))
         y = max(y+138, z+42)
     y += 6
     line(y)
