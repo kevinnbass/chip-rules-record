@@ -1,0 +1,34 @@
+paper	address	file	day	sha256
+Table, ai bills of this congress	tables/ai_bills_of_this_congress.tsv	ai_bills_of_this_congress.tsv	2026-12-29	a523dff59ca338b57f4382022752c870a069d169e0083475f7b6ab5d0b2295e8
+Table, state laws	tables/state_laws.tsv	state_laws.tsv	2026-12-29	c58088259fcb81183c3e8761044b15b5b30e64cc4cf87ad6622fc39eb0395439
+Table, the four points	tables/the_four_points.tsv	the_four_points.tsv	2026-12-29	a40565f79eab626f75352cc8ecab104f4e3bfe9fdeae54aff5a9d626c72cb5ca
+Table, the older chip bills	tables/the_older_chip_bills.tsv	the_older_chip_bills.tsv	2026-12-29	53d072771abd86d0f4cf4f107e0898c013cdab518952d6a6087e5525df0b3519
+Table, what is on the calendar	tables/what_is_on_the_calendar.tsv	what_is_on_the_calendar.tsv	2026-12-29	12cf0acc2f7f81163770e455acb5403006fd2e9a29002e2af9d0ae49a802d700
+Table, what the chips are for	tables/what_the_chips_are_for.tsv	what_the_chips_are_for.tsv	2026-12-29	8f00414899552319c91b2406010f3cc5263b6550a2c69565182e3db473603b15
+Table, where the four stand	tables/where_the_four_stand.tsv	where_the_four_stand.tsv	2026-12-29	543e48e16a8cf11266eabe167d6df80a69b54b00a9512174995dd8c96c75270d
+Anthropic, announcement of the first $20 million, with the list	https://www.anthropic.com/news/donate-public-first-action	anthropic_pfa_20260212.html	2026-02-12	5621cb02ca5325e936b18f4780db7313e0760b5f2f90b853f94e5ccc467f3a2e
+Anthropic, announcement of the second $20 million	https://www.anthropic.com/news/donation-public-first-action	anthropic_pfa_20260721.html	2026-07-21	c39685ad753fb80c2041b186784c9f4f35472dd1e10e64baee6c4bc77a9daf7f
+S. 6088, record	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml	BILLSTATUS-119s6088.xml	2026-12-28	b713820e804835ad4e46babbe4b455e9b54710c837769871eef04b2d1717390f
+H.R. 9925, record	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9925.xml	BILLSTATUS-119hr9925.xml	2026-12-28	92b6d60643574b10dca8f97975336b283b2659692f45b0d6e9ede7c537fd9ec3
+S. 2938, record	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2938.xml	BILLSTATUS-119s2938.xml	2026-12-28	762ebecd770d1c8a1aafa5ded7b84f19a657f9ea1159a080d18a6cb58b62be8c
+S. 3741, record	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3741.xml	BILLSTATUS-119s3741.xml	2026-12-28	0c63ba237840b3828d568a2413307839570508bb071ca2b81b9661a033f1d88e
+H.R. 9363, record	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9363.xml	BILLSTATUS-119hr9363.xml	2026-12-28	8a3a4ba38c266e87103b621102c5e4d9003c7d3166a70354507de4870bb1a541
+H.R. 3029, record	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3029.xml	BILLSTATUS-119hr3029.xml	2026-12-28	2f0afeff0302bc73e78681a169605d2f8be161d0ccb57e81d01b79a94a5787e9
+H.R. 3029, text as passed by the House	https://www.govinfo.gov/content/pkg/BILLS-119hr3029rfs/html/BILLS-119hr3029rfs.htm	BILLS-119hr3029rfs.htm	2026-07-21	2c54d93ce11a68ed00c4f2e48d28b026cc6ae0efab63fdc0045ed429cf35e05f
+H.R. 2683, record	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2683.xml	BILLSTATUS-119hr2683.xml	2026-12-28	66970851dd360b013d2ad791a4dae0b7428131f05f6aea8fa7a8aefed6b23986
+H.R. 3447, record	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3447.xml	BILLSTATUS-119hr3447.xml	2026-12-28	5fa06cfe520f15edfe0ca28e57b95375233e53ddad5dbe932757ecb2b860bcd6
+H.R. 6875, record	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6875.xml	BILLSTATUS-119hr6875.xml	2026-12-28	224b33f1f8d523cdb5b7efbf2c71502bef5fe9e3c2c0696a727cd1ca5b304490
+H.R. 8170, record	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8170.xml	BILLSTATUS-119hr8170.xml	2026-12-28	71dd5fa2fd6cce2aa465f48d4cf36adfeff5eb5ab97fa48a4f5b332965dfe4d6
+S. 5252, record	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5252.xml	BILLSTATUS-119s5252.xml	2026-12-28	b71741a2e1f76486dfb422e55bbf1373d142c0773636946702ad80166c917da6
+S. 146, record	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s146.xml	BILLSTATUS-119s146.xml	2026-12-28	507f707f72296d4b2e9a7389bc5763114bba6cc3e9c7011787f4b5325e022ef6
+Congressional Record, House, debate on S. 6088	https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm	CREC-2026-12-21-PgH8119.htm	2026-12-21	575d8069cb56344919eab2bff3ec7dabf83d1fbebcdc5686719ba58609e26489
+Chris McGuire, Council on Foreign Relations	https://www.cfr.org/articles/how-to-reach-an-ai-arms-control-deal-with-china	mcguire_cfr_20260924.html	2026-09-24	bd5fc461452c7f2b4631fe805bdd9ed0f2255f44c84b82096ea33c41287aef35
+Ben Buchanan, podcast, printed transcript, text	https://www.northcountrypublicradio.org/news/npr/nx-s1-6044820/how-big-a-deal-is-chinese-chip-smuggling-anyway	tb-ln-claims-25.txt	2026-11-18	4bd2b8073154ed9203b7523a36dab4c448e0c38f6d36394a28cc42b9e73b733b
+Ben Buchanan, The AI Power Podcast, transcript by machine	https://www.buzzsprout.com/2615320/episodes/20100322-biden-s-ai-policy-czar-on-the-past-present-and-future-of-ai-and-national-security	adj-opbiden-85.txt	2026-11-09	562c83b8d889e7b4cfadd29110873ab574f3f68ce94a0de9886dc604050741ae
+Dario Amodei, The Adolescence of Technology	https://darioamodei.com/essay/the-adolescence-of-technology	amodei_adolescence_202601.html	2026-01	76d0dc48774075ac85dd612569cbba561893cd22b29f3d71e411da7c1ee2770e
+House Energy and Commerce Committee, Democratic staff, hearing of February 9, 2027	https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos	ec_pallone_feb9.html	2026-12-29	05d5bb46dff8633d677c833362d88a1c48c534e046ba79a69c588591fd774d44
+Office of Hakeem Jeffries, AI Bill of Rights	https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation	jeffries_billofrights.html	2026-12-16	cc696660492137e31138bd255b23a4f866e93ea7572d6a6097e84442df0adc64
+California, SB 53, text	https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB53	CA_SB53_2025.txt	2025-09-29	458aaf1b155ed0dd37914062e3b101fccbf5e1e5408e32b2921bfd31e8354e85
+New York, S8828, text	https://legislation.nysenate.gov/pdf/bills/2025/S8828	NY_S8828_2026.txt	2026-03-27	d848f1123a5ca91a05c0719606d1fc809fb2ae617a9d1b1641226ac223e91fee
+Illinois, SB 315, text	https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=315&DocTypeID=SB&LegId=0&SessionID=114	IL_SB315_2026.txt	2026-07-06	c01278f5265047c65f4e0aef3811ea734b0434ab8f2614238c8418fa9a169689
+California, AB 1864, text	https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1864	CA_AB1864_2026.txt	2026-09-30	b1babe25bb6f47a79fb7dd5f9eed994a8399c040ad3083e8398c165f5b8f6fee
