@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### The chip controls were step one. Open-source AI is step two.
+
+![The chip controls were step one. Open-source AI is step two. On a podcast of the Council on Foreign Relations of March 25, 2026 the host asks if America should "get serious about limiting open source". Chris McGuire, who helped write Biden's chip controls: "I do." Step one: keep the lead, so that the countries that develop open models struggle. Step two: "we should have our own laws to regulate that domestically. To regulate open source." Then May 14, July 31 and October 16 with more of McGuire's words, and a House bill of December 15 on "suspending deployment or distribution of model weights". Of 243 people who wrote to the government in 2024, 169 said leave them open and 19 want a limit. McGuire doesn't call it a ban.](figures/the_chip_controls_were_step_one_open_source_ai_is_step_two/CARD.png)
+
+Chris McGuire helped write Biden's controls on chips. In March 2026 a podcast host asked for limits on open source, and McGuire agreed and put it in order: first the lead over China, then, if the issue is that big, "our own laws to regulate that domestically. To regulate open source." With McGuire's later sentences by day, a House bill of December 15, 2026 with an emergency power over model weights, and the 334 comments that the Commerce Department got on open models in 2024, each with its answer.
+
+Folder: [figures/the_chip_controls_were_step_one_open_source_ai_is_step_two/](figures/the_chip_controls_were_step_one_open_source_ai_is_step_two/) · [LIMITS](figures/the_chip_controls_were_step_one_open_source_ai_is_step_two/LIMITS.md)
+
 ### Congress made 10 AI laws. The states made 249.
 
 ![Congress made 10 AI laws. The states made 249. Laws saying “artificial intelligence”, 2025–26. The state count is a minimum across 46 states and Puerto Rico. At least five states each beat Congress. Four states are gray, not in our list. California 41, Utah 17, New York 16, Maryland 14, Texas 11. June 2025 led with 36. The House backed a ten-year pause on enforcing some state AI laws. The Senate struck its AI section 99–1. Seven of Congress's ten are giant bills. Diamonds mark at least 150,000 characters. Defense has 284 of 332 federal mentions. What the states wrote. California SB 53, signed Sept. 29, 2025. “A large frontier developer shall write, implement, comply with, and clearly and conspicuously publish on its internet website a frontier AI framework”. Fine up to $1 million per violation. Washington mandates a companion chatbot disclosure in 2027. Oregon bars AI from using “Registered nurse” or “RN”. North Dakota covers harassment by robot. States through Dec. 25, 2026. Congress through Dec. 28, 2026. S. 6088 was not yet law.](figures/congress_made_10_ai_laws_the_states_made_249/CARD.png)
