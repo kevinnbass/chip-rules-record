@@ -35,6 +35,8 @@ def check(args):
     equal([r['number'] for r in T if '(principle '+r['number']+' in my essay)' in r['Amodei on X, December 8, 2026']], ['1', '2', '3', '4'], 'the principles in the post on X')
     equal([r['day'] for r in B], sorted(r['day'] for r in B), 'the order')
     equal([r['days'] for r in N], ['14', '60 to 90', '____'], 'the wait')
+    K = rows('blank_in_sb_27')
+    equal((len(K), sum('____' in r['words'] for r in K)), (4, 4), 'the blanks')
     page, limits, alt = [(ROOT/x).read_text(encoding='utf-8') for x in ('README.md', 'LIMITS.md', 'ALT.txt')]
     equal(page.splitlines()[0], '# Anthropic\u2019s CEO asked for eight things. Eight days later: eight for eight.', 'headline')
     equal((limits.startswith('# What this page does not show\n'), len(alt) < 1000), (True, True), 'limits, alt')
@@ -59,6 +61,12 @@ def check(args):
             t = L[r['the bill']]
             equal(w in t or w.replace('"', "'") in t or re.sub(r'\W', '', w) in re.sub(r'\W|\d', '', t), True, 'the bill, '+r['number'])
             equal(n(r['Amodei on X, December 8, 2026']) in read('amodei_x_dec8.txt'), True, 'X, '+r['number'])
+        equal(read('SB27.txt').count('____'), 4, 'the blanks in SB 27')
+        equal((len(re.findall(r'\$_+', read('AB1.txt'))), len(re.findall('_+ percent', read('AB1.txt'))), 'any use of covered computing power other than serving customers, safety and security' in read('SB27.txt')), (2, 2, True), 'the blanks in AB 1, the meaning of research and development')
+        for r in K:
+            equal(n(r['words']) in L['California SB 27'], True, r['number'])
+        w = read('senate_amendment_6691_20260714.txt')
+        equal(['SEC. 6040. MULTILATERAL ALIGNMENT OF CONTROLS ON SEMICONDUCTOR MANUFACTURING EQUIPMENT' in w, 'SEC. 6243. LICENSE REQUIREMENT FOR EXPORTS OF COVERED INTEGRATED CIRCUITS TO COUNTRIES OF CONCERN' in w, 'SEC. 6081. SHORT TITLE. This subtitle may be cited as the' in w], [True]*3, 'the three acts in the amendment of July')
         for r in N:
             equal(n(r['words']) in E+L['California SB 27'], True, r['who'])
         equal('<time dateTime="2026-11-30">' in (args.papers/'essay_part2.html').read_text(encoding='utf-8', errors='replace'), True, 'the day of the essay')

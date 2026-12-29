@@ -1,7 +1,8 @@
 paper	address	file	day	sha256
 Table, the eight things	tables/eight_things.tsv		2026-12-29	9347caecf0d82a6e9f097716bbf81a0bd3bb871d0211ef695d355d49a33e6a32
-Table, before the essay	tables/before_the_essay.tsv		2026-12-29	e77d96f0faea1981dc4062ad5390f994aaf84ef0c8ec52dbf8310e964334bec6
+Table, before the essay	tables/before_the_essay.tsv		2026-12-29	b34346bc3e9ae56bc38ade700ae6e43fc3926052f75d46912063d6826a3fe6de
 Table, the waiting period	tables/the_waiting_period.tsv		2026-12-29	a03c8ad0dc84ef4064e27b015b1ecca73d875f9301c2f59e7d5bceb75453bfe6
+Table, the blanks in SB 27	tables/blank_in_sb_27.tsv		2026-12-29	07c82a68025ff4a3b2b253dc103d7a7cd6a8b8832c41c928435814046f879e2f
 Dario Amodei, We Must Pace the Frontier, Part 2	https://darioamodei.com/post/we-must-pace-the-frontier-part-2	essay_part2.html	2026-11-30	e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222
 The same, as text	https://darioamodei.com/post/we-must-pace-the-frontier-part-2	essay_part2.txt	2026-11-30	2425832d09b64c8194bca1dad149bbfc422ca345096237fbe1c903acc95ef766
 CBS News, 60 Minutes, extended interview, transcript out of the page	https://www.cbsnews.com/video/extended-interview-anthropic-ceo-dario-amodei/	cbs_transcript.txt	2026-12-13	4d00ef22f2527d94362e1217dff4af05adfe68b696a13fbcdca8d49ea61c2d9e
@@ -19,3 +20,4 @@ Anthropic, first round	https://www.anthropic.com/news/anthropic-raises-124-milli
 S. 6088, Congress’s own record	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml	BILLSTATUS-119s6088.xml	2026-12-21	44f0e0720ed731e060c8575c436f5c4352b837257af060ac71ae9b1de899b383
 S. 6088 as both houses passed it	https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm	BILLS-119s6088enr.htm	2026-12-21	730f9237e04d41411303a73fc331c3a4c6adda027e11cc9444d0f2fc602e2232
 OpenAI on distillation, named, not saved here	https://openai.com/index/combatting-adversarial-distillation/			
+Congressional Record, July 14, 2026, S.Amdt. 6691	https://www.govinfo.gov/content/pkg/CREC-2026-07-14/pdf/CREC-2026-07-14-senate.pdf	senate_amendment_6691_20260714.txt	2026-07-14	2492cc30e8537ff68a7b2311f3741f18c11e85a0daab64c65a9803a4aff220a1

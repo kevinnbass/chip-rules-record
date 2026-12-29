@@ -1,6 +1,6 @@
 # Anthropic’s CEO asked for eight things. Eight days later: eight for eight.
 
-![Eight rows. On the left Dario Amodei’s essay of November 30, 2026: a risk check, outside tests, evaluators inside the company, a waiting period, a brake on the pace, and three chip bills by name. On the right the words of two California bills of December 7 and of the House’s defense bill of December 8 for each. Below, how old the chip bills are, and the waiting period: 14 days at Anthropic, 60 to 90 in the essay, blank in the bill.](CARD.png)
+![Eight rows. On the left Dario Amodei’s essay of November 30, 2026: a risk check, outside tests, evaluators inside the company, a waiting period, a brake on the pace, and three chip bills by name. On the right the words of two California bills of December 7 and of the House’s defense bill of December 8 for each. Below, how old the chip bills are, and the waiting period: 14 days at Anthropic, 60 to 90 in the essay, blank in the bill, like its cap on computing power.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
@@ -31,7 +31,7 @@ On November 16, 2026, two weeks before the essay, the state’s Government Opera
 
 ## What speaks against a big reading
 
-1. **The bills are older than a week.** The three chip acts were filed in [May 2025, December 2025 and April 2026](tables/before_the_essay.tsv), and Axios had them in the Senate managers’ package for the defense bill by September 8, 2026. All three stand on Anthropic’s own [lobbying report for April to June 2026](https://lda.gov/filings/public/filing/812e5787-90df-48ef-a801-500468d63047/print/).
+1. **The bills are older than a week.** The three chip acts were filed in [May 2025, December 2025 and April 2026](tables/before_the_essay.tsv), they stood together in [Senator Wicker’s amendment](https://www.govinfo.gov/content/pkg/CREC-2026-07-14/pdf/CREC-2026-07-14-senate.pdf) of July 14 to the Senate’s defense bill (S.Amdt. 6691), and Axios had them in the Senate managers’ package by September 8, 2026. All three stand on Anthropic’s own [lobbying report for April to June 2026](https://lda.gov/filings/public/filing/812e5787-90df-48ef-a801-500468d63047/print/).
 2. **The ideas are older, too.** The state’s report of November 16 has most of them. Nick Beckstead, head of the Secure AI Project, a sponsor of both California bills, [says](https://80000hours.org/podcast/episodes/nick-beckstead-california-ai-regulation/) of them: "A lot of that has been a conversation that’s been going on for months."
 3. **Nobody shows that Anthropic wrote a line.** Beckstead’s host said that it "sounds like Anthropic and OpenAI, and maybe the other companies, weren’t consulted at this stage of the drafting".
 4. **No position.** Amodei wrote on X that it’s "too early for us to take a position on them", and that there are concerns.
@@ -40,7 +40,7 @@ On November 16, 2026, two weeks before the essay, the state’s Government Opera
 7. **Number 5 is the loosest match.** The essay names two ways: "limiting the amount of compute that can be used for AI capabilities R&D", and blocking models by what they can do. Amodei is "open to both" and "more enthusiastic" about the second. SB 27 has the first, and lets the state limit "the level or rate of advancement".
 8. **In the defense bill they are versions.** None is word for word the act that the essay names. Both houses of Congress passed the three later in a bill of their own, [S. 6088](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm), the House on December 21, 2026.
 
-## The wait
+## The wait and the brake
 
 | Who | Days |
 | --- | --- |
@@ -48,7 +48,7 @@ On November 16, 2026, two weeks before the essay, the state’s Government Opera
 | The essay, for a law, at first | 60 to 90 |
 | SB 27 | blank |
 
-[With the words](tables/the_waiting_period.tsv). "We’ll be engaging with legislators directly over the coming weeks", Amodei wrote about the bills.
+[With the words](tables/the_waiting_period.tsv). The brake is blank, too: a very large developer "shall not use more than ____ percent of the total computing power" for research and development, which is everything but serving customers, safety and security, and what the state exempts. So are two percentages for fines. [All four blanks in SB 27](tables/blank_in_sb_27.tsv). AB 1 has blanks of its own, for dollars of damage and for fines. "We’ll be engaging with legislators directly over the coming weeks", Amodei wrote about the bills.
 
 ## How to check it
 

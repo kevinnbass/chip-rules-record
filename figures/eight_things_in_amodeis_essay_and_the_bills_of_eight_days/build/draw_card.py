@@ -106,31 +106,32 @@ def draw():
     px = lambda q: L+20+(mid-L-180)*(q-a0).days/(a1-a0).days
     for k, lab in enumerate(('Chip Security', 'AI OVERWATCH', 'MATCH')):
         yy = y+210+k*105
-        d.line((px(D[k]), yy, px(D[6]), yy), fill=BLUE, width=16)
+        d.line((px(D[k]), yy, px(D[7]), yy), fill=BLUE, width=16)
         d.ellipse((px(D[k])-20, yy-20, px(D[k])+20, yy+20), fill=BLUE)
         t(px(D[k])+34 if k < 2 else px(D[k])-34, yy-34 if k < 2 else yy+16, lab+', filed '+D[k].strftime('%b. %Y').replace('May.', 'May'), 46, 600, BLUE, a='l' if k < 2 else 'r')
-    d.line((px(D[5]), y+150, px(D[5]), y+455), fill=RUST, width=8)
-    t(px(D[5])+20, y+510, 'the essay', 48, 700, RUST, a='r')
-    t(L, y+510, 'All three on Anthropic’s lobbying reports since spring 2026', 46, 500, SEC, width=px(D[5])-L-260)
-    need(B[4]['day'] == '2026-11-16', 'the state’s report')
-    t(L, y+576, 'California’s own report asked for outside checkers and a cap on Nov. 16', 46, 700, INK, width=mid-L-90)
-    d.line((mid-60, y+40, mid-60, y+596), fill=RULE, width=4)
-    t(mid, y+92, 'One number is still open: the wait', 66, 760, width=RR-mid)
-    for k, (lab, v) in enumerate((('Anthropic’s own trial', 14), ('The essay wants, at first', 60), ('California’s bill', None))):
+    d.line((px(D[6]), y+150, px(D[6]), y+455), fill=RUST, width=8)
+    t(px(D[6])+20, y+510, 'the essay', 48, 700, RUST, a='r')
+    t(L, y+510, 'All three on Anthropic’s lobbying reports since spring 2026', 46, 500, SEC, width=px(D[6])-L-260)
+    need((B[4]['day'], B[5]['day'], len(B)) == ('2026-07-14', '2026-11-16', 8), 'before the essay')
+    t(L, y+576, 'All three together in a Senate amendment since July 14, 2026', 46, 500, SEC, width=mid-L-90)
+    t(L, y+680, 'California’s own report asked for outside checkers and a cap on Nov. 16', 46, 700, INK, width=mid-L-90)
+    d.line((mid-60, y+40, mid-60, y+700), fill=RULE, width=4)
+    t(mid, y+92, 'Still blank in California’s bill: the wait and the brake', 66, 760, width=RR-mid)
+    for k, (lab, v) in enumerate((('Anthropic’s own trial', 14), ('The essay wants, at first', 60), ('The bill, days', None), ('The bill, computing cap', '%'))):
         yy = y+200+k*104
         t(mid, yy, lab, 50, 600, SEC)
         x0, u = mid+640, 7
-        if v:
+        if v in (14, 60):
             d.rectangle((x0, yy-46, x0+v*u, yy+14), fill=RUST)
             if v == 60:
                 d.rectangle((x0+60*u, yy-46, x0+90*u, yy+14), fill='#dc9c85')
             t(x0+(v if v < 60 else 90)*u+24, yy, '14 days' if v < 60 else '60–90', 54, 800)
         else:
             d.rectangle((x0, yy-46, x0+90*u, yy+14), outline=RUST, width=5)
-            t(x0+90*u+24, yy, '____', 54, 800)
-    t(mid, y+510, 'Amodei: “We’ll be engaging with legislators directly over the coming weeks”', 48, 500, SEC, width=RR-mid)
-    t(mid, y+576, 'and on 60 Minutes: “fundamentally, we like the idea behind these bills”', 48, 700, INK, width=RR-mid)
-    y += 636
+            t(x0+90*u+24, yy, '____'+(v or ''), 54, 800)
+    t(mid, y+614, 'Amodei: “We’ll be engaging with legislators directly over the coming weeks”', 48, 500, SEC, width=RR-mid)
+    t(mid, y+680, 'and on 60 Minutes: “fundamentally, we like the idea behind these bills”', 48, 700, INK, width=RR-mid)
+    y += 740
     d.line((L, y, RR, y), fill=INK, width=4)
     for k, s in enumerate(('No paper shows that Anthropic wrote these bills or that the essay caused them. Amodei wrote that it’s “too early for us to take a position” on California’s bills,',
                            'which would bind Anthropic, too. The Secure AI Project sponsors both, and the money of Jaan Tallinn, who led Anthropic’s first funding round, is behind an award',
