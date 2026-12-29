@@ -55,11 +55,11 @@ for w in WD:
     a, b = len(re.findall(x, s6, re.I)), len(re.findall(x, al, re.I)); ok((str(a), str(b)) == (w['in_section_6'], w['in_the_whole_bill']) and '| {} | {} | {} |'.format(w['word'], a, b) in R, 'the word ' + w['word'])
 by = {w['word']: w for w in WD}; ok(by['integrated circuit']['in_section_6'] == '0' and int(by['integrated circuit']['in_the_whole_bill']) > 100 and 'stands in it {} times'.format(by['closed-source']['in_section_6']) in R, 'the words in the text')
 k, m = shared(raw, old); ok('{} of the words of section 6 stand in it as introduced'.format(pc(k, m)) in R, 'the older bill')
-D = (P / 'bill/House_debate_December_21.txt').read_text(encoding='utf-8'); ok('In the {:,} words of the debate'.format(len(D.split())) in R, 'the words of the debate')
+D = (P / 'bill/House_debate_December_21.txt').read_text(encoding='utf-8'); ok('The file has {:,} words'.format(len(D.split())) in R, 'the words of the debate')
 ok(not re.search(r'(?i)open[- ](source|weight|model)', D) and len(re.findall('(?i)closed-source', D)) == 1, 'open and closed in the debate')
 for q in Q:
     if q['source_id'] == 'S11': ok(q['words'] in D, q['id'] + ' is not in the debate')
-ok(sum(q['source_id'] == 'S11' for q in Q) == 5 and 'Five members spoke of the copying' in R, 'five members')
+ok(sum(q['source_id'] == 'S11' and 'again' not in q['where_used'] for q in Q) == 5 and 'Five members spoke of the copying' in R, 'five members')
 ok(len(K) == 3 and 'S. 6088 has something on all three' in R, 'the three of June 10')
 for k3 in K: ok('| ' + ' | '.join(k3.values()) + ' |' in R, 'number ' + k3['number'] + ' of June 10')
 older = re.sub(r'\s+', ' ', old); ok(not re.search('(?i)antitrust', al) and not re.search('(?i)antitrust|smuggl|integrated circuit|semiconductor', older), 'words that the bills do not have')

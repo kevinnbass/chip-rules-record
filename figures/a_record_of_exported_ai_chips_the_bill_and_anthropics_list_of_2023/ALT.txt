@@ -1,7 +1,7 @@
-A list of AI chips and who’s using them, twice
+Keeping track of AI chips, twice
 The chip bill, December 2026, page 21. For chips that go abroad, the government may: maintain a record of covered integrated circuit products and include in the record the location and current end-user of each such product;
 Anthropic to the government, June 2023, page 15. So that regulators could: verify that model developers were complying with safety standards.
-First on its list of what could be part of that: A registry tracking transfers and uses of cutting-edge AI chips
+First on its list of what the government could explore: A registry tracking transfers and uses of cutting-edge AI chips
 Anthropic wrote that the government “could also explore” it, and that questions remain.
 The bill’s record is for chips that go abroad, and the bill says that it doesn’t order a kill
 switch. Nothing here shows that the bill has it from Anthropic.

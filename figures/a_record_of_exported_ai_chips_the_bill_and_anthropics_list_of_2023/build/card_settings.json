@@ -1,8 +1,8 @@
 {
  "card": {
   "title": [
-   "A list of AI chips and",
-   "who's using them, twice"
+   "Keeping track of",
+   "AI chips, twice"
   ],
   "under": "",
   "foot_size": 56,
@@ -47,7 +47,7 @@
    },
    {
     "over": "",
-    "more": "First on its list of what could be part of that",
+    "more": "First on its list of what the government could explore",
     "line": false,
     "color": "#c96442",
     "print": [

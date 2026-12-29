@@ -24,3 +24,10 @@ Q22	S4	MIT Technology Review	-	Foster told MIT Technology Review he intends to i
 Q23	S4	MIT Technology Review	-	The new rule would require licenses to operate advanced GPUs, and before a GPU could connect, its valid license would need to be verified.
 Q24	S5	Yonadav Shavit	6	Keeping track of chip-ownership is viable because the cutting-edge data-center chip supply chain is highly concentrated, meaning that chips originate from a few initial chokepoints and can be monitored thereafter.
 Q25	S6	Center for AI Safety	12	further work on tracking the flow of cutting-edge chips could be important to maintain an updated list of actors that are capable of engaging in advanced AI development (Shavit, 2023).
+Q26	S7	Bill Foster	-	most people believe there are going to be some responsibility to report what you're doing with these large arrays of chips. This provides a touch point for enforcement of that.
+Q27	S7	Bill Foster	-	You can make the argument if it's Google in the United States, you can kind of trust that they'll keep things under control.
+Q28	S8	Microsoft	-	we see a role for licensing the providers of AI datacenters
+Q29	S9	OpenAI	-	Introducing licensure requirements at the computing provider level could also be a powerful complementary tool for enforcement.
+Q30	S10	SaferAI	-	The monitoring of highly specialized AI chips nationally
+Q31	S11	Anthropic	-	Chip Smuggling is a Major Threat
+Q32	S4	MIT Technology Review	-	only tell investigators where the chips are, not offer a way to disconnect them if it’s revealed they have been smuggled

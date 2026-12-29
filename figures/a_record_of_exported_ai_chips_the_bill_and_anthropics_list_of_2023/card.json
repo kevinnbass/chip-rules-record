@@ -128,7 +128,7 @@
       294
      ]
     ],
-    "more": "First on its list of what could be part of that",
+    "more": "First on its list of what the government could explore",
     "over": "",
     "paper": [
      255,
@@ -154,8 +154,8 @@
    }
   ],
   "title": [
-   "A list of AI chips and",
-   "who’s using them, twice"
+   "Keeping track of",
+   "AI chips, twice"
   ],
   "title_size": 150,
   "under": ""
@@ -165,19 +165,19 @@
    "box": [
     130,
     125,
-    1531,
-    266
+    1265,
+    267
    ],
-   "text": "A list of AI chips and"
+   "text": "Keeping track of"
   },
   {
    "box": [
     130,
-    300,
-    1781,
+    301,
+    1134,
     442
    ],
-   "text": "who’s using them, twice"
+   "text": "AI chips, twice"
   },
   {
    "box": [
@@ -246,10 +246,10 @@
    "box": [
     130,
     1970,
-    1346,
+    1621,
     2032
    ],
-   "text": "First on its list of what could be part of that"
+   "text": "First on its list of what the government could explore"
   }
  ],
  "marks": [

@@ -1,6 +1,6 @@
 # A quarter of the chip bill isn't about chips. It is about copying AI models, and it covers only closed ones.
 
-![A quarter of the chip bill isn't about chips. A bar of the whole bill, counted by words, a quarter of it in color: copying AI models. "It is about copying AI models, and it protects only closed ones", over the cut from page 33 of the bill: "(2) CLOSED-SOURCE ARTIFICIAL INTELLIGENCE MODEL.—The term "closed-source artificial intelligence model" means any artificial intelligence model with all of the following characteristics: (A) Proprietary key technical information, such as underlying model weights, that are necessary to reproduce and independently recreate the model and that are not willingly shared with third parties or otherwise made publicly available by the owner of the model;"](CARD.png)
+![A quarter of the chip bill isn't about chips. A bar of the whole bill, counted by words, a quarter of it in color: copying AI models. "It protects only closed AI models. The bill's words:", over the cut from page 33 of the bill: "(2) CLOSED-SOURCE ARTIFICIAL INTELLIGENCE MODEL.—The term "closed-source artificial intelligence model" means any artificial intelligence model with all of the following characteristics: (A) Proprietary key technical information, such as underlying model weights, that are necessary to reproduce and independently recreate the model and that are not willingly shared with third parties or otherwise made publicly available by the owner of the model;"](CARD.png)
 
 S. 6088, the Export Controls Modernization Act, passed the House on December 21, 2026, [331 to 0](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml). Section 6 of it has the heading "BLOCKING LARGE-SCALE ADVERSARIAL DISTILLATION EFFORTS" (page [27](pages/S6088_page_27.png)). It has 24.8% of the bill's words. The words "integrated circuit", the bill's name for a chip, do not stand in it once. "Closed-source" stands in it 25 times.
 
@@ -17,9 +17,12 @@ Anthropic and others asked for a law of this kind. A bill in the House is older 
 | --- | --- |
 | February 23 | Anthropic says that DeepSeek, Moonshot and MiniMax copied from Claude, and that "distillation attacks at this scale require a coordinated response across the AI industry, cloud providers, and policymakers" ([source](https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks)). |
 | April 15 | [H.R. 8283](https://www.govinfo.gov/content/pkg/BILLS-119hr8283ih/html/BILLS-119hr8283ih.htm) is introduced in the House, against "extracting key technical features of closed-source, American-owned artificial intelligence models". |
+| April 20 | Bill Huizenga announces that bill: "Companies such as OpenAI, Google, and Anthropic have all indicated publicly that they have faced "distillation" attacks from State-backed Chinese AI companies" ([source](https://huizenga.house.gov/news/documentsingle.aspx?DocumentID=404341)). |
 | April 22 | The House Foreign Affairs Committee: "Ordered to be Reported (Amended) by the Yeas and Nays: 43 - 0." ([source](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8283.xml)) |
+| April 23 | The White House, in a memorandum on "Adversarial Distillation of American AI Models": the administration will "Explore a range of measures to hold foreign actors accountable for industrial-scale distillation campaigns", and "the United States will continue to foster a vibrant open-source ecosystem" ([source](https://www.whitehouse.gov/wp-content/uploads/2026/04/NSTM-4.pdf)). |
 | June 10 | Anthropic writes to Tim Scott and Elizabeth Warren, chairman and ranking member of the Senate Banking Committee ([the letter](https://web.archive.org/web/20260728030644/https://www.musicbusinessworldwide.com/files/2026/06/Anthropic-letter.pdf), [CNBC](https://www.cnbc.com/2026/06/24/anthropic-alibaba-distillation-campaign.html)). Warren is one of the seven cosponsors of S. 6088, Scott is not ([source](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml)). |
 | June 17 | 22 people write to the leaders of both houses ([source](https://www.fddaction.org/wp-content/uploads/2026/06/NDAA-AI-Export-Controls-Coalition-Letter-6.17.2026.pdf)). |
+| July 28 | The Center for Data Innovation on H.R. 8283: "Congress should add clear, statutory safe harbors for open-source development, academic research, and legitimate security testing." It also writes that the limit to closed models "appropriately targets the primary concern" ([source](https://datainnovation.org/2026/07/how-to-fix-the-ai-model-theft-bill-before-it-becomes-law/)). S. 6088 has words on research and testing (page 35), none on open-source development. |
 | November | Dario Amodei of Anthropic wants "strong export controls blocking the shipment of chips and semiconductor equipment to China, blocks on remote access to datacenters by China, and strong security to protect model weights and algorithmic secrets and crack down on distillation" ([source](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)). |
 | December 20 and 21 | Section 6 passes as a part of S. 6088. |
 
@@ -51,7 +54,7 @@ The channel to the government stood in the House bill in April almost word for w
 | 4 | Machines that make chips | Section 3, pages 6 to 13 |
 | 5 | Copying of AI models | Section 6, pages 27 to 35 |
 
-On copying it says: "We support the imposition of sanctions and other penalties that make such attacks cost more than they yield." The 22 come from FDD Action, the Heritage Foundation, the Hudson Institute, Americans for Responsible Innovation and others. Anthropic is not among them.
+The letter wants them in the defense bill, names H.R. 8283 by its number, and on copying it says: "We support the imposition of sanctions and other penalties that make such attacks cost more than they yield." The 22 signed as persons, among them people who work at FDD Action, the Heritage Foundation, the Hudson Institute and Americans for Responsible Innovation. The letter says that "affiliations are provided for identification purposes only". Anthropic is not among them.
 
 **The older bill.** Representative Bill Huizenga, who introduced H.R. 8283, calls it one of the bills in this package (below). 46.8% of the words of section 6 stand in it as introduced, in runs of six words or more. What Amodei's essay asks for beside the rest of the bill is on [a page of its own](../two_votes_on_ai_and_what_amodei_asked_for/).
 
@@ -65,9 +68,9 @@ On copying it says: "We support the imposition of sanctions and other penalties 
 
 | Page | What it does | Words |
 | --- | --- | --- |
-| [29](pages/S6088_page_29.png) | The companies are heard | "the President shall consult with owners of closed-source artificial intelligence models that have been the targets or victims of model extraction attacks" |
+| [29](pages/S6088_page_29.png) | The companies and others are heard | "the President shall consult with owners of closed-source artificial intelligence models that have been the targets or victims of model extraction attacks, cloud hosting platforms that host closed-source artificial intelligence models, academic experts, industry fora, and other appropriate entities" |
 | [30](pages/S6088_page_30.png) | The companies can tell the government in confidence | The Secretary of Commerce "shall establish an information-sharing mechanism that allows owners of closed-source artificial intelligence models to voluntarily, quickly, and confidentially share information about model extraction attacks and fraudulent account network providers with the Department of Commerce" |
-| [30](pages/S6088_page_30.png) | A public list of those who copy | The Secretary shall "maintain a list, to be known as the "AI Model Extraction Attackers List"" |
+| [30](pages/S6088_page_30.png) | A public list of those who copy | The Secretary shall "maintain a list, to be known as the "AI Model Extraction Attackers List"". Before that whoever is to be put on it gets "notice of the proposed designation, a summary of the supporting evidence, and a reasonable opportunity to respond" |
 | [31](pages/S6088_page_31.png) | A vote on the blacklist for exports, by a committee of agencies | A majority decides "with respect to whether each entity described in paragraph (2) should be added to the Entity List" |
 | [31](pages/S6088_page_31.png) | What the companies tell the President stays secret | "Any confidential information provided to the President by the owner of a closed-source artificial intelligence model shall be exempt from disclosure under section 552(b)(3) of title 5, United States Code (commonly referred to as the "Freedom of Information Act"), unless the owner expressly consents to the disclosure." |
 | [32](pages/S6088_page_32.png) | The President may impose sanctions, on dealers in accounts | On "a foreign person identified as a fraudulent account network provider" who knowingly helps such an attack |
@@ -76,7 +79,7 @@ A "fraudulent account network provider" "means any foreign person that" gives a 
 
 ## On the House floor
 
-The House debated S. 6088 on December 21, 2026, before the vote ([Congressional Record](https://www.govinfo.gov/content/pkg/CREC-2026-12-21/pdf/CREC-2026-12-21.pdf), pages H8129 to H8132, [the text of the debate](bill/House_debate_December_21.txt)). Five members spoke of the copying of AI models:
+The House debated S. 6088 on December 21, 2026, before the vote ([Congressional Record](https://www.govinfo.gov/content/pkg/CREC-2026-12-21/pdf/CREC-2026-12-21.pdf), pages H8129 to H8134, [the text of the debate](bill/House_debate_December_21.txt)). Five members spoke of the copying of AI models:
 
 | Member | Words |
 | --- | --- |
@@ -86,7 +89,20 @@ The House debated S. 6088 on December 21, 2026, before the vote ([Congressional 
 | Bill Huizenga | "My second bill, the BLADE Act, originally called the Deterring American AI Model Theft Act, stops systematic extraction of model weights and architecture characteristics from proprietary, closed-source U.S. models" |
 | George Whitesides | "down on large-scale theft of American AI models" |
 
-In the 7,438 words of the debate nobody says "open source", "open-weight" or "open model". The same search finds "closed-source" once.
+In the debate, and in the two written statements printed with it (Zoe Lofgren and Sydney Kamlager-Dove), nobody says "open source", "open-weight" or "open model". The same search finds "closed-source" once. The file has 7,438 words, with the page heads and the last lines of the bill.
+
+Bill Huizenga said why copying belongs to the chips: Chinese AI companies "use this information to build their own models, circumventing compute restrictions". Brett Guthrie, chairman of the Committee on Energy and Commerce, said of the part on copying: "This legislation, particularly the BLADE Act, touches on House Energy and Commerce Committee jurisdiction, including matters related to consumer protection, fraud, AI safety, and interstate and foreign commerce. Unfortunately, the process to advance this legislation on a bicameral basis did not provide for the typically robust legislative process needed to fully vet the various downstream effects of the bill, but I thank the chairman and his staff for meeting with my staff at multiple points to work together."
+
+## The other bill, for open models
+
+Tom Cotton, the sponsor of S. 6088, introduced [S. 5896](https://www.cotton.senate.gov/wp-content/uploads/2026/12/12.10.26-Open-AI-Bill.pdf), the Open-Source AI Leadership Act, on December 10, 2026, with Mike Rounds: "To direct the Secretary of Commerce to support the adoption and use of open artificial intelligence models developed by United States persons, and for other purposes."
+
+| | S. 5896, open models | S. 6088, with the part on closed models |
+| --- | --- | --- |
+| Introduced | December 10, 2026 | December 20, 2026 |
+| Then | To the Senate's Commerce Committee, December 10 ([record](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5896.xml), opened on December 29, 2026) | Passed the Senate on December 20 and the House on December 21 |
+
+The House has a bill of the same name, [H.R. 10152](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10152.xml) by Gabe Evans, of August 27, 2026. The Committee on Energy and Commerce voted for it on September 16, 26 to 21. The record, opened on December 29, 2026, shows no vote of the House. Both bills die with this Congress on January 3, 2027 if nobody passes them.
 
 ## The bill by section
 
