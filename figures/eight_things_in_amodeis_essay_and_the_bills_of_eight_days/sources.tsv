@@ -1,0 +1,21 @@
+paper	address	file	day	sha256
+Table, the eight things	tables/eight_things.tsv		2026-12-29	9347caecf0d82a6e9f097716bbf81a0bd3bb871d0211ef695d355d49a33e6a32
+Table, before the essay	tables/before_the_essay.tsv		2026-12-29	e77d96f0faea1981dc4062ad5390f994aaf84ef0c8ec52dbf8310e964334bec6
+Table, the waiting period	tables/the_waiting_period.tsv		2026-12-29	a03c8ad0dc84ef4064e27b015b1ecca73d875f9301c2f59e7d5bceb75453bfe6
+Dario Amodei, We Must Pace the Frontier, Part 2	https://darioamodei.com/post/we-must-pace-the-frontier-part-2	essay_part2.html	2026-11-30	e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222
+The same, as text	https://darioamodei.com/post/we-must-pace-the-frontier-part-2	essay_part2.txt	2026-11-30	2425832d09b64c8194bca1dad149bbfc422ca345096237fbe1c903acc95ef766
+CBS News, 60 Minutes, extended interview, transcript out of the page	https://www.cbsnews.com/video/extended-interview-anthropic-ceo-dario-amodei/	cbs_transcript.txt	2026-12-13	4d00ef22f2527d94362e1217dff4af05adfe68b696a13fbcdca8d49ea61c2d9e
+Dario Amodei on X	https://x.com/DarioAmodei/status/2130409054237298715	amodei_x_dec8.txt	2026-12-08	f61c53b946358a232ba2fddebe0c801a9bdd0dc2040361cfc72310b6348c0041
+California, AB 1 as introduced	https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1	AB1.txt	2026-12-07	7f43d32294c10ca7a07c6065e76d252d5d55cc30571e5ef40bc14925f922de0b
+California, SB 27 as introduced	https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27	SB27.txt	2026-12-07	68e6e9017e4df63f0772db55de65bf3393a0ba403f94d09b24655fc4301d749b
+House of Representatives, text of the defense bill	https://docs.house.gov/billsthisweek/20261207/NDAA27_HR_xml.pdf	NDAA27_HR_xml.pdf	2026-12-08	a540dbf42388d6ed03cf9031f8af3168cb626ac1522b4209c9e2f1f9af2d22a6
+Lobbying reports for Anthropic that name the three acts	https://lda.gov/filings/public/filing/812e5787-90df-48ef-a801-500468d63047/print/	namings_three_acts.tsv	2026-10	2342733615ef882204774ecd8957659c6b50eef64d012ed9f7957fbca53743e6
+80,000 Hours, Nick Beckstead, printed text	https://80000hours.org/podcast/episodes/nick-beckstead-california-ai-regulation/	80k_beckstead.txt	2026-12-21	c0330befeedfa427a6bd56862ba0613a8484dc87c455b048c8271b009fb5069f
+California Government Operations Agency, report to the governor	https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf	govops_report_20261116.txt	2026-11-16	7ddaaa55989e924854e0228f795efb12c4fc5344d9047cb6413f574d3d5aa675
+Assemblymember Bauer-Kahan on AB 1	https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform	ca_ab1_release.html	2026-12-07	00fe2cb32146b0e76579ea3ec65750b0ab8be828171edfaa473c2fc2d16826fc
+Senator Becker on SB 27	https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure	ca_sb27_release.html	2026-12-07	9fdba1d5dd2375d148dd258163b0d7365bd1f7c99786909e2513798e5cc46735
+Survival and Flourishing Fund, picks of 2025	https://survivalandflourishing.fund/2025/recommendations	sff_2025.html	2025	040789e45f8acdca974b87d19b9263fd80da9e8becc6909a68aadcda2c4260e8
+Anthropic, first round	https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems	anthropic_20210528.txt	2021-05-28	716a60f40b182d152e6653d31fbac603ea94a724326f3bfcb9c348744f67e202
+S. 6088, Congress’s own record	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml	BILLSTATUS-119s6088.xml	2026-12-21	44f0e0720ed731e060c8575c436f5c4352b837257af060ac71ae9b1de899b383
+S. 6088 as both houses passed it	https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm	BILLS-119s6088enr.htm	2026-12-21	730f9237e04d41411303a73fc331c3a4c6adda027e11cc9444d0f2fc602e2232
+OpenAI on distillation, named, not saved here	https://openai.com/index/combatting-adversarial-distillation/			

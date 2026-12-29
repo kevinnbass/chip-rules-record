@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "filing": "essay_part2.html",
+ "filing_sha256": "e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222",
+ "page_block_chars": [
+  0,
+  105978
+ ],
+ "page_foot_as_found": null,
+ "context": "IbelievethateffectiveAIsafetylegislationshouldhaveatleast5centralelements",
+ "marks": [
+  "atleast5centralelements"
+ ],
+ "size": [
+  1940,
+  155
+ ]
+}
