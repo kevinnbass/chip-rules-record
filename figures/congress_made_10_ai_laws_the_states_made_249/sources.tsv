@@ -1,0 +1,36 @@
+source_id	what	address	file	sha256_of_the_saved_file
+S1	S. 146, its text	https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm	PLAW-119publ12.htm	ec3e9bf342bc39778cca8845ee9f2bd61e8130517a799ddc95618997e8f7f8da
+S2	S. 146, its official status file	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s146.xml	s146.xml	507f707f72296d4b2e9a7389bc5763114bba6cc3e9c7011787f4b5325e022ef6
+S3	H.R. 1, its text	https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm	PLAW-119publ21.htm	84000b07c382db50ead04ce65b70983e2dcd699a931d80cd3d2edac584e9004d
+S4	H.R. 1, its official status file	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1.xml	hr1.xml	95644d3867530f8d99b4134948e7c47e1b3e5c50882e9cb73f30778628b81fda
+S5	S. 1582, its text	https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm	PLAW-119publ27.htm	ebe440e8fec4c1159b5ef0162708f63f5999b5be8f27914836c9116af944192a
+S6	S. 1582, its official status file	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1582.xml	s1582.xml	43ac5572487c0604f84292116caad45ade9e9f97153de0b77e94987eb4566559
+S7	S. 1071, its text	https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm	PLAW-119publ60.htm	5656a3db271313ad9c040afe148e750feb7811fa68190026be3193c23d5273ed
+S8	S. 1071, its official status file	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1071.xml	s1071.xml	27910b80a41092e59cadbe6b857528a116c7a576d67d53b67798f491077ea762
+S9	H.R. 7148, its text	https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm	PLAW-119publ75.htm	19a5a1381da28fc6f7b69f60f69ab42ffeebdf333964225f53fcd667e89d36a1
+S10	H.R. 7148, its official status file	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7148.xml	hr7148.xml	2f06663c2fd9e34cf5933696f04848efa4f84a4859ff2bb412ef3ceb17958ab1
+S11	S. 2, its text	https://www.govinfo.gov/content/pkg/PLAW-119publ98/html/PLAW-119publ98.htm	PLAW-119publ98.htm	732dfc91a7aa4269d00508789592bdb50993b3ee2c932b0cf0150699e6f828e8
+S12	S. 2, its official status file	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2.xml	s2.xml	b0f86e0fdea5f2734750ef27f4cc1b5459ee71a68189214abd5c9c279cb988e4
+S13	H.R. 2347, its text	https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm	hr2347.htm	ace324f18624568bd8c58de3c79194166ac48e07961423a2d7b843068b70c5bd
+S14	H.R. 2347, its official status file	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2347.xml	hr2347.xml	1e3994c6a69124ed92304f65ee3b855d2d4342ba726e336a7ba4b653f87a1c96
+S15	H.R. 1520, its text	https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm	hr1520.htm	6ac91e14ac7462e3014acc06351f761a4f3604a18dd21a2f04e3c7359366329a
+S16	H.R. 1520, its official status file	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1520.xml	hr1520.xml	87876f098e615af28906c6c1137c6e80715184fccaf4fd12f965bcc8dad43bac
+S17	H.R. 11270, its text	https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/html/BILLS-119hr11270enr.htm	hr11270.htm	8e393854e428adee8733186137c4ab074dde2a6a1a95fde1caa4c9513d856995
+S18	H.R. 11270, its official status file	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11270.xml	hr11270.xml	968ff68597994362535c39a667de84827f6ee76ada4f17865b3540681770f012
+S19	H.R. 9237, its text	https://www.govinfo.gov/content/pkg/BILLS-119hr9237enr/html/BILLS-119hr9237enr.htm	hr9237.htm	7db3ea04b9d2c7fabecf720b41555f61803a6b05d8647e9d20b982db707ba597
+S20	H.R. 9237, its official status file	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9237.xml	hr9237.xml	69058fe5d72b27ca30caf5659188a841e1ac2bcc7dc21bdc6286e1893e26d943
+S21	S. 6088, its text	https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm	s6088.htm	730f9237e04d41411303a73fc331c3a4c6adda027e11cc9444d0f2fc602e2232
+S22	S. 6088, its official status file	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml	s6088.xml	44f0e0720ed731e060c8575c436f5c4352b837257af060ac71ae9b1de899b383
+S23	The White House, Dec. 28, 2026: H.R. 9237 signed	https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-8481-and-h-r-9237-signed-into-law/	2026_12_congressional-bills-h-r-8481-and-h-r-9237-signed-into-law.html	73052cc57e9a51928134c8c9aeeff28676984eaafc182baab29633f6a5a5a75b
+S24	Senate vote 363, July 1, 2025	https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00363.xml	s363.xml	4f98f73dba5e847c61e50117c0dcd3c77d665164ffc8a86f4424197e38df5d9c
+S25	H.R. 1 as the House passed it, section 43201(c)	https://www.govinfo.gov/content/pkg/BILLS-119hr1eh/html/BILLS-119hr1eh.htm	hr1eh.htm	8c31f1ae49c9738d9bdf2086e25d48cf2330b85a65ac9b85f624486837a2ca91
+S26	California SB 53, the law	https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB53	ca-20252026-SB53.txt	458aaf1b155ed0dd37914062e3b101fccbf5e1e5408e32b2921bfd31e8354e85
+S27	New York S8828, the law	http://assembly.state.ny.us/leg/?sh=printbill&bn=S8828&term=2025&Text=Y	ny-20252026-S8828.txt	d848f1123a5ca91a05c0719606d1fc809fb2ae617a9d1b1641226ac223e91fee
+S28	Illinois SB 315, the law	https://www.ilga.gov/ftp/legislation/104/SB/10400SB0315enr.htm	il-20252026-SB315.txt	c01278f5265047c65f4e0aef3811ea734b0434ab8f2614238c8418fa9a169689
+S29	Washington HB 2225, the law	http://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/House%20Passed%20Legislature/2225-S.PL.htm	wa-20252026-HB2225.txt	c76353ec7b5598a7989300fc5fea8755c178b982a0a31dbbd2af5ceac62a2700
+S30	Oregon HB 2748, the law	https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB2748/Enrolled	or-2025-HB2748.txt	25ec8aa87d22d04e2eff1a0d37a2aaa26d54fc4f7aa5c04dcd55c057fae83f03
+S31	North Dakota HB 1429, the law	https://ndlegis.gov/assembly/69-2025/regular/documents/25-0908-04000.pdf	nd_hb1429.pdf	900d1e17f6ec1bb37a0716581e41213878039054d5540a32365a0b210f21a7a8
+S32	Dario Amodei on X, December 6, 2026, Central time	https://x.com/DarioAmodei/status/2129813875638100084	amodei_20261207.json	2de44e16d0e36a6298a26791a7f7b5bc40250a51181bec1dd3ccbf1b9cad608f
+S33	Frontier Ledger, the list of state bills on AI, edition of Dec. 25, 2026	https://github.com/kevinnbass/frontier-ledger/blob/ed85d2edca2e6c0870fa26dec70ee72ad8dc550d/docs/data/frontier-ledger.sqlite	-	-
+S34	govinfo.gov, its index of bill texts of 2025, read on Dec. 28, 2026	https://www.govinfo.gov/sitemap/BILLS_2025_sitemap.xml	BILLS_2025_sitemap.xml	e6ce54d644cd46d8ba949e06ae7ea0b11a94cabce8009a6081c30e345df0bbb3
+S35	govinfo.gov, its index of bill texts of 2026, read on Dec. 28, 2026	https://www.govinfo.gov/sitemap/BILLS_2026_sitemap.xml	BILLS_2026_sitemap.xml	37f9c62bb0d4a4f4d3af9d43f7e27bc567d90858dd262a88f6589bd337de4342

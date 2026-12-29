@@ -1,0 +1,56 @@
+state_and_bill	became_law	opened	times_it_says_artificial_intelligence	address	sha256
+al-2026-HB238	2026-04-09	yes	1	https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/HB238-enr.pdf	8bd4d2d36becad8b05141f43a00813cbbdab80953e546bb7f973d5dce35db9d2
+ak-20252026-HB53	2025-06-12	yes	1	https://www.akleg.gov/basis/Bill/Text/34?Hsid=HB0053Z	21737c0b59ac97c291ecbcf58b94deb95bb469134d60e34c49116cea7f1443f6
+az-2025-HB2678	2025-05-12	yes	1	https://www.azleg.gov/legtext/57leg/1R/laws/0174.htm	97d2873d7dcbb9a2aea1cf4b5cd7408f293fec95130fa862cdc7bd3a0317377e
+ar-2025-HB1958	2025-04-17	no: refused, or no text in the file	0	https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2F&file=848.pdf&ddBienniumSession=2025%2F2025R	
+co-2026-HB1139	2026-06-02	no: refused, or no text in the file	0	https://leg.colorado.gov/bill_files/117025/download	
+ct-2026-SB417	2026-06-02	yes	9	https://www.cga.ct.gov/2026/ACT/SA/PDF/2026SA-00023-R00SB-00417-SA.PDF	2745496eb0357f09586267d24fadc280911656f53396996690bbd1282321108e
+de-20252026-HB16	2025-05-13	yes	2	https://legis.delaware.gov/json/BillDetail/GenerateHtmlDocument?legislationId=141828&legislationTypeId=1&docTypeId=2&legislationName=HB16	ae5afc597c919f19b6a1734d157fb3c1acdbd7422ff5cc3869459b2571bb9c17
+fl-2025-HB907	2025-06-25	yes	1	https://flsenate.gov/Session/Bill/2025/907/BillText/er/PDF	5fd5af2fcd1cd84155ba4864465bbc0028bb9b166c8d021e7182ddeee54206cc
+ga-20252026-SB179	2026-05-12	yes	1	https://www.legis.ga.gov/api/legislation/document/20252026/247229	0613412b58449e97e5683377c01fa9a88c5f5f0997e8548d7cf64518e42ff38c
+hi-2026-HB2137	2026-07-14	no: refused, or no text in the file	0	https://www.capitol.hawaii.gov/sessions/session2026/bills/HB2137_CD1_.HTM	
+id-2026-S1297	2026-03-31	yes	3	https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/legislation/S1297E1.pdf	68dcabfa391dbe078fa79e86476e88405a992541b0bb1cfca5f746196fa6f4b6
+il-20252026-SB1507	2025-08-15	no: refused, or no text in the file	0	https://www.ilga.gov/ftp/legislation/104/SB/10400SB1507enr.htm	
+in-2025-HB1601	2025-05-01	no: refused, or no text in the file	0	https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1601/HB1601.04.ENRS.pdf	
+ia-20252026-SF2417	2026-05-02	yes	5	https://www.legis.iowa.gov/docs/publications/LGE/91/Attachments/SF2417_GovLetter.pdf	d9f4cf320b5a91e9a3fee4f4da77c6c971624ffd87e3b6cbf66dd04bffa333db
+ks-20252026-HB2479	2026-04-09	yes	2	https://www.kslegislature.gov/b2025_26/documents/view-leg/?apn=b2025_26/year2/ready_for_publication/hb_2479/hb2479_enrolled.pdf	d9516c8694acec6d9ab93f4d5dd353df3cf6f48b2cc2f871f8d6e6dbc5ec2275
+ky-2025-SB4	2025-03-24	yes	70	https://apps.legislature.ky.gov/law/acts/25RS/documents/0066.pdf	a64de7d412b58033e2927a554bb849588873d66d6ceafbbe816f3ea4b3eb7c97
+la-2026-SB42	2026-06-09	yes	3	https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1481251	56e184c435b771a740b5ef215c4f60f719086df8db1f668dbd22b754c5103c3e
+me-20252026-LD109	2026-01-11	yes	3	http://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0074&item=6&snum=132	bb301413f535bed224dcae96e4ce290a61d4b68ff58e997fe1618d53bc8e48d6
+md-2025-SB294	2025-05-20	yes	4	http://mgaleg.maryland.gov/2025RS/Chapters_noln/CH_628_sb0294e.pdf	c09f3836f8edbc2889d7929f1cdd9e70ccfd72101543f8b46227f51eacb417d7
+mn-20252026-HF3699	2026-04-29	yes	1	https://www.revisor.mn.gov/bills/94/2026/0/HF/3699/versions/1/	d7377b6f9554d37c10d41831859235e30abe6e413394a442d531b3d736520402
+ms-2026-HB1723	2026-03-09	yes	3	http://billstatus.ls.state.ms.us/documents/2026/html/HB/1700-1799/HB1723SG.htm	b4407fd48c8d23c99f8ddfbdf5b28f89493e7c7bdff016ca298d793d533bc67b
+mo-2025-HB2	2025-06-30	yes	1	https://documents.house.mo.gov/billtracking/bills251/hlrbillspdf/0002H.06T.pdf	9984c90f742c33d06374eec97f41138f0a71212a0b14cbc0e2a8bb8801c14b0f
+mt-2025-HB514	2025-05-13	yes	1	https://api.legmt.gov/docs/v1/documents/getContent?documentId=325073	4acb156d0f7689456c0bbf4094e95dc79b127b3e9290f5c26f5256bffac58bef
+ne-20252026-LB383	2025-05-20	yes	1	https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB383.pdf	530583a45ed349bd93880540eb108212ce059d7d80e4367a3d6c6f0dbcba2512
+nv-2025-AB406	2025-06-05	yes	36	https://www.leg.state.nv.us/Session/83rd2025/Bills/AB/AB406_EN.pdf	aa0733fa4dce8932ffd861170c2863d72e2cb23ddc05affe67312a1f0249e0d4
+nj-20262027-A3497	2026-07-20	yes	1	https://pub.njleg.state.nj.us/Bills/2026/PL26/43_.HTM	0ea355c881a6dbed73a481062893b581ef8e49fe359ce63d062e4ea14c5f7474
+nm-2025-HB178	2025-04-08	yes	2	http://www.nmlegis.gov/Sessions/25%20Regular/final/HB0178.PDF	26b3db728863218bbc5e101461d6a8a6569a88bfe0a58d48b1eb8827b145f190
+ny-20252026-S8828	2026-03-27	yes	14	http://assembly.state.ny.us/leg/?sh=printbill&bn=S8828&term=2025&Text=Y	129410573fe1380f9953a91ad73c8da1bcaaace343c201e3c060c9871372bb43
+nc-20252026-HB125	2025-08-06	yes	1	https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H125v5.pdf	b2d4b1c85ff767f5cbb5640e2ad440e3f6a8a04c311754f26f7189021221051f
+nd-20252026-HB1448	2025-05-01	yes	1	https://ndlegis.gov/assembly/69-2025/regular/documents/25-0883-05000.pdf	2232130ff101c2716c2949af1ff23e2dc1a9651ea317971b2ecedb8c7db2ca71
+oh-20252026-HB96	2025-06-30	yes	13	https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/07_EN/html/	5f6f71fef5e4389a0c010bd4015453f25e65512677a8a4c6cb616717e249bdbe
+ok-2026-HB1364	2025-05-05	yes	5	https://www.oklegislature.gov/cf_pdf/2025-26%20COMMITTEE%20AMENDMENTS/House/HB1364%20POLPCS1%20TONI%20HASENBECK-GRS.PDF	844c652ae8eab9b6b60c5384c5753de6f0393c952866f964d0431db12be04fbf
+or-2026-SB1546	2026-03-31	yes	32	https://olis.oregonlegislature.gov/liz/2026R1/Downloads/MeasureDocument/SB1546/Enrolled	6f0ab5471f764ac7ce530d99178f9ec7d19f1653789d2650a0aa44a784d967ac
+pa-20252026-SB806	2026-10-22	no: refused, or no text in the file	0	https://www.palegis.us/legislation/bills/text/HTM/2025/0/SB0806/PN1808	
+ri-2025-HB5985	2025-06-24	yes	1	http://webserver.rilegislature.gov/BillText/BillText25/HouseText25/H5985A.pdf	9a3c3edc86e75e70b5a8965a52eea30f7a2a5c13f96e173e07fdbc1c4a65df53
+sd-2025-SB164	2025-03-31	no: refused, or no text in the file	0	https://mylrc.sdlegislature.gov/api/Documents/284327.pdf	
+tn-20252026-SB1700	2026-05-22	no: refused, or no text in the file	0	https://publications.tnsosfiles.com/acts/114/pub/pc1082.pdf	
+vt-20252026-S23	2026-03-05	yes	1	http://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT075/ACT075%20As%20Enacted.pdf	0844868f80c0caee82f66208feef211e7f6289f196fb244a334b05b9f53fea58
+va-2026-HB171	2026-04-02	yes	1	https://lis.blob.core.windows.net/files/1215533.HTML	5add8e0c937c3cbbd9d0fc9ae83089448d18f9b9aa3fe8842a268c26a0de54cb
+wa-20252026-HB2225	2026-03-24	yes	5	http://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/House%20Passed%20Legislature/2225-S.PL.htm	7b5b16c5afaaedac7b14913aa6ef8f25ad1e211870c07669c87c55d1734b09c7
+wv-2025-HB2014	2025-04-30	yes	1	https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb2014%20sub1%20enr.htm&yr=2025&sesstype=RS&i=2014	9daeb78fc26b61bb46f52f34b3e4c56af49af9fca7f317b04d49c6e668de705e
+wi-20252026-AB456	2025-12-09	yes	1	https://docs.legis.wisconsin.gov/document/acts/2025/69	73487afc939e9129545c238754ac93547fb69a6fd966097213f132ad1848f567
+wy-2026-HB102	2026-03-07	yes	29	https://wyoleg.gov/2026/Enroll/HB0102.pdf	b3edef51fc46ff069dce33a85b58375f0c261b2a50b125b6d9bc766ef77c3728
+mt-2025-HB178	2025-05-05	yes	17	https://api.legmt.gov/docs/v1/documents/getContent?documentId=327497	1c4c324e23aa722988f201db09893d1b2c28d8063f2803d605131bf922a3eb70
+tn-20252026-HB1409	2025-05-21	no: refused, or no text in the file	0	https://publications.tnsosfiles.com/acts/114/pub/pc0530.pdf	
+tn-20252026-SB1580	2026-04-01	no: refused, or no text in the file	0	https://publications.tnsosfiles.com/acts/114/pub/pc0647.pdf	
+ms-2026-SB2294	2026-04-08	yes	3	http://billstatus.ls.state.ms.us/documents/2026/html/SB/2200-2299/SB2294SG.htm	14c866d4ccf926cc0c561c239a36422dd136dec5af0504eaef22dbfb884db413
+il-20252026-SB2909	2026-07-10	no: refused, or no text in the file	0	https://www.ilga.gov/ftp/legislation/104/SB/10400SB2909enr.htm	
+co-2025-HB1153	2025-05-30	yes	1	https://leg.colorado.gov/sites/default/files/2025a_1153_signed.pdf	bd5d9b62216c665ce81cf7574ad8236cdf3c379c0812a3ae2eba7106fc7befd0
+la-2026-HB119	2026-06-09	yes	13	https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1481219	975fabb2340a512cc44ae4cc170d4662f9866e820489db936a23229596fa94af
+md-2026-SB720	2026-05-26	yes	49	http://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_634_sb0720e.pdf	5f481769f7f52a3019b94350818d5b0650c484995c5ac4f4d9baa0c0b9ba745c
+ri-2026-SB2195	2026-06-22	yes	12	http://webserver.rilegislature.gov/BillText/BillText26/SenateText26/S2195Aaa.pdf	ad8b78b03073bf0c758bc706d52e1aa525b5e1f48b0ea694d2485c37a3861646
+tn-20252026-SB2690	2026-05-22	no: refused, or no text in the file	0	https://publications.tnsosfiles.com/acts/114/pub/pc1142.pdf	
+ar-2025-HB1071	2025-02-25	no: refused, or no text in the file	0	https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2F&file=159.pdf&ddBienniumSession=2025%2F2025R	
+la-2026-HB639	2026-05-29	yes	4	https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1480334	b552bba603baf2b6c251babaa65933550f44ca3f0ce5237934226f821cfb7162

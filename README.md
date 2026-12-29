@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### Congress made 10 AI laws. The states made 249.
+
+![A card under the title: Congress made 10 AI laws. The states made 249. One square is one law. Left, one short row of 10 red squares: Congress: 10. Right, a wall of 249 green squares, 17 rows high: The states: 249. At the foot: Laws of 2025 and 2026 that say "artificial intelligence", as of December 28, 2026. Puerto Rico is in. S. 6088, the chip export bill, was not yet law that day.](figures/congress_made_10_ai_laws_the_states_made_249/CARD.png)
+
+Every law of 2025 and 2026 whose final text says "artificial intelligence", by one rule for both sides: ten of Congress, at least 249 of the states and Puerto Rico, as of December 28, 2026. With all 167 federal laws read, the ten bills that had passed Congress and weren't law yet, S. 6088 among them, and the count by state.
+
+Folder: [figures/congress_made_10_ai_laws_the_states_made_249/](figures/congress_made_10_ai_laws_the_states_made_249/) · [LIMITS](figures/congress_made_10_ai_laws_the_states_made_249/LIMITS.md)
+
 ### None of 11 U.S. soldiers' deaths traced to smuggled American AI chips
 
 ![Per-device memory bandwidth in GB/s. Only the B200 SXM of these examples clears the 6,500 line by memory bandwidth alone.](figures/would_the_chip_bill_save_american_lives/figure/bandwidth.png)
