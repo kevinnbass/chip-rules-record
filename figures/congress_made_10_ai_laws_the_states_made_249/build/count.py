@@ -1,10 +1,12 @@
 """Counts the tables again and holds the page and the card against them.  python3 -IB build/count.py --check"""
-import re, sys
+import re, sys, hashlib
+from datetime import date
+from PIL import Image, ImageChops
 from collections import Counter
 from pathlib import Path
 O = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(O / 'build'))
-import draw_card
+import draw_card, derive
 F = []
 
 
@@ -36,7 +38,8 @@ for r in fed:
     ok((int(r['characters']) >= 150000) == (r['giant_act'] == 'yes'), 'giant: ' + r['bill'])
     ok(f"| [{r['name']}]({r['paper']}) | {r['bill']} | {r['became_law']} | {r[SAYS]} | {r['giant_act']} |" in T, 'not on the page: ' + r['bill'])
 for r in fed + st:
-    ok(int(r[SAYS]) >= 1 and '2025-01-03' <= r['became_law'] <= '2026-12-28' or r in st and r['became_law'] >= '2025-01-01', 'words or day: ' + r['bill'])
+    lo,hi = ('2025-01-01','2026-12-25') if r in st else ('2025-01-03','2026-12-28')
+    ok(int(r[SAYS]) >= 1 and lo <= date.fromisoformat(r['became_law']).isoformat() <= hi, 'words or day: ' + r['bill'])
 # the states
 keys = [(r['state'], r['bill'], r['became_law'][:4]) for r in st]
 ok(len(set(keys)) == ns, 'a state law twice')
@@ -59,7 +62,7 @@ ok(f'If all ten become law, Congress has {nf + len(wait)}.' in T, 'the sum with 
 for r in wait:
     ok(f"| [{r['bill']}]({r['paper']}) | {r['sent_to_the_president']} |" in T, 'not on the page: ' + r['bill'])
 o = [r for r in sam if r['opened'] == 'yes']
-ok(all(int(r[SAYS]) > 0 for r in o) and f'{len(sam)} laws were drawn by lot and asked for at the states: {len(o)} opened, and all {len(o)} say' in T, 'the sample')
+ok(all(int(r[SAYS]) > 0 for r in o) and f'{len(sam)} laws sampled for a second check at the states, {len(o)} opened, and all {len(o)} say' in T, 'the sample')
 other = rows('tables/every_other_enrolled_text_read.tsv')
 bare = lambda b: re.sub(r'\W', '', b).upper()
 ok(len(other) == len({r['bill'] for r in other}) == 223 and {bare(r['bill']): r[SAYS] for r in other if r[SAYS] != '0'} == {bare(r['bill']): r[SAYS] for r in wait}, 'the waiting bills are not those among all enrolled texts that say the words')
@@ -67,14 +70,69 @@ ok(f'{len(other) - 1 + len(alll)} texts of this Congress' in T and f'We read the
 ok(not {bare(r['bill']) for r in other} & {bare(r['bill']) for r in alll}, 'a law among the other texts')
 # page, card, addresses
 ok(T.startswith(f'# {title}\n\n![{ALT.strip()}](CARD.png)'), 'the title or the words under the picture')
-ok(draw_card.numbers() == (nf, ns) and ' '.join(draw_card.HEAD).format(nf, ns) == title and ALT.startswith('A card under the title: ' + title), 'the title of the card')
-ok(ALT.strip().endswith('At the foot: ' + plain(draw_card.FOOT)), 'the foot of the card')
+ok(draw_card.numbers() == (nf, ns) and ' '.join(draw_card.HEAD).format(nf, ns) == title and ALT.startswith(title), 'the title of the card')
+for path,body in derive.files():
+    ok(path.read_text()==body, 'recomputed '+path.name+' differs from the saved table')
+cells,monthly,mentions,quotes,votes,reopened,scope=map(derive.rows,
+    ['map','monthly','mentions','passages','votes','reopened','scope'])
+ok(len(cells)==len({r['code'] for r in cells})==len({r['state'] for r in cells})==51,'missing or duplicate place')
+ok(all(c[r['state']]==int(r['laws']) for r in cells) and sum(int(r['laws']) for r in cells)==ns,'state labels and sum')
+ok(len(monthly)==24 and [sum(int(r[k]) for r in monthly) for k in ('states','congress')]==[ns,nf],'monthly totals')
+for key,group in [('states',st),('congress',fed)]:
+    for row in monthly:
+        ok(int(row[key])==sum(r['became_law'].startswith(row['month']) for r in group),key+' '+row['month'])
+for r in fed:
+    ok(any(x['bill']==r['bill'] and x['mentions']==r[SAYS] and x['giant']==r['giant_act'] for x in mentions),'mentions '+r['bill'])
+total=sum(int(r[SAYS]) for r in fed)
+ok(len(mentions)==nf and str(total)+' mentions' in T and str(total)+' federal mentions' in ALT,'federal mentions')
+ok(scope[0]['giant_threshold']=='150,000' and scope[0]['pending'] in ALT and 'was not yet law' in ALT,'limits and threshold')
+ref={r['source_id']:r for r in src}
+hashes={r['source_id']:r['sha256'] for r in reopened}
+for r in reopened:
+    sid=r['source_id']
+    if sid not in ('S23','S29','S30'):
+        ok(hashes[sid]==ref[sid]['sha256_of_the_saved_file'],'paper '+sid)
+headline,detail=draw_card.panel_three(mentions,scope[0]['side'])
+ok(headline in T and headline in ALT and nf-small(fed)==sum(r['giant']=='yes' for r in mentions),'giant bills')
+defense=next(r for r in fed if 'National Defense Authorization' in r['name'])
+ok(detail==f'{defense[SAYS]} of {total} mentions are in the defense act'
+   and f'{defense[SAYS]} of {total} federal mentions' in ALT,'defense share')
+for row,cutoff in zip(scope,('2026-12-28','2026-12-25')):
+    ok(row['cutoff']==cutoff and draw_card.day(cutoff) in LI and draw_card.day(cutoff) in ALT,'cutoff '+row['side'])
+ok([r['source_id'] for r in quotes]==['S26','S29','S30','S31'],'state passage order')
+ca=quotes[0]
+signed=draw_card.day(ca['became_law']).replace('Sep.', 'Sept.')
+ok(f"California SB 53, signed {signed}" in ALT and signed in T
+   and ca['S33_signing_event'].startswith(ca['became_law']+' BILL: The governor signs SB 53 ('),'SB 53 date')
+ok(ca['first'] in T and ca['first'] in ALT and ca['highlight'] in T
+   and ca['first'].split('shall ')[1].split(' on its')[0]==ca['highlight'],'SB 53 requirement')
+ok('($'+ca['max_civil_penalty_usd']+') per violation.' in ca['second']
+   and draw_card.penalty(ca) in T and draw_card.penalty(ca) in ALT,'SB 53 penalty')
+ok('What the states wrote' in ALT and 'What the states wrote' in T,'panel four')
+for r in quotes:
+    sid=r['source_id']
+    ok(any(row['state']==r['state'] and row['bill']==r['bill'] and row['became_law']==r['became_law']
+           and row['text']==ref[sid]['address'] and
+           ((sid=='S26' and hashes[sid]==ref[sid]['sha256_of_the_saved_file'] and hashes[sid] in T
+             and row['sha256_of_the_saved_text'] in T)
+            or (sid!='S26' and row['sha256_of_the_saved_text']==hashes[sid])) for row in st),'citation '+sid)
+h,v=votes
+ok(h['years']+'-year' in h['passage'] and v['yeas']+' to '+v['nays'] in T and all(date.fromisoformat(r['day']).strftime('%B %-d, %Y') in T for r in votes),'House and Senate')
 AD = {r['address'] for r in src} | {r['paper'] for r in fed + wait}
 for a in re.findall(r'\]\(([^)\s]+(?:\([^)]*\))?[^)\s]*)\)', T + LI):
     ok(a in AD if a.startswith('http') else (O / a).exists(), 'address or file: ' + a)
 for r in src:
     ok(re.fullmatch('[0-9a-f]{64}|-', r['sha256_of_the_saved_file']), 'hash of ' + r['source_id'])
-n = draw_card.difference(draw_card.draw())
+for entry in (O/'MANIFEST.sha256').read_text().splitlines():
+    expected,name=entry.split('  ',1)
+    ok(hashlib.sha256((O/name).read_bytes()).hexdigest()==expected,'manifest '+name)
+im=draw_card.draw()
+ok(im.size[0]==3000 and 3000<=im.size[1]<=3750,'shape')
+for width in (390,1000):
+    with Image.open(O/f'preview{width}.png') as preview:
+        expect=im.resize((width,round(im.height*width/im.width)),Image.Resampling.LANCZOS)
+        ok(expect.size==preview.size and not ImageChops.difference(expect,preview).getbbox(),f'preview {width}')
+n = draw_card.difference(im)
 ok(n == 0, f'the card: {n} pixels differ')
 print(nf, 'federal laws,', ns, 'state laws,', len(alll), 'federal laws read,', len(src), 'sources,', n, 'pixels differ')
 for x in F[:30]:
