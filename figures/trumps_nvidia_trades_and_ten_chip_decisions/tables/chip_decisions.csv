@@ -1,0 +1,18 @@
+day,list,decision,basis_for_day,source_url
+2025-04-09,main,The government told Nvidia that exports of its H20 chips to China need a license,day of the notice in Nvidia’s report,https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/nvda-20250409.htm
+2025-05-13,main,Commerce announced the end of the AI Diffusion Rule on chip exports,press release,https://www.bis.gov/press-release/department-commerce-announces-rescission-biden-era-artificial-intelligence-diffusion-rule-strengthens
+2025-07-14,main,Nvidia said the government had assured it that H20 licenses would be granted,day of Nvidia’s post,https://blogs.nvidia.com/blog/nvidia-ceo-promotes-ai-in-dc-and-china/
+2025-08-11,main,Trump described a deal to take 15% of H20 sales to China,news conference,https://www.govinfo.gov/content/pkg/DCPD-202500841/html/DCPD-202500841.htm
+2025-11-19,main,Commerce announced that it had authorized chip sales to G42 of the United Arab Emirates and Humain of Saudi Arabia,day of the statement,https://www.commerce.gov/news/press-releases/2025/11/statement-uae-and-saudi-chip-exports
+2025-12-08,main,Trump wrote that Nvidia may ship H200 chips to approved customers in China,day of the post,https://truthsocial.com/api/v1/statuses/115686072737425841
+2026-01-13,main,Commerce issued the rule on case-by-case review of H200 exports to China,day filed; in force Jan. 15,https://www.federalregister.gov/documents/full_text/text/2026/01/15/2026-00789.txt
+2026-01-14,main,Trump signed a 25% tariff on some advanced chips,day signed,https://www.federalregister.gov/documents/full_text/text/2026/01/20/2026-01052.txt
+2026-04-07,main,Commerce gave chip designers more time to apply for approved status,day filed and in force,https://www.federalregister.gov/documents/full_text/text/2026/04/09/2026-06851.txt
+2026-07-10,main,Commerce let approved buyers in the United Arab Emirates have AI chips without a license,day filed and in force,https://www.federalregister.gov/documents/full_text/text/2026/07/14/2026-14132.txt
+2025-03-25,wider,Entity List: names added over AI chips and supercomputers,day in force,https://www.federalregister.gov/d/2025-05427
+2025-08-29,wider,Commerce ended special permits for chip plants of Samsung and SK hynix in China,day filed,https://www.federalregister.gov/documents/full_text/text/2025/09/02/2025-16735.txt
+2025-09-12,wider,"Entity List: names added, some over AI chips",day in force,https://www.federalregister.gov/d/2025-17893
+2025-09-29,wider,Commerce extended export limits to firms half owned by listed ones,day filed and in force,https://www.federalregister.gov/documents/full_text/text/2025/09/30/2025-19001.txt
+2025-11-10,wider,Commerce suspended that rule for a year,day in force,https://www.federalregister.gov/documents/full_text/text/2025/11/12/2025-19846.txt
+2025-12-23,wider,The trade office acted on Chinese chips after an inquiry,day in force,https://www.federalregister.gov/documents/full_text/text/2025/12/29/2025-23912.txt
+2026-05-31,wider,Commerce guidance on which chip license rules it enforces,date of the guidance,https://www.bis.gov/media/documents/bis-guidance-may-31-2026.pdf

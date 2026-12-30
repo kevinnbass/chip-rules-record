@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### Trump's accounts traded Nvidia within a week of 9 of 10 chip decisions, and of 92% of all weekdays
+
+![Trump's accounts traded Nvidia about as often around any weekday as around chip decisions. Four pairs of bars, the ten chip decisions of the Trump administration in red and all 429 weekdays from January 27, 2025 to September 17, 2026 in gray. Any Nvidia trade within 7 days: 90% (9 of 10) against 92% (394 of 429). Within 3 days: 70% (7 of 10) against 66% (284 of 429). In the week before: 60% (6 of 10) against 68% (293 of 429). A trade over $500,000 within 7 days: 60% (6 of 10) against 52% (222 of 429). Source: Trump's reports at the U.S. Office of Government Ethics, trades through September 24, 2026.](figures/trumps_nvidia_trades_and_ten_chip_decisions/CARD.png)
+
+Trump's reports to the ethics office list 106 Nvidia trades on 95 days since January 2025. Nine of ten chip decisions had one within a week, and so did 92% of all 429 weekdays. Every trade, every decision and every weekday stands in the table. What speaks against a big reading: ten dates can't rule out a single tip, trades over $500,000 lie near six of the ten decisions against about half of the weekdays, the list of ten is our own choice, the forms give ranges and name nobody who picked the trades.
+
+Folder: [figures/trumps_nvidia_trades_and_ten_chip_decisions/](figures/trumps_nvidia_trades_and_ten_chip_decisions/) · [LIMITS](figures/trumps_nvidia_trades_and_ten_chip_decisions/LIMITS.md)
+
 ### Trump: the chip bill hurts farmers. The House debate hadn't mentioned them
 
 ![Title: Trump: the chip bill hurts farmers. The House debate hadn't mentioned them. Under it: words in the printed House debate of December 21, 2026, six days before he wrote it; the bill passed 331 to 0. Panel 1, bars: China 72, Nvidia 18, smuggling 17, the military 11, scandal 7, weapons 6, cancer 1, Grand Theft Auto 1, Athens and Sparta 1, rural 0, farmers 0, soybeans 0. Panel 2, why soybeans: they were in a deal with an export rule. The deal with China, White House, November 1, 2025: China buys at least 25 million tons of American soybeans a year, 2026 to 2028; America puts an export rule on hold for a year; that rule isn't part of the chip bill. Foot: the same House passed a farm bill 376 to 43 on December 11; China bought more than 700,000 tons of American soybeans after the vote on the chip bill, traders said on December 29; China also threatened countermeasures and named no farm goods; this counts words in one debate; 101 members didn't vote.](figures/the_house_debate_on_the_chip_bill_and_the_word_farmer/CARD.png)

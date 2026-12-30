@@ -1,0 +1,1138 @@
+row_kind,day,what,amount_as_filed,nvidia_trade_within_7_days,nvidia_trade_within_3_days,purchases_all_assets,sales_all_assets,list,report_page,source_url
+decision,2025-04-09,The government told Nvidia that exports of its H20 chips to China need a license,,True,True,,,main,,https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/nvda-20250409.htm
+decision,2025-05-13,Commerce announced the end of the AI Diffusion Rule on chip exports,,True,True,,,main,,https://www.bis.gov/press-release/department-commerce-announces-rescission-biden-era-artificial-intelligence-diffusion-rule-strengthens
+decision,2025-07-14,Nvidia said the government had assured it that H20 licenses would be granted,,True,True,,,main,,https://blogs.nvidia.com/blog/nvidia-ceo-promotes-ai-in-dc-and-china/
+decision,2025-08-11,Trump described a deal to take 15% of H20 sales to China,,True,True,,,main,,https://www.govinfo.gov/content/pkg/DCPD-202500841/html/DCPD-202500841.htm
+decision,2025-11-19,Commerce announced that it had authorized chip sales to G42 of the United Arab Emirates and Humain of Saudi Arabia,,True,True,,,main,,https://www.commerce.gov/news/press-releases/2025/11/statement-uae-and-saudi-chip-exports
+decision,2025-12-08,Trump wrote that Nvidia may ship H200 chips to approved customers in China,,True,True,,,main,,https://truthsocial.com/api/v1/statuses/115686072737425841
+decision,2026-01-13,Commerce issued the rule on case-by-case review of H200 exports to China,,True,False,,,main,,https://www.federalregister.gov/documents/full_text/text/2026/01/15/2026-00789.txt
+decision,2026-01-14,Trump signed a 25% tariff on some advanced chips,,False,False,,,main,,https://www.federalregister.gov/documents/full_text/text/2026/01/20/2026-01052.txt
+decision,2026-04-07,Commerce gave chip designers more time to apply for approved status,,True,True,,,main,,https://www.federalregister.gov/documents/full_text/text/2026/04/09/2026-06851.txt
+decision,2026-07-10,Commerce let approved buyers in the United Arab Emirates have AI chips without a license,,True,False,,,main,,https://www.federalregister.gov/documents/full_text/text/2026/07/14/2026-14132.txt
+decision,2025-03-25,Entity List: names added over AI chips and supercomputers,,False,False,,,wider,,https://www.federalregister.gov/d/2025-05427
+decision,2025-08-29,Commerce ended special permits for chip plants of Samsung and SK hynix in China,,True,True,,,wider,,https://www.federalregister.gov/documents/full_text/text/2025/09/02/2025-16735.txt
+decision,2025-09-12,"Entity List: names added, some over AI chips",,False,False,,,wider,,https://www.federalregister.gov/d/2025-17893
+decision,2025-09-29,Commerce extended export limits to firms half owned by listed ones,,True,True,,,wider,,https://www.federalregister.gov/documents/full_text/text/2025/09/30/2025-19001.txt
+decision,2025-11-10,Commerce suspended that rule for a year,,True,False,,,wider,,https://www.federalregister.gov/documents/full_text/text/2025/11/12/2025-19846.txt
+decision,2025-12-23,The trade office acted on Chinese chips after an inquiry,,True,True,,,wider,,https://www.federalregister.gov/documents/full_text/text/2025/12/29/2025-23912.txt
+decision,2026-05-31,Commerce guidance on which chip license rules it enforces,,False,False,,,wider,,https://www.bis.gov/media/documents/bis-guidance-may-31-2026.pdf
+Nvidia trade,2025-01-29,"purchase, NVIDIA CORP","$1,000,001 - $5,000,000",,,,,,592,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-02-03,"purchase, NVIDIA CORP","$100,001 - $250,000",,,,,,593,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-02-05,"purchase, NVIDIA CORP","$50,001 - $100,000",,,,,,607,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-02-06,"sale, NVIDIA CORP","$1,001 - $15,000",,,,,,674,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-02-10,"purchase, NVIDIA CORP","$1,001 - $15,000",,,,,,767,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-02-13,"purchase, NVIDIA CORP","$1,001 - $15,000",,,,,,767,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-02-24,"purchase, NVIDIA CORP","$100,001 - $250,000",,,,,,594,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-02-26,"purchase, NVIDIA CORP","$1,001 - $15,000",,,,,,767,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-03-05,"purchase, NVIDIA CORP","$50,001 - $100,000",,,,,,606,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-03-05,"purchase, NVIDIA CORP","$15,001 - $50,000",,,,,,718,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-03-05,"purchase, NVIDIA CORP","$50,001 - $100,000",,,,,,766,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-04-03,"sale, NVIDIA CORP","$1,001 - $15,000",,,,,,758,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-04-04,"purchase, NVIDIA CORP","$50,001 - $100,000",,,,,,613,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-04-08,"purchase, NVIDIA CORP","$100,001 - $250,000",,,,,,595,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-04-10,"purchase, NVIDIA CORP","$100,001 - $250,000",,,,,,599,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-04-11,"sale, NVIDIA CORP","$1,001 - $15,000",,,,,,844,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-04-17,"purchase, NVIDIA CORP","$50,001 - $100,000",,,,,,263,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-05-05,"purchase, NVIDIA CORP","$1,001 - $15,000",,,,,,731,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-05-06,"purchase, NVIDIA CORP","$1,000,001 - $5,000,000",,,,,,323,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-05-12,"purchase, NVIDIA CORP","$1,001 - $15,000",,,,,,770,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-05-15,"purchase, NVIDIA CORP","$15,001 - $50,000",,,,,,265,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-05-15,"purchase, NVIDIA CORP","$500,001 - $1,000,000",,,,,,329,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-05-19,"purchase, NVIDIA CORP","$100,001 - $250,000",,,,,,596,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-05-23,"purchase, NVIDIA CORP","$15,001 - $50,000",,,,,,718,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-05-23,"purchase, NVIDIA CORP","$15,001 - $50,000",,,,,,766,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-05-28,"purchase, NVIDIA CORP","$500,001 - $1,000,000",,,,,,334,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-05-29,"purchase, NVIDIA CORP","$100,001 - $250,000",,,,,,596,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-06-02,"purchase, NVIDIA CORP","$250,001 - $500,000",,,,,,340,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-06-05,"sale, NVIDIA CORP","$15,001 - $50,000",,,,,,696,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-06-05,"sale, NVIDIA CORP","$1,001 - $15,000",,,,,,753,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-06-13,"purchase, NVIDIA CORP","$50,001 - $100,000",,,,,,263,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-07-01,"purchase, NVIDIA CORP","$1,000,001 - $5,000,000",,,,,,349,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-07-15,"purchase, NVIDIA CORP","$100,001 - $250,000",,,,,,263,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-07-23,"purchase, NVIDIA CORP","$1,000,001 - $5,000,000",,,,,,358,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-08-04,"purchase, NVIDIA CORP","$15,001 - $50,000",,,,,,717,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-08-04,"purchase, NVIDIA CORP","$50,001 - $100,000",,,,,,766,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-08-07,"sale, NVIDIA CORP","$1,001 - $15,000",,,,,,756,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-08-14,"sale, NVIDIA CORP","$1,001 - $15,000",,,,,,843,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-08-15,"purchase, NVIDIA CORP","$100,001 - $250,000",,,,,,263,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-08-18,"purchase, NVIDIA CORP","$5,000,001 - $25,000,000",,,,,,368,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-08-27,"purchase, NVIDIA CORP","$1,000,001 - $5,000,000",,,,,,592,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-08-29,"purchase, NVIDIA CORP","$500,001 - $1,000,000",,,,,,592,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-09-23,"purchase, NVIDIA CORP","$1,000,001 - $5,000,000",,,,,,168,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-09-24,"purchase, NVIDIA CORP","$15,001 - $50,000",,,,,,173,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-09-26,"purchase, NVIDIA CORP","$500,001 - $1,000,000",,,,,,219,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-10-06,"purchase, NVIDIA CORP","$15,001 - $50,000",,,,,,221,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-10-09,"sale, NVIDIA CORP","$15,001 - $50,000",,,,,,706,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-10-10,"purchase, NVIDIA CORP","$1,001 - $15,000",,,,,,177,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-10-15,"purchase, NVIDIA CORP","$50,001 - $100,000",,,,,,264,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-10-16,"sale, NVIDIA CORP","$250,001 - $500,000",,,,,,717,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-10-31,"purchase, NVIDIA CORP","$15,001 - $50,000",,,,,,246,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-11-03,"purchase, NVIDIA CORP","$100,001 - $250,000",,,,,,252,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-11-05,"purchase, NVIDIA CORP","$250,001 - $500,000",,,,,,188,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-11-14,"purchase, NVIDIA CORP","$50,001 - $100,000",,,,,,264,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-11-18,"sale, NVIDIA CORP","$50,001 - $100,000",,,,,,214,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-11-21,"purchase, NVIDIA CORP","$1,001 - $15,000",,,,,,277,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-12-04,"sale, NVIDIA CORP","$500,001 - $1,000,000",,,,,,253,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-12-09,"purchase, NVIDIA CORP","$250,001 - $500,000",,,,,,227,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-12-11,"purchase, NVIDIA CORP","$50,001 - $100,000",,,,,,612,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-12-12,"purchase, NVIDIA CORP","$250,001 - $500,000",,,,,,196,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-12-17,"purchase, NVIDIA CORP","$500,001 - $1,000,000",,,,,,203,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2025-12-23,"sale, NVIDIA CORP","$50,001 - $100,000",,,,,,315,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+Nvidia trade,2026-01-06,"purchase, NVIDIA CORP UNSOLICITED","$500,001 - $1,000,000",,,,,,3,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/405E4EC4E27BE8D185258DF7002DD1C0/$FILE/Trump%2C%20Donald%20J.-05.08.2026-278T(2).pdf
+Nvidia trade,2026-01-23,"purchase, NVIDIA CORP","$15,001 - $50,000",,,,,,26,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/405E4EC4E27BE8D185258DF7002DD1C0/$FILE/Trump%2C%20Donald%20J.-05.08.2026-278T(2).pdf
+Nvidia trade,2026-02-10,"purchase, NVIDIA CORP","$1,000,001 - $5,000,000",,,,,,2,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/405E4EC4E27BE8D185258DF7002DD1C0/$FILE/Trump%2C%20Donald%20J.-05.08.2026-278T(2).pdf
+Nvidia trade,2026-02-12,"purchase, NVIDIA CORP","$50,001 - $100,000",,,,,,16,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/405E4EC4E27BE8D185258DF7002DD1C0/$FILE/Trump%2C%20Donald%20J.-05.08.2026-278T(2).pdf
+Nvidia trade,2026-02-19,"purchase, NVIDIA CORP","$1,001 - $15,000",,,,,,56,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/405E4EC4E27BE8D185258DF7002DD1C0/$FILE/Trump%2C%20Donald%20J.-05.08.2026-278T(2).pdf
+Nvidia trade,2026-02-23,"purchase, NVIDIA CORP","$1,001 - $15,000",,,,,,67,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/405E4EC4E27BE8D185258DF7002DD1C0/$FILE/Trump%2C%20Donald%20J.-05.08.2026-278T(2).pdf
+Nvidia trade,2026-03-02,"sale, NVIDIA CORP UNSOLICITED","$500,001 - $1,000,000",,,,,,111,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/405E4EC4E27BE8D185258DF7002DD1C0/$FILE/Trump%2C%20Donald%20J.-05.08.2026-278T(2).pdf
+Nvidia trade,2026-03-03,"purchase, NVIDIA CORP NTS B/E 02.000% 061531 DTD061621 FC121521 CALL@MW+10BP YTM = 3.939 UNSOLICITED","$100,001 - $250,000",,,,,,4,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/CD75555856A7D2E485258DE4002DD4A0/$FILE/Donald-J-Trump-4.20.2026-278T.pdf
+Nvidia trade,2026-03-06,"sale, Nvidia Corp Com Solicited Order Discretion Exercised","$250,001 - $500,000",,,,,,109,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/405E4EC4E27BE8D185258DF7002DD1C0/$FILE/Trump%2C%20Donald%20J.-05.08.2026-278T(2).pdf
+Nvidia trade,2026-03-17,"purchase, NVIDIA CORP","$100,001 - $250,000",,,,,,11,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/405E4EC4E27BE8D185258DF7002DD1C0/$FILE/Trump%2C%20Donald%20J.-05.08.2026-278T(2).pdf
+Nvidia trade,2026-03-17,"purchase, NVIDIA CORP","$50,001 - $100,000",,,,,,16,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/405E4EC4E27BE8D185258DF7002DD1C0/$FILE/Trump%2C%20Donald%20J.-05.08.2026-278T(2).pdf
+Nvidia trade,2026-03-17,"sale, NVIDIA CORP","$500,001 - $1,000,000",,,,,,111,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/405E4EC4E27BE8D185258DF7002DD1C0/$FILE/Trump%2C%20Donald%20J.-05.08.2026-278T(2).pdf
+Nvidia trade,2026-03-18,"sale, NVIDIA CORP","$50,001 - $100,000",,,,,,104,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/405E4EC4E27BE8D185258DF7002DD1C0/$FILE/Trump%2C%20Donald%20J.-05.08.2026-278T(2).pdf
+Nvidia trade,2026-03-23,"purchase, NVIDIA CORP","$50,001 - $100,000",,,,,,16,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/405E4EC4E27BE8D185258DF7002DD1C0/$FILE/Trump%2C%20Donald%20J.-05.08.2026-278T(2).pdf
+Nvidia trade,2026-03-26,"sale, NVIDIA CORP","$1,001 - $15,000",,,,,,81,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/405E4EC4E27BE8D185258DF7002DD1C0/$FILE/Trump%2C%20Donald%20J.-05.08.2026-278T(2).pdf
+Nvidia trade,2026-03-27,"sale, Nvidia Corp Com Average Unit Price Transaction Your Broker Acted As Agent","$500,001 - $1,000,000",,,,,,111,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/405E4EC4E27BE8D185258DF7002DD1C0/$FILE/Trump%2C%20Donald%20J.-05.08.2026-278T(2).pdf
+Nvidia trade,2026-04-09,"purchase, NVIDIA CORP","$1,000,001 - $5,000,000",,,,,,30,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/AC43530823BD60D485258E27002DDEF7/$FILE/Donald-J-Trump-06.25.2026-278T.pdf
+Nvidia trade,2026-04-10,"purchase, NVIDIA CORP","$15,001 - $50,000",,,,,,30,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/AC43530823BD60D485258E27002DDEF7/$FILE/Donald-J-Trump-06.25.2026-278T.pdf
+Nvidia trade,2026-04-15,"purchase, NVIDIA CORP","$100,001 - $250,000",,,,,,30,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/AC43530823BD60D485258E27002DDEF7/$FILE/Donald-J-Trump-06.25.2026-278T.pdf
+Nvidia trade,2026-04-17,"sale, NVIDIA CORP","$1,000,001 - $5,000,000",,,,,,30,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/AC43530823BD60D485258E27002DDEF7/$FILE/Donald-J-Trump-06.25.2026-278T.pdf
+Nvidia trade,2026-04-27,"purchase, Nvidia Corp","$500,001 - $1,000,000",,,,,,30,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/AC43530823BD60D485258E27002DDEF7/$FILE/Donald-J-Trump-06.25.2026-278T.pdf
+Nvidia trade,2026-04-27,"purchase, NVIDIA CORP","$100,001 - $250,000",,,,,,30,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/AC43530823BD60D485258E27002DDEF7/$FILE/Donald-J-Trump-06.25.2026-278T.pdf
+Nvidia trade,2026-05-15,"purchase, NVIDIA CORP","$15,001 - $50,000",,,,,,16,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F9CA13B970439E8F85258E27002DDF15/$FILE/Donald-J-Trump-06.25.2026-278T%20(2).pdf
+Nvidia trade,2026-05-18,"sale, NVIDIA CORP","$500,001 - $1,000,000",,,,,,28,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F9CA13B970439E8F85258E27002DDF15/$FILE/Donald-J-Trump-06.25.2026-278T%20(2).pdf
+Nvidia trade,2026-05-21,"purchase, Nvidia Corp","$100,001 - $250,000",,,,,,32,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F9CA13B970439E8F85258E27002DDF15/$FILE/Donald-J-Trump-06.25.2026-278T%20(2).pdf
+Nvidia trade,2026-06-12,"sale, NVIDIA CORP","$100,001 - $250,000",,,,,,7,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2BF91F890F718ACB85258E5B002DE16B/$FILE/Donald-J-Trump-08.12.2026-278T.pdf
+Nvidia trade,2026-06-15,"purchase, NVIDIA CORP","$100,001 - $250,000",,,,,,11,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2BF91F890F718ACB85258E5B002DE16B/$FILE/Donald-J-Trump-08.12.2026-278T.pdf
+Nvidia trade,2026-06-16,"purchase, NVIDIA CORP","$1,001 - $15,000",,,,,,14,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2BF91F890F718ACB85258E5B002DE16B/$FILE/Donald-J-Trump-08.12.2026-278T.pdf
+Nvidia trade,2026-06-23,"sale, Nvidia Corp","$15,001 - $50,000",,,,,,2,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2BF91F890F718ACB85258E5B002DE16B/$FILE/Donald-J-Trump-08.12.2026-278T.pdf
+Nvidia trade,2026-06-24,"sale, NVIDIA CORP","$15,001 - $50,000",,,,,,32,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2BF91F890F718ACB85258E5B002DE16B/$FILE/Donald-J-Trump-08.12.2026-278T.pdf
+Nvidia trade,2026-07-17,"sale, NVIDIA CORP","$1,001 - $15,000",,,,,,5,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E590116FC9631E9885258E7A002DE209/$FILE/Donald-J-Trump-09.8.2026-278T.pdf
+Nvidia trade,2026-07-17,"sale, Nvidia Corp","$500,001 - $1,000,000",,,,,,7,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E590116FC9631E9885258E7A002DE209/$FILE/Donald-J-Trump-09.8.2026-278T.pdf
+Nvidia trade,2026-07-20,"purchase, NVIDIA CORP","$500,001 - $1,000,000",,,,,,32,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E590116FC9631E9885258E7A002DE209/$FILE/Donald-J-Trump-09.8.2026-278T.pdf
+Nvidia trade,2026-08-03,"purchase, NVIDIA CORP","$250,001 - $500,000",,,,,,3,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0BDCCCE7DE13AEFA85258E8A002DE2B5/$FILE/Donald-J-Trump.09.17.2026-278T.pdf
+Nvidia trade,2026-08-10,"purchase, NVIDIA CORP","$1,001 - $15,000",,,,,,11,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0BDCCCE7DE13AEFA85258E8A002DE2B5/$FILE/Donald-J-Trump.09.17.2026-278T.pdf
+Nvidia trade,2026-08-17,"purchase, Nvidia Corp","$500,001 - $1,000,000",,,,,,17,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0BDCCCE7DE13AEFA85258E8A002DE2B5/$FILE/Donald-J-Trump.09.17.2026-278T.pdf
+Nvidia trade,2026-08-21,"sale, NVIDIA CORP","$500,001 - $1,000,000",,,,,,16,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0BDCCCE7DE13AEFA85258E8A002DE2B5/$FILE/Donald-J-Trump.09.17.2026-278T.pdf
+Nvidia trade,2026-08-24,"purchase, NVIDIA CORP","$1,001 - $15,000",,,,,,9,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0BDCCCE7DE13AEFA85258E8A002DE2B5/$FILE/Donald-J-Trump.09.17.2026-278T.pdf
+Nvidia trade,2026-08-26,"purchase, NVIDIA CORP","$15,001 - $50,000",,,,,,13,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0BDCCCE7DE13AEFA85258E8A002DE2B5/$FILE/Donald-J-Trump.09.17.2026-278T.pdf
+Nvidia trade,2026-09-02,"purchase, Nvidia Corp","$100,001 - $250,000",,,,,,17,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf
+Nvidia trade,2026-09-02,"purchase, NVIDIA CORP","$50,001 - $100,000",,,,,,19,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf
+Nvidia trade,2026-09-09,"purchase, NVIDIA CORP","$1,001 - $15,000",,,,,,12,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf
+Nvidia trade,2026-09-10,"purchase, NVIDIA CORP","$1,001 - $15,000",,,,,,8,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf
+Nvidia trade,2026-09-24,"sale, NVIDIA CORP","$1,001 - $15,000",,,,,,4,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf
+"April 8, 2025 purchase, AI or chip company",2025-04-08,"purchase, APPLE INC","$100,001 - $250,000",,,,,,594,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 purchase, AI or chip company",2025-04-08,"purchase, MICROSOFT CORP","$100,001 - $250,000",,,,,,594,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 purchase, AI or chip company",2025-04-08,"purchase, NVIDIA CORP","$100,001 - $250,000",,,,,,595,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 purchase, AI or chip company",2025-04-08,"purchase, AMAZON.COM INC","$100,001 - $250,000",,,,,,597,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 purchase, AI or chip company",2025-04-08,"purchase, ALPHABET INC","$100,001 - $250,000",,,,,,599,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 purchase, AI or chip company",2025-04-08,"purchase, META PLATFORMS INC","$50,001 - $100,000",,,,,,600,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 purchase, AI or chip company",2025-04-08,"purchase, BROADCOM INC","$50,001 - $100,000",,,,,,609,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 purchase, AI or chip company",2025-04-08,"purchase, TESLA INC","$15,001 - $50,000",,,,,,614,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 purchase, AI or chip company",2025-04-08,"purchase, QUALCOMM INC","$15,001 - $50,000",,,,,,630,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 purchase, AI or chip company",2025-04-08,"purchase, IBM CORP","$15,001 - $50,000",,,,,,638,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, FB FINL CORP","$50,001 - $100,000",,,,,,393,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, BORGWARNER INC","$15,001 - $50,000",,,,,,397,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, RYMAN HOSPITALITY PPTYS","$15,001 - $50,000",,,,,,398,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ATLANTIC UN BANKSHARES C","$15,001 - $50,000",,,,,,399,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, PIPER SANDLER COMPANIES","$15,001 - $50,000",,,,,,399,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ZURN ELKAY WTR SOLUTIONS","$15,001 - $50,000",,,,,,400,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, LXP INDUSTRIAL TRUST REI","$15,001 - $50,000",,,,,,401,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SERVISFIRST BANCSHARES I","$15,001 - $50,000",,,,,,402,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ACI WORLDWIDE INC","$15,001 - $50,000",,,,,,403,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ARMOUR RESIDENTIAL REIT","$15,001 - $50,000",,,,,,405,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, KRATOS DEFENSE & SEC SOL","$15,001 - $50,000",,,,,,406,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ELEMENT SOLUTIONS IN","$15,001 - $50,000",,,,,,406,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, GRANITE CONSTR INC","$15,001 - $50,000",,,,,,406,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, GLAUKOS CORP","$15,001 - $50,000",,,,,,407,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ESSENTIAL PPTYS RLTY TR","$15,001 - $50,000",,,,,,408,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, FRANKLIN ELEC INC","$15,001 - $50,000",,,,,,409,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, NMI HLDGS INC","$15,001 - $50,000",,,,,,409,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CTS CORP","$15,001 - $50,000",,,,,,410,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SPS COMM INC","$15,001 - $50,000",,,,,,410,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, KORN FERRY","$15,001 - $50,000",,,,,,410,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, MUELLER WATER PRODUC","$15,001 - $50,000",,,,,,411,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, MOELIS & CO","$15,001 - $50,000",,,,,,411,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, QORVO INC","$15,001 - $50,000",,,,,,411,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, PREFERRED BK LOS ANGELES","$15,001 - $50,000",,,,,,411,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ADVANCED ENERGY INDS INC","$15,001 - $50,000",,,,,,412,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, AXOS FINL INC","$15,001 - $50,000",,,,,,412,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, PALOMAR HLDGS INC","$15,001 - $50,000",,,,,,413,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, BRADY CORP","$15,001 - $50,000",,,,,,413,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, FMC CORP","$15,001 - $50,000",,,,,,413,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, STEPSTONE GROUP INC","$15,001 - $50,000",,,,,,414,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, MADISON SQUARE GARDEN SP","$15,001 - $50,000",,,,,,414,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, GROUP 1 AUTOMOTIVE INC","$15,001 - $50,000",,,,,,414,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ALKERMES PLC F","$15,001 - $50,000",,,,,,414,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, INSIGHT ENTERPRISES INC","$15,001 - $50,000",,,,,,415,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, STRIDE INC","$15,001 - $50,000",,,,,,415,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, DIAMONDROCK HOSPITALITY","$15,001 - $50,000",,,,,,416,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ENERPAC TOOL GROUP CORP","$15,001 - $50,000",,,,,,416,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, AMERICAN STS WTR CO","$15,001 - $50,000",,,,,,416,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CELANESE CORP DEL","$15,001 - $50,000",,,,,,418,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, BALCHEM CORP","$15,001 - $50,000",,,,,,418,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, WILLSCOT HOLDINGS CO A","$15,001 - $50,000",,,,,,419,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, STELLAR BANCORP INC","$15,001 - $50,000",,,,,,420,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, FIRST BANCORP P R F","$15,001 - $50,000",,,,,,420,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, JBT MAREL CORP","$15,001 - $50,000",,,,,,420,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, INSTALLED BLDG PRODS INC","$15,001 - $50,000",,,,,,420,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CARETRUST REIT INC","$15,001 - $50,000",,,,,,421,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, FIRST BANCORP N C","$15,001 - $50,000",,,,,,421,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ENOVA INTL INC","$15,001 - $50,000",,,,,,421,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, TRI POINTE HOMES INC","$15,001 - $50,000",,,,,,422,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SAFETY INS GROUP INC","$15,001 - $50,000",,,,,,423,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ACUSHNET HLDGS CORP","$15,001 - $50,000",,,,,,423,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, BENCHMARK ELECTRS INC","$15,001 - $50,000",,,,,,423,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, VIAVI SOLUTIONS INC","$15,001 - $50,000",,,,,,423,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, EMPLOYERS HLDGS INC","$15,001 - $50,000",,,,,,424,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, VISHAY INTERTECHNOLOGY I","$15,001 - $50,000",,,,,,424,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, OTTER TAIL CORP","$15,001 - $50,000",,,,,,425,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ENOVIS CORP","$15,001 - $50,000",,,,,,426,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CHEESECAKE FACTORY INC","$15,001 - $50,000",,,,,,426,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SPX TECHNOLOGIES INC","$15,001 - $50,000",,,,,,426,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, GENWORTH FINL INC","$15,001 - $50,000",,,,,,427,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, DXC TECHNOLOGY CO","$15,001 - $50,000",,,,,,427,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SANMINA CORP","$15,001 - $50,000",,,,,,427,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, DORMAN PRODS INC","$15,001 - $50,000",,,,,,427,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SANDISK CORP","$15,001 - $50,000",,,,,,428,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CONCENTRA GROUP HOLD EQU","$15,001 - $50,000",,,,,,428,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, MAGNOLIA OIL & GAS CORP","$15,001 - $50,000",,,,,,428,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ANDERSONS INC","$15,001 - $50,000",,,,,,428,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, DOUGLAS EMMETT INC","$15,001 - $50,000",,,,,,428,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CLEAR SECURE INC","$15,001 - $50,000",,,,,,429,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, M / I HOMES INC","$15,001 - $50,000",,,,,,429,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SELECT MED HLDGS CORP","$15,001 - $50,000",,,,,,429,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, TG THERAPEUTICS INC","$15,001 - $50,000",,,,,,429,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, WALKER & DUNLOP INC","$15,001 - $50,000",,,,,,429,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, BRINKER INTL INC","$15,001 - $50,000",,,,,,430,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, PRIVIA HEALTH GROUP INC","$15,001 - $50,000",,,,,,430,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, JACKSON FINL INC","$15,001 - $50,000",,,,,,430,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, KENNAMETAL INC","$15,001 - $50,000",,,,,,430,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, GOOSEHEAD INS INC","$15,001 - $50,000",,,,,,431,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, AIR LEASE CORP","$15,001 - $50,000",,,,,,432,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CAL MAINE FOODS INC","$15,001 - $50,000",,,,,,432,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SHAKE SHACK INC","$15,001 - $50,000",,,,,,432,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CALIFORNIA RES CORP","$15,001 - $50,000",,,,,,433,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, PURSUIT ATTRACTIONS & HO","$15,001 - $50,000",,,,,,433,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, HEIDRICK & STRUGGLES INT","$15,001 - $50,000",,,,,,433,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, GATES INDL CORP PLC F","$15,001 - $50,000",,,,,,434,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SENSIENT TECHNOLOGIES CO","$15,001 - $50,000",,,,,,434,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CHESAPEAKE UTILS CORP","$15,001 - $50,000",,,,,,434,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ARCHROCK INC","$15,001 - $50,000",,,,,,435,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, TERADATA CORP DEL","$15,001 - $50,000",,,,,,439,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CORE NAT RES INC","$15,001 - $50,000",,,,,,439,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, RESIDEO TECHNOLOGIES INC","$15,001 - $50,000",,,,,,439,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, FORMFACTOR INC","$15,001 - $50,000",,,,,,442,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CLEARWAY ENERGY INC","$15,001 - $50,000",,,,,,444,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, BANC CALIF INC","$1,001 - $15,000",,,,,,445,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, PERDOCEO ED CORP","$1,001 - $15,000",,,,,,445,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SKYWEST INC","$1,001 - $15,000",,,,,,445,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, INNOSPEC INC","$1,001 - $15,000",,,,,,445,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, RUSH ENTERPRISES INC","$1,001 - $15,000",,,,,,446,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ENPRO INC","$1,001 - $15,000",,,,,,446,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, GRIFFON CORP","$1,001 - $15,000",,,,,,447,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, IAC INC","$1,001 - $15,000",,,,,,447,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, MADDEN STEVEN LTD","$1,001 - $15,000",,,,,,447,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, HA SUSTAINABLE INFRA REI","$1,001 - $15,000",,,,,,448,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SL GREEN RLTY CORP","$1,001 - $15,000",,,,,,448,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CSG SYS INTL INC","$1,001 - $15,000",,,,,,448,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, NV5 GLOBAL INC","$1,001 - $15,000",,,,,,448,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, LIGAND PHARMACEUTICALS I","$1,001 - $15,000",,,,,,448,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, UNITIL CORP","$1,001 - $15,000",,,,,,449,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CLEANSPARK INC","$1,001 - $15,000",,,,,,449,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, TELEFLEX INC","$1,001 - $15,000",,,,,,450,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ADMA BIOLOGICS INC","$1,001 - $15,000",,,,,,450,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, PRICESMART INC","$1,001 - $15,000",,,,,,450,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, VERICEL CORP","$1,001 - $15,000",,,,,,451,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, MERCURY SYS INC","$1,001 - $15,000",,,,,,451,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, DIGITALOCEAN HLDGS INC","$1,001 - $15,000",,,,,,452,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, GIBRALTAR INDS INC","$1,001 - $15,000",,,,,,453,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ELME COMMUNITIES REIT","$1,001 - $15,000",,,,,,453,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ARBOR RLTY TR INC","$1,001 - $15,000",,,,,,453,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, HUB GROUP INC","$1,001 - $15,000",,,,,,453,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, AXCELIS TECHNOLOGIES INC","$1,001 - $15,000",,,,,,454,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, TALOS ENERGY INC","$1,001 - $15,000",,,,,,454,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, BANK HAWAII CORP","$1,001 - $15,000",,,,,,454,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, BANCORP INC DEL","$1,001 - $15,000",,,,,,454,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, AMERICAN EAGLE OUTFITTER","$1,001 - $15,000",,,,,,456,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, OSI SYS INC","$1,001 - $15,000",,,,,,456,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, PLEXUS CORP","$1,001 - $15,000",,,,,,457,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, BANKUNITED INC","$1,001 - $15,000",,,,,,458,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CENTRAL GARDEN & PET CO","$1,001 - $15,000",,,,,,458,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, MEDICAL PPTYS TR INC","$1,001 - $15,000",,,,,,458,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SABRE CORP","$1,001 - $15,000",,,,,,458,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, FRESHPET INC","$1,001 - $15,000",,,,,,459,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, KAISER ALUM CORP","$1,001 - $15,000",,,,,,462,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ADVANCE AUTO PTS INC","$1,001 - $15,000",,,,,,464,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ALBANY INTL CORP NEW","$1,001 - $15,000",,,,,,464,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, MATSON INC","$1,001 - $15,000",,,,,,464,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CHAMPION HOMES INC","$1,001 - $15,000",,,,,,465,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CORECIVIC INC","$1,001 - $15,000",,,,,,465,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, TRIPADVISOR INC","$1,001 - $15,000",,,,,,465,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, TRINITY INDS INC","$1,001 - $15,000",,,,,,465,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, NTNL HEALTHCARE CORP","$1,001 - $15,000",,,,,,465,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, MP MATLS CORP","$1,001 - $15,000",,,,,,465,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, MACERICH CO","$1,001 - $15,000",,,,,,466,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, GETTY RLTY CORP NEW","$1,001 - $15,000",,,,,,466,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, DYNAVAX TECHNOLOGIES COR","$1,001 - $15,000",,,,,,468,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, WOLVERINE WORLD WIDE INC","$1,001 - $15,000",,,,,,468,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, WILEY JOHN & SONS INC","$1,001 - $15,000",,,,,,469,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ENERGIZER HLDGS INC NEW","$1,001 - $15,000",,,,,,470,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, COMSTOCK RES INC","$1,001 - $15,000",,,,,,470,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, HNI CORP","$1,001 - $15,000",,,,,,470,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SUN CTRY AIRLS HLDGS INC","$1,001 - $15,000",,,,,,470,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, AEROVIRONMENT INC","$1,001 - $15,000",,,,,,470,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, TENNANT CO","$1,001 - $15,000",,,,,,470,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, PEABODY ENERGY CORP NEW","$1,001 - $15,000",,,,,,470,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, MASTERBRAND INC","$1,001 - $15,000",,,,,,470,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, TRANSMEDICS GROUP INC","$1,001 - $15,000",,,,,,470,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CITY HLDG CO","$1,001 - $15,000",,,,,,470,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ARROWHEAD PHARMACEUTICAL","$1,001 - $15,000",,,,,,470,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SONOS INC","$1,001 - $15,000",,,,,,470,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, NEWELL BRANDS INC","$1,001 - $15,000",,,,,,470,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SCHRODINGER INC","$1,001 - $15,000",,,,,,470,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, O-I GLASS INC","$1,001 - $15,000",,,,,,470,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, INNOVEX INTL INC EQUITY","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SONIC AUTOMOTIVE INC","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, HEALTHSTREAM INC","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, NTNL BK HLDGS CORP A","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, NORTHWEST NAT HLDG CO","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, DNOW INC EQUITY","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, S & T BANCORP INC","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, TOOTSIE ROLL INDS INC","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, AMENTUM HLDGS INC EQUITY","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, FOOT LOCKER INC","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, TRIUMPH FINL INC","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ANGI INC","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, EDGEWELL PERS CARE CO","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, AMERICAN ASSETS TR INC","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, MERCURY GEN CORP NEW","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ADEIA INC","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, FULLER H B CO","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CORCEPT THERAPEUTICS INC","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, NAVIENT CORP","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, TITAN INTL INC DEL","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SHENANDOAH TELECOMMUNICA","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, WK KELLOGG CO","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SEALED AIR CORP NEW","$1,001 - $15,000",,,,,,471,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ADAPT HEALTH CORP","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CENTURY ALUM CO","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CORE LABORATORIES INC","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, POWELL INDS INC","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ALEXANDER & BALDWIN INC","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, FIRST COMWLTH FINL CORP","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SOLARWINDS CORP","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ICHOR HLDGS LTD F","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, DIGI INTL INC","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, YELP INC","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, NCR VOYIX CORP","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, PAYONEER GLOBAL INC","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SIGNET JEWELERS LIMITE F","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, NEOGEN CORP","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CUSTOMERS BANCORP INC","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, MESA LABS INC","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CORVEL CORP","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, DONNELLEY FINL SOLUTIONS","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SIMMONS FIRST NATL CORP","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, DIODES INC","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, COHEN & STEERS INC","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, DORIAN LPG LTD F","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ARCBEST CORP","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, INTEGRA LIFESCIENCES HLD","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, UFP TECHNOLOGIES INC","$1,001 - $15,000",,,,,,472,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, MARTEN TRANS LTD","$1,001 - $15,000",,,,,,473,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SITE CTRS CORP EQUITY","$1,001 - $15,000",,,,,,473,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, WORTHINGTON ENTERPRI","$1,001 - $15,000",,,,,,473,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, LCI INDS","$1,001 - $15,000",,,,,,473,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, KOHLS CORP","$1,001 - $15,000",,,,,,473,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ICU MED INC","$1,001 - $15,000",,,,,,473,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, NEW YORK MTG TR INC","$1,001 - $15,000",,,,,,473,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CENTERSPACE","$1,001 - $15,000",,,,,,473,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, AVANOS MED INC","$1,001 - $15,000",,,,,,473,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, VIASAT INC","$1,001 - $15,000",,,,,,473,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, STAAR SURGICAL CO","$1,001 - $15,000",,,,,,473,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CHEMOURS CO","$1,001 - $15,000",,,,,,473,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, MIDDLESEX WTR CO","$1,001 - $15,000",,,,,,473,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ATLAS ENERGY SOLUTIONS I","$1,001 - $15,000",,,,,,473,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ST JOE CO","$1,001 - $15,000",,,,,,473,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CALIX INC","$1,001 - $15,000",,,,,,473,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, BLACKSTONE MTG TR INC","$1,001 - $15,000",,,,,,473,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, PEBBLEBROOK HOTEL TR","$1,001 - $15,000",,,,,,473,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, COLLEGIUM PHARMACEUTICAL","$1,001 - $15,000",,,,,,473,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, PROTAGONIST THERAPEUTICS","$1,001 - $15,000",,,,,,474,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, OMNICELL INC","$1,001 - $15,000",,,,,,474,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SAFEHOLD INC REIT","$1,001 - $15,000",,,,,,474,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, PATRICK INDS INC","$1,001 - $15,000",,,,,,474,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, APPLE INC","$100,001 - $250,000",,,,,,594,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, MICROSOFT CORP","$100,001 - $250,000",,,,,,594,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, NVIDIA CORP","$100,001 - $250,000",,,,,,595,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, AMAZON.COM INC","$100,001 - $250,000",,,,,,597,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ALPHABET INC","$100,001 - $250,000",,,,,,599,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, META PLATFORMS INC","$50,001 - $100,000",,,,,,600,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, BERKSHIRE HATHAWAY","$50,001 - $100,000",,,,,,602,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, JPMORGAN CHASE & CO","$50,001 - $100,000",,,,,,606,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, BROADCOM INC","$50,001 - $100,000",,,,,,609,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, THE COCA-COLA CO","$50,001 - $100,000",,,,,,612,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, LINDE PLC F","$50,001 - $100,000",,,,,,613,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, TESLA INC","$15,001 - $50,000",,,,,,614,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ELI LILLY AND CO","$15,001 - $50,000",,,,,,623,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, MOTOROLA SOLUTIONS INC","$15,001 - $50,000",,,,,,628,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, RTX CORP","$15,001 - $50,000",,,,,,629,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, QUALCOMM INC","$15,001 - $50,000",,,,,,630,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, FISERV INC","$15,001 - $50,000",,,,,,631,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ONEOK INC NEW","$15,001 - $50,000",,,,,,631,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, UNITEDHEALTH GROUP INC","$15,001 - $50,000",,,,,,633,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ALLSTATE CORP","$15,001 - $50,000",,,,,,633,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, PROGRESSIVE CORP OH","$15,001 - $50,000",,,,,,636,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, NASDAQ INC","$15,001 - $50,000",,,,,,636,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CROWDSTRIKE HLDGS INC","$15,001 - $50,000",,,,,,637,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, JOHNSON & JOHNSON","$15,001 - $50,000",,,,,,638,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, IBM CORP","$15,001 - $50,000",,,,,,638,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ABBVIE INC","$15,001 - $50,000",,,,,,638,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, DISNEY WALT CO","$15,001 - $50,000",,,,,,641,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CME GROUP INC","$15,001 - $50,000",,,,,,641,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, KENVUE INC","$15,001 - $50,000",,,,,,644,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, KROGER CO","$15,001 - $50,000",,,,,,644,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, INTERCONTINENTAL EXCHANG","$15,001 - $50,000",,,,,,644,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, HOWMET AEROSPACE INC","$15,001 - $50,000",,,,,,644,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, PHILIP MORRIS INTL INC","$15,001 - $50,000",,,,,,644,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CASEYS GEN STORES INC","$15,001 - $50,000",,,,,,645,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, MCDONALDS CORP","$15,001 - $50,000",,,,,,645,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CADENCE DESIGN SYS INC","$15,001 - $50,000",,,,,,647,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, TECHNIPFMC PLC F","$15,001 - $50,000",,,,,,647,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, TE CONNECTIVITY PLC F","$15,001 - $50,000",,,,,,648,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, AMERICAN TOWER CORP NEW","$15,001 - $50,000",,,,,,650,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, YUM BRANDS INC","$15,001 - $50,000",,,,,,650,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, T-MOBILE US INC","$15,001 - $50,000",,,,,,653,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, MARRIOTT INTL INC NEW","$15,001 - $50,000",,,,,,654,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, AURORA INNOVATION INC","$15,001 - $50,000",,,,,,654,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CHORD ENERGY CORP","$15,001 - $50,000",,,,,,654,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, COGNIZANT TECHNOLOGY SOL","$15,001 - $50,000",,,,,,654,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, HOME DEPOT INC","$15,001 - $50,000",,,,,,655,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SERVICENOW INC","$15,001 - $50,000",,,,,,655,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ESAB CORP","$15,001 - $50,000",,,,,,655,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CUMMINS INC","$15,001 - $50,000",,,,,,655,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, BAKER HUGHES CO. A","$15,001 - $50,000",,,,,,655,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, COINBASE GLOBAL INC","$15,001 - $50,000",,,,,,655,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, HOULIHAN LOKEY INC","$15,001 - $50,000",,,,,,655,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, MORNINGSTAR INC","$15,001 - $50,000",,,,,,655,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ROYAL CARIBBEAN GROU F","$15,001 - $50,000",,,,,,655,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, OSHKOSH CORP","$15,001 - $50,000",,,,,,655,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, DT MIDSTREAM INC","$15,001 - $50,000",,,,,,655,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, UNION PAC CORP","$15,001 - $50,000",,,,,,655,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, EMERSON ELEC CO","$15,001 - $50,000",,,,,,655,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, DARDEN RESTAURANTS INC","$15,001 - $50,000",,,,,,656,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, THE MOSAIC CO","$15,001 - $50,000",,,,,,656,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, MEDTRONIC PLC F","$15,001 - $50,000",,,,,,656,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SAMSARA INC","$15,001 - $50,000",,,,,,656,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CVS HEALTH CORP","$15,001 - $50,000",,,,,,656,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, UDR INC","$15,001 - $50,000",,,,,,656,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, C H ROBINSON WORLDWIDE I","$15,001 - $50,000",,,,,,656,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, WELLTOWER INC","$15,001 - $50,000",,,,,,656,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ELEVANCE HEALTH INC","$15,001 - $50,000",,,,,,656,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ILLINOIS TOOL WKS INC","$15,001 - $50,000",,,,,,656,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, HUNTINGTON INGALLS INDS","$15,001 - $50,000",,,,,,656,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ZIMMER BIOMET HLDGS INC","$15,001 - $50,000",,,,,,656,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ROPER TECHNOLOGIES INC","$15,001 - $50,000",,,,,,656,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, HAMILTON LANE INC","$15,001 - $50,000",,,,,,656,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, NRG ENERGY INC","$15,001 - $50,000",,,,,,656,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, AGCO CORP DEL","$15,001 - $50,000",,,,,,656,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, BLUEPRINT MEDICINES CORP","$15,001 - $50,000",,,,,,656,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, CHUBB LTD F","$15,001 - $50,000",,,,,,656,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, COLGATE PALMOLIVE CO","$15,001 - $50,000",,,,,,656,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, ULTRAGENYX PHARMACEUTICA","$15,001 - $50,000",,,,,,656,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, EQUITY RESIDENTIAL","$15,001 - $50,000",,,,,,656,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, AMERICAN ELEC PWR CO INC","$15,001 - $50,000",,,,,,656,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, DUKE ENERGY CORP NEW","$15,001 - $50,000",,,,,,657,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, AMERICAN INTL GROUP INC","$15,001 - $50,000",,,,,,657,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, AT&T INC","$15,001 - $50,000",,,,,,657,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, GXO LOGISTICS INC","$15,001 - $50,000",,,,,,657,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, SOUTHERN CO","$15,001 - $50,000",,,,,,657,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, DAYFORCE INC","$15,001 - $50,000",,,,,,657,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, GAP INC","$15,001 - $50,000",,,,,,657,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, VIKING THERAPEUTICS INC","$15,001 - $50,000",,,,,,657,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, AVALONBAY CMNTYS INC","$15,001 - $50,000",,,,,,657,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, DOMINION ENERGY INC","$15,001 - $50,000",,,,,,657,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, COMCAST CORP NEW","$15,001 - $50,000",,,,,,657,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, NORTHROP GRUMMAN CORP","$15,001 - $50,000",,,,,,657,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, PHILLIPS 66","$15,001 - $50,000",,,,,,657,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, IDEXX LABS INC","$15,001 - $50,000",,,,,,657,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"April 8, 2025 line, all assets",2025-04-08,"purchase, O REILLY AUTOMOTIVE INC","$15,001 - $50,000",,,,,,657,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+weekday of the base,2025-01-27,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-01-28,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-01-29,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-01-30,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-01-31,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-02-03,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-02-04,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-02-05,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-02-06,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-02-07,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-02-10,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-02-11,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-02-12,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-02-13,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-02-14,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-02-17,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-02-18,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-02-19,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-02-20,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-02-21,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-02-24,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-02-25,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-02-26,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-02-27,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-02-28,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-03-03,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-03-04,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-03-05,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-03-06,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-03-07,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-03-10,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-03-11,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-03-12,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-03-13,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-03-14,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-03-17,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-03-18,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-03-19,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-03-20,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-03-21,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-03-24,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-03-25,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-03-26,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-03-27,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-03-28,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-03-31,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-04-01,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-04-02,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-04-03,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-04-04,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-04-07,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-04-08,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-04-09,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-04-10,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-04-11,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-04-14,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-04-15,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-04-16,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-04-17,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-04-18,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-04-21,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-04-22,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-04-23,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-04-24,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-04-25,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-04-28,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-04-29,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-04-30,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-05-01,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-05-02,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-05-05,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-05-06,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-05-07,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-05-08,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-05-09,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-05-12,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-05-13,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-05-14,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-05-15,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-05-16,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-05-19,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-05-20,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-05-21,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-05-22,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-05-23,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-05-26,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-05-27,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-05-28,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-05-29,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-05-30,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-06-02,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-06-03,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-06-04,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-06-05,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-06-06,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-06-09,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-06-10,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-06-11,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-06-12,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-06-13,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-06-16,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-06-17,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-06-18,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-06-19,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-06-20,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-06-23,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-06-24,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-06-25,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-06-26,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-06-27,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-06-30,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-01,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-02,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-03,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-04,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-07,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-08,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-09,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-10,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-11,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-14,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-15,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-16,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-17,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-18,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-21,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-22,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-23,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-24,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-25,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-28,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-29,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-30,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-07-31,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-08-01,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-08-04,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-08-05,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-08-06,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-08-07,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-08-08,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-08-11,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-08-12,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-08-13,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-08-14,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-08-15,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-08-18,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-08-19,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-08-20,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-08-21,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-08-22,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-08-25,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-08-26,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-08-27,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-08-28,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-08-29,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-09-01,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-09-02,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-09-03,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-09-04,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-09-05,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-09-08,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-09-09,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-09-10,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-09-11,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-09-12,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-09-15,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-09-16,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-09-17,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-09-18,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-09-19,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-09-22,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-09-23,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-09-24,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-09-25,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-09-26,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-09-29,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-09-30,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-01,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-02,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-03,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-06,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-07,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-08,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-09,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-10,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-13,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-14,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-15,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-16,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-17,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-20,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-21,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-22,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-23,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-24,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-27,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-28,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-29,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-30,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-10-31,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-11-03,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-11-04,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-11-05,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-11-06,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-11-07,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-11-10,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-11-11,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-11-12,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-11-13,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-11-14,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-11-17,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-11-18,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-11-19,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-11-20,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-11-21,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-11-24,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-11-25,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-11-26,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-11-27,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-11-28,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-01,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-02,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-03,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-04,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-05,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-08,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-09,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-10,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-11,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-12,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-15,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-16,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-17,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-18,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-19,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-22,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-23,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-24,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-25,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-26,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-29,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-30,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2025-12-31,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-01-01,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-01-02,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-01-05,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-01-06,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-01-07,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-01-08,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-01-09,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-01-12,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-01-13,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-01-14,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-01-15,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-01-16,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-01-19,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-01-20,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-01-21,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-01-22,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-01-23,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-01-26,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-01-27,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-01-28,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-01-29,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-01-30,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-02-02,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-02-03,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-02-04,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-02-05,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-02-06,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-02-09,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-02-10,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-02-11,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-02-12,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-02-13,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-02-16,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-02-17,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-02-18,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-02-19,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-02-20,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-02-23,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-02-24,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-02-25,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-02-26,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-02-27,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-03-02,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-03-03,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-03-04,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-03-05,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-03-06,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-03-09,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-03-10,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-03-11,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-03-12,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-03-13,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-03-16,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-03-17,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-03-18,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-03-19,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-03-20,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-03-23,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-03-24,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-03-25,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-03-26,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-03-27,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-03-30,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-03-31,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-04-01,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-04-02,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-04-03,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-04-06,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-04-07,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-04-08,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-04-09,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-04-10,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-04-13,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-04-14,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-04-15,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-04-16,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-04-17,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-04-20,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-04-21,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-04-22,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-04-23,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-04-24,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-04-27,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-04-28,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-04-29,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-04-30,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-05-01,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-05-04,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-05-05,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-05-06,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-05-07,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-05-08,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-05-11,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-05-12,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-05-13,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-05-14,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-05-15,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-05-18,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-05-19,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-05-20,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-05-21,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-05-22,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-05-25,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-05-26,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-05-27,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-05-28,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-05-29,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-06-01,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-06-02,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-06-03,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-06-04,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-06-05,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-06-08,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-06-09,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-06-10,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-06-11,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-06-12,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-06-15,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-06-16,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-06-17,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-06-18,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-06-19,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-06-22,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-06-23,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-06-24,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-06-25,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-06-26,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-06-29,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-06-30,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-01,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-02,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-03,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-06,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-07,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-08,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-09,,,False,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-10,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-13,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-14,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-15,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-16,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-17,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-20,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-21,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-22,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-23,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-24,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-27,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-28,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-29,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-30,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-07-31,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-08-03,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-08-04,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-08-05,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-08-06,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-08-07,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-08-10,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-08-11,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-08-12,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-08-13,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-08-14,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-08-17,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-08-18,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-08-19,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-08-20,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-08-21,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-08-24,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-08-25,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-08-26,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-08-27,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-08-28,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-08-31,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-09-01,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-09-02,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-09-03,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-09-04,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-09-07,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-09-08,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-09-09,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-09-10,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-09-11,,,True,True,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-09-14,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-09-15,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-09-16,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+weekday of the base,2026-09-17,,,True,False,,,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index
+"2025 weekday, all assets",2025-01-20,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-01-21,,,,,0,1,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-01-22,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-01-23,,,,,4,2,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-01-24,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-01-27,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-01-28,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-01-29,,,,,387,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-01-30,,,,,635,27,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-01-31,,,,,22,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-02-03,,,,,614,2,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-02-04,,,,,356,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-02-05,,,,,296,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-02-06,,,,,36,107,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-02-07,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-02-10,,,,,68,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-02-11,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-02-12,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-02-13,,,,,269,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-02-14,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-02-17,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-02-18,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-02-19,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-02-20,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-02-21,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-02-24,,,,,418,149,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-02-25,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-02-26,,,,,75,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-02-27,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-02-28,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-03-03,,,,,23,19,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-03-04,,,,,8,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-03-05,,,,,640,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-03-06,,,,,10,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-03-07,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-03-10,,,,,168,230,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-03-11,,,,,172,107,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-03-12,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-03-13,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-03-14,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-03-17,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-03-18,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-03-19,,,,,1,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-03-20,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-03-21,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-03-24,,,,,18,10,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-03-25,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-03-26,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-03-27,,,,,204,233,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-03-28,,,,,17,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-03-31,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-04-01,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-04-02,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-04-03,,,,,93,109,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-04-04,,,,,224,238,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-04-07,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-04-08,,,,,327,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-04-09,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-04-10,,,,,273,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-04-11,,,,,240,206,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-04-14,,,,,1,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-04-15,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-04-16,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-04-17,,,,,194,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-04-18,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-04-21,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-04-22,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-04-23,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-04-24,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-04-25,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-04-28,,,,,222,193,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-04-29,,,,,17,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-04-30,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-05-01,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-05-02,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-05-05,,,,,133,177,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-05-06,,,,,227,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-05-07,,,,,9,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-05-08,,,,,48,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-05-09,,,,,33,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-05-12,,,,,93,86,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-05-13,,,,,8,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-05-14,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-05-15,,,,,526,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-05-16,,,,,2,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-05-19,,,,,73,1,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-05-20,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-05-21,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-05-22,,,,,125,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-05-23,,,,,306,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-05-26,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-05-27,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-05-28,,,,,180,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-05-29,,,,,189,265,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-05-30,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-06-02,,,,,173,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-06-03,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-06-04,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-06-05,,,,,73,140,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-06-06,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-06-09,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-06-10,,,,,2,3,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-06-11,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-06-12,,,,,26,33,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-06-13,,,,,175,1,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-06-16,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-06-17,,,,,0,2,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-06-18,,,,,22,4,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-06-19,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-06-20,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-06-23,,,,,31,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-06-24,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-06-25,,,,,1,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-06-26,,,,,3,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-06-27,,,,,1,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-06-30,,,,,78,110,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-01,,,,,242,49,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-02,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-03,,,,,0,1,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-04,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-07,,,,,40,64,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-08,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-09,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-10,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-11,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-14,,,,,65,37,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-15,,,,,190,2,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-16,,,,,1,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-17,,,,,0,2,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-18,,,,,0,2,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-21,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-22,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-23,,,,,255,28,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-24,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-25,,,,,0,1,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-28,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-29,,,,,1,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-30,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-07-31,,,,,91,147,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-08-01,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-08-04,,,,,336,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-08-05,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-08-06,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-08-07,,,,,97,124,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-08-08,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-08-11,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-08-12,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-08-13,,,,,1,3,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-08-14,,,,,48,89,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-08-15,,,,,191,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-08-18,,,,,274,34,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-08-19,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-08-20,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-08-21,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-08-22,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-08-25,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-08-26,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-08-27,,,,,241,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-08-28,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-08-29,,,,,128,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-09-01,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-09-02,,,,,70,107,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-09-03,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-09-04,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-09-05,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-09-08,,,,,128,212,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-09-09,,,,,4,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-09-10,,,,,0,1,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-09-11,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-09-12,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-09-15,,,,,71,77,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-09-16,,,,,174,7,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-09-17,,,,,20,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-09-18,,,,,36,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-09-19,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-09-22,,,,,87,72,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-09-23,,,,,392,1,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-09-24,,,,,79,47,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-09-25,,,,,21,1,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-09-26,,,,,174,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-09-29,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-09-30,,,,,1,1,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-01,,,,,21,1,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-02,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-03,,,,,15,1,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-06,,,,,28,8,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-07,,,,,3,1,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-08,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-09,,,,,148,177,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-10,,,,,190,49,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-13,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-14,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-15,,,,,177,1,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-16,,,,,86,375,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-17,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-20,,,,,1,1,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-21,,,,,2,1,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-22,,,,,1,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-23,,,,,43,91,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-24,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-27,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-28,,,,,107,51,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-29,,,,,151,77,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-30,,,,,1,1,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-10-31,,,,,309,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-11-03,,,,,126,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-11-04,,,,,14,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-11-05,,,,,175,135,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-11-06,,,,,22,1,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-11-07,,,,,2,2,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-11-10,,,,,130,204,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-11-11,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-11-12,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-11-13,,,,,13,2,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-11-14,,,,,169,2,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-11-17,,,,,81,96,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-11-18,,,,,98,104,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-11-19,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-11-20,,,,,9,7,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-11-21,,,,,27,23,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-11-24,,,,,90,137,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-11-25,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-11-26,,,,,1,1,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-11-27,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-11-28,,,,,36,1,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-01,,,,,1,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-02,,,,,0,1,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-03,,,,,9,2,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-04,,,,,64,52,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-05,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-08,,,,,63,2,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-09,,,,,26,2,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-10,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-11,,,,,106,154,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-12,,,,,148,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-15,,,,,18,34,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-16,,,,,32,6,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-17,,,,,263,1,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-18,,,,,49,64,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-19,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-22,,,,,54,4,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-23,,,,,2,102,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-24,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-25,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-26,,,,,47,84,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-29,,,,,6,1,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-30,,,,,0,0,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+"2025 weekday, all assets",2025-12-31,,,,,15,4,,,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf

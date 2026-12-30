@@ -1,0 +1,7 @@
+# What this page does not show
+
+- Who chose the trades. The forms name nobody. What the Trump Organization says about it stands on the front page; no record that we found shows the managers or their orders. Three of the 106 Nvidia lines carry the broker's word "unsolicited", usually meaning that the broker did not suggest the trade; one says "solicited order discretion exercised". The forms also cover a spouse and dependent children.
+- Whether anyone knew of a decision in advance, or the hour of a trade.
+- Every chip decision. Approvals without a public date are not on the list.
+
+[Back to the page](README.md)
