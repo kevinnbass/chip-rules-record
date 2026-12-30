@@ -1,0 +1,25 @@
+paper	address	file	sha256
+Table	tables/all_13_livermore_notices.tsv	all_13_livermore_notices.tsv	5cf7f816386f36110994d66c60705c8569e2ea7aee5c65639cccd7438c6c7a35
+Table	tables/china_share_by_year.tsv	china_share_by_year.tsv	1dc6154f983351f4cd4d65852b41fc19fe3d75c99f41bb8f9c912e37043deb22
+Table	tables/formfactor_two_closings_2026.tsv	formfactor_two_closings_2026.tsv	a9a59ff2180d647948a6903175433cc81f71a41730fe161826af641e5368242f
+Table	tables/government_days.tsv	government_days.tsv	7993e620252847a767582b2e40cc686500416d2b43058e6b603767aa630089ae
+Table	tables/other_chip_companies_2022.tsv	other_chip_companies_2022.tsv	47ab75341d9974bde0fb7b10115ed266cf7290c95f36425d4576e76a7f7af68c
+Table	tables/the_four_notices.tsv	the_four_notices.tsv	2bf424a0d780c6c761fea8ffe7e2b1a24cf9486a20d60e095a8b96c937ae51c0
+Table	tables/the_words.tsv	the_words.tsv	4e8959e8dc1b1b24f83a508d2867f8456415a83ba05671defabab3a70fb2640b
+Table	tables/words_in_the_bill.tsv	words_in_the_bill.tsv	0f7017e68637bc9379e1c63a4e66b769ab054983981d300cceda8cba429df8eb
+California WARN report, July 1, 2022 to June 30, 2023	https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn-report-for-7-1-2022-to-06-30-2023.pdf	warn-report-for-7-1-2022-to-06-30-2023.pdf	4433c0edbae8bdabf9124035269e34959bbf61d168c248a71014d05205ce379b
+California WARN report, July 1, 2025 to June 30, 2026	https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn-report-for-7-1-25-to-6-30-26.pdf	warn-report-for-7-1-25-to-6-30-26.pdf	c4239543ffcf87e406005c99b2282f757cbd0e4f7b102f3ea4bdaa33aeabc4df
+Rules of October 7, 2022, Federal Register of October 13, 2022	https://www.govinfo.gov/content/pkg/FR-2022-10-13/html/2022-21658.htm	fr_2022-21658.htm	a64db5b93b28faffa3402e550968098b89f2e8b8960d9d04ad2af9bc77e9c82a
+FormFactor's release of October 26, 2022, reprint	https://www.thetechoutlook.com/press-release/formfactor-inc-reports-2022-third-quarter-results/	formfactor_q3_2022_release_techoutlook.html.txt	45addcdc7011b0e1d402ca54f6b30da09496ca6be3816c92cc4abf7b0abbdf82
+FormFactor call, roic.ai	https://www.roic.ai/quote/FORM/transcripts/2022-year/3-quarter	form_call_2022q3_roic.html.txt	a41263c012f576757d002197284ecc3ee8b718c21aef8502be2dff858c660d49
+FormFactor call, AllMind	https://allmind.ai/earnings/event/bt_FORM_2022_Q3	form_call_allmind_edited.txt	17373582696d04ed25c03253ccfc42fd5cf6cda1f2ec1463e898697e919b72f2
+FormFactor call, AllMind, machine transcript	https://allmind.ai/earnings/event/2264193	form_call_allmind_machine.txt	35ed732f24e740a6e1f85d4db44f89cbf01c73f50a214a71a7d3dcf3b7510b93
+Grant agreement	https://business.ca.gov/wp-content/uploads/2022/11/FormFactor-Inc.-CCGP-Agreement.pdf	formfactor_ccgp_agreement.pdf	790927e5e1ef73f62c05aaff92f6ba4e1cff8826b1682300e3df2f44f4567ebf
+Minutes of the committee, November 17, 2022	https://business.ca.gov/wp-content/uploads/2023/04/CCTC-Meeting-Minutes-11-17-22.pdf	cctc_minutes_20221117.txt	25948851d2356c2105e3215bf48d82ae9601601c15a36e27c219c86e2091c2d7
+Notes of FormFactor's annual reports, SEC data sets	https://www.sec.gov/dera/data/financial-statement-and-notes-data-set.html	formfactor_annual_reports_sec_notes.txt	62b953f80b647e1c3134dfa26ef770d0b56d9b96349cafddddaea29bdc7aee0c
+FormFactor's sales, SEC data sets	https://www.sec.gov/dera/data/financial-statement-and-notes-data-set.html	formfactor_sales_sec_data.tsv	fed2abcdc20f4a36f738fd7acfccc98851af24bc337f632a3e60af36b9f9bb4f
+Lam Research, annual report 2023	https://filecache.investorroom.com/mr5ir_lamresearch2/1369/download/LAM+RESEARCH+CORP_COMBO_2023_V1-reduced.pdf	lam_annual_report_2023.txt	cd88f10b924e66a14bc125745300c9f0ba1b3a3d50125a98db72887d010e5cfb
+Lam Research call, January 25, 2023	https://www.roic.ai/quote/LRCX/transcripts/2023-year/2-quarter	lrcx_call_2023jan_roic.html.txt	1eb4071d92044dc9aa5846e88befb0a516b5ecbe2a8f4e7409feaa83e850b040
+Lam Research, sales of fiscal 2024, SEC data sets	https://www.sec.gov/dera/data/financial-statement-and-notes-data-set.html	lam_2024_sales_sec_data.tsv	05444cb77c2f119d592eb96d320fb9e4a8c9dbcf2c46da285d83428422e45fe4
+S. 6088, enrolled	https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm	BILLS-119s6088enr.htm	730f9237e04d41411303a73fc331c3a4c6adda027e11cc9444d0f2fc602e2232
+S. 6088, status and votes	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml	BILLSTATUS-119s6088.xml	b713820e804835ad4e46babbe4b455e9b54710c837769871eef04b2d1717390f
