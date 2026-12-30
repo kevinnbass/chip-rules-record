@@ -56,6 +56,14 @@ Behind it he put two pictures of a story by Ben Brody in Punchbowl News, a news 
 
 The story doesn't mention a license. The last of the three things in it, "requirements to demonstrate safety before deployment", is something that the rule could have, by the story.
 
+## 1865
+
+A comparison, and an opinion: an older law that set a speed limit for a new machine.
+
+![Two passages of the Locomotives Act of 1865 in their old print, with the words "and shall carry a Red Flag constantly displayed" marked in yellow, and the speed limit of section 4, four miles an hour and two in town](CARD_RED_FLAG_1865.png)
+
+In Britain an engine on the road needed somebody walking at least 60 yards ahead of it: "one of such Persons, while any Locomotive is in Motion, shall precede such Locomotive on Foot by not less than Sixty Yards, and shall carry a Red Flag constantly displayed" (Locomotives Act 1865, section 3, page 738, on legislation.gov.uk under Vict/28-29/83). Section 4 set the limit at four miles an hour on the road and two in a city, town or village. It was for engines "propelled by Steam or any other than Animal Power". Wiener's plan has no walker and no flag; what the two have in common is a speed limit set by the government. The scan and the program that draws the card: [build/red_flag](build/red_flag).
+
 ## What speaks for Wiener
 
 - **It was one state bill.** The sentence of 2024 is about what that bill did. It says nothing against stronger rules.
