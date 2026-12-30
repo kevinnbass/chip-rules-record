@@ -1,0 +1,23 @@
+what	pattern searched, capitals ignored	times	on the card
+China	\bChina\b	72	yes
+Nvidia	nvidia	18	yes
+smuggling	smuggl	17	yes
+the military	militar	11	yes
+scandal	scandal	7	yes
+weapons	weapon	6	yes
+cancer	cancer	1	yes
+Grand Theft Auto	grand theft auto	1	yes
+Athens and Sparta	athens and sparta	1	yes
+rural	rural	0	yes
+farmers	farm	0	yes
+soybeans	soy	0	yes
+soy bean, in two words	soy[ -]beans?	0	
+agriculture	agricult	0	
+ranchers	\branch	0	
+growers	grower	0	
+food	\bfoods?\b	0	
+corn, wheat, grain or crops	\bcorn\b|wheat|grain|\bcrops?\b	0	
+retaliation	retaliat	0	
+countermeasures	countermeasure	0	
+trade war	trade war	1	
+affiliates rule	affiliates rule	1	
