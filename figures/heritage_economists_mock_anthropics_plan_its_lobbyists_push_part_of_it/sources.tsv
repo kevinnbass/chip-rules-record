@@ -1,0 +1,21 @@
+paper	address	file	day	sha256
+Table, heritage action asked first	tables/heritage_action_asked_first.tsv	heritage_action_asked_first.tsv	2026-12-29	24a578586665dc7bb1e0939c06b633b06def6137a47359d62655a0d40144286e
+Table, heritage action lobbying	tables/heritage_action_lobbying.tsv	heritage_action_lobbying.tsv	2026-12-29	aeadf29878f0a7f623d84c24f062f59149a6ca7c38c7441364d333baaec13076
+Table, the words	tables/the_words.tsv	the_words.tsv	2026-12-29	1104a2dc910229dcf87bdb1258c46e38006a982cdf4415cba836ddcdd1d6680e
+Table, where they agree	tables/where_they_agree.tsv	where_they_agree.tsv	2026-12-29	d9625c9e2e738ecfa1ec207be9396257a8e9d20fa6ef9aa647acbbebb7e14ffe
+E.J. Antoni and Peter St. Onge, Townhall	https://townhall.com/columnists/ej-antoni/2026/09/24/whats-really-behind-the-call-to-regulate-ai-n2683481	townhall_20260924.html	2026-09-24	cddf6af86614935b19f2aa13f6c8e6667edeedb7076627d931b9484167bfb4f1
+Heritage Action, priorities for the defense bill	https://heritageaction.com/blog/heritage-action-fy27-ndaa-priorities	heritage_action_ndaa_20260924.html	2026-09-24	d04f78cbf829f79b8fd5fbe86cc067b17f7bdc4b9e7a526c7fb7c6f486d33c5d
+Heritage Action, campaign page on AI chips	https://heritageaction.com/stop-giving-china-our-ai-chips	heritage_action_chips.html	2026-06-02	b86ebd237bd87f89311338514c5df0eace2daedc44ae24dd6881bd9129dda9c0
+Heritage Foundation, policy book, chapter Big Tech	https://static.heritage.org/solutions/2026/08_solutions_2026-big-tech.pdf	heritage_book_big_tech_2026.pdf	2026-05	95f34041013deaecea68d3aaed813d1599ee6fa1dd109c03a95a3d07e0731f49
+Heritage Foundation, comment of March 15, 2025	https://static.heritage.org/2024/Regulatory_Comments/TPC_NSF_AIPlanComment_3.15.25.pdf	heritage_comment_20250315.pdf	2025-03-15	2999ee63ad8abebf1e4519d94b1d25af4c6c0631af8548e2c76e91234d592b69
+Heritage Action, about itself	https://heritageaction.com/about	heritage_action_about.html	2026-12-29	e94528e05b3a6337e15f7b2b045246b830a4abfd37867b65fd49416f350276f2
+Letter of August 27, 2026, as printed by the Foundation for American Innovation	https://www.thefai.org/posts/strengthening-the-u-s-export-control-regime	letter_20260827.html	2026-08-27	952b0e673fa84134254dfe7ab5f75fbd8418b3ef029b6aac532f568e56b4e8de
+Congressional Record, debate on S. 6088	https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm	CREC-2026-12-21-PgH8119.htm	2026-12-21	575d8069cb56344919eab2bff3ec7dabf83d1fbebcdc5686719ba58609e26489
+Heritage Foundation, annual report 2025	https://static.heritage.org/-2025/2025-AnnualReport.pdf	heritage_annual_report_2025.pdf	2025	074c6ca240ff0f744a1159e9bbe4c78b8f43e510d244226480db99ce173498f6
+Dario Amodei, We Must Pace the Frontier	https://darioamodei.com/post/we-must-pace-the-frontier	amodei_pace1_202609.html	2026-09	346a14ea12a7eedc79251aac8fdfb131f912fe3000607698ab2ca58cdcff48eb
+Dario Amodei, We Must Pace the Frontier, Part 2	https://darioamodei.com/post/we-must-pace-the-frontier-part-2	amodei_pace2_20261130.html	2026-11-30	e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222
+S. 6088, record	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml	BILLSTATUS-119s6088.xml	2026-12-28	b713820e804835ad4e46babbe4b455e9b54710c837769871eef04b2d1717390f
+Heritage Action, lobbying reports of 2023, from the public database	https://lda.gov/api/v1/filings/	lda_heritage_action_2023.json	2026-12-29	7b03bb5e046503be5e0f74b06a453e80f1cdb99a86cb24c053e95b6c3ea775a1
+Heritage Action, lobbying reports of 2024, from the public database	https://lda.gov/api/v1/filings/	lda_heritage_action_2024.json	2026-12-29	44c5a6bf2f563085b72f4f72a17506882f3706e85d8fed26db797611357fb89a
+Heritage Action, lobbying reports of 2025, from the public database	https://lda.gov/api/v1/filings/	lda_heritage_action_2025.json	2026-12-29	48410f464bf9f48eba9a0999191ba108e7abd3a6a053a884c0a28f756c4f2521
+Heritage Action, lobbying reports of 2026, from the public database	https://lda.gov/api/v1/filings/	lda_heritage_action_2026_p1.json	2026-12-29	2353ba355dc8b6b61e34a879ede6a80d2d154469d4c0920550e12dc9214093e2

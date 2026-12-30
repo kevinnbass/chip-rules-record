@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "filing": "heritage_action_ndaa_20260924.html",
+ "filing_sha256": "d04f78cbf829f79b8fd5fbe86cc067b17f7bdc4b9e7a526c7fb7c6f486d33c5d",
+ "page_block_chars": [
+  0,
+  53222
+ ],
+ "page_foot_as_found": null,
+ "context": "ChipSecurityAct(Keep).RequireeffectiveverificationmechanismstopreventadvancedAmericanAIchipsfrombeingdivertedtoChina.AIOVERWATCHAct(Keep).Strengthencongressionalcontrolsandsafeguardsgoverningexportsofsensitive,advancedAItechnology.MATCHAct(Keep).Improvealliedcoordinationonexportcontrolsforadvancedsemiconductormanufacturingequipment.",
+ "marks": [
+  "ChipSecurityAct(Keep)",
+  "AIOVERWATCHAct(Keep)",
+  "MATCHAct(Keep)"
+ ],
+ "size": [
+  1772,
+  581
+ ]
+}

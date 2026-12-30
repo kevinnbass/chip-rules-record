@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "filing": "amodei_pace1_202609.html",
+ "filing_sha256": "346a14ea12a7eedc79251aac8fdfb131f912fe3000607698ab2ca58cdcff48eb",
+ "page_block_chars": [
+  0,
+  83389
+ ],
+ "page_foot_as_found": null,
+ "context": "Thus,akeypartofpacingwithindemocraciesistokeepdemocracies'AIleadoverautocraciesaslargeaspossible,togiveusthebreathingroomweneedinordertopaceeffectively.Themainstepswecantaketodefendthisgapare:DonotsellpowerfulAIchipsorsemiconductormanufacturingequipmenttoChina",
+ "marks": [
+  "thebreathingroomweneedinordertopaceeffectively",
+  "DonotsellpowerfulAIchipsorsemiconductormanufacturingequipmenttoChina"
+ ],
+ "size": [
+  1892,
+  695
+ ]
+}

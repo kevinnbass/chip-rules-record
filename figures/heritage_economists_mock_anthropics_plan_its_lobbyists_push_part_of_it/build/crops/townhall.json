@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "filing": "townhall_20260924.html",
+ "filing_sha256": "cddf6af86614935b19f2aa13f6c8e6667edeedb7076627d931b9484167bfb4f1",
+ "page_block_chars": [
+  0,
+  148563
+ ],
+ "page_foot_as_found": null,
+ "context": "IfthedangerfromAIisasseriousasAnthropicandOpenAIclaim,letthemvoluntarilypause.Stopthenextrelease,therevenueandtheIPOvaluation.Thenmaybewe'llbelievethem.Untilthen,it'sanothercronyindustrytryingtobuythefinishline.Thepublicgetsthefear,theincumbentsgetthemoat,allwhileChinahappilyscoopsupthedominanttechnologyofthenext20years,completewithmilitarydominance",
+ "marks": [
+  "letthemvoluntarilypause",
+  "Thepublicgetsthefear,theincumbentsgetthemoat"
+ ],
+ "size": [
+  1871,
+  725
+ ]
+}
