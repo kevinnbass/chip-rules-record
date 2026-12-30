@@ -12,6 +12,6 @@
 
 **That the chips are the first step of Amodei’s plan.** They stand first in the list of what keeps the lead over China large. The plan itself begins with evaluators inside the companies.
 
-**All that Heritage has said on AI.** heritage.org is closed to programs. We read its annual report, its comment of March 2025, the chapter on Big Tech in its policy book of May 2026 and the site of Heritage Action.
+**All that Heritage has said on AI.** heritage.org is closed to programs. We read its annual report, a comment that two of its staff filed for themselves in March 2025, the chapter on Big Tech in its policy book of May 2026 and the site of Heritage Action.
 
 **That the bill is law.** The record of December 28, 2026 ends with "Presented to President."
