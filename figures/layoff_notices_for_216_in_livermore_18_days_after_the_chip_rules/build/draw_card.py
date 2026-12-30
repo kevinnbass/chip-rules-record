@@ -147,8 +147,8 @@ def draw():
     q = '“the biggest impact, which is the impact of the October 7 China regulations. This is between $10 million and $15 million sequentially.”'
     need(q[1:-1] in words[0], 'the CEO')
     e2 = para(x2, top+150, q, 66, RR-x2, 520, lh=1.2)
-    t(x2, e2+2, 'Sales would drop $25 million in one quarter. The rest: weaker', 58, 520, SEC, width=RR-x2)
-    t(x2, e2+68, 'demand, but half of the drop in memory was the rules, too.', 58, 520, SEC, width=RR-x2)
+    t(x2, e2+2, 'The forecast that day: sales down $25 million in one quarter. The rest:', 58, 520, SEC, width=RR-x2)
+    t(x2, e2+68, 'weaker demand, but half of the drop in memory was the rules, too.', 58, 520, SEC, width=RR-x2)
     need('approximately half of the reduction in DRAM' in say['Mike Slessor, CEO of FormFactor, on the call, on test cards for memory chips'], 'half')
     y = max(e1, e2)+68
     d.line((x2-50, top+16, x2-50, y+10), fill=RULE, width=3)
