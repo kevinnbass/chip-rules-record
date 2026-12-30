@@ -153,8 +153,8 @@ def draw():
     y += 396
     d.line((L, y, RR, y), fill=INK, width=4)
     for s, wt, c in (('The column is signed by the two economists, not by the Foundation. We found no paper that says that Heritage wants the slowdown. It isn’t against all rules: in the summer', 480, SEC),
-                     ('of 2025 the Foundation fought the halt on state AI laws, and it wants a duty of care where AI', 480, SEC),
-                     ('reaches children. No gift from Anthropic or an AI safety donor to Heritage was found, but most of its donors can’t be seen by name.', 480, SEC),
+                     ('of 2025 the Foundation fought the halt on state AI laws, and it wants a duty of care where AI reaches children. No gift from Anthropic or an AI safety donor to', 480, SEC),
+                     ('Heritage was found, but most of its donors can’t be seen by name.', 480, SEC),
                      ('Sources   Townhall; heritageaction.com; heritage.org, annual report 2025, policy book of May 2026; darioamodei.com; lda.gov; Congressional Record.', 450, MUTE)):
         y += 66
         t(L, y, s, 48, wt, c, width=RR-L)
