@@ -12,10 +12,8 @@
 
 **What Anthropic thinks of the final package.** Its CEO asked for the three bills by name, as part of the defense bill. They were changed before they passed.
 
-**That Anthropic wrote the bills, or that they passed because of it.** No document I have shows that.
+**That Anthropic wrote the bills, or that they passed because of it.** Nothing here says that.
 
 **The exact time.** It is measured by words in captions, not with a stopwatch.
 
 **Pictures and writing on the screen.** Only spoken words are in the captions.
-
-Nobody was asked for a comment.

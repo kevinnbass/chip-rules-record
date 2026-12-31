@@ -54,7 +54,7 @@ The names Anthropic, Amodei, Claude, OpenAI and Altman were searched in all 39 b
 ## What speaks against a big reading
 
 1. **Four of the six shows named no company's lobbying on the bills at all.** There, leaving out Anthropic isn't one-sided. This page says what viewers weren't told. It is no proof of a slant.
-2. **Anthropic said it openly, and others reported it.** Amodei wrote it on a public website. Axios reported on September 8, 2026 that Anthropic supported all three and was leaving ITI over them. ITI gave the bills as the reason, too. I have no word of Anthropic's own on why it left.
+2. **Anthropic said it openly, and others reported it.** Amodei wrote it on a public website. Axios reported on September 8, 2026 that Anthropic supported all three and was leaving ITI over them. ITI gave the bills as the reason, too. No statement of Anthropic's own on why it left is on record here.
 3. **It is one show of each network, not its whole day.** CNN and Fox talk around the clock. MS NOW isn't in it.
 4. **At least eight other groups had asked for all three, too**, Heritage Action among them. No show named those, either.
 5. **ABC had OpenAI's CEO in its report on the bills**, asking for more rules on AI. It didn't pass over OpenAI. It left out that OpenAI had supported the three bills.
