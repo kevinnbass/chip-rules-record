@@ -432,11 +432,11 @@ S. 6088 came into the Senate and passed it in one sitting, the one of December 1
 
 Folder: [figures/the_chip_bill_passed_the_senate_with_53_words/](figures/the_chip_bill_passed_the_senate_with_53_words/) · [LIMITS](figures/the_chip_bill_passed_the_senate_with_53_words/LIMITS.md)
 
-### Anthropic swore to a federal court that the GAIN Act is a safety bill. The word "safety" isn't in it. It puts American buyers first in line for Nvidia's chips
+### Anthropic told a federal court that the GAIN Act is a safety bill. The word "safety" isn't in it. It puts American buyers first in line for Nvidia's chips
 
-![The sentence of the oath with the words bipartisan safety bills marked, the title of the GAIN AI Act with the words United States persons have priority in acquiring those chips marked, and how often two words stand in the whole bill: safety 0, priority 3](figures/the_safety_bill_without_the_word_safety/CARD.png)
+![The sentence to the court with the words bipartisan safety bills marked, the title of the GAIN AI Act with the words United States persons have priority in acquiring those chips marked, and how often two words stand in the whole bill: safety 0, priority 3](figures/the_safety_bill_without_the_word_safety/CARD.png)
 
-The GAIN AI Act of 2025 is about the sale of AI chips to China and other countries of concern: American buyers get the first chance at them. In March 2026 Anthropic's Head of Policy named it under oath as one of two "bipartisan safety bills". The page has the sworn sentence, the whole bill to search yourself, the days on which Anthropic lobbied on it and bought computing "powered by NVIDIA", and how the company talks about chips to its investors. Nothing on the page says that the oath is false: "safety" is a wide word, and Anthropic backs chip controls openly. Corrected on Dec. 24, 2026: two tables of the page named the printed pages of Anthropic's prospectus one too high, 38 for 37 and so on. The sentences, the sums and the card are as they were.
+The GAIN AI Act of 2025 is about the sale of AI chips to China and other countries of concern: American buyers get the first chance at them. In March 2026 Anthropic's Head of Policy named it, under penalty of perjury, as one of two "bipartisan safety bills". The page has the sentence, the whole bill to search yourself, the days on which Anthropic lobbied on it and bought computing "powered by NVIDIA", and how the company talks about chips to its investors. Nothing on the page says that the statement is false: "safety" is a wide word, and Anthropic backs chip controls openly. Corrected on Dec. 24, 2026: two tables of the page named the printed pages of Anthropic's prospectus one too high, 38 for 37 and so on. The sentences, the sums and the card are as they were.
 
 Folder: [figures/the_safety_bill_without_the_word_safety/](figures/the_safety_bill_without_the_word_safety/) · [LIMITS](figures/the_safety_bill_without_the_word_safety/LIMITS.md)
 

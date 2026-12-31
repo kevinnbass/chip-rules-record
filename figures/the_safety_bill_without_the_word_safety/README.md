@@ -1,19 +1,19 @@
-# Anthropic swore to a federal court that the GAIN Act is a safety bill. The word "safety" isn't in it. It puts American buyers first in line for Nvidia's chips
+# Anthropic told a federal court that the GAIN Act is a safety bill. The word "safety" isn't in it. It puts American buyers first in line for Nvidia's chips
 
-![A print of the sworn sentence on two bipartisan safety bills, one of them the GAIN AI Act. Under it the title of that bill, which wants United States persons to have priority in acquiring the chips. Then how often a word stands in the whole bill, a large 0 for safety and a 3 for priority. Nothing here says that the oath is false](CARD.png)
+![A print of the sentence on two bipartisan safety bills, one of them the GAIN AI Act. Under it the title of that bill, which wants United States persons to have priority in acquiring the chips. Then how often a word stands in the whole bill, a large 0 for safety and a 3 for priority. Nothing here says that the statement is false](CARD.png)
 
-In March 2026 Anthropic sued the Department of War, and its Head of Policy told the court under penalty of perjury that the company works for AI safety. One of the examples is the GAIN Act. The bill is about the sale of AI chips to China and other countries of concern: American buyers get the first chance at them. This page has the sworn sentence, the whole bill to search yourself, what Anthropic was buying at the time, and how it talks about the same thing to investors.
+In March 2026 Anthropic sued the Department of War, and its Head of Policy told the court under penalty of perjury that the company works for AI safety. One of the examples is the GAIN Act. The bill is about the sale of AI chips to China and other countries of concern: American buyers get the first chance at them. This page has the sentence, the whole bill to search yourself, what Anthropic was buying at the time, and how it talks about the same thing to investors.
 
-**Nothing here says that the oath is false.** "Safety" is a wide word, Anthropic backs chip controls openly, and fewer chips for China can be meant as safety, too. But the oath has a paragraph of its own on national security, and the bill isn't in that one.
+**Nothing here says that the statement is false.** "Safety" is a wide word, Anthropic backs chip controls openly, and fewer chips for China can be meant as safety, too. But the statement has a paragraph of its own on national security, and the bill isn't in that one.
 
 - **The tables:** [the words in the bills](tables/words_in_the_bills.tsv), [the days](tables/the_days.tsv), [Anthropic's computing deals by its prospectus](tables/computing_deals_in_the_prospectus.tsv), [every passage quoted](tables/quotations.tsv).
 - **The bills:** [S. 3150](bills/s3150_as_introduced.txt), [H.R. 5885](bills/hr5885_as_introduced.txt), [the version that the Senate passed](bills/s2296_as_passed_by_the_senate_gain_part.txt), and beside them [the CREATE AI Act](bills/hr2385_create_ai_act_as_introduced.txt).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
 - **What this page does not show:** [LIMITS.md](LIMITS.md).
 
-> **Who read it.** The bills were counted and the papers read by Claude, which is made by Anthropic, the company in this story. So please open them yourself: [the sworn statement](https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.6.2.pdf), [the bill](https://www.govinfo.gov/content/pkg/BILLS-119s3150is/html/BILLS-119s3150is.htm), [the prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm).
+> **Who read it.** The bills were counted and the papers read by Claude, which is made by Anthropic, the company in this story. So please open them yourself: [the statement, signed under penalty of perjury](https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.6.2.pdf), [the bill](https://www.govinfo.gov/content/pkg/BILLS-119s3150is/html/BILLS-119s3150is.htm), [the prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm).
 
-## The oath
+## The statement
 
 Sarah Heck, Anthropic's Head of Policy, in [the declaration of March 9, 2026](https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.6.2.pdf) ([a copy](pages/dkt_6_2_declaration_of_sarah_heck_march_9_2026.pdf)), paragraph 6:
 
