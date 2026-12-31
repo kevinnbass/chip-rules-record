@@ -1,21 +1,54 @@
 row_kind,day,what,amount_as_filed,nvidia_trade_within_7_days,nvidia_trade_within_3_days,purchases_all_assets,sales_all_assets,list,report_page,source_url
+decision,2025-02-11,Commerce changed a license requirement for advanced chips in a rule of January 2025,,True,True,,,main,,https://www.federalregister.gov/documents/full_text/text/2025/02/14/2025-02655.txt
+decision,2025-02-18,Trump said that a tariff on chips would be 25% and higher,,True,False,,,main,,https://www.govinfo.gov/content/pkg/DCPD-202500276/html/DCPD-202500276.htm
 decision,2025-04-09,The government told Nvidia that exports of its H20 chips to China need a license,,True,True,,,main,,https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/nvda-20250409.htm
+decision,2025-04-11,Trump’s memo kept chips and computers out of the new tariffs,,True,True,,,main,,https://www.govinfo.gov/content/pkg/DCPD-202500470/pdf/DCPD-202500470.pdf
 decision,2025-05-13,Commerce announced the end of the AI Diffusion Rule on chip exports,,True,True,,,main,,https://www.bis.gov/press-release/department-commerce-announces-rescission-biden-era-artificial-intelligence-diffusion-rule-strengthens
+decision,2025-05-15,The United States and the United Arab Emirates agreed on a way for the Emirates to buy advanced AI chips,,True,True,,,main,,https://www.govinfo.gov/content/pkg/DCPD-202500611/html/DCPD-202500611.htm
 decision,2025-07-14,Nvidia said the government had assured it that H20 licenses would be granted,,True,True,,,main,,https://blogs.nvidia.com/blog/nvidia-ceo-promotes-ai-in-dc-and-china/
-decision,2025-08-11,Trump described a deal to take 15% of H20 sales to China,,True,True,,,main,,https://www.govinfo.gov/content/pkg/DCPD-202500841/html/DCPD-202500841.htm
+decision,2025-08-06,Trump said that a tariff of about 100% on chips would come,,True,True,,,main,,https://www.govinfo.gov/content/pkg/DCPD-202500828/html/DCPD-202500828.htm
+decision,2025-08-11,Trump described a deal with Nvidia for a 15% share on H20 chips for China,,True,True,,,main,,https://www.govinfo.gov/content/pkg/DCPD-202500841/html/DCPD-202500841.htm
+decision,2025-11-03,Microsoft made known its licenses to ship Nvidia chips to the United Arab Emirates,,True,True,,,main,,https://blogs.microsoft.com/on-the-issues/2025/11/03/microsofts-15-2-billion-usd-investment-in-the-uae/
 decision,2025-11-19,Commerce announced that it had authorized chip sales to G42 of the United Arab Emirates and Humain of Saudi Arabia,,True,True,,,main,,https://www.commerce.gov/news/press-releases/2025/11/statement-uae-and-saudi-chip-exports
+decision,2025-11-20,Firebird made known a license to ship AI chips to Armenia,,True,True,,,main,,https://tools.prnewswire.com/en-us/live/20823/release/20251120EN29951
 decision,2025-12-08,Trump wrote that Nvidia may ship H200 chips to approved customers in China,,True,True,,,main,,https://truthsocial.com/api/v1/statuses/115686072737425841
 decision,2026-01-13,Commerce issued the rule on case-by-case review of H200 exports to China,,True,False,,,main,,https://www.federalregister.gov/documents/full_text/text/2026/01/15/2026-00789.txt
 decision,2026-01-14,Trump signed a 25% tariff on some advanced chips,,False,False,,,main,,https://www.federalregister.gov/documents/full_text/text/2026/01/20/2026-01052.txt
+decision,2026-02-09,"Firebird made known a license for 41,000 more Nvidia chips for Armenia",,True,True,,,main,,https://www.intellinews.com/us-firm-firebird-to-expand-ai-supercomputing-hub-in-armenia-with-4bn-investment-425305/
+decision,2026-02-25,Nvidia made known a license to ship small amounts of H200 chips to China,,True,True,,,main,,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm
 decision,2026-04-07,Commerce gave chip designers more time to apply for approved status,,True,True,,,main,,https://www.federalregister.gov/documents/full_text/text/2026/04/09/2026-06851.txt
+decision,2026-04-17,Cerebras made known licenses to ship its AI systems to the United Arab Emirates,,True,True,,,main,,https://www.sec.gov/Archives/edgar/data/2021728/000162828026025762/cerebras-sx1april2026.htm
+decision,2026-05-31,Commerce guidance on which chip license rules it enforces,,False,False,,,main,,https://www.bis.gov/media/documents/bis-guidance-may-31-2026.pdf
 decision,2026-07-10,Commerce let approved buyers in the United Arab Emirates have AI chips without a license,,True,False,,,main,,https://www.federalregister.gov/documents/full_text/text/2026/07/14/2026-14132.txt
 decision,2025-03-25,Entity List: names added over AI chips and supercomputers,,False,False,,,wider,,https://www.federalregister.gov/d/2025-05427
-decision,2025-08-29,Commerce ended special permits for chip plants of Samsung and SK hynix in China,,True,True,,,wider,,https://www.federalregister.gov/documents/full_text/text/2025/09/02/2025-16735.txt
+decision,2025-04-02,Trump’s order on new tariffs for nearly all goods left chips out,,True,True,,,wider,,https://www.federalregister.gov/documents/full_text/text/2025/04/07/2025-06063.txt
+decision,2025-07-23,"Trump ordered a program to promote exports of whole AI systems, chips included",,True,True,,,wider,,https://www.federalregister.gov/documents/full_text/text/2025/07/28/2025-14218.txt
+decision,2025-07-27,"Trade deal with the European Union, with a 15% tariff rate that takes in chips",,True,False,,,wider,,https://www.whitehouse.gov/fact-sheets/2025/07/fact-sheet-the-united-states-and-european-union-reach-massive-trade-deal/
+decision,2025-08-29,"Commerce ended special permits for three chip makers in China, Samsung and SK hynix among them",,True,True,,,wider,,https://www.federalregister.gov/documents/full_text/text/2025/09/02/2025-16735.txt
 decision,2025-09-12,"Entity List: names added, some over AI chips",,False,False,,,wider,,https://www.federalregister.gov/d/2025-17893
 decision,2025-09-29,Commerce extended export limits to firms half owned by listed ones,,True,True,,,wider,,https://www.federalregister.gov/documents/full_text/text/2025/09/30/2025-19001.txt
-decision,2025-11-10,Commerce suspended that rule for a year,,True,False,,,wider,,https://www.federalregister.gov/documents/full_text/text/2025/11/12/2025-19846.txt
+decision,2025-11-10,Commerce suspended the rule on half-owned firms for a year,,True,False,,,wider,,https://www.federalregister.gov/documents/full_text/text/2025/11/12/2025-19846.txt
+decision,2025-11-14,"Trade statement with Switzerland and Liechtenstein, with a limit of 15% on a later chip tariff",,True,True,,,wider,,https://www.whitehouse.gov/briefings-statements/2025/11/joint-statement-on-a-framework-for-a-united-states-switzerland-liechtenstein-agreement-on-fair-balanced-and-reciprocal-trade/
 decision,2025-12-23,The trade office acted on Chinese chips after an inquiry,,True,True,,,wider,,https://www.federalregister.gov/documents/full_text/text/2025/12/29/2025-23912.txt
-decision,2026-05-31,Commerce guidance on which chip license rules it enforces,,False,False,,,wider,,https://www.bis.gov/media/documents/bis-guidance-may-31-2026.pdf
+decision,2026-01-15,The offices for the United States and Taiwan signed a paper on investment and tariffs,,False,False,,,wider,,https://www.federalregister.gov/documents/full_text/text/2026/05/28/2026-10571.txt
+decision,2026-02-20,Trump’s order on a surcharge for nearly all imports left chips out,,True,True,,,wider,,https://www.federalregister.gov/documents/full_text/text/2026/02/25/2026-03824.txt
+decision,2025-01-27,Trump said that tariffs on foreign chips would come very soon,,True,True,,,left out,,https://www.govinfo.gov/content/pkg/DCPD-202500185/html/DCPD-202500185.htm
+decision,2025-01-31,Trump said that tariffs on chips would come eventually,,True,True,,,left out,,https://www.govinfo.gov/content/pkg/DCPD-202500204/html/DCPD-202500204.htm
+decision,2025-04-14,Commerce made known an inquiry into chip imports,,True,True,,,left out,,https://www.federalregister.gov/documents/full_text/text/2025/04/16/2025-06591.txt
+decision,2025-04-15,AMD made known that its MI308 chip needs a license for China,,True,True,,,left out,,https://www.sec.gov/Archives/edgar/data/2488/000000248825000039/amd-20250415.htm
+decision,2025-05-07,Commerce confirmed that it would replace the AI Diffusion Rule on chip exports,,True,True,,,left out,,https://www.koreatimes.co.kr/world/20250508/trump-administration-to-rescind-and-replace-biden-era-global-ai-chip-export-curbs
+decision,2025-08-15,Trump said that he would set tariffs on chips in the next weeks,,True,True,,,left out,,https://www.govinfo.gov/content/pkg/DCPD-202500854/html/DCPD-202500854.htm
+decision,2025-08-21,"Joint statement with the European Union, with a limit of 15% on a chip tariff",,True,True,,,left out,,https://www.whitehouse.gov/briefings-statements/2025/08/joint-statement-on-a-united-states-european-union-framework-on-an-agreement-on-reciprocal-fair-and-balanced-trade/
+decision,2025-08-25,Trump threatened countries that tax digital services with limits on chip exports,,True,True,,,left out,,https://truthsocial.com/@realDonaldTrump/115092243259973570
+decision,2025-08-27,Nvidia made known that it got licenses for H20 chips in August,,True,True,,,left out,,https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm
+decision,2025-09-04,Trump said that a fairly substantial tariff on chips would come very shortly,,True,False,,,left out,,https://www.govinfo.gov/content/pkg/DCPD-202500894/html/DCPD-202500894.htm
+decision,2025-10-27,Commerce asked for views on the program to promote exports of AI systems,,True,False,,,left out,,https://www.federalregister.gov/documents/full_text/text/2025/10/28/2025-19674.txt
+decision,2025-11-02,Trump said that Nvidia’s Blackwell chip does not go to other people,,True,True,,,left out,,https://www.govinfo.gov/content/pkg/DCPD-202501084/html/DCPD-202501084.htm
+decision,2026-03-17,Nvidia’s chief said that it had licenses for many customers in China,,True,True,,,left out,,https://www.theregister.com/2026/03/17/nvidia_h200_china_sales_resume/
+decision,2026-04-09,Commerce called for groups of companies to export AI systems,,True,True,,,left out,,https://www.federalregister.gov/documents/full_text/text/2026/04/10/2026-06952.txt
+decision,2026-05-06,AMD made known licenses for its MI325 chips for China,,False,False,,,left out,,https://www.sec.gov/Archives/edgar/data/2488/000000248826000076/amd-20260328.htm
+decision,2026-07-08,"Trump spoke of tariffs of 100% to 250% for makers of chips, cars and medicines that do not build in the United States",,False,False,,,left out,,https://www.govinfo.gov/content/pkg/DCPD-202600452/html/DCPD-202600452.htm
+decision,2026-07-15,"Trump described what chip makers are told about tariffs, up to 200%",,True,True,,,left out,,https://www.govinfo.gov/content/pkg/DCPD-202600465/html/DCPD-202600465.htm
 Nvidia trade,2025-01-29,"purchase, NVIDIA CORP","$1,000,001 - $5,000,000",,,,,,592,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
 Nvidia trade,2025-02-03,"purchase, NVIDIA CORP","$100,001 - $250,000",,,,,,593,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
 Nvidia trade,2025-02-05,"purchase, NVIDIA CORP","$50,001 - $100,000",,,,,,607,https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
