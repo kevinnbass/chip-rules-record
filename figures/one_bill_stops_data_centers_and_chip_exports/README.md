@@ -2,6 +2,12 @@
 
 ![One bill, two halves, one above the other, each with a cut from the printed page. Section 3, page 8: no new AI data centers in America until laws require government approval of AI before release, and more. Section 4, pages 12 and 13: no AI chips for any country without laws like that. Below them Senator Sanders: the bill "would slow down the development of AI"](CARD.png)
 
+**A second card, with what is being built today:**
+
+![Private data center construction in America, yearly pace, each month from January 2014 to October 2026, $105 billion in October 2026, over the two passages of the bill](CARD__v2.png)
+
+[That card in words](ALT_V2.txt) · [the 154 months behind the bars](build/card_v2/series.tsv), out of [the Census Bureau's own file](https://www.census.gov/construction/c30/xlsx/privsatime.xlsx) of December 1, 2026. The bars are all private data centers, the bill stops the ones for AI, and the Census doesn't count those apart. It is a yearly pace, seasonally adjusted, October is preliminary, and the servers are [not in it](https://www.census.gov/construction/c30/definitions.html). To check and to draw it again: `python3 -IB build/card_v2/from_census.py && python3 -IB build/card_v2/draw_card.py new`
+
 The Artificial Intelligence Data Center Moratorium Act is 13 pages long. Section 3 stops the building of AI data centers in the United States. Section 4 stops the export of AI chips to every country that does not have laws like the ones section 3 asks for. Senator Bernie Sanders introduced it on March 25, 2026 (S. 4214), Representative Alexandria Ocasio-Cortez on June 24, 2026 (H.R. 9442), with the same text. 22 members of Congress have their names on it. It has not had a vote.
 
 | | Where | The words |

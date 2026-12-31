@@ -13,3 +13,4 @@
 - **The table of others is a floor.** It comes from the members' posts on X that were saved, most of them from October 28 to December 22, 2026, and from the lists of names on the bills. Speeches, videos and releases were not searched. Members who want a test, an approval or an emergency brake for AI are not in it, because none of these is a stop.
 - **A name on a bill is not a vote**, and says nothing of what a member thinks of each section.
 - **The findings in section 2 quote leaders of the industry on the dangers of AI** and on slowing down, among them Elon Musk, Dario Amodei, Demis Hassabis and Sam Altman.
+- **The bars of the second card are no sum that the bill would stop.** $105 billion is the yearly pace of all private data center construction in October 2026. The last 12 months added up are less, because the pace has been rising, and nobody counts the ones for AI apart.
