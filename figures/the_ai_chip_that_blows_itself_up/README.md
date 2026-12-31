@@ -52,7 +52,7 @@ On Manifold [Tallinn had said](https://www.manifold1.com/episodes/jaan-tallinn-a
 
 The [design paper](https://arxiv.org/abs/2506.15093) of April 2025, commissioned by a British government agency, says on page 33 that a chip could need a license that runs out, "making the license requirement effectively a remote off-switch". On page 35 it has a cure for that. "In this sense a baseline ruleset could be thought of as a "bill of rights" that guarantees that some forms of computation are always irrevocably allowed."
 
-No law asks for any of this. Congressman Bill Foster has told a reporter about a bill with a license to run an advanced GPU: [the page on that](../foster_next_bill_a_license_to_operate_a_gpu/).
+The chip bill, S. 6088, doesn't ask for it. Congressman Bill Foster has told a reporter about a bill with a license to run an advanced GPU: [the page on that](../foster_next_bill_a_license_to_operate_a_gpu/).
 
 ## Check it
 
