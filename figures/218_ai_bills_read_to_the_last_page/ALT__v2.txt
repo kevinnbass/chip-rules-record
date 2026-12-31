@@ -1,5 +1,5 @@
 A Senate bill could make you liable for a broke AI maker.
 S. 2937, the AI LEAD Act, section 302: when a faulty AI that you used hurts somebody
-A "deployer" is a person who uses the AI, also for "personal" use: "If the developer [...] is insolvent, or cannot otherwise be made to answer for the harm, the deployer may be held liable to the same extent that the developer would have been liable [...]" Marked yellow: "the deployer may be held liable to the same extent".
+A "deployer" is a person who uses the AI, also for "personal" use: "If the developer is not a party to a liability action because the developer [...] is insolvent, or cannot otherwise be made to answer for the harm, the deployer may be held liable to the same extent that the developer would have been liable [...]" Marked yellow: "the deployer may be held liable to the same extent".
 The maker is liable first, and you could ask it for your money back. One of seven bills that we picked out of 218. None is a law, and they all end with this Congress on January 3, 2027.
-Source: S. 2937, pages 4, 18 and 19, by Richard Durbin, Democrat, with cosponsors from both parties. Set in our type. The yellow is ours.
+Source: S. 2937, pages 4, 18 and 19, by Richard Durbin, Democrat, with cosponsors from both parties. Our type, our yellow.
