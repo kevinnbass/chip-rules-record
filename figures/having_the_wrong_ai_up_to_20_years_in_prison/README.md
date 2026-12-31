@@ -1,8 +1,10 @@
-# Under a bill by Bernie Sanders, having the wrong AI could get you up to 20 years in prison
+# Under a 2026 bill by Bernie Sanders, having the wrong AI could get you up to 20 years in prison
 
-![The title says, Under a bill by Bernie Sanders, having the wrong AI could get you up to 20 years in prison. Below it are two bars on one scale. The short one is for having marijuana the first time, by federal law in 2015, up to 1 year. The long one is for recklessly having the wrong AI, by his bill of 2026, up to 20 years. Under them are three prints. In the first one, out of the Congressional Record of October 29, 2015, Sanders says that a criminal record destroys lives, and that's marked in yellow. The second one is section 9 of the bill, with the words acquire, possess marked. The third one is section 13, with recklessly and not more than 20 years marked. The small print says that 20 years is the most, that no AI of today is named, that his office compares it to nuclear weapons, and that the bill hasn't left committee](CARD.png)
+![The title says, Under a 2026 bill by Bernie Sanders, having the wrong AI could get you up to 20 years in prison. Below it are two bars on one scale. The short one is for having marijuana the first time, by federal law in 2015, up to 1 year. The long one is for recklessly having the wrong AI, by his bill of 2026, up to 20 years. Under them are three prints. In the first one, out of the Congressional Record of October 29, 2015, Sanders says that a criminal record destroys lives, and that's marked in yellow. The second one is section 9 of the bill, with the words acquire, possess marked. The third one is section 13, with recklessly and not more than 20 years marked. The small print says that 20 years is the most, that no AI of today is named, that his office compares it to nuclear weapons, and that by Christmas 2026 the bill hadn't left committee](CARD__v2.png)
 
-The bill is [S. 5493](https://www.govinfo.gov/content/pkg/BILLS-119s5493is/html/BILLS-119s5493is.htm), the "Ban Artificial Superintelligence Act of 2026". Senator Bernie Sanders introduced it on September 23, 2026. It's in committee and no law.
+The older card stands beside this one: [CARD.png](CARD.png). The words now say 2026; the numbers are the same.
+
+The bill is [S. 5493](https://www.govinfo.gov/content/pkg/BILLS-119s5493is/html/BILLS-119s5493is.htm), the "Ban Artificial Superintelligence Act of 2026". Senator Bernie Sanders introduced it on September 23, 2026. By December 25, 2026 it hadn't left committee, and it's no law.
 
 |  | Law | The most you could get |
 |---|---|---|
@@ -59,7 +61,7 @@ In that year federal law had this for a first time, without an earlier drug conv
 - **For him this kind of AI threatens all of us.** "AI is an existential threat to humanity." His release says that the 20 years are "similar to existing penalties related to unlawfully developing nuclear weapons".
 - **20 years is the most.** A court could give less, and somebody would have to prove that a person was reckless.
 - **The bill doesn't name an AI of today,** and it doesn't say if using a chatbot counts as having one.
-- **It's far from a law.** The Senate sent it to its Committee on Commerce, Science, and Transportation on the day it came in, and nothing has happened since ([status file](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5493.xml), read on December 25, 2026). It ends with this Congress on January 3, 2027. He can bring it back.
+- **It's far from a law.** The Senate sent it to its Committee on Commerce, Science, and Transportation on the day it came in, and by Christmas 2026 nothing had happened since ([status file](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5493.xml), read on December 25, 2026). It ends with the 119th Congress on January 3, 2027.
 
 - **The tables:** [the two maximums](tables/the_two_maximums.tsv), [the list of abilities](tables/the_list.tsv), [who gets what](tables/who_gets_what.tsv), [every quotation](tables/quotations.tsv).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
@@ -79,7 +81,8 @@ It holds this page against its tables. Its last line is `count: PASS`. `--papers
 
 ```sh
 python3 -m pip install -r build/requirements.txt
+python3 -IB build/draw_card__v2.py
 python3 -IB build/draw_card.py
 ```
 
-It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. Each bar is one row of [the_two_maximums.tsv](tables/the_two_maximums.tsv), and both have the same scale. The program refuses if a bar says another number than its row. The print on top is two whole sentences out of the Congressional Record, as `pdftoppm` draws page 20 of the saved PDF. The two under it are section 9(a) and section 13(b) of the bill, whole, as a browser shows the saved page. The yellow is ours. The `.json` beside each print has its source, its hash and its places.
+The first one draws the card on top, the second one the older card. It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. Each bar is one row of [the_two_maximums.tsv](tables/the_two_maximums.tsv), and both have the same scale. The program refuses if a bar says another number than its row. The print on top is two whole sentences out of the Congressional Record, as `pdftoppm` draws page 20 of the saved PDF. The two under it are section 9(a) and section 13(b) of the bill, whole, as a browser shows the saved page. The yellow is ours. The `.json` beside each print has its source, its hash and its places.

@@ -12,8 +12,8 @@ def names(f):
 B={'the AI Kill Switch Act':names(S[1]),'the FRONTIER Act':names(S[2])}; E=rd('tables/the_eight.tsv')
 for r in E:
     n=r['name'].split()[-1].lower()
-    if r['backs_today'] in B:
-        d=B[r['backs_today']].get(n); print(r['name'],'|',r['backs_today'],'|',d)
+    if r['backed_in_2026'] in B:
+        d=B[r['backed_in_2026']].get(n); print(r['name'],'|',r['backed_in_2026'],'|',d)
         if d!=r['since']: bad.append(r['name'])
     elif any(n in x for x in B.values()): bad.append(r['name']+' is on a bill')
 k=(len(E),sum(r['still_in_congress']=='yes' for r in E),sum(r['since']!='-' for r in E)); print('signed, still there, back something:',*k)

@@ -1,0 +1,304 @@
+{
+ "card": {
+  "bars": [
+   {
+    "fill": "#a29c8e",
+    "n": 1,
+    "over": "Having marijuana the first time, federal law in 2015",
+    "says": "Up to 1 year"
+   },
+   {
+    "fill": "#3b4a5e",
+    "n": 20,
+    "over": "“Recklessly” having the wrong AI, his bill of 2026",
+    "says": "Up to 20 years"
+   }
+  ],
+  "foot": [
+   "20 years is the most, and the bill doesn’t name any AI of today. “Recklessly” usually",
+   "means that you knew there was a serious risk and went ahead. In 2015 he spoke of",
+   "“relatively minor crimes.” His office compares the 20 years to the penalties for illegally",
+   "developing nuclear weapons. At licensed companies only the bosses would face prison.",
+   "By Christmas 2026 the bill hadn’t left committee."
+  ],
+  "high": 3580,
+  "kind": "barprints",
+  "prints": [
+   [
+    {
+     "cut": "CUT_record",
+     "marks": [
+      [
+       955,
+       184,
+       1365,
+       250
+      ],
+      [
+       5,
+       276,
+       743,
+       342
+      ]
+     ],
+     "over": "Sanders in the Senate, October 29, 2015, on arrests for marijuana",
+     "paper": [
+      255,
+      255,
+      255
+     ],
+     "wide": 2150,
+     "words": "A criminal record stays with a person for his or her entire life until the day he or she dies. A criminal record destroys lives."
+    }
+   ],
+   [
+    {
+     "cut": "CUT_ban",
+     "marks": [
+      [
+       3198,
+       139,
+       4279,
+       252
+      ],
+      [
+       2134,
+       417,
+       3966,
+       530
+      ],
+      [
+       5,
+       556,
+       1649,
+       669
+      ]
+     ],
+     "over": "His AI bill, section 9: no superintelligence, and no AI with even one ability from a list",
+     "paper": [
+      255,
+      255,
+      255
+     ],
+     "wide": 2593,
+     "words": "(a) Prohibition on Artificial Superintelligence.--No person may develop, deploy (either internally or externally), acquire, possess, fund, import, or transfer artificial superintelligence or artificial intelligence systems that display one or more superintelligence precursor characteristics, including any elements sufficient to reconstruct the artificial superintelligence or artificial intelligence system’s capabilities."
+    }
+   ],
+   [
+    {
+     "cut": "CUT_prison",
+     "marks": [
+      [
+       5,
+       278,
+       647,
+       391
+      ],
+      [
+       944,
+       556,
+       2400,
+       669
+      ]
+     ],
+     "over": "Section 13: the penalty. A “rogue actor” is anybody who isn’t with a licensed company",
+     "paper": [
+      255,
+      255,
+      255
+     ],
+     "wide": 2375,
+     "words": "(b) Criminal Penalties for Policymaking Individuals or Rogue Actors.--Any covered policymaking individual or rogue actor who recklessly violates section 8, 9, or 12 or a rule promulgated thereunder shall be fined under title 18, United States Code, and imprisoned for not more than 20 years."
+    }
+   ]
+  ],
+  "span": 1840,
+  "title": [
+   "Under a 2026 bill by Bernie Sanders, having the wrong AI",
+   "could get you up to 20 years in prison."
+  ],
+  "title_size": 100,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2733,
+    221
+   ],
+   "text": "Under a 2026 bill by Bernie Sanders, having the wrong AI"
+  },
+  {
+   "box": [
+    130,
+    255,
+    1872,
+    350
+   ],
+   "text": "could get you up to 20 years in prison."
+  },
+  {
+   "box": [
+    130,
+    3397,
+    1645,
+    3465
+   ],
+   "text": "By Christmas 2026 the bill hadn’t left committee."
+  },
+  {
+   "box": [
+    130,
+    3304,
+    2850,
+    3371
+   ],
+   "text": "developing nuclear weapons. At licensed companies only the bosses would face prison."
+  },
+  {
+   "box": [
+    130,
+    3210,
+    2780,
+    3278
+   ],
+   "text": "“relatively minor crimes.” His office compares the 20 years to the penalties for illegally"
+  },
+  {
+   "box": [
+    130,
+    3116,
+    2704,
+    3184
+   ],
+   "text": "means that you knew there was a serious risk and went ahead. In 2015 he spoke of"
+  },
+  {
+   "box": [
+    130,
+    3022,
+    2703,
+    3090
+   ],
+   "text": "20 years is the most, and the bill doesn’t name any AI of today. “Recklessly” usually"
+  },
+  {
+   "box": [
+    130,
+    418,
+    1565,
+    477
+   ],
+   "text": "Having marijuana the first time, federal law in 2015"
+  },
+  {
+   "box": [
+    258,
+    521,
+    945,
+    633
+   ],
+   "text": "Up to 1 year"
+  },
+  {
+   "box": [
+    130,
+    704,
+    1519,
+    763
+   ],
+   "text": "“Recklessly” having the wrong AI, his bill of 2026"
+  },
+  {
+   "box": [
+    2006,
+    805,
+    2823,
+    919
+   ],
+   "text": "Up to 20 years"
+  },
+  {
+   "box": [
+    130,
+    1001,
+    1857,
+    1056
+   ],
+   "text": "Sanders in the Senate, October 29, 2015, on arrests for marijuana"
+  },
+  {
+   "box": [
+    130,
+    1701,
+    2330,
+    1756
+   ],
+   "text": "His AI bill, section 9: no superintelligence, and no AI with even one ability from a list"
+  },
+  {
+   "box": [
+    130,
+    2414,
+    2399,
+    2469
+   ],
+   "text": "Section 13: the penalty. A “rogue actor” is anybody who isn’t with a licensed company"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    492,
+    222,
+    642
+   ],
+   "n": 1,
+   "name": "bar 1"
+  },
+  {
+   "box": [
+    130,
+    778,
+    1970,
+    928
+   ],
+   "n": 20,
+   "name": "bar 2"
+  },
+  {
+   "box": [
+    130,
+    1070,
+    2870,
+    1654
+   ],
+   "holds": [],
+   "name": "the print CUT_record"
+  },
+  {
+   "box": [
+    130,
+    1770,
+    2870,
+    2367
+   ],
+   "holds": [],
+   "name": "the print CUT_ban"
+  },
+  {
+   "box": [
+    130,
+    2483,
+    2870,
+    2919
+   ],
+   "holds": [],
+   "name": "the print CUT_prison"
+  }
+ ],
+ "size": 1
+}

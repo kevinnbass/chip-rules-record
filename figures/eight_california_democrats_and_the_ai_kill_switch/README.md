@@ -1,10 +1,12 @@
-# Eight California Democrats in Congress signed a letter in 2024 against a bill with an AI kill switch in it. Six are still in Congress, and five of them now back a bill or a plan that could stop an AI
+# Eight California Democrats in Congress signed a letter in 2024 against a bill with an AI kill switch in it. In 2026 six were still in Congress, and five of them backed a bill or a plan that could stop an AI
 
-![The title says, Five California Democrats in Congress back a bill or a plan that could stop an AI. In 2024 all five signed a letter against a bill with a kill switch in it. August 15, 2024, eight California Democrats write to Governor Newsom that they'd back a veto of the state's AI bill as it was. One reason, in the letter's own words, Further, the bill would require developers to add kill switches to their AI systems, which would allow them to turn off the AI system at any time. Below stand the eight signatures, each with what that one backs today. Zoe Lofgren, the House Democrats' AI plan, since December 16, 2026. Ro Khanna, an AI bill of his own, since September 28, 2026. Scott Peters, the FRONTIER Act, since July 23, 2026. Ami Bera, the AI Kill Switch Act, since October 1, 2026. Lou Correa, the FRONTIER Act, since September 21, 2026. Nanette Barragán, on neither House bill. Anna Eshoo and Tony Cárdenas have left Congress. On a dark field, Gavin Newsom vetoed that bill in 2024, now he wants the state to be able to order an immediate shutdown in an emergency. The small print says that the switch was one of several reasons in the letter, that Newsom's veto had another one, that the bill was changed after the letter and the switch got narrower but stayed in, that the FRONTIER Act is by a Republican and works by an order of the government, that Khanna's bill is known from the press and that he has said, I was wrong, that the switches are for emergencies with the strongest AIs, and that none of it is law](CARD.png)
+![The title says, Five California Democrats in Congress backed a bill or a plan in 2026 that could stop an AI. In 2024 all five signed a letter against a bill with a kill switch in it. August 15, 2024, eight California Democrats write to Governor Newsom that they'd back a veto of the state's AI bill as it was. One reason, in the letter's own words, Further, the bill would require developers to add kill switches to their AI systems, which would allow them to turn off the AI system at any time. Below stand the eight signatures, each with what that one backed in 2026. Zoe Lofgren, the House Democrats' AI plan, since December 16, 2026. Ro Khanna, an AI bill of his own, since September 28, 2026. Scott Peters, the FRONTIER Act, since July 23, 2026. Ami Bera, the AI Kill Switch Act, since October 1, 2026. Lou Correa, the FRONTIER Act, since September 21, 2026. Nanette Barragán, on neither House bill. Anna Eshoo and Tony Cárdenas, left Congress. On a dark field, Gavin Newsom vetoed that bill in 2024, in 2026 he wanted the state to be able to order an immediate shutdown in an emergency. The small print says that the switch was one of several reasons in the letter, that Newsom's veto had another one, that the bill was changed after the letter and the switch got narrower but stayed in, that the FRONTIER Act is by a Republican and works by an order of the government, that Khanna's bill is known from the press and that he has said, I was wrong, that the switches are for emergencies with the strongest AIs, and that by Christmas 2026 none of it was law](CARD__v2.png)
+
+[The card in words](ALT__v2.txt). The [older card](CARD.png) stands beside this one. The words now say 2026; the numbers are the same.
 
 The bill was California's SB 1047. It would've told the makers of the biggest AI models: "Implement the capability to promptly enact a full shutdown." That's from [its text](https://agora.eto.tech/instrument/1163). Governor Gavin Newsom vetoed it on September 29, 2024.
 
-| Signed in 2024 | Still in Congress | Backs today | Since |
+| Signed in 2024 | In Congress in 2026 | Backed in 2026 | Since |
 |---|---|---|---|
 | Zoe Lofgren | yes | [the House Democrats' "AI Bill of Rights"](https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/final-ai-bill-of-rights-a-framework-for-the-future.pdf) | December 16, 2026 |
 | Ro Khanna | yes | [a bill of his own, the Human Control Over AI Act](https://www.commondreams.org/news/ro-khanna-recursive-ai) | September 28, 2026 |
@@ -60,7 +62,7 @@ So the switch got narrower four days after the letter: since then it has only be
 
 > When enacting a full shutdown, the developer shall take into account, as appropriate, the risk that a shutdown of the covered model, or particular covered model derivatives, could cause disruptions to critical infrastructure.
 
-## What the five back today
+## What the five backed in 2026
 
 **Zoe Lofgren.** On December 16, 2026 the House Democrats put out [an "AI Bill of Rights"](https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/final-ai-bill-of-rights-a-framework-for-the-future.pdf). It's a plan, not a bill. Its first right:
 
@@ -70,7 +72,7 @@ So the switch got narrower four days after the letter: since then it has only be
 
 She was one of two co-chairs by office of the group behind it. With Frank Pallone, who was the other one, she said of it [that day](https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/): "These are important principles which will guide the Caucus as House Democrats work to enact strong, enforceable AI safety legislation next year." The sentence is about the companies. It doesn't say that the government holds the switch.
 
-**Ami Bera** is on [the AI Kill Switch Act](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9917.xml), H.R. 9917, since October 1, 2026. It's by Ted Lieu, a Democrat. [Its text](https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm) on what a company must be able to do:
+**Ami Bera** signed on to [the AI Kill Switch Act](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9917.xml), H.R. 9917, on October 1, 2026. It's by Ted Lieu, a Democrat. [Its text](https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm) on what a company must be able to do:
 
 > Maintain a technical capability to carry out the following actions
 
@@ -82,7 +84,7 @@ And on what the government can do, that's the Secretary of Homeland Security:
 
 It's for companies that make $500 million a year with such an AI, and for AIs that cost more than $100 million in computing power. For the users it has this: "Notify to the extent practicable each operator or user of such technology" And the secretary has to think about "Transitioning an operation dependent on such technology to a backup system or an earlier version of such technology."
 
-**Scott Peters** and **Lou Correa** are on [the FRONTIER Act](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9925.xml), H.R. 9925, Peters since the first day, July 23, 2026, and Correa since September 21. It's by Jay Obernolte, a Republican. [Its text](https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/html/BILLS-119hr9925ih.htm), section 8, that's the Secretary of Commerce:
+**Scott Peters** and **Lou Correa** signed on to [the FRONTIER Act](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9925.xml), H.R. 9925, Peters on the first day, July 23, 2026, and Correa on September 21. It's by Jay Obernolte, a Republican. [Its text](https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/html/BILLS-119hr9925ih.htm), section 8, that's the Secretary of Commerce:
 
 > The Secretary may issue an emergency order suspending or restricting a frontier developer's development, deployment, or internal use of a frontier model upon finding that such development, deployment, or internal use of that model presents an imminent catastrophic risk.
 
@@ -100,7 +102,7 @@ He says himself that he'd been wrong, [in Transformer](https://www.transformerne
 
 Eight signed it, that isn't the bulk of the California Democrats in the House. In August 2024 [he had written](https://khanna.house.gov/media/press-releases/khanna-statement-sb-1047-and-path-forward-artificial-intelligence) on his own that the bill "as currently written would be ineffective, punishing of individual entrepreneurs and small businesses, and hurt California's spirit of innovation".
 
-**Nanette Barragán** is on neither of the two House bills. That doesn't say that she's against such a thing. **Anna Eshoo** and **Tony Cárdenas** have left Congress.
+**Nanette Barragán** was on neither of the two House bills in 2026. That doesn't say that she's against such a thing. **Anna Eshoo** and **Tony Cárdenas** had left Congress by then.
 
 ## Gavin Newsom
 
@@ -132,7 +134,7 @@ In the whole report:
 | the veto letter | kill | 0 |
 | the "AI Bill of Rights" | small business | 0 |
 
-A bill on that is in, [AB 1](https://a16.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform). His time as governor ends in January 2027. The next governor, Xavier Becerra, [says](https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/) that he wants "real shutdown authority into the law"
+A bill on that is in, [AB 1](https://a16.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform). Newsom was elected governor until January 2027. The one elected to follow him, Xavier Becerra, [said in December 2026](https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/) that he wanted "real shutdown authority into the law"
 
 ## What happened in between
 
@@ -169,7 +171,8 @@ The first program holds this page against its tables. Its last line is `count: P
 
 ```sh
 python3 -m pip install -r build/requirements.txt
+python3 -IB build/draw_card__v2.py
 python3 -IB build/draw_card.py
 ```
 
-It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The sentence and the eight signatures are cut out of the letter itself, a scan without letters under it. Nothing is set anew, and the yellow is ours. The program cuts them out again, point by point, and holds each signature against its place over the printed name. The boxes are from [the_eight.tsv](tables/the_eight.tsv). The program reads the names and the days under both bills in the government's own files. A dark box means that this one backs a bill or a plan today, a pale one that this one has left Congress or is on neither House bill. The `.json` beside each cut has its source, its hash and its place.
+The first program draws the card above, the second one the older card. Each checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws its card and compares it with the one in this folder. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The sentence and the eight signatures are cut out of the letter itself, a scan without letters under it. Nothing is set anew, and the yellow is ours. The program cuts them out again, point by point, and holds each signature against its place over the printed name. The boxes are from [the_eight.tsv](tables/the_eight.tsv). The program reads the names and the days under both bills in the government's own files. A dark box means that this one backed a bill or a plan in 2026, a pale one that this one had left Congress or was on neither House bill. The `.json` beside each cut has its source, its hash and its place.

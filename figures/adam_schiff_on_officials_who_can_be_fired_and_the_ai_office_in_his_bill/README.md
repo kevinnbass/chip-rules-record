@@ -1,6 +1,8 @@
-# In 2025 Senator Adam Schiff signed a letter: an official who can be fired any time can't be counted on to stay independent. In 2026 his AI bill puts one Director in front of the biggest new models, and there isn't a word in it that keeps that person from being fired
+# In 2025 Senator Adam Schiff signed a letter: an official who can be fired any time can't be counted on to stay independent. In 2026 his AI bill put one Director in front of the biggest new models, and there isn't a word in it that keeps that person from being fired
 
-![The title says, In Adam Schiff's AI bill a company can't just fire the monitors that check it. For the Director, who says yes or no to the biggest new AI models, there's nothing like that. Two prints side by side. March 20, 2025, a letter he signed, in the words of the Supreme Court of 1935, one who holds his office only during the pleasure of another cannot be depended upon to maintain an attitude of independence. December 3, 2026, his own bill, the MONITOR Act, on its new AI office, headed by a Director appointed by the Secretary of Commerce. Then a table, Who's protected from being fired in his bill? The monitors in the companies, yes, a company may not terminate them without the approval of the Director. The company's people who talk to them, yes, for that a company may not discharge, demote, suspend, threaten, harass. The Director, nothing, and four zeros show how often these words stand in the whole bill, removal, tenure, advice and consent, President. The small print says that the letter was about a commission with several members, that Schiff calls the monitors independent and not the Director, that a no is only about severe harm, has to be in writing, and a company can go to court, that other laws may still protect the Director a little, and that by December 14 the bill hadn't been voted on](CARD.png)
+![The title says, In Adam Schiff's AI bill of 2026 a company can't just fire the monitors that check it. For the Director, who says yes or no to the biggest new AI models, there's nothing like that. Two prints side by side. March 20, 2025, a letter he signed, in the words of the Supreme Court of 1935, one who holds his office only during the pleasure of another cannot be depended upon to maintain an attitude of independence. December 3, 2026, his own bill, the MONITOR Act, on its new AI office, headed by a Director appointed by the Secretary of Commerce. Then a table, Who's protected from being fired in his bill? The monitors in the companies, yes, a company may not terminate them without the approval of the Director. The company's people who talk to them, yes, for that a company may not discharge, demote, suspend, threaten, harass. The Director, nothing, and four zeros show how often these words stand in the whole bill, removal, tenure, advice and consent, President. The small print says that the letter was about a commission with several members, that Schiff calls the monitors independent and not the Director, that a no is only about severe harm, has to be in writing, and a company can go to court, that other laws may still protect the Director a little, and that by December 14, 2026 the bill hadn't been voted on](CARD__v2.png)
+
+The older card stands beside it as [CARD.png](CARD.png). The words now say 2026; the numbers are the same.
 
 | Day | What | In the words of the paper |
 |---|---|---|
@@ -39,7 +41,7 @@ On August 12, 2026 Schiff had [an article in the Los Angeles Times](https://www.
 
 ## December 2026, his bill
 
-On December 3, 2026 he brought in [S. 5856, the MONITOR Act](https://www.govinfo.gov/content/pkg/BILLS-119s5856is/html/BILLS-119s5856is.htm). By [its status file](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5856.xml) it went to the Senate's Commerce Committee, and there's no vote in the file. Section 3 sets up a new office for AI:
+On December 3, 2026 he brought in [S. 5856, the MONITOR Act](https://www.govinfo.gov/content/pkg/BILLS-119s5856is/html/BILLS-119s5856is.htm). By [its status file](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5856.xml) it went to the Senate's Commerce Committee, and there was no vote in the file on December 14, 2026. Section 3 sets up a new office for AI:
 
 > There is established within the Department of Commerce an office to be known as the AI Assurance Office, which shall be headed by a Director appointed by the Secretary of Commerce.
 
@@ -144,9 +146,9 @@ So today it's open.
 
 - **A company can go to court** against a no and against an order. An emergency order ends after 90 days if it isn't renewed, and a company can ask for a hearing before an administrative law judge.
 - **The rules for federal employees could still protect a Director a little,** as they do [for patent judges](https://www.supremecourt.gov/opinions/24pdf/606us2r65_3314.pdf). What kind of employee the Director would be isn't in the bill.
-- **He wants to change the Court,** with term limits and with more justices, he writes in August.
+- **He wants to change the Court,** with term limits and with more justices, he wrote in August 2026.
 
-We found no place where he speaks about the ruling and this Director together.
+In no paper here does he speak about the ruling and this Director together.
 
 ## What is in this folder
 
@@ -170,6 +172,7 @@ The first program holds this page against its tables. Its last line is `count: P
 ```sh
 python3 -m pip install -r build/requirements.txt
 python3 -IB build/draw_card.py
+python3 -IB build/draw_card__v2.py
 ```
 
-It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The table on the card is [who_is_protected.tsv](tables/who_is_protected.tsv), and the four zeros are from [words_in_the_bill.tsv](tables/words_in_the_bill.tsv), the program counts all 15 words of that table in the whole bill again, large and small letters alike. The four prints are lines of the saved pages, nothing is set anew, and the yellow is ours. "[...]" stands where the sentence goes on. The words in the letter are the Supreme Court's of 1935, and the letter quotes them. The `.json` beside each print has its source, its hash and its places.
+It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. `draw_card__v2.py` does the same for [CARD__v2.png](CARD__v2.png). It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The table on the card is [who_is_protected.tsv](tables/who_is_protected.tsv), and the four zeros are from [words_in_the_bill.tsv](tables/words_in_the_bill.tsv), the program counts all 15 words of that table in the whole bill again, large and small letters alike. The four prints are lines of the saved pages, nothing is set anew, and the yellow is ours. "[...]" stands where the sentence goes on. The words in the letter are the Supreme Court's of 1935, and the letter quotes them. The `.json` beside each print has its source, its hash and its places.

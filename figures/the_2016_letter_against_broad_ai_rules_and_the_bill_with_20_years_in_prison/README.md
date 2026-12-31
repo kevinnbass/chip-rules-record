@@ -1,6 +1,8 @@
-# In 2016 the institute behind "If Anyone Builds It, Everyone Dies" told the White House not to put broad rules on AI. Now it backs a bill with up to 20 years in prison
+# In 2016 the institute behind "If Anyone Builds It, Everyone Dies" told the White House not to put broad rules on AI. In 2026 it backed a bill with up to 20 years in prison
 
-![The title says, The people behind "If Anyone Builds It, Everyone Dies" back a bill with prison for having the wrong AI. Their institute once wanted it "as quickly as possible.". Below it stand three large years. 2000, full speed, with the sentence of the Machine Intelligence Research Institute that its goal was, marked in yellow, to try to accelerate to smarter-than-human AI as quickly as possible. 2016, no broad rules, with the sentence of its letter to the White House that speaks of, marked, high levels of uncertainty among experts and says, marked, we recommend against broad regulatory interventions in this space. 2026, stop, with its statement on Bernie Sanders's bill that, marked, nobody knows for sure if going on will not soon be a point of no return, and with section 13(b) of that bill, marked, imprisoned for not more than 20 years. A black field at the bottom says, For having the wrong AI, under that bill, up to 20 years in prison. The small print says that the institute turned away from speed around 2003, that it already warned about AI in 2016 and that its statement doesn't speak of prison](CARD.png)
+![The title says, The people behind "If Anyone Builds It, Everyone Dies" backed a bill with prison for having the wrong AI. Their institute once wanted it "as quickly as possible.". Below it stand three large years. 2000, full speed, with the sentence of the Machine Intelligence Research Institute that its goal was, marked in yellow, to try to accelerate to smarter-than-human AI as quickly as possible. 2016, no broad rules, with the sentence of its letter to the White House that speaks of, marked, high levels of uncertainty among experts and says, marked, we recommend against broad regulatory interventions in this space. 2026, stop, with its statement on Bernie Sanders's bill that, marked, nobody knows for sure if going on will not soon be a point of no return, and with section 13(b) of that bill, marked, imprisoned for not more than 20 years. A black field at the bottom says, For having the wrong AI, under that bill, up to 20 years in prison. The small print says that the institute turned away from speed around 2003, that it already warned about AI in 2016, that its statement doesn't speak of prison and that in December 2026 the bill was in committee](CARD__v2.png)
+
+The older card stands beside this one: [CARD.png](CARD.png). The words now say "backed" and name the year; the numbers are the same.
 
 The institute is the Machine Intelligence Research Institute in Berkeley (MIRI). The book is by Nate Soares and Eliezer Yudkowsky. Soares ran the institute in 2016 and is its president today, and Yudkowsky helped start it ([the team](https://intelligence.org/team/)).
 
@@ -11,7 +13,7 @@ The institute is the Machine Intelligence Research Institute in Berkeley (MIRI).
 | 2000 | Get to an AI smarter than we are "as quickly as possible". A smarter one would be a more moral one, was the idea. | [update of 2024](https://intelligence.org/2024/01/04/miri-2024-mission-and-strategy-update/) |
 | around 2003 | Yudkowsky found that this was "completely wrong". From then on the institute worked on the danger. | [update of 2024](https://intelligence.org/2024/01/04/miri-2024-mission-and-strategy-update/) |
 | 2016 | No "broad regulatory interventions". Help for research instead. | [letter of 2016](https://obamawhitehouse.archives.gov/sites/default/files/microsites/ostp/OSTP-AI-RFI-Responses.pdf) |
-| 2026 | A ban, a stop for the biggest models, and up to 20 years in prison in the bill that it backs. | [statement of 2026](https://intelligence.org/2026/09/23/miris-position-on-the-ban-artificial-superintelligence-act-of-2026/) |
+| 2026 | A ban, a stop for the biggest models, and up to 20 years in prison in the bill that it backed. | [statement of 2026](https://intelligence.org/2026/09/23/miris-position-on-the-ban-artificial-superintelligence-act-of-2026/) |
 
 The years 2000 and 2003 come from [its own update of January 4, 2024](https://intelligence.org/2024/01/04/miri-2024-mission-and-strategy-update/):
 
@@ -45,7 +47,7 @@ And on any policy it says that it should "first and foremost ensure that transfo
 
 Prison is for people who make policy at a company with a charter and for people outside of such a company. The others lose the right to work in AI for ten years. It has to be reckless.
 
-The work on the biggest models would stop until a new federal department says that it's fully staffed and has written its rules, section 8. The bill hasn't left committee, by [the official status file](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5493.xml), looked at on December 25, 2026.
+The work on the biggest models would stop until a new federal department says that it's fully staffed and has written its rules, section 8. By December 25, 2026 the bill hadn't left committee, by [the official status file](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5493.xml), looked at on that day.
 
 ## What the institute says about the bill
 
@@ -120,7 +122,8 @@ It holds this page against its tables. Its last line is `count: PASS`. `--papers
 
 ```sh
 python3 -m pip install -r build/requirements.txt
+python3 -IB build/draw_card__v2.py
 python3 -IB build/draw_card.py
 ```
 
-It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The first print is one sentence of the institute's own update of January 4, 2024. The second one is a sentence of its letter of 2016, page 274 of the government's own collection. The third one stands in its statement on the bill of September 23, 2026, and the fourth one is section 13(b) of that bill. Each one is whole, nothing is set anew, and the yellow is ours. The program looks up every sentence in its paper, searches the statement for prison, jail, penalty, criminal and 20 years, and refuses if it finds one of them. The `.json` beside each print has its source, its hash and its places.
+The first one draws the card on top, the second one the older card. It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The first print is one sentence of the institute's own update of January 4, 2024. The second one is a sentence of its letter of 2016, page 274 of the government's own collection. The third one stands in its statement on the bill of September 23, 2026, and the fourth one is section 13(b) of that bill. Each one is whole, nothing is set anew, and the yellow is ours. The program looks up every sentence in its paper, searches the statement for prison, jail, penalty, criminal and 20 years, and refuses if it finds one of them. The `.json` beside each print has its source, its hash and its places.
