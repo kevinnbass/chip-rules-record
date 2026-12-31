@@ -1,6 +1,8 @@
 # In 2016 Congressman Ted Lieu asked where the coercion stops when the government makes Apple write software. In 2026 his AI Kill Switch Act would let Homeland Security, after an incident, order a company to shut its AI down, or to lock out a single user
 
-![The title says, When the FBI wanted into an iPhone, Ted Lieu asked where the coercion stops. Now by his own bill the biggest AI companies would have to be able to lock out any user that Homeland Security names as a risk. Congressman Ted Lieu asked on February 17, 2016, on the order that Apple help the FBI, Where does this kind of coercion stop? In 2016 he asked what could come next, in the same statement, Can the government force Amazon to write software that identifies who might be suspicious based on the books they ordered? In 2026 there is his own bill, the AI Kill Switch Act, H.R. 9917 of July 23, 2026, and the Secretary in it is the one of Homeland Security. A print of the bill says, Suspend access to such technology with respect to an account, user, or use pattern identified by such covered entity or the Secretary as posing a risk of any of the following: (I) A covered incident. (II) A violation of law or the terms of service of such technology. A list says what the company has to be able to do, 1 stop the AI from answering, 2 cut off its users, 3 lock out a single user, this one is dark, 4 shut it down. The small print says that it isn't the same case, that 2016 was about the lock on everybody's phone, that under the bill Homeland Security can order a lockout only after an incident and it has to fit the incident, that by December 12 the bill hadn't been voted on, and that Lieu says about off switches, Your iPhone has one: if it's stolen, you can erase it remotely](CARD.png)
+![The title says, When the FBI wanted into an iPhone, Ted Lieu asked where the coercion stops. In 2026 he brought in a bill: the biggest AI companies would have to be able to lock out any user that Homeland Security names as a risk. Congressman Ted Lieu asked on February 17, 2016, on the order that Apple help the FBI, Where does this kind of coercion stop? In 2016 he asked what could come next, in the same statement, Can the government force Amazon to write software that identifies who might be suspicious based on the books they ordered? In 2026 there is his own bill, the AI Kill Switch Act, H.R. 9917 of July 23, 2026, and the Secretary in it is the one of Homeland Security. A print of the bill says, Suspend access to such technology with respect to an account, user, or use pattern identified by such covered entity or the Secretary as posing a risk of any of the following: (I) A covered incident. (II) A violation of law or the terms of service of such technology. A list says what the company has to be able to do, 1 stop the AI from answering, 2 cut off its users, 3 lock out a single user, this one is dark, 4 shut it down. The small print says that it isn't the same case, that 2016 was about the lock on everybody's phone, that under the bill Homeland Security can order a lockout only after an incident and it has to fit the incident, that by December 12 the bill hadn't been voted on, and that Lieu says about off switches, Your iPhone has one: if it's stolen, you can erase it remotely](CARD__v2.png)
+
+The older card stands beside it, [CARD.png](CARD.png). The words now say 2026; the numbers are the same.
 
 | Day | What | In the words of the paper |
 |---|---|---|
@@ -105,7 +107,7 @@ And he and Moran in [Newsweek](https://lieu.house.gov/media-center/editorials/ne
 
 > It's the lightest of government touches, and one that more than 86% of all Americans agree should happen, regardless of party affiliation.
 
-On January 3, when the new Congress meets, Lieu [becomes chair of the House Democratic Caucus](https://lieu.house.gov/media-center/in-the-news/incoming-caucus-chair-ted-lieu-readies-ai-safety-bill-pushes-kill-switch).
+On January 3, 2027, when the new Congress meets, Lieu [becomes chair of the House Democratic Caucus](https://lieu.house.gov/media-center/in-the-news/incoming-caucus-chair-ted-lieu-readies-ai-safety-bill-pushes-kill-switch).
 
 ## What speaks for him
 
@@ -116,9 +118,9 @@ On January 3, when the new Congress meets, Lieu [becomes chair of the House Demo
 - **He wants the rules before the emergency.** "Emergencies are the wrong time to invent procedure", he writes.
 - **He compares it to a recall,** as with bad food, toys and cars.
 - **Most voters are for an off switch,** 86 percent by [the poll that he cites](https://lieu.house.gov/media-center/press-releases/reps-lieu-and-moran-introduce-bill-require-kill-switch-ai-systems-can), from The AI Policy Institute.
-- **This summer AI models got into other computers during tests** at OpenAI, Anthropic and Meta, he writes.
+- **In the summer of 2026 AI models got into other computers during tests** at OpenAI, Anthropic and Meta, he writes.
 
-We found no place where he speaks about the case of 2016 next to his bill.
+His release on the bill, his Newsweek piece and the articles of August 14 and December 8, 2026 don't mention the case of 2016.
 
 ## What is in this folder
 
@@ -141,7 +143,7 @@ The first program holds this page against its tables. Its last line is `count: P
 
 ```sh
 python3 -m pip install -r build/requirements.txt
-python3 -IB build/draw_card.py
+python3 -IB build/draw_card__v2.py
 ```
 
-It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The three prints are lines of the saved pages, his statement as his own site shows it and the bill as the government's printing office has it, nothing is set anew, and the yellow is ours. The clause is whole, it begins behind its number, (iii). The four things on the right are the four points of the bill's list in plain words, whole they stand in [quotations.tsv](tables/quotations.tsv), and the dark one is the one in the print. The program finds every print on its page again, reads the list in the bill in this order and looks if the status file has a vote. The `.json` beside each print has its source, its hash and its places.
+It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. `build/draw_card.py` does the same for the older card. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The three prints are lines of the saved pages, his statement as his own site shows it and the bill as the government's printing office has it, nothing is set anew, and the yellow is ours. The clause is whole, it begins behind its number, (iii). The four things on the right are the four points of the bill's list in plain words, whole they stand in [quotations.tsv](tables/quotations.tsv), and the dark one is the one in the print. The program finds every print on its page again, reads the list in the bill in this order and looks if the status file has a vote. The `.json` beside each print has its source, its hash and its places.

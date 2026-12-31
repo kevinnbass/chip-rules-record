@@ -29,7 +29,7 @@ if five!=['2','3','5','6','10']: bad('the five are '+','.join(five))
 pic=[l for l in (O/'README.md').read_text().split('\n') if l.startswith('![')]
 if pic:                                                   # the words under the picture say what the table says
     w=pic[0]; g=lambda s:[r['number'] for r in T if r['one_of_the_five']=='yes' and r['source_id']==s]
-    if len(pic)!=1 or not w.endswith('](CARD.png)') or not w.startswith('![Twelve numbered squares for the 12 ideas'): bad('the picture line')
+    if len(pic)!=1 or not w.endswith('](CARD__v2.png)') or not w.startswith('![Twelve numbered squares for the 12 ideas'): bad('the picture line')
     if g('S3')!=['2','3'] or 'Numbers 2 and 3 are filled in black: in the chip bill that Congress passed.' not in w: bad('the black squares')
     if g('S4')!=['5','6','10'] or "Numbers 5, 6 and 10 are filled in green: in California's AI safety law." not in w: bad('the green squares')
     if 'The other seven are empty: in neither.' not in w or len(T)-len(five)!=7: bad('the empty squares')
@@ -56,7 +56,7 @@ for name,t in (('README',R),('LIMITS',LM)):
             if w.rstrip('.') not in re.sub(r'"US boosting"','US boosting',allw) and w not in ('tentative','Most of the policies','Export control','export control','China','Weakly','weakly','No law found','no federal program found','purposely not mentioned','more analysis could flip me back'): bad(f'{name}: not among the quotations: {w[:70]}')
 WC={r['word']:int(r['times']) for r in rows('tables/words_in_the_post.tsv')}
 if WC['China'] or f'stands there {WC["export control"]} times' not in R: bad('word count')
-NUM={'April 17, 2023','September 29, 2024','October 2023','February 2023','January 2025','May 2025','June 2026','May 2024','August 2026','December 23, 2026','December 2025'}
+NUM={'April 17, 2023','September 29, 2024','October 2023','February 2023','January 2025','May 2025','June 2026','May 2024','August 2026','December 23, 2026','December 2025','December 2026'}
 for d in re.findall(r'(?:January|February|March|April|May|June|July|August|September|October|November|December)(?: \d{1,2},)? 20\d\d',R):
     if d not in NUM and d not in ('April 2023','August 2024'): bad('README date '+d)
 if '$10.9 million' not in q['Q91']['words'] or '$10.9 million' not in R: bad('10.9')

@@ -1,6 +1,8 @@
-# A member of Anthropic's board listed 12 "tentative" ideas for American AI policy in April 2023. Five of them are in the chip bill or in a California law now, in one form or another
+# A member of Anthropic's board listed 12 "tentative" ideas for American AI policy in April 2023. Five of them were in the chip bill or in a California law in December 2026, in one form or another
 
-![Twelve numbered squares for the 12 ideas of Luke Muehlhauser's list of April 17, 2023, "12 tentative ideas for US AI policy". Numbers 2 and 3 are filled in black: in the chip bill that Congress passed. Numbers 5, 6 and 10 are filled in green: in California's AI safety law. The other seven are empty: in neither. Under them his own words, cut from the page: "most of the policies in the main text help with slowing AI progress in the future". Then three of the ideas and where they are now. Number 3, "Track stocks and flows of cutting-edge chips, and license big clusters.": in the chip bill, for chips abroad, with no license for clusters in it. Number 10, "Require certain kinds of AI incident reporting": law in California, SB 53, 2025. Number 12, "Create means for rapid shutdown of large compute clusters and training runs.": passed in California, vetoed, SB 1047, 2024.](CARD.png)
+![Twelve numbered squares for the 12 ideas of Luke Muehlhauser's list of April 17, 2023, "12 tentative ideas for US AI policy". Numbers 2 and 3 are filled in black: in the chip bill that Congress passed. Numbers 5, 6 and 10 are filled in green: in California's AI safety law. The other seven are empty: in neither. Under them his own words, cut from the page: "most of the policies in the main text help with slowing AI progress in the future". Then three of the ideas and where they were in 2026. Number 3, "Track stocks and flows of cutting-edge chips, and license big clusters.": in the chip bill, for chips abroad, with no license for clusters in it. Number 10, "Require certain kinds of AI incident reporting": law in California, SB 53, 2025. Number 12, "Create means for rapid shutdown of large compute clusters and training runs.": passed in California, vetoed, SB 1047, 2024.](CARD__v2.png)
+
+The older card stands beside it, [CARD.png](CARD.png). The words now say 2026; the numbers are the same.
 
 Luke Muehlhauser worked at Open Philanthropy, the charity that is called Coefficient Giving now, and was a member of Anthropic's board when he published [12 tentative ideas for US AI policy](https://web.archive.org/web/20230601120910/https://www.openphilanthropy.org/research/12-tentative-ideas-for-us-ai-policy/) on April 17, 2023. This page holds the list against laws and bills that came after it.
 
@@ -70,7 +72,7 @@ The word "China" is not in the post, notes included. That is 2,110 words. "Expor
 ## Check it
 
 ```sh
-python3 -IB build/count.py --check
+python3 -IB build/count__v2.py --check
 ```
 
 It looks up the words of the chip bill, of both California bills and of the veto in the papers, counts the five, and holds this page against the tables. The last line is `count: PASS`. It needs Python 3 and nothing else.
@@ -79,7 +81,7 @@ It looks up the words of the chip bill, of both California bills and of the veto
 
 ```sh
 python3 -m pip install -r build/requirements.txt
-python3 -IB build/draw_card.py
+python3 -IB build/draw_card__v2.py
 ```
 
-It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. `page/CUT_most.png`, `page/CUT_track.png`, `page/CUT_inc.png` and `page/CUT_stop.png` are four passages of the list, each set by a browser from the saved copy of the page, address and hash are in the `.json` beside each. The copy has no style files, so the passages stand in the browser's own type: the words are the page's, the typeface is not. On the card each part of a line has its own frame, so that the letters can be larger. The color under the words is ours. The squares are the twelve rows of `tables/the_twelve.tsv`, filled where `one_of_the_five` says yes, and the numbers are the page's own.
+It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. `build/draw_card.py` does the same for the older card. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. `page/CUT_most.png`, `page/CUT_track.png`, `page/CUT_inc.png` and `page/CUT_stop.png` are four passages of the list, each set by a browser from the saved copy of the page, address and hash are in the `.json` beside each. The copy has no style files, so the passages stand in the browser's own type: the words are the page's, the typeface is not. On the card each part of a line has its own frame, so that the letters can be larger. The color under the words is ours. The squares are the twelve rows of `tables/the_twelve.tsv`, filled where `one_of_the_five` says yes, and the numbers are the page's own.

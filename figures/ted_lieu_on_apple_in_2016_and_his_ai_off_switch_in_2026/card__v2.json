@@ -1,0 +1,448 @@
+{
+ "card": {
+  "asked": [
+   "Congressman Ted Lieu asked",
+   "February 17, 2016, on the order that Apple help the FBI"
+  ],
+  "foot": [
+   "It isn’t the same case. 2016 was about the lock on everybody’s phone. Under the bill",
+   "Homeland Security can order a lockout only after an incident, and it has to fit the",
+   "incident. By December 12 the bill hadn’t been voted on. Lieu says about off switches:",
+   "“Your iPhone has one: if it’s stolen, you can erase it remotely.”"
+  ],
+  "head": "The company has to be able to",
+  "high": 2952,
+  "kind": "thenbill",
+  "prints": [
+   {
+    "cut": "CUT_where",
+    "marks": [
+     [
+      5,
+      0,
+      2864,
+      157
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.75,
+    "words": "Where does this kind of coercion stop?"
+   },
+   {
+    "cut": "CUT_amazon",
+    "marks": [
+     [
+      4195,
+      0,
+      5245,
+      161
+     ],
+     [
+      5,
+      187,
+      1490,
+      348
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.5,
+    "words": "Can the government force Amazon to write software that identifies who might be suspicious based on the books they ordered?"
+   },
+   {
+    "cut": "CUT_clause",
+    "marks": [
+     [
+      1194,
+      143,
+      2087,
+      260
+     ],
+     [
+      5,
+      429,
+      1899,
+      546
+     ],
+     [
+      443,
+      858,
+      2025,
+      975
+     ],
+     [
+      5,
+      1001,
+      1023,
+      1118
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.55,
+    "words": "Suspend access to such technology with respect to an account, user, or use pattern identified by such covered entity or the Secretary as posing a risk of any of the following: ``(I) A covered incident. ``(II) A violation of law or the terms of service of such technology."
+   }
+  ],
+  "strong": 3,
+  "things": [
+   "Stop the AI from answering",
+   "Cut off its users",
+   "Lock out a single user",
+   "Shut it down"
+  ],
+  "title": [
+   "When the FBI wanted into an iPhone, Ted Lieu asked",
+   "where the coercion stops. In 2026 he brought in a bill: the",
+   "biggest AI companies would have to be able to lock out",
+   "any user that Homeland Security names as a risk."
+  ],
+  "title_size": 96,
+  "under": "",
+  "years": [
+   {
+    "paper": "The same statement of February 17, 2016",
+    "what": "He asked what could come next",
+    "year": "2016"
+   },
+   {
+    "paper": "H.R. 9917 of July 23, 2026. “The Secretary” is the one of Homeland Security",
+    "what": "His own bill, the AI Kill Switch Act",
+    "year": "2026"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2417,
+    211
+   ],
+   "text": "When the FBI wanted into an iPhone, Ted Lieu asked"
+  },
+  {
+   "box": [
+    130,
+    245,
+    2647,
+    337
+   ],
+   "text": "where the coercion stops. In 2026 he brought in a bill: the"
+  },
+  {
+   "box": [
+    130,
+    371,
+    2549,
+    462
+   ],
+   "text": "biggest AI companies would have to be able to lock out"
+  },
+  {
+   "box": [
+    130,
+    496,
+    2302,
+    588
+   ],
+   "text": "any user that Homeland Security names as a risk."
+  },
+  {
+   "box": [
+    130,
+    2770,
+    2020,
+    2837
+   ],
+   "text": "“Your iPhone has one: if it’s stolen, you can erase it remotely.”"
+  },
+  {
+   "box": [
+    130,
+    2676,
+    2750,
+    2744
+   ],
+   "text": "incident. By December 12 the bill hadn’t been voted on. Lieu says about off switches:"
+  },
+  {
+   "box": [
+    130,
+    2582,
+    2626,
+    2650
+   ],
+   "text": "Homeland Security can order a lockout only after an incident, and it has to fit the"
+  },
+  {
+   "box": [
+    130,
+    2488,
+    2729,
+    2556
+   ],
+   "text": "It isn’t the same case. 2016 was about the lock on everybody’s phone. Under the bill"
+  },
+  {
+   "box": [
+    130,
+    688,
+    967,
+    747
+   ],
+   "text": "Congressman Ted Lieu asked"
+  },
+  {
+   "box": [
+    1704,
+    696,
+    2870,
+    744
+   ],
+   "text": "February 17, 2016, on the order that Apple help the FBI"
+  },
+  {
+   "box": [
+    130,
+    1037,
+    574,
+    1168
+   ],
+   "text": "2016"
+  },
+  {
+   "box": [
+    610,
+    1046,
+    1517,
+    1093
+   ],
+   "text": "He asked what could come next"
+  },
+  {
+   "box": [
+    610,
+    1126,
+    1499,
+    1174
+   ],
+   "text": "The same statement of February 17, 2016"
+  },
+  {
+   "box": [
+    130,
+    1531,
+    574,
+    1662
+   ],
+   "text": "2026"
+  },
+  {
+   "box": [
+    610,
+    1540,
+    1556,
+    1595
+   ],
+   "text": "His own bill, the AI Kill Switch Act"
+  },
+  {
+   "box": [
+    610,
+    1620,
+    2253,
+    1668
+   ],
+   "text": "H.R. 9917 of July 23, 2026. “The Secretary” is the one of Homeland Security"
+  },
+  {
+   "box": [
+    1860,
+    1701,
+    2561,
+    1748
+   ],
+   "text": "The company has to be able to"
+  },
+  {
+   "box": [
+    1896,
+    1796,
+    1961,
+    1869
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    1990,
+    1812,
+    2672,
+    1868
+   ],
+   "text": "Stop the AI from answering"
+  },
+  {
+   "box": [
+    1896,
+    1954,
+    1961,
+    2030
+   ],
+   "text": "2"
+  },
+  {
+   "box": [
+    1990,
+    1971,
+    2385,
+    2016
+   ],
+   "text": "Cut off its users"
+  },
+  {
+   "box": [
+    1896,
+    2113,
+    1961,
+    2188
+   ],
+   "text": "3"
+  },
+  {
+   "box": [
+    1990,
+    2131,
+    2569,
+    2186
+   ],
+   "text": "Lock out a single user"
+  },
+  {
+   "box": [
+    1896,
+    2272,
+    1962,
+    2345
+   ],
+   "text": "4"
+  },
+  {
+   "box": [
+    1990,
+    2288,
+    2306,
+    2333
+   ],
+   "text": "Shut it down"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    652,
+    2870,
+    658
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    762,
+    2870,
+    952
+   ],
+   "name": "the print CUT_where"
+  },
+  {
+   "box": [
+    130,
+    1000,
+    2870,
+    1006
+   ],
+   "name": "the line 2"
+  },
+  {
+   "box": [
+    130,
+    1200,
+    2870,
+    1446
+   ],
+   "name": "the print CUT_amazon"
+  },
+  {
+   "box": [
+    130,
+    1494,
+    2870,
+    1500
+   ],
+   "name": "the line 3"
+  },
+  {
+   "box": [
+    130,
+    1694,
+    1820,
+    2381
+   ],
+   "name": "the print CUT_clause"
+  },
+  {
+   "box": [
+    1860,
+    1766,
+    2870,
+    1905
+   ],
+   "name": "the thing 1",
+   "under": true
+  },
+  {
+   "box": [
+    1860,
+    1925,
+    2870,
+    2064
+   ],
+   "name": "the thing 2",
+   "under": true
+  },
+  {
+   "box": [
+    1860,
+    2084,
+    2870,
+    2222
+   ],
+   "name": "the thing 3",
+   "under": true
+  },
+  {
+   "box": [
+    1860,
+    2242,
+    2870,
+    2381
+   ],
+   "name": "the thing 4",
+   "under": true
+  }
+ ],
+ "size": 1
+}
