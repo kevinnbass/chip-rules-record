@@ -6,5 +6,5 @@
 - **That somebody would go to prison.** The plan says criminal action and names no sentence.
 - **That the open models of today would be taken away.** The rule is for any new model above the line.
 - **That all of the AI safety world wants this.** It's the plan of these four authors.
-- **That Anthropic pays for this plan or is for it.** Nothing here says so.
+- **That Anthropic pays for this plan or is for it.** We haven't looked into that here.
 - **How dangerous open models are.** That's what the argument is about, and this page doesn't settle it.

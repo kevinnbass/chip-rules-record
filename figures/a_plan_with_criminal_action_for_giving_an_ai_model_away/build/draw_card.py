@@ -1,111 +1,70 @@
 #!/usr/bin/env python3
-"""Draw CARD.png and ALT.txt beside this file. Needs pillow and the folder fonts/.
+"""Draw the card of this folder again from its tables and compare it with this folder's files.
 
-    python3 -IB draw_card.py [--out FOLDER]
+    python3 -IB build/draw_card.py [--out NEW_FOLDER]
 
-All words stand here. The number of lines and circles is ours and stands for nobody in particular."""
+build/card_settings.json says which cell of which table each number is and what the card says."""
 import argparse
+from hashlib import sha256
 from io import BytesIO
+import json
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont
+import sys
 
+sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
-PAPER, INK, RUST, GRAY = "#faf9f5", "#141413", "#9a3e20", "#6b675f"
-W, H, M, UP = 3000, 2900, 130, 3                     # size, margin, oversampling of the lines
-TITLE = ["Under this plan, giving away", "a big AI could be a crime."]
-FROM, TO = "a big AI", "everybody"
-# A Narrow Path, April 2025, page 38 of the PDF (tables/quotations.tsv, Q7), whole to the end of the sentence
-QUOTE_BIG = ["“criminal", "action"]
-QUOTE = ["taken against those involved", "in releasing the model publicly", "and found to be using the code", "in any other application”"]
-FOOT = ["A plan, not a law, for new models above a set size.",
-        "A Narrow Path, by Andrea Miotti, the head of ControlAI, and three others, April 2025, PDF pages 32, 37 and 38."]
-ALT = ("Title: Under this plan, giving away a big AI could be a crime. One drawing: on the left a black disc with the words “a big AI”. "
-       "Many thin lines run from it toward a long column of small circles on the right, “everybody”. Halfway they all end at an upright "
-       "red-brown wall, and no line reaches a circle. In the empty space behind the wall stand the plan’s words: “criminal action taken "
-       "against those involved in releasing the model publicly and found to be using the code in any other application”. "
-       "Small print: A plan, not a law, for new models above a set size. Source: A Narrow Path, by Andrea Miotti, the head of ControlAI, and three others, April 2025, PDF pages 32, 37 and 38.\n")
+sys.path.insert(0, str(HERE))
+import claim
 
-# the drawing
-AI_X, WALL_X, ALL_X = M + 230, 1330, W - M - 25
-TOP, BOTTOM, COUNT = 850, 2590, 27
-MID, DISC, RING = (TOP + BOTTOM) / 2, 230, 25
+FOLDER = HERE.parent
+CLAIM = {"CARD.png": "CARD_CLAIM.png", "ALT.txt": "ALT_CLAIM.txt", "card.json": "card_claim.json"}          # a second card, where a folder has one
 
 
-def font(name, size, weight):
-    face = ImageFont.truetype(BytesIO((HERE / "fonts" / name).read_bytes()), size)
-    axes = []
-    for a in face.get_variation_axes():
-        n = a["name"].decode() if isinstance(a["name"], bytes) else a["name"]
-        axes.append(weight if n.lower().startswith("weight") else a["maximum"] if n.lower().startswith("optical") else a["default"])
-    face.set_variation_by_axes(axes)
-    return face
+def outputs(settings, tables, pictures, fonts=HERE / "fonts"):
+    if "timeline" in settings or "picture" in settings:
+        art = __import__("time_art" if "timeline" in settings else "field_art")
+        card, alt = art.spec(settings, tables, pictures), art.alt
+    else:
+        art, card, alt = claim.claim_art, claim.spec(settings, claim.number(settings, tables), pictures), claim.alt
+    image, record = art.draw(card, fonts, pictures)
+    png = BytesIO()
+    image.save(png, format="PNG")
+    return {"CARD.png": png.getvalue(), "ALT.txt": alt(card).encode(), "card.json": (json.dumps(dict(card=card, **record), ensure_ascii=False, sort_keys=True, indent=1) + "\n").encode()}
 
 
-def serif(size, weight=650): return font("newsreader.woff2", size, weight)
-def sans(size, weight=400): return font("inter.woff2", size, weight)
+def claim_tables(settings):
+    own = settings.get("timeline") or settings.get("picture")
+    return own["tables"] if own else sorted({v["table"] for v in settings["numbers"].values() if "table" in v})
 
 
-def ink(words, face):
-    """Left, top, right, bottom of the ink itself, from an origin on the baseline."""
-    pad = face.size
-    im = Image.new("L", (round(face.getlength(words)) + 2 * pad, 3 * pad))
-    ImageDraw.Draw(im).text((pad, 2 * pad), words, font=face, fill=255, anchor="ls")
-    l, t, r, b = im.point(lambda v: 255 * (v > 100)).getbbox()
-    return l - pad, t - 2 * pad, r - pad, b - 2 * pad
-
-
-def draw():
-    big = Image.new("RGB", (W * UP, H * UP), PAPER)
-    d = ImageDraw.Draw(big)
-    def s(*v): return [round(x * UP) for x in v]
-    for i in range(COUNT):
-        y = TOP + (BOTTOM - TOP) * i / (COUNT - 1)
-        start = MID + (y - MID) * 0.93 * DISC / (MID - TOP)          # spread over the disc, straight toward its circle
-        end = start + (y - start) * (WALL_X - AI_X) / (ALL_X - AI_X)
-        d.line(s(AI_X, start, WALL_X, end), fill=INK, width=6 * UP)
-        d.ellipse(s(ALL_X - RING, y - RING, ALL_X + RING, y + RING), fill=PAPER, outline=INK, width=6 * UP)
-    d.ellipse(s(AI_X - DISC, MID - DISC, AI_X + DISC, MID + DISC), fill=INK)
-    d.rectangle(s(WALL_X, TOP - RING, WALL_X + 30, BOTTOM + RING), fill=RUST)
-    im = big.resize((W, H), Image.LANCZOS)
-    d = ImageDraw.Draw(im)
-
-    def text(x, y, words, face, fill, anchor="l"):
-        """x is the edge of the ink, y the baseline."""
-        l, t, r, b = ink(words, face)
-        x = x - l if anchor == "l" else x - r if anchor == "r" else x - (l + r) / 2
-        box = (x + l, y + t, x + r, y + b)
-        if box[0] < M - 1 or box[2] > W - M + 1:
-            raise SystemExit("too wide: " + words)
-        d.text((x, y), words, font=face, fill=fill, anchor="ls")
-        return box
-
-    face = serif(202)
-    text(M, 300, TITLE[0], face, INK)
-    text(M, 520, TITLE[1], face, RUST)
-    label = serif(118, 600)
-    text(AI_X, MID + 30, FROM, serif(98, 600), PAPER, "m")
-    text(W - M, TOP - 84, TO, label, INK, "r")
-    x = WALL_X + 235
-    y = MID - 225
-    for line in QUOTE_BIG:
-        face = serif(284)
-        hang = face.getlength(line) - face.getlength(line[1:]) + ink(line[1:], face)[0] - ink(line, face)[0] if line[0] == "“" else 0
-        text(x - hang, y, line, face, RUST)          # the mark hangs, the letters stand in one line
-        y += 265
-    y -= 105
-    for line in QUOTE:
-        text(x, y, line, serif(80, 480), INK)
-        y += 100
-    text(M, H - 178, FOOT[0], sans(52, 600), INK)
-    text(M, H - 100, FOOT[1], sans(50), GRAY)
-    return im
+def main():
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--out", type=Path)
+    a = cli.parse_args()
+    for line in (FOLDER / "MANIFEST.sha256").read_text().splitlines():
+        digest, name = line.split("  ", 1)
+        if sha256((FOLDER / name).read_bytes()).hexdigest() != digest:
+            raise SystemExit("changed file: " + name)
+    pictures, made, wrong = {p.name: p.read_bytes() for p in sorted((FOLDER / "page").glob("*"))}, {}, []
+    for file, names in (("card_settings.json", {}), ("card_claim_settings.json", CLAIM)):
+        if (HERE / file).exists():
+            settings = json.loads((HERE / file).read_text(encoding="utf-8"))
+            tables = {n: (FOLDER / f"tables/{n}.tsv").read_bytes() for n in claim_tables(settings)}
+            made.update({names.get(n, n): v for n, v in outputs(settings, tables, pictures).items()})
+    for name, data in sorted(made.items()):
+        same = (FOLDER / name).read_bytes() == data
+        print("SAME " if same else "OTHER", name)
+        wrong += [] if same else [name]
+    if a.out:
+        if a.out.resolve().is_relative_to(FOLDER):
+            raise SystemExit("use a new folder outside this one")
+        a.out.mkdir(parents=True, exist_ok=True)
+        for name, data in made.items():
+            (a.out / name).write_bytes(data)
+    if wrong:
+        raise SystemExit("card: DIFFERENT " + ", ".join(wrong))
+    print("card: PASS")
 
 
 if __name__ == "__main__":
-    cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--out", type=Path, default=HERE)
-    out = cli.parse_args().out
-    out.mkdir(parents=True, exist_ok=True)
-    draw().save(out / "CARD.png", optimize=True)
-    (out / "ALT.txt").write_text(ALT, encoding="utf-8")
-    print("drawn:", W, "x", H, "ALT", len(ALT))
+    main()
