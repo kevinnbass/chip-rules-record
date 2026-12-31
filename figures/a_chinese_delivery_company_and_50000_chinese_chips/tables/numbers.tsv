@@ -1,0 +1,5 @@
+name	value	unit	file	line in the paper	place
+chips, Meituan	50,000	chips	meituan_20260630.html	五万卡国产算力集群	first paragraph
+parameters, Meituan	1.6	trillion	longcat_model_card.md	1.6 trillion total parameters	Model Introduction
+chips, China Telecom	8,192	chips	china_telecom_2611.22115v3.pdf	a 285B-parameter model on 8,192 Ascend 910C cards	page 1
+parameters, China Telecom	285	billion	china_telecom_2611.22115v3.pdf	a 285B-parameter model on 8,192 Ascend 910C cards	page 1

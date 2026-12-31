@@ -1,0 +1,9 @@
+name	value	unit	file	line in the paper	place
+sales 2023	1,874,380.21	10,000 yuan	ymtc-prospectus.pdf	营业收入 4,704,231.49 6,318,462.42 4,520,321.51 1,874,380.21	PDF page 24, printed page 1-1-23
+sales 2024	4,520,321.51	10,000 yuan	ymtc-prospectus.pdf	营业收入 4,704,231.49 6,318,462.42 4,520,321.51 1,874,380.21	PDF page 24, printed page 1-1-23
+sales 2025	6,318,462.42	10,000 yuan	ymtc-prospectus.pdf	营业收入 4,704,231.49 6,318,462.42 4,520,321.51 1,874,380.21	PDF page 24, printed page 1-1-23
+net result 2023	-1,918,064.00	10,000 yuan	ymtc-prospectus.pdf	归属于母公司所有者净利润 3,337,887.88 1,421,073.80 677,074.52 -1,918,064.00	PDF page 24, printed page 1-1-23
+flash sales 2022, Gartner	2,090	million dollars	kiet_gartner_2022.pdf	양쯔메모리 1,776 2.69 2,090 3.61	PDF page 108, table 3-4
+share 2022, Gartner	3.61	percent of the world	kiet_gartner_2022.pdf	양쯔메모리 1,776 2.69 2,090 3.61	PDF page 108, table 3-4
+flash sales 2024, Gartner	5,645	million dollars	kiet_gartner_2024.pdf	5,645 8.9	PDF page 43, printed page 39, table 2-5 (the name stands there as a logo)
+share 2024, Gartner	8.9	percent of the world	kiet_gartner_2024.pdf	5,645 8.9	PDF page 43, printed page 39, table 2-5

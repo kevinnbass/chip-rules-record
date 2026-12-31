@@ -12,6 +12,30 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### A Chinese delivery company says it trained its AI on 50,000 Chinese chips
+
+![Meituan's words of June 30, 2026 in Chinese and English, with "on a cluster of 50,000 Chinese-made chips" marked. Below, a passage of a report from China Telecom: a 285B-parameter model on 8,192 Ascend 910C cards.](figures/a_chinese_delivery_company_and_50000_chinese_chips/CARD.png)
+
+What Meituan and China Telecom say about training their AI on Chinese chips, and what the chip controls were for. Against it: the 50,000 is the company's own word, and key parts of Huawei's chips were made in Taiwan and South Korea.
+
+Folder: [figures/a_chinese_delivery_company_and_50000_chinese_chips/](figures/a_chinese_delivery_company_and_50000_chinese_chips/) · [LIMITS](figures/a_chinese_delivery_company_and_50000_chinese_chips/LIMITS.md)
+
+### A fight over a Dutch chip company slowed down Honda's plants in Ohio
+
+![Honda's words of November 7, 2025: export restrictions from China have created supply challenges for semiconductors. Below, the vehicles that Honda built in the United States in October, November and December of 2024 and 2025. November fell from 81,773 to 33,186.](figures/a_dutch_chip_fight_and_hondas_plants_in_ohio/CARD.png)
+
+How a dispute over the Dutch chip company Nexperia reached Honda's plants in Ohio, step by step, each with its paper. Against it: not all of the drop is due to the chip, and in December Honda built more than a year earlier.
+
+Folder: [figures/a_dutch_chip_fight_and_hondas_plants_in_ohio/](figures/a_dutch_chip_fight_and_hondas_plants_in_ohio/) · [LIMITS](figures/a_dutch_chip_fight_and_hondas_plants_in_ohio/LIMITS.md)
+
+### Washington blacklisted China's biggest maker of storage chips in 2022. Its sales more than tripled from 2023 to 2025.
+
+![A sentence of the analysts at TrendForce from December 2022: the company is at risk of exiting the market by 2024. Below, its sales in billion yuan: 18.7 in 2023, 45.2 in 2024, 63.2 in 2025.](figures/chinas_storage_chip_maker_after_the_blacklist/CARD.png)
+
+The sales of Yangtze Memory from 2023 to 2025, after the blacklist of December 2022. Against it: 2023 was a bad year, and nobody knows how it would have grown without the blacklist.
+
+Folder: [figures/chinas_storage_chip_maker_after_the_blacklist/](figures/chinas_storage_chip_maker_after_the_blacklist/) · [LIMITS](figures/chinas_storage_chip_maker_after_the_blacklist/LIMITS.md)
+
 ### 36 minutes on the chip bills. Zero seconds on Anthropic wanting them.
 
 ![Title: 36 minutes on the chip bills. Zero seconds on Anthropic wanting them. 39 broadcasts of six evening news shows, weeknights, December 21 to 29, 2026. The chip bills are new limits on selling America's AI chips abroad. Congress passed them on December 21. About 36 minutes in all. Minutes on the chip bills: Fox 10.7 minutes, CNN 10.4 minutes, PBS 8.5 minutes, ABC 3.6 minutes, NBC 1.6 minutes, CBS 1.4 minutes. Told viewers that Anthropic or OpenAI wanted them: 0 seconds on each of the six. No show quoted this: "I urge Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security acts ...", Dario Amodei, CEO of Anthropic, on a public website, Nov. 30, 2026; all three were in the package that passed, in a changed form. CNN did say this: Nvidia "had also lobbied heavily against such legislation." CNN, Dec. 21, 2026; Nvidia makes the chips; CNN also said that Nvidia's CEO now supports "appropriate limits"; in these five broadcasts CNN never said the name Anthropic. Foot: the ABC, CBS, NBC and Fox shows named no company's lobbying on the bills, for or against. At least eight other groups wanted the bills, too, and no show named them. One evening show of each network was searched, not its whole day. Time is measured by words spoken.](figures/36_minutes_on_the_chip_bills_zero_seconds_on_anthropic_wanting_them/CARD.png)

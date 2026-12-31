@@ -1,0 +1,11 @@
+key	words	file	place	who	translation of
+meituan	作为业界首个在五万卡国产算力集群上完成全流程训练与推理的万亿参数模型	meituan_20260630.html	first paragraph	Meituan	
+meituan, from scratch	LongCat-2.0 从零开始预训练	meituan_20260630.html	first paragraph	Meituan	
+meituan, since 2023	LongCat 团队对国产算力的探索始于 2023 年，三年来，团队从千卡起步	meituan_20260630.html	section 01	Meituan	
+model card	Both the full training run and the large-scale deployment are built entirely on **AI ASIC superpods**.	longcat_model_card.md	Model Introduction	Meituan	
+china telecom	Together, these mechanisms support the pretraining of a 285B-parameter model on 8,192 Ascend 910C cards drawn from a large-scale production cluster	china_telecom_2611.22115v3.pdf	page 1	China Telecom, Xingchen AGI Lab	
+huawei	the critical components of the 910C were manufactured by Taiwan’s TSMC and South Korea’s Samsung and SK Hynix	house_committee_letter_202512.pdf	page 2	House Select Committee on China	
+rule 2022	to limit the PRC's ability to obtain advanced computing chips or further develop AI and ``supercomputer'' capabilities for uses that are contrary to U.S. national security and foreign policy interests	chip_rule_20221013.html	Background	Bureau of Industry and Security	
+meituan in English	the industry’s first trillion-parameter model to complete the whole process of training and running on a cluster of 50,000 Chinese-made chips	meituan_20260630.html	first paragraph	Meituan, our translation	meituan
+united states ahead	the United States has accumulated roughly 75 percent of the world’s AI computing power	house_committee_letter_202512.pdf	page 2	House Select Committee on China	
+with huawei	in collaboration with Huawei	china_telecom_2611.22115v3.pdf	appendix A	China Telecom, Xingchen AGI Lab	
