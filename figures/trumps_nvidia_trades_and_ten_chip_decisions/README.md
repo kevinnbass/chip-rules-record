@@ -4,6 +4,12 @@
 
 [The picture in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
+**A second card, the calendar of all 429 weekdays:**
+
+![One square a weekday, January 27, 2025 to September 17, 2026. On 394 of 429 weekdays Trump's accounts had an Nvidia trade that day or within a week](CARD__v2.png)
+
+[That card in words](ALT_V2.txt). Each square is counted from the [106 Nvidia trades](tables/trades_decisions_weekdays.csv): 94 weekdays with a trade, 300 more within seven days of one, 35 without. One of the 106 is a note issued by Nvidia (March 3, 2026); without it the count is still 394. To draw it again: `python3 -IB build/card_v2/draw_calendar.py calendar.png`. It stops when the count is not 394 of 429.
+
 **Question:** Did Trump's accounts trade Nvidia around his chip decisions?
 
 They did, but about as often as around other days. They traded Nvidia on 95 days, so nearly every date has a trade close by; the last is from September 24, 2026.
