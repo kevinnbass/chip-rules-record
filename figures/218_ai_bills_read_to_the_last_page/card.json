@@ -2,7 +2,7 @@
  "card": {
   "foot": [
    "These are seven of the 218, picked because they matter to somebody who only uses AI.",
-   "Six of them put duties or penalties on the company, too. Five have names from both",
+   "All seven put duties or penalties on the company, too. Five have names from both",
    "parties. None is a law, and they all end with the 119th Congress on January 3, 2027.",
    "The lines are our short version. The exact words are on the page behind this card."
   ],
@@ -202,8 +202,8 @@
     "sides": [
      {
       "lines": [
-       "Somebody makes money with an AI",
-       "video of you without its label? You",
+       "A realistic AI fake of you, spread for",
+       "money to get around its label? You",
        "aren’t on the bill’s list of who could sue."
       ],
       "tone": "out"
@@ -274,18 +274,18 @@
   {
    "box": [
     130,
-    3130,
-    2726,
+    3131,
+    2652,
     3198
    ],
-   "text": "Six of them put duties or penalties on the company, too. Five have names from both"
+   "text": "All seven put duties or penalties on the company, too. Five have names from both"
   },
   {
    "box": [
     130,
-    3036,
+    3037,
     2856,
-    3104
+    3105
    ],
    "text": "These are seven of the 218, picked because they matter to somebody who only uses AI."
   },
@@ -696,21 +696,21 @@
   },
   {
    "box": [
-    676,
+    675,
     2180,
-    1628,
+    1615,
     2235
    ],
-   "text": "Somebody makes money with an AI"
+   "text": "A realistic AI fake of you, spread for"
   },
   {
    "box": [
     676,
     2250,
-    1583,
+    1592,
     2305
    ],
-   "text": "video of you without its label? You"
+   "text": "money to get around its label? You"
   },
   {
    "box": [
@@ -940,8 +940,8 @@
     2405
    ],
    "holds": [
-    "Somebody makes money with an AI",
-    "video of you without its label? You",
+    "A realistic AI fake of you, spread for",
+    "money to get around its label? You",
     "aren’t on the bill’s list of who could sue."
    ],
    "name": "S. 4915 side 1"
