@@ -2,6 +2,7 @@ paper	address	file	sha256
 Entity List rule, 2019-05-16	https://www.govinfo.gov/content/pkg/FR-2019-05-21/html/2019-10616.htm	fr2019_huawei.html	501463f6c0957c238e269ff9135b295c031fc728e11ccb5bb780c7770c7a9178
 Huawei, sales before	https://www.huawei.com/en/news/2019/3/huawei-2018-annual-report	huawei_2018.html	b675266700bafba41d57fd9aeed0f2b1bc1b9de8d4c606174c4170644361ad67
 Huawei, sales 2025	https://www.huawei.com/en/news/2026/3/annual-report-2025	huawei_ar2025.html	8f36491b3cfa774407efd701215467d6eb2bccf4d5cd2e186ea5f32d83c552aa
+Huawei, yearly report 2025, whose report it is	https://www.huawei.com/en/annual-report/2025	hw_ar2025.html	aac45651ed61f59a24ee30e2e17dfc46be8f5614bc237e66e7d26f0aa6b8d192
 Entity List rule, 2019-06-24	https://www.govinfo.gov/content/pkg/FR-2019-06-24/html/2019-13245.htm	fr2019_sugon_hygon.html	aa48d41ca56bfaf76764b0d6cfc5acdfa706cc0dd58bd7337904f2239adc4a9f
 Sugon, yearly report 2018	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=603019&id=5088752	rep_603019_2018.html	a7c16392d8c56f555c7e83272a3925a817892b35612e5e905af000b6e92a8c62
 Sugon, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=603019&id=12090806	rep_603019_2025.html	6de1b1728ad55bbb57405b281ce0cf5840607868c7c00f7e407dfa98fd40b8bd
@@ -19,7 +20,7 @@ Entity List rule, 2021-12-17	https://www.govinfo.gov/content/pkg/FR-2021-12-17/h
 Jingjia, yearly report 2020	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300474&id=7158481	rep_300474_2020.html	19247210b24d305ecb9e9f10fc5bc5a4609dc0586f7f15acd1a567c44c7e1d36
 Jingjia, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300474&id=12167470	rep_300474_2025.html	4b57a04ad2e2ab177d680fbba8afdda3932fbff0439a477e8d55c3132205d0bb
 Entity List rule, 2022-12-16	https://www.govinfo.gov/content/pkg/FR-2022-12-19/html/2022-27151.htm	fr2022_ymtc.html	46ae2ecf746a339ff79104a74e2d89e133f40f07bb3a79862def2d73bc288769
-YMTC, sales before	https://static.sse.com.cn/stock/disclosure/announcement/c/202608/002251_20260821_7075.pdf	ymtc_prospectus.txt	ab5abb0cb5cdfd0604abfa3a84a05f61a92204927d74a11d6986aef6a563f6eb
+YMTC, prospectus of its parent (not in the count)	https://static.sse.com.cn/stock/disclosure/announcement/c/202608/002251_20260821_7075.pdf	ymtc_prospectus.txt	ab5abb0cb5cdfd0604abfa3a84a05f61a92204927d74a11d6986aef6a563f6eb
 Cambricon, yearly report 2021	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688256&id=8250406	rep_688256_2021.html	17485ac4896750dda91d5ac541c098e1df75ccfde5c97ecb6cd7e7baecafde3e
 Cambricon, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688256&id=11993143	rep_688256_2025.html	94861be0cbfc8bb522e10dffa9c43fd84bf0d72c99ececd0009268b00312fe8c
 Entity List rule, 2023-03-02	https://www.govinfo.gov/content/pkg/FR-2023-03-06/html/2023-04558.htm	fr2023_loongson.html	abab562deb1e8998209dad220fc9fe72cfd779eec53dca0e1a758f94d88b44c2

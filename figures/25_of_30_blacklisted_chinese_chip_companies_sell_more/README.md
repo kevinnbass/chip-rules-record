@@ -1,12 +1,12 @@
-# 25 of 30 blacklisted Chinese chip companies now sell more
+# 24 of 29 blacklisted Chinese chip companies now sell more
 
-![One bar for each of 30 companies: sales in 2025 against the last full year before the listing. 25 are up, from Jingjia at 1.1 times to Biren at 2,073 times. PNC, Loongson, BDStar, Wingtech and Orbita are down.](CARD.png)
+![One bar for each of 29 companies: sales in 2025 against the last full year before the listing. 24 are up, from Jingjia at 1.1 times to Biren at 2,073 times. PNC, Loongson, BDStar, Wingtech and Orbita are down.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
-The Entity List is Washington's export blacklist. Whoever sells American goods to a company on it needs a license, and for most of these companies the answer is no by default. 30 Chinese chip companies and suppliers, listed by the end of 2024, publish their yearly sales. 25 sold more in 2025 than before they were listed, 5 sold less. Seven of the 30 were listed from August 2018 to December 2020, and 23 from April 2021 to December 2024.
+The Entity List is Washington's export blacklist. Whoever sells American goods to a company on it needs a license, and for most of these companies the answer is no by default. 29 Chinese chip companies and suppliers, listed by the end of 2024, have yearly sales in print for both years. 24 sold more in 2025 than before they were listed, 5 sold less. Seven of the 29 were listed from August 2018 to December 2020, and 22 from April 2021 to December 2024.
 
-## All 30
+## All 29
 
 Sales in million yuan.
 
@@ -19,7 +19,6 @@ Sales in million yuan.
 | Sinopack | ceramic chip packages, radio chips | [2018-08-01](https://www.govinfo.gov/content/pkg/FR-2018-08-01/html/2018-16474.htm) | 2017 | 343.2 | 2,878.1 | 8.39 |
 | SJ Semiconductor | chip packaging | [2020-12-18](https://www.govinfo.gov/content/pkg/FR-2020-12-22/html/2020-28031.htm) | 2019 | 795.3 | 6,521.4 | 8.20 |
 | Intellifusion | AI chips and AI systems | [2020-06-05](https://www.govinfo.gov/content/pkg/FR-2020-06-05/html/2020-10868.htm) | 2019 | 230.4 | 1,339.3 | 5.81 |
-| YMTC \* | memory chips | [2022-12-16](https://www.govinfo.gov/content/pkg/FR-2022-12-19/html/2022-27151.htm) | 2023 | 18,743.8 | 63,184.6 | 3.37 |
 | SMIC | chip factory | [2020-12-18](https://www.govinfo.gov/content/pkg/FR-2020-12-22/html/2020-28031.htm) | 2019 | 22,017.9 | 67,323.2 | 3.06 |
 | Goke | chip design | [2021-11-26](https://www.govinfo.gov/content/pkg/FR-2021-11-26/html/2021-25808.htm) | 2020 | 730.9 | 1,791.1 | 2.45 |
 | Piotech | chip machines | [2024-12-02](https://www.govinfo.gov/content/pkg/FR-2024-12-05/html/2024-28267.htm) | 2023 | 2,705.0 | 6,519.1 | 2.41 |
@@ -43,9 +42,9 @@ Sales in million yuan.
 | Wingtech | owner of Nexperia, phone assembly | [2024-12-02](https://www.govinfo.gov/content/pkg/FR-2024-12-05/html/2024-28267.htm) | 2023 | 61,212.8 | 31,252.5 | **0.51** |
 | Orbita | chips for space and aircraft, satellite data | [2022-08-24](https://www.govinfo.gov/content/pkg/FR-2022-08-24/html/2022-18268.htm) | 2021 | 696.0 | 277.1 | **0.40** |
 
-\* YMTC: the first year it printed, just after its listing. [The same table with a source for each number](tables/the_30_companies.tsv).
+Huawei's sales are those of its whole group. YMTC is [not in the count](LIMITS.md): its parent's printed sales begin in 2023, after the listing. The names of this folder and of the table are from the earlier count, which had YMTC in it. [The same table with a source for each number](tables/the_30_companies.tsv).
 
-**Sources of the sales.** 26 of the 30 rows stand on the companies' own reports, prospectuses or news releases on both sides. Four have a base or an end from elsewhere, each with two sources that agree or with the report of an owner: Hygon's 2018 and Moore Threads' 2022 from a data service and from press on their prospectuses, SJ Semiconductor's 2019 from the report of SMIC, then its owner, and its 2025 from a data service and press on its prospectus, Phytium's from the reports of China Great Wall, its part owner. **One source only:** Huawei, YMTC and Biren stand on their own papers alone, Phytium on those of its part owner. The other rows were held against a data service, which prints the same numbers.
+**Sources of the sales.** 25 of the 29 rows stand on the companies' own reports, prospectuses or news releases on both sides. Four have a base or an end from elsewhere, each with two sources that agree or with the report of an owner: Hygon's 2018 and Moore Threads' 2022 from a data service and from press on their prospectuses, SJ Semiconductor's 2019 from the report of SMIC, then its owner, and its 2025 from a data service and press on its prospectus, Phytium's from the reports of China Great Wall, its part owner. **One source only:** Huawei and Biren stand on their own papers alone, Phytium on those of its part owner. The other rows were held against a data service, which prints the same numbers.
 
 ## How it works
 

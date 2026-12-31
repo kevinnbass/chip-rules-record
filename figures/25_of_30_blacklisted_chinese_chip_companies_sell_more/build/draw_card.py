@@ -6,7 +6,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 W, L, R = 3000, 110, 2890
 PAPER, INK, SEC, RULE, RUST, GRAY = '#faf9f5', '#141413', '#4a4843', '#cfc9bb', '#9a3e20', '#8f8a7e'
-FOOT = ['* YMTC: against 2023, the first year it printed, just after its listing. Biren had almost no sales before.',
+FOOT = ['Huawei\u2019s sales are those of its whole group. Biren had almost no sales before.',
         'The chart doesn\u2019t say that the listing caused the growth. AMEC, a toolmaker not on the list, grew 2.0x from 2023 to 2025.',
         'China\u2019s own chip plan dates from 2014. Sales in yuan, from company reports, prospectuses and a data service.']
 
@@ -29,7 +29,7 @@ def label(t):
 def draw():
     rs = rows()
     up = sum(r['bigger'] == 'yes' for r in rs)
-    h, top = 87, 690
+    h, top = 90, 690
     H = top+h*len(rs)+40+66*len(FOOT)+70
     im = Image.new('RGB', (W, H), PAPER)
     g = ImageDraw.Draw(im)
@@ -48,7 +48,7 @@ def draw():
         t, y = float(r['times']), top+h*i
         c = RUST if r['bigger'] == 'yes' else GRAY
         x = one+unit*(min(t, cut)-1)
-        n = r['company']+('*' if r['base_is'].startswith('first') else '')
+        n = r['company']
         g.text((L, y+h/2), n, font=nf, fill=INK, anchor='lm')
         g.text((L+nf.getlength(n)+24, y+h/2+4), r['listed'][:4], font=yf, fill=SEC, anchor='lm')
         g.rectangle((min(one, x), y+13, max(one, x), y+h-13), fill=c)

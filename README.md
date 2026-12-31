@@ -12,11 +12,11 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
-### 25 of 30 blacklisted Chinese chip companies now sell more
+### 24 of 29 blacklisted Chinese chip companies now sell more
 
-![One bar for each of 30 companies: sales in 2025 against the last full year before the listing. 25 are up, from Jingjia at 1.1 times to Biren at 2,073 times. PNC, Loongson, BDStar, Wingtech and Orbita are down.](figures/25_of_30_blacklisted_chinese_chip_companies_sell_more/CARD.png)
+![One bar for each of 29 companies: sales in 2025 against the last full year before the listing. 24 are up, from Jingjia at 1.1 times to Biren at 2,073 times. PNC, Loongson, BDStar, Wingtech and Orbita are down.](figures/25_of_30_blacklisted_chinese_chip_companies_sell_more/CARD.png)
 
-One bar for each of 30 Chinese chip companies and suppliers on Washington's export blacklist: sales in 2025 against the last full year before the listing. 25 are up, 5 are down. What speaks against a big reading: a toolmaker that isn't on the list grew as fast, China has had its own chip plan since 2014, 13 of the 30 were listed only in 2024, and in AI chips and the finest machines China is still far behind.
+One bar for each of 29 Chinese chip companies and suppliers on Washington's export blacklist: sales in 2025 against the last full year before the listing. 24 are up, 5 are down. What speaks against a big reading: a toolmaker that isn't on the list grew as fast, China has had its own chip plan since 2014, 13 of the 29 were listed only in 2024, and in AI chips and the finest machines China is still far behind.
 
 Folder: [figures/25_of_30_blacklisted_chinese_chip_companies_sell_more/](figures/25_of_30_blacklisted_chinese_chip_companies_sell_more/) · [LIMITS](figures/25_of_30_blacklisted_chinese_chip_companies_sell_more/LIMITS.md)
 

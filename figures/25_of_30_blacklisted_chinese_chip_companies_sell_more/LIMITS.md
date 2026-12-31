@@ -11,17 +11,18 @@
 ## The count
 
 - **Which companies.** Every Chinese entry of the [Entity List as printed on January 1, 2025](https://www.govinfo.gov/content/pkg/CFR-2025-title15-vol2/xml/CFR-2025-title15-vol2-part744.xml) was read for chip companies and their suppliers. Counted is whoever is named itself, has chips or what they are made with among its main lines, has yearly sales in print for 2025 and for a base year, and a full year after its listing. [Names that were not counted](tables/named_but_not_counted.tsv), with the reason.
-- **Three that shrank are not in the count.** CETC Chips (only its parent and a subsidiary are listed), SMIT Holdings (only a subsidiary is listed, and it sells mostly modules for pay-TV) and UniStrong (navigation devices). With all three it would be 25 of 33.
+- **Three that shrank are not in the count.** CETC Chips (only its parent and a subsidiary are listed), SMIT Holdings (only a subsidiary is listed, and it sells mostly modules for pay-TV) and UniStrong (navigation devices). With all three it would be 24 of 32.
 - **What two of the five sold off.** BDStar gave up control of its car electronics in 2023, Wingtech its phone assembly in 2025. Of Orbita's 2025 sales about half are chips and chip modules.
 - **Wide lines.** Intellifusion designs AI chips, but most of its sales are computing services and devices. Sinopack took over chip businesses of its parent group in 2023, and its sales had already nearly tripled by 2021. Phytium's sales are printed by China Great Wall, which owns 28% of it.
 - **Fujian Jinhua is not in the count, and it goes against the claim.** Listed in October 2018, it stopped production. It publishes no yearly sales.
-- **YMTC's first printed year is 2023,** and its listing is from December 16, 2022. By Gartner's estimates, published by the Korean institute KIET, YMTC had 3.61% of the world's sales of flash memory in 2022 and 8.9% in 2024. Without YMTC it is 24 of 29.
-- **Another base year.** Against the year of the listing itself it is also 25 bigger and 5 smaller, but other ones: Goke and Jingjia drop out, Loongson and BDStar come in.
-- **Thirteen of the 30 were listed only in 2024.** For them 2025 is the first full year after it. Ten are up, three are down.
+- **YMTC is not in the count.** Washington listed Yangtze Memory Technologies Co., Ltd. on December 16, 2022. The [prospectus of its parent, CCSH Corporation](https://static.sse.com.cn/stock/disclosure/announcement/c/202608/002251_20260821_7075.pdf), prints sales from 2023 on, after the listing: 18.7 billion yuan for the parent in 2023 and 63.2 billion in 2025, of YMTC itself 57.8 billion in 2025. The earlier count had it in: 25 of 30.
+- **Whose sales.** Each row has the sales of the company that is named on the list, with its subsidiaries. Huawei's are those of its whole group: the list names Huawei Technologies Co., Ltd. and its affiliates, and the [yearly report](https://www.huawei.com/en/annual-report/2025) is that of Huawei Investment & Holding Co., Ltd. SJ Semiconductor's are those of SJ Semiconductor Corporation with its subsidiaries; the list names "SJ Semiconductor", with its company in Jiangyin as another name.
+- **Another base year.** Against the year of the listing itself it is also 24 bigger and 5 smaller, but other ones: Goke and Jingjia drop out, Loongson and BDStar come in.
+- **Thirteen of the 29 were listed only in 2024.** For them 2025 is the first full year after it. Ten are up, three are down.
 - **Biren, Hygon and Moore Threads had almost no sales before.** Their multiples say that they were young, not that they are big.
 - **SJ Semiconductor's sales of 2019** were printed in dollars by SMIC, then its owner. We changed them into yuan at that year's average rate, 6.908.
 - **Yuan of the day.** Prices are not adjusted.
-- **Sales are not profits.** Some of the 25 lose money, Moore Threads and Biren among them in 2025.
+- **Sales are not profits.** Some of the 24 lose money, Moore Threads and Biren among them in 2025.
 - **More than chips.** Huawei, Sugon and Wingtech do more than chips. Huawei's sales first fell, from 721.2 billion yuan in 2018 to 636.8 billion in 2021.
 - **Wingtech ties its fall to the listing.** Its report says that suppliers and customers pulled back after it, that it sold its phone assembly business, and that it lost control of Nexperia's foreign units in October 2025.
 
