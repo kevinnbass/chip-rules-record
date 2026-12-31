@@ -78,7 +78,7 @@
    {
     "cut": "CUT_barragan",
     "lines": [
-     "we found no such bill"
+     "on neither House bill"
     ],
     "on": false,
     "paper": [
@@ -418,10 +418,10 @@
    "box": [
     850,
     1826,
-    1289,
+    1275,
     1861
    ],
-   "text": "we found no such bill"
+   "text": "on neither House bill"
   },
   {
    "box": [
@@ -630,7 +630,7 @@
    ],
    "holds": [
     "Nanette Barragán",
-    "we found no such bill"
+    "on neither House bill"
    ],
    "name": "the box Nanette Barragán"
   },
