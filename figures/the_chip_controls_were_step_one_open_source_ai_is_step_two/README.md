@@ -1,6 +1,6 @@
 # The chip controls were step one. Open-source AI is step two.
 
-![Two equal bundles of lines, each line one computer, and an upright stroke, the recall. The lines of the AI you rent end at the stroke. The lines of the AI you downloaded run on through it.](CARD.png)
+![Chris McGuire's words on limiting open-source AI, in two steps. Below, a table of what a maker can still do once a closed or an open model is out, a sentence of a House bill of December 2026, and who expects or wants one test for both.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
@@ -88,4 +88,8 @@ python3 -IB build/count.py --check
 sha256sum -c MANIFEST.sha256
 ```
 
-It needs Python 3.11 or later and [Pillow](build/requirements.txt), counts the comments again and draws the card again. Success ends with `count: PASS`. [Addresses, dates and file hashes](sources.tsv).
+It needs Python 3.11 or later and [Pillow](build/requirements.txt), counts the comments again, finds each quotation of the card in the table and draws the card again. Success ends with `count: PASS`. [Addresses, dates and file hashes](sources.tsv).
+
+## Another version of the card
+
+[CARD_v2.png](CARD_v2.png) makes the same point as a drawing, with its words in [ALT_v2.txt](ALT_v2.txt). It has no data of its own. The program is [build/draw_card_v2.py](build/draw_card_v2.py).
