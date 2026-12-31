@@ -1,6 +1,6 @@
 paper	address	file	day	sha256
 Table, the 334 comments	tables/the_334_comments.tsv	the_334_comments.tsv	2026-12-29	5c371888c28d784f8312af8af44a3922ab5a729e96e0677ae17fcc9eed569ef7
-Table, the words	tables/the_words.tsv	the_words.tsv	2026-12-29	c0590c21ea6b4b755b83578bb0be30b6f1750e81f3af76c1981861bb9cfdf12d
+Table, the words	tables/the_words.tsv	the_words.tsv	2026-12-29	0f96f34ade0a0890796216dfaee74fec1626840b7bb3a04fe21d38645c265606
 Podcast "The Spillover", Council on Foreign Relations	https://www.cfr.org/podcasts/spillover/u-s-china-ai-race-escalates-chip-bans-arent-working-a-lesson-from-nuclear-proliferation	cfr_podcast_20260325.html	2026-03-25	edc866020dce62e6c615a55247a2fde04ba1539fdfd10868199e23675ab69abc
 Chris McGuire on X	https://x.com/ChrisRMcGuire/status/2054958448345768255	mcguire_x_20260514.txt	2026-05-14	59241d1133adb0ee925b05c48a9877ce1287cbf94dfca7f23282023797249b7c
 Chris McGuire	https://www.cfr.org/articles/the-latest-in-u-s-china-ai-competition	cfr_article_20260731.html	2026-07-31	d0eb0d737736b6fd938e50562293a362f3eff318484d3828d81ef77aa9584983
@@ -8,3 +8,9 @@ Chris McGuire on X	https://x.com/ChrisRMcGuire/status/2098854080596619699	mcguir
 Chris McGuire on X	https://x.com/ChrisRMcGuire/status/2111285532474908809	mcguire_x_20261017.txt	2026-10-16	8f20da016dffd9bbf8a84f12a487090c9f02229452c65fb9323cb7bd34d932ff
 H.R. 11453	https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/xml/BILLS-119hr11453ih.xml	hr11453.txt	2026-12-15	3c1b1ba2459d8c3c4ab4112cd1e1ba4494dcd1730dc1a51272a53ae0fc7f4812
 Chris McGuire, biography at the Council	https://www.cfr.org/expert/chris-mcguire	mcguire_bio_cfr.txt	2026-11-12	73ecc2148eefbee5082b1c89cfdece53efea6bbae846b9a26b5b93492e6fd443
+UK AI Security Institute, how far behind are open models	https://www.aisi.gov.uk/blog/how-far-behind-the-frontier-are-leading-open-weight-models-on-cyber	uk_aisi_20260717.html	2026-07-17	0c6c6e15125fbde2dfeffd085f7c61f8727520d77fec203ca50c24060dc21067
+Dario Amodei, Our position on open-weights models	https://www.anthropic.com/news/position-open-weights-models	anthropic_position_20260727.html	2026-07-27	eb3776b3f5a0caaf2e577e880d11aa4f716f1d04ed3e82c32a08fab50c65fb71
+California Assembly, analysis of SB 1047, June 2024 (text of the PDF)	https://apcp.assembly.ca.gov/system/files/2024-06/sb-1047-wiener-apcp-analysis_0.pdf	ca_sb1047_apcp_202406.txt	2024-06-18	a52f8580171d824dc41c855ff2081950d3d886152c1e6f684785944bd9ce386d
+Thinking Machines Lab, a safe path to open weights	https://thinkingmachines.ai/blog/a-safe-path-to-open-weights/	thinking_machines_20260731.html	2026-07-31	7a182b1e7b9ff91048a4d5acf5363f844c563cc1b8f0edaac0198bf966c8a656
+S. 5856, MONITOR Act, as introduced (text of the XML)	https://www.govinfo.gov/content/pkg/BILLS-119s5856is/xml/BILLS-119s5856is.xml	s5856.txt	2026-12-03	9e4c41a7df127bcf431a4e1e9bdc124147dae0d72955b4725502760779d53352
+California Government Operations Agency, AI Safety in 2026 and Beyond (text of the PDF)	https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf	ca_govops_report_20261116.txt	2026-11-16	3e3c534bf05e329773c52733be6c70252ad5397e5035f675c70ed2ab1019aaed

@@ -1,6 +1,5 @@
-"""Draws CARD.png and two previews: a man's own words on what follows the chip controls, a bill, and what the public answered."""
+"""Draws CARD.png and two previews: a man's own words on what follows the chip controls, what an open model loses, a bill, and who wants one test for both."""
 import csv, sys
-from collections import Counter
 from functools import lru_cache
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
@@ -82,7 +81,7 @@ def draw():
         return y+round((len(lines)-1)*n*gap)
     text(L, 160, 'The chip controls were step one.', 160, 650, ink, True, limit=R-L)
     text(L, 326, 'Open-source AI is step two.', 160, 650, rust, True, limit=R-L)
-    text(L, 410, 'Chris McGuire helped write Biden’s chip controls. Open models are AI that anybody can download. This is what McGuire says.', 50, 500, sec, limit=R-L)
+    text(L, 410, 'Chris McGuire helped write Biden’s chip controls. Open models are AI that anybody can download.', 50, 500, sec, limit=R-L)
     line(446)
     # the question
     y = 536
@@ -107,46 +106,54 @@ def draw():
     text(L+44, y+510, 'What is the lead good for? (July 31)', 46, 640, sec)
     quote(L+44, y+584, 'it buys the United States the time and space it needs to develop smart regulations that do not hinder innovation', 56, mid-24-L-88, ('the time and space it needs to develop smart regulations',))
     text(mid+68, y+584, 'What is “that”? Open source.', 46, 640, sec)
-    y += h+100
-    text(L, y, 'How it goes on', 72, 730)
-    text(R, y, 'The bill: Rep. Rob Menendez, H.R. 11453. A commission of five, three votes are enough.', 47, 520, sec, align='r')
-    rows = [('May 14', 'McGuire on X', 'If the United States is (correctly) concerned about non-state actors obtaining powerful models, at some point the United States must restrict what AI capabilities can and cannot be open-sourced.', ('(correctly)', 'must restrict'), ink),
-            ('July 31', 'McGuire, the Council', 'export controls that prohibit U.S. AI chips globally from being used to run Chinese models', ('prohibit U.S. AI chips globally from being used to run Chinese models',), ink),
-            ('October 16', 'McGuire on X, on safety tests', 'open-weight models are exempt right now. But it’s only a matter of time until that changes. It is total nonsense to require US models to go through safety testing, but let Chinese models be completely unregulated.', ('only a matter of time',), ink),
-            ('December 15', 'House bill, in an emergency', 'temporarily suspending deployment or distribution of model weights', ('suspending', 'distribution of model weights'), rust)]
-    y += 40
-    for when, who, s, mark, c in rows:
+    y += h+104
+    text(L, y, 'The same test for both. Only the closed one can be fixed later.', 78, 740, limit=R-L)
+    text(L, y+62, 'What the maker can still do once the AI is out, by the UK’s AI Security Institute, July 17, 2026', 47, 520, sec, limit=R-L)
+    # four tools, two columns
+    ca, cb = 1690, 2470
+    y += 158
+    text(ca, y, 'Closed model', 58, 740, align='m')
+    text(ca, y+54, 'stays with the company', 44, 520, sec, align='m')
+    text(cb, y, 'Open model', 58, 740, rust, align='m')
+    text(cb, y+54, 'anybody can download it', 44, 520, sec, align='m')
+    y += 84
+
+    def tick(x, yy, yes):
+        if yes:
+            g.line([(x-34, yy+2), (x-10, yy+28), (x+38, yy-32)], fill=ink, width=15, joint='curve')
+        else:
+            g.line([(x-30, yy-30), (x+30, yy+30)], fill=rust, width=15)
+            g.line([(x-30, yy+30), (x+30, yy-30)], fill=rust, width=15)
+    for tool in ('Spot misuse and stop it', 'Repair the guardrails', 'Decide who gets in', 'Pull it back'):
         g.line((L, y, R, y), fill=rule, width=3)
-        text(L, y+62, when, 52, 720, c)
-        text(L, y+112, who, 42, 520, sec, limit=560)
-        z = quote(700, y+66, s, 58, R-700, mark)
-        if when == 'July 31':
-            text(700, z+78, 'These rules', 46, 520, sec)
-            z = quote(975, z+78, 'would not apply to U.S. open-weight models', 58, R-975, ('would not apply to U.S. open-weight models',))
-        y = max(y+138, z+42)
-    y += 6
+        text(L, y+68, tool, 58, 640)
+        tick(ca, y+50, True)
+        tick(cb, y+50, False)
+        y += 100
+    g.line((L, y, R, y), fill=rule, width=3)
+    z = quote(L, y+78, 'Once open weight models are released, these options are lost permanently: safeguards can be removed', 60, R-L, ('lost permanently', 'safeguards can be removed'))
+    y = z+52
     line(y)
-    # the public
-    C = Counter(r['answer'] for r in table('the_334_comments') if r['from'] == 'a person' or r['from'] == 'person')
-    n = sum(C.values())
-    free, limit = C['leave them open'], C['a binding limit']
-    need((n, free, limit) == (243, 169, 19), 'comments '+str(C))
-    text(L, y+90, f'And the public? Of {n} people who wrote, {free} said: leave them open. {limit}: a limit.', 72, 730, limit=R-L)
-    text(L, y+150, 'The Commerce Department asked in 2024 about limits on powerful open models. One dot is one person’s comment.', 47, 520, sec, limit=R-L)
-    x0, y0, step, r, per = L+16, y+206, 34.6, 13, 81
-    order = [ink]*free+['#b9b4a8']*(n-free-limit)+[rust]*limit
-    for i, c in enumerate(order):
-        x, yy = x0+(i % per)*step, y0+(i//per)*36
-        g.ellipse((x-r, yy-r, x+r, yy+r), fill=c)
-    y = y0+3*36+34
-    for x, c, s in ((L, ink, f'leave them open: {free}'), (L+760, '#b9b4a8', f'no clear side, or wait: {n-free-limit}'), (L+1680, rust, f'a binding limit: {limit}')):
-        g.ellipse((x, y-28, x+26, y-2), fill=c)
-        text(x+42, y, s, 48, 660, rust if c == rust else ink)
-    y += 44
+    # the bill
+    text(L, y+92, 'And a bill in Congress puts it into the test', 78, 740, limit=R-L)
+    text(L, y+152, 'H.R. 11453, Rep. Rob Menendez, December 15, 2026, for the systems that a new commission picks', 47, 520, sec, limit=R-L)
+    z = quote(L, y+240, 'Open distribution of model weights shall be evaluated in light of the reasonably foreseeable loss of safeguards.', 66, R-L, ('Open distribution of model weights', 'loss of safeguards.'))
+    y = z+50
     line(y)
-    text(L, y+58, 'McGuire doesn’t call it a ban: “nobody in Washington is currently pushing to ban open-weight models” (July 31).', 48, 640, limit=R-L)
-    text(L, y+112, 'He expects “the same pre-release safety regulations as closed frontier models.” The bill bars “a categorical ban” in its part on testing.', 45, 520, sec, limit=R-L)
-    text(L, y+162, 'Sources   Council on Foreign Relations; X; H.R. 11453, sections 204 and 302; docket NTIA-2023-0009, every comment read twice.', 43, 500, muted, limit=R-L)
+    text(L, y+92, 'Who expects one test for both, and who wants it?', 78, 740, limit=R-L)
+    text(L, y+172, 'McGuire', 48, 700, rust)
+    text(L, y+222, 'a forecast, July 31', 42, 520, sec)
+    z = quote(560, y+172, 'open models will be subject to the same pre-release safety regulations as closed frontier models.', 58, R-560, ('the same pre-release safety regulations',))
+    y = max(y+222, z)+30
+    g.line((L, y, R, y), fill=rule, width=3)
+    text(L, y+72, 'Dario Amodei', 48, 700, rust)
+    text(L, y+122, 'Anthropic, July 27', 42, 520, sec)
+    z = quote(560, y+72, 'All sufficiently capable models, open and closed, should go through mandatory safety testing.', 58, R-560, ('open and closed,', 'mandatory safety testing.'))
+    y = max(y+122, z)+44
+    line(y)
+    text(L, y+58, 'McGuire says that nobody in Washington is pushing a ban, Amodei that Anthropic never asked for one.', 48, 640, limit=R-L)
+    text(L, y+112, 'The bill bars “a categorical ban of open-weight models” in this section. It sets no pass mark. Amodei wants testing to decide.', 45, 520, sec, limit=R-L)
+    text(L, y+162, 'Sources   Council on Foreign Relations; UK AI Security Institute; H.R. 11453, section 204; Anthropic. The ticks are ours, from the Institute’s list.', 43, 500, muted, limit=R-L)
     end = y+190
     need(end <= H, 'too high '+str(end))
     print('end', end) if '--write' in sys.argv else None
