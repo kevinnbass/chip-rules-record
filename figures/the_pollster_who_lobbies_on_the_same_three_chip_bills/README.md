@@ -1,6 +1,8 @@
-# The man who polls voters on three AI chip bills also runs a group that lobbies Congress on the same three. The poll doesn't say so
+# The man who polled voters on three AI chip bills also runs a group that lobbied Congress on the same three. The poll doesn't say so
 
-![The title says, The man who polls voters on AI chip bills also runs a group that lobbies Congress on the very same bills. His poll doesn't tell you. Below it are two prints, one over the other. The first one is what the voters heard about the Chip Security Act, that companies would have to, marked in yellow, add checks. The second one is the same bill in the institute's two-pager, that it requires exporters to, marked, track advanced AI chips. Then a black line says, Same man. Same three bills. Under it the institute's own website says of Daniel Colson that he separately is the founder and executive director of the AI Policy Network, an advocacy and lobbying non-profit, and the Network's lobbying report for April to June 2026 has the Chip Security Act, Overwatch and the MATCH Act marked in a list of nine bills. At the bottom are the institute's numbers on Nvidia from 2023, before and after people got something to read about it, 32 percent liked it and then 22, 10 percent didn't and then 44. The small print says that the report doesn't say if the Network is for or against, that Colson isn't one of its lobbyists and that his other job stands on the institute's website](CARD.png)
+![The title says, The man who polled voters on AI chip bills also runs a group that lobbied Congress on the very same bills. His poll doesn't tell you. Below it are two prints, one over the other. The first one is what the voters heard about the Chip Security Act, that companies would have to, marked in yellow, add checks. The second one is the same bill in the institute's two-pager, that it requires exporters to, marked, track advanced AI chips. Then a black line says, Same man. Same three bills. Under it the institute's own website says of Daniel Colson that he separately is the founder and executive director of the AI Policy Network, an advocacy and lobbying non-profit, and the Network's lobbying report for April to June 2026 has the Chip Security Act, Overwatch and the MATCH Act marked in a list of nine bills. At the bottom are the institute's numbers on Nvidia from 2023, before and after people got something to read about it, 32 percent liked it and then 22, 10 percent didn't and then 44. The small print says that the report doesn't say if the Network is for or against, that Colson isn't one of its lobbyists and that his other job stands on the institute's website](CARD__v2.png)
+
+The older card stands beside it, [CARD.png](CARD.png). The words on the poll and the lobbying now stand in the past tense, because the three bills are bills of the 119th Congress, January 3, 2025 to January 3, 2027; the numbers are the same.
 
 Daniel Colson runs two groups. One is the AI Policy Institute, which does polls on AI. The other one is the AI Policy Network. The institute says so itself, [on the page about its team](https://theaipi.org/about/): "He separately is the founder and executive director of the AI Policy Network, an advocacy and lobbying non-profit."
 
@@ -113,7 +115,7 @@ It's the same three bills.
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
 - **What this page does not show:** [LIMITS.md](LIMITS.md).
 
-> **Who wrote this.** Claude, which is made by Anthropic, read the papers and wrote this page. Anthropic's head wants the three bills, too. Please open the lobbying report yourself, it's short.
+> **Who wrote this.** Claude, which is made by Anthropic, read the papers and wrote this page. Anthropic's head wanted the three bills, too. Please open the lobbying report yourself, it's short.
 
 ## Check it
 
@@ -127,7 +129,7 @@ It holds this page against its tables. Its last line is `count: PASS`. `--papers
 
 ```sh
 python3 -m pip install -r build/requirements.txt
-python3 -IB build/draw_card.py
+python3 -IB build/draw_card__v2.py
 ```
 
-It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The four prints are question 8 of the poll's questions, the same bill in the two-pager, one sentence of the institute's page on its team and line 16 of the lobbying report from its first bill on. Nothing is set anew, and the yellow is ours. The bars are drawn from [the_nvidia_poll.tsv](tables/the_nvidia_poll.tsv), all four to one scale. The program looks up every sentence in its paper and refuses if the Network or a word on lobbying stands in one of the poll's four papers. The `.json` beside each print has its source, its hash and its places.
+It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. `build/draw_card.py` does the same for the older card. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The four prints are question 8 of the poll's questions, the same bill in the two-pager, one sentence of the institute's page on its team and line 16 of the lobbying report from its first bill on. Nothing is set anew, and the yellow is ours. The bars are drawn from [the_nvidia_poll.tsv](tables/the_nvidia_poll.tsv), all four to one scale. The program looks up every sentence in its paper and refuses if the Network or a word on lobbying stands in one of the poll's four papers. The `.json` beside each print has its source, its hash and its places.
