@@ -284,6 +284,8 @@ Folder: [figures/one_white_house_office_and_four_roles_at_anthropic/](figures/on
 
 The letter of August 15, 2024 to Governor Newsom with its eight names, what each of them backed in 2026 in the words of the bills, the veto, and the plan of November 2026 that would let the state itself order an AI off.
 
+The same folder has a card on Newsom's AI report: [it says "shutdown" 54 times and "small business" zero times](figures/eight_california_democrats_and_the_ai_kill_switch/CARD__v3.png).
+
 Folder: [figures/eight_california_democrats_and_the_ai_kill_switch/](figures/eight_california_democrats_and_the_ai_kill_switch/) · [LIMITS](figures/eight_california_democrats_and_the_ai_kill_switch/LIMITS.md)
 
 ### In 1997 Congress wrote a speed limit for computers into a law. Two years later a Mac was over it, and in 2001 Joe Biden, Hillary Clinton and Chuck Schumer voted to throw it out

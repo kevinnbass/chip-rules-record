@@ -1,0 +1,38 @@
+{
+ "top": "Newsom’s AI report says “shutdown” 54 times and “small business” zero times",
+ "below": "How often each word appears in “AI Safety in 2026 and Beyond”, the report to the governor of California, November 16, 2026",
+ "foot": "Counted in all 85 pages, footnotes and plurals included. Its baseline standards are for “all large frontier AI developers”. Source: California Government Operations Agency.",
+ "table": "the_report_words.tsv",
+ "rows": [
+  {
+   "label": "“shutdown”",
+   "word": "shutdown",
+   "red": true
+  },
+  {
+   "label": "“shut down”",
+   "word": "shut down",
+   "red": false
+  },
+  {
+   "label": "“startup” or “start-up”",
+   "word": "startup or start-up",
+   "red": false
+  },
+  {
+   "label": "“small business”",
+   "word": "small business",
+   "red": true
+  },
+  {
+   "label": "“small company”",
+   "word": "small company",
+   "red": false
+  },
+  {
+   "label": "“entrepreneur”",
+   "word": "entrepreneur",
+   "red": false
+  }
+ ]
+}
