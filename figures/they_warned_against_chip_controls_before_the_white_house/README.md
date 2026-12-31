@@ -2,6 +2,12 @@
 
 ![The title says, Three people from Biden's White House had warned that chip controls could push China to build its own chips. Below it are three papers with their dates. January 2019, Jason Matheny in a letter to the Commerce Department, later one of Anthropic's first trustees. Its headline says that export controls on AI chips and AI chip designs are, marked in yellow, likely to be counter-productive, and a second print says that such controls are likely to prompt other states to invest in domestic manufacturing capacity. April 2020, Saif Khan and a colleague in a paper for Brookings, that the United States, Taiwan and South Korea should export chips to China for peaceful commercial purposes, so that China's own chip factories don't take over. August 2020, Ben Buchanan, today an adviser to Anthropic, that controls on computer chips might help for a number of years, but risk China developing its own chip manufacturing industry. Under them two black lines, after that, the three go to the White House, and October 2022, the chip rule comes out. Last a light line, February 2026, Anthropic's CEO, Dario Amodei, on the arguments against chip controls, that he'll politely call them fishy. The small print has what speaks for the three and for Amodei](CARD.png)
 
+**A second card, one point only:**
+
+![Future Anthropic trustee: AI chip controls "likely to be counter-productive"](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 This is about three papers from one think tank, the Center for Security and Emerging Technology at Georgetown University (CSET). Jason Matheny ran it, and Saif Khan and Ben Buchanan worked there. All three wanted controls on the machines that make chips. On the chips themselves they had doubts, and they wrote down why. In October 2022, under President Biden, the Commerce Department put controls on both at once.
 
 ## The three warnings

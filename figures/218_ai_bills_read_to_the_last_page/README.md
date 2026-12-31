@@ -2,6 +2,12 @@
 
 ![The title says, I had 218 AI bills in Congress read to the last page. In some of them the AI company gets protected. In others you could get the bill. Below it are seven bills in rows, with two columns, you and the AI company. Dark fields could hit that side, light ones protect it. S. 2937, AI LEAD Act. You, You used a faulty AI, it hurt somebody, its maker is broke? They could sue you. The company, It's liable first, as long as it can pay. H.R. 9619, People-First Chatbot Act. You, Your chatbot hurts a user? The user could sue you, even if you were careful. The company, The same goes for its own chatbots. H.R. 9917, AI Kill Switch Act. You, Homeland Security names your account? The company must be able to cut you off. The company, Up to $20 million a day if it breaks an order, but it could go to court. S. 5493, Ban Artificial Superintelligence Act of 2026. You, Up to 20 years in prison for recklessly having a banned AI. The company, The same for its bosses. An engineer is out of the business for 10 years. H.R. 8516, American Leadership in AI Act. The company, What it tells the government's testers couldn't be used to regulate it. H.R. 9477, AI Incident Reporting Act. You, The company's report could name you as a suspect. The company, In court that report couldn't be used against it, with a few exceptions. S. 4915, AI Labeling Act of 2026. You, Somebody makes money with an AI video of you without its label? You aren't on the bill's list of who could sue. The company, It's on the list, if it's harmed. Under them are two prints, page 18 of S. 2937, where the deployer may be held liable to the same extent as the developer, and page 14 of H.R. 8516, where what a company shares may not be used to regulate it. The small print says how the seven were picked, that six put duties or penalties on the company, too, that five have names from both parties, and that none is a law](CARD.png)
 
+**A second card, one point only:**
+
+![A Senate bill could make you liable for a broke AI maker](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 Claude read 218 AI bills of the 119th Congress. A search for words like "AI" and "chatbot" in the titles had found them. They're in [the list of the 218](data/the_218_bills.tsv), and [this page](data/HOW_THE_218_WERE_CHOSEN.md) says how they were chosen. We picked these seven because each has a sentence that matters to somebody who only uses AI. None of the seven is law.
 
 | | Bill | What it means for you | Sponsor | Cosponsors |

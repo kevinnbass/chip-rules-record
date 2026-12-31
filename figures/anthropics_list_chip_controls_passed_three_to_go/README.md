@@ -2,6 +2,12 @@
 
 ![The four points that Anthropic printed on February 12, 2026, word for word, each with a box and where it stands. Only the third, on chips, has a check mark. Below, 324 dots for the bills of this Congress with AI, chatbots or deepfakes in the title, one of them red: it became law. Then four quotations on what comes after the chips, and three dates of 2027.](CARD.png)
 
+**A second card, one point only:**
+
+![Rep. Meeks: China chip bill removes the excuse for not regulating AI](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
 On February 12, 2026 Anthropic announced $20 million for a political group, Public First Action. [The announcement](https://www.anthropic.com/news/donate-public-first-action) says that the group will work with everybody "who share the same policy priorities", and lists four. The third is "smart export controls on AI chips". In December 2026 Congress passed a whole chip bill, [S. 6088](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml), 331 to 0 in the House. The other three are rules for AI in America.

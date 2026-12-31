@@ -2,6 +2,12 @@
 
 ![The title says, We were told the half about China. This is the other half. One large print. Biden's AI adviser Ben Buchanan on chip controls, June 22, 2024: So the controls on advanced semiconductors and the like because of the way China's using that to (marked in yellow: modernize their military) and (marked in yellow: perpetuate human rights abuses). Under it two spoken sentences as type. Buchanan, heard on the CSIS AI Policy Podcast, November 25, 2026: "Our belief, as far back as 2021, was we had to have a big lead so that we could spend the lead on safety." "There would be no appetite to slow down or regulate in the United States if we were neck and neck with China." Then the count. 82 papers and talks from Biden's years. 0 say the lead was for slowing down. The small print: Buchanan gave the military reason in office and stands by both reasons. The rule of January 2025 comes closest: safety work before top models spread abroad. Buchanan disclosed an advisory role at Anthropic in July 2026](CARD.png)
 
+**A second card, one point only:**
+
+![Biden's AI adviser: a big lead over China lets America slow down](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 | Papers and talks from Biden's years | How many |
 | --- | ---: |
 | Read | 82 |
