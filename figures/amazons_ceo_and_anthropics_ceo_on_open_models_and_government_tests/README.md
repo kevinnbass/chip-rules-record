@@ -1,6 +1,12 @@
-# Amazon owns 14.6 percent of Anthropic. Its CEO says that it's "very dangerous" to have all the power over AI in just a couple of companies, and he doesn't think that we'll want governments to do the checking
+# Amazon owns more than 14 percent of Anthropic. Its CEO says that it's "very dangerous" to have all the power over AI in just a couple of companies, and he doesn't think that we'll want governments to do the checking
 
 ![The title says, Amazon owns 14.6 percent of Anthropic. Its CEO says that it's "very dangerous" to have all the power over AI in just a couple of companies. A bar shows what Amazon owns of Anthropic, by the prospectus of November 18, 2026, 14.6% now and 23.6% if all its notes were turned into shares. Is it dangerous? Andy Jassy, Amazon's CEO, on the All-In podcast, December 16, 2026, says, Having all that power invested in just a couple of companies is very dangerous. Who should check new models? Andy Jassy says, I don't think we're going to want governments doing it. Dario Amodei, Anthropic's CEO, writes on July 27, 2026, All sufficiently capable models, open and closed, should go through mandatory safety testing. Ban open models? Andy Jassy says, we will be making a huge mistake as a country if we fall prey to legislating out open models. Dario Amodei writes, Anthropic has never advocated for a ban on open-weights models. The small print says that Jassy wants new models checked, too, but by the industry and not by governments, that Amodei is against a ban on open models and Jassy says that he believes him, that small models would be exempt by the proposals that Amodei praises, that Amazon sells an open model of its own, and that Jassy's words are from a machine's transcript](CARD.png)
+
+**A new card, one point only:**
+
+![Amazon's CEO: AI power in a couple of companies is "very dangerous"](CARD__v3.png)
+
+[That card in words](ALT__v3.txt). Draw it again: `python build/bigcard.py build/card_v3.json CARD__v3.png`.
 
 | Question | Who | In his own words |
 |---|---|---|
@@ -82,7 +88,9 @@ It says that this is class N stock for Amazon and Google. On page 21:
 
 > Shares of our Class N common stock have no voting rights, except as otherwise required by law.
 
-Amazon also has notes that can be turned into more shares. They aren't in the 14.6 percent. The next sentence on page 22 says what it would be
+That is without the 147,000,000 extra shares that the banks could buy. They bought all of them ([Anthropic, November 20, 2026](https://www.anthropic.com/news/ipo-close)). Page 20 of the prospectus counts 13,366,642,276 shares for that case. Amazon's 1,936,452,353 of them are 14.5 percent. The first card still has the 14.6 of the prospectus.
+
+Amazon also has notes that can be turned into more shares. They aren't in either number. The next sentence on page 22 says what it would be
 
 > if the Amazon Notes (as defined below) were converted in full without giving effect to the ownership cap
 

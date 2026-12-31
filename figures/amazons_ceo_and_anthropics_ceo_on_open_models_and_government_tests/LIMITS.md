@@ -7,5 +7,5 @@
 - **That Amodei wants the government to run the tests.** He writes "mandatory" and "requiring", and not who does it.
 - **That there is such a law today.**
 - **That Friedberg's "20 to 25 percent" is wrong.** With all its notes turned into shares Amazon would have 23.6 percent, by the prospectus.
-- **What Amazon owns today.** The 14.6 percent are from the prospectus of November 18, 2026.
+- **What Amazon owns today.** The 14.6 percent are from the prospectus of November 18, 2026, the 14.5 percent are our division with the shares that were sold by November 20, 2026.
 - **What Amazon does for or against laws on AI.**
