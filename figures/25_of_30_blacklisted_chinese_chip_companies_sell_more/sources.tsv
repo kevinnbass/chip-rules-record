@@ -1,0 +1,104 @@
+paper	address	file	sha256
+Entity List rule, 2019-05-16	https://www.govinfo.gov/content/pkg/FR-2019-05-21/html/2019-10616.htm	fr2019_huawei.html	501463f6c0957c238e269ff9135b295c031fc728e11ccb5bb780c7770c7a9178
+Huawei, sales before	https://www.huawei.com/en/news/2019/3/huawei-2018-annual-report	huawei_2018.html	b675266700bafba41d57fd9aeed0f2b1bc1b9de8d4c606174c4170644361ad67
+Huawei, sales 2025	https://www.huawei.com/en/news/2026/3/annual-report-2025	huawei_ar2025.html	8f36491b3cfa774407efd701215467d6eb2bccf4d5cd2e186ea5f32d83c552aa
+Entity List rule, 2019-06-24	https://www.govinfo.gov/content/pkg/FR-2019-06-24/html/2019-13245.htm	fr2019_sugon_hygon.html	aa48d41ca56bfaf76764b0d6cfc5acdfa706cc0dd58bd7337904f2239adc4a9f
+Sugon, yearly report 2018	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=603019&id=5088752	rep_603019_2018.html	a7c16392d8c56f555c7e83272a3925a817892b35612e5e905af000b6e92a8c62
+Sugon, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=603019&id=12090806	rep_603019_2025.html	6de1b1728ad55bbb57405b281ce0cf5840607868c7c00f7e407dfa98fd40b8bd
+Hygon, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688041&id=12066610	rep_688041_2025.html	89bec939e15fc797b67ca54f92ce3949244f13a7194e1c02817ed6b6918b53cc
+Hygon, sales before	https://www.yicai.com/news/101231683.html	hygon_yicai.html	3aa42be74eb74250f2de5cee7ec2dc4703826066e23b035db12d32b98b259997
+Entity List rule, 2020-12-18	https://www.govinfo.gov/content/pkg/FR-2020-12-22/html/2020-28031.htm	fr2020_smic.html	18c4d06b28e274330dd00c31b29e0624d5f33612bd601066b2ae2977a8bb3e87
+SMIC, yearly report 2021	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688981&id=7940673	rep_688981_2021.html	8483d43dcc57686488a5beba70b420fb6ea7ba330b82802785dece95f8f7e173
+SMIC, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688981&id=12023502	rep_688981_2025.html	b585502a05d5576e9944896636dfb9b3f4003ae841d200e9ac2577e0c3e71b46
+SJ Semiconductor, sales before	https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0427/2021042701321.pdf	smic_ar2020_hk.txt	8c06672240e622874ba24977d76be15ae178f9ef6c9f815f951cfa5adba2fed4
+SJ Semiconductor, sales 2025	https://news.pedaily.cn/202603/561334.shtml	sj_pe.html	4e65bd194f3587c91fbd95f2f5be44bca0f7af1ab4cf8d24728315dbc58b3765
+Entity List rule, 2021-11-26	https://www.govinfo.gov/content/pkg/FR-2021-11-26/html/2021-25808.htm	fr2021_nov.html	38c4b5b81bc5c5b0e8f971f452012688015fd1062db851443f5a0ed10cb9ff35
+Goke, yearly report 2020	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300672&id=7163310	rep_300672_2020.html	e82d7b4976a9a74560b05a2cd9a30ede7caa85fe4e2a20ca3ef439dae23dfd4b
+Goke, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300672&id=12266513	rep_300672_2025.html	ea538a80e3eb6f22748eaf5d0145d2bf7814534d50b52c2c672ce3813a785320
+Entity List rule, 2021-12-17	https://www.govinfo.gov/content/pkg/FR-2021-12-17/html/2021-27406.htm	fr2021_dec.html	f952a94b9105e6a613ac277fbbb2268a348421329d1862f5f32c8852360e6a24
+Jingjia, yearly report 2020	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300474&id=7158481	rep_300474_2020.html	19247210b24d305ecb9e9f10fc5bc5a4609dc0586f7f15acd1a567c44c7e1d36
+Jingjia, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300474&id=12167470	rep_300474_2025.html	4b57a04ad2e2ab177d680fbba8afdda3932fbff0439a477e8d55c3132205d0bb
+Entity List rule, 2022-12-16	https://www.govinfo.gov/content/pkg/FR-2022-12-19/html/2022-27151.htm	fr2022_ymtc.html	46ae2ecf746a339ff79104a74e2d89e133f40f07bb3a79862def2d73bc288769
+YMTC, sales before	https://static.sse.com.cn/stock/disclosure/announcement/c/202608/002251_20260821_7075.pdf	ymtc_prospectus.txt	ab5abb0cb5cdfd0604abfa3a84a05f61a92204927d74a11d6986aef6a563f6eb
+Cambricon, yearly report 2021	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688256&id=8250406	rep_688256_2021.html	17485ac4896750dda91d5ac541c098e1df75ccfde5c97ecb6cd7e7baecafde3e
+Cambricon, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688256&id=11993143	rep_688256_2025.html	94861be0cbfc8bb522e10dffa9c43fd84bf0d72c99ececd0009268b00312fe8c
+Entity List rule, 2023-03-02	https://www.govinfo.gov/content/pkg/FR-2023-03-06/html/2023-04558.htm	fr2023_loongson.html	abab562deb1e8998209dad220fc9fe72cfd779eec53dca0e1a758f94d88b44c2
+Loongson, yearly report 2022	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688047&id=9087913	rep_688047_2022.html	9bc79c325820ea85addee4758e45e62fd993c107b1b20fb80846d120cf0d3f8d
+Loongson, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688047&id=12251002	rep_688047_2025.html	3741ce05741b698da2c536fa707209727f26e7e7d70f59ca759309663c05cd20
+Centec, yearly report 2024	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688702&id=11014532	rep_688702_2024.html	b6bc47b9edde3410e95374bfea5ba1104c3b672c7fc4973fc4e8658da7cd37c4
+Centec, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688702&id=12142346	rep_688702_2025.html	27dd7ab3f5f920a44153a4bae6f36cfec87dbbd37cbc21a0fe6c3201a183a874
+Entity List rule, 2023-10-17	https://www.govinfo.gov/content/pkg/FR-2023-10-19/html/2023-23048.htm	fr2023_biren_moore.html	750bdd2a9bbe7ace2a96fb39d6e1ecd679967b092fd9b1b2bbb6690fea7689c7
+Moore Threads, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688795&id=12200843	rep_688795_2025.html	65fa88d2207b79bf8608bd4020fb2e039250019b796f4d17b8162284b4a1a625
+Moore Threads, sales before	https://www.ithome.com/0/886/072.htm	moore_ithome.html	049a76ad911ad4623b0e27cf843673d73025f118e9d0811d04fdd8c240004a77
+Biren, sales before	https://iis.aastocks.com/20260422/12114764-0.PDF	biren_ar2025.txt	a8ff1a332e6894fc7b8c81d90317b265a216b57d01df9274a86fb5666d6afb2b
+Entity List rule, 2024-12-02	https://www.govinfo.gov/content/pkg/FR-2024-12-05/html/2024-28267.htm	fr2024_dec_entities.html	aa86f9112898d8aef8907e8c2e4b3ea19cbfced275c1037b6f6d97da1bd13973
+Naura, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002371&id=12113807	rep_002371_2025.html	88281421e54cb4524faf9ef84ca77ea7fa83ee731d0526e1ee9179f2699b6f27
+Piotech, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688072&id=12234583	rep_688072_2025.html	2c92385b011e914a9429200f9f6f00aa02c786b55188e9b99b154fd26226c3e3
+ACM Shanghai, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688082&id=11973093	rep_688082_2025.html	90cc08405b090523e9afcaff822cd65e0ef043eacc025144c0215769b5f1188b
+Hwatsing, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688120&id=12154282	rep_688120_2025.html	fdd9ba51d67fff8faabf3e1e2c5539b2fb567ea15370acfda4a43566436982b0
+Skyverse, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688361&id=12185819	rep_688361_2025.html	5903825b45bf3fad609a5cee2c3fb3a636172c7c83616307a7a484bc4f9fd9c6
+Kingsemi, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688037&id=12110460	rep_688037_2025.html	ea82bec48f039b911cb19af50a3bc2f96fd4c774ee6e5704dd144b13cc1b1646
+E-Town, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688729&id=12261296	rep_688729_2025.html	cc8a838dcb3763cb4dd4281552b937530d495317c00b143e28ecb9ae985feb0b
+Huafeng, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688200&id=12258268	rep_688200_2025.html	80d29096e2c7a2446a47e1cbb396ab9b410377bfa5f3489e361bf1c426260be0
+PNC, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=603690&id=12289849	rep_603690_2025.html	eca8932c4b36b921757e22e21fd778038fe5bdc61dad2f045334f7cbdd0b02f5
+Nata, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300346&id=12072313	rep_300346_2025.html	38b39e1c54f5193052d614e48e095e621ad8d56ae0e65c7bcacdfed89cd83838
+Empyrean, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=301269&id=12233352	rep_301269_2025.html	28b388ac9ccc8b7782eaa6f3ad1627fc6808189df9ccdadaece7917e24ac861c
+Wingtech, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600745&id=12289135	rep_600745_2025.html	04be6aa29aaa1909709a617b3d483ad7dfffb6d0cd82923f3102c1c053c187a6
+Huawei's rotating chairman, TMTPost	https://www.tmtpost.com/8006712.html	tmt_article.html	cebf11c4a206b30e5468148b35af632d8eb3ee2f9b9739d99610d7a62a94e887
+Commerce Department, BIS, Federal Register, topic 18	https://www.govinfo.gov/content/pkg/FR-2023-10-25/html/2023-23055.htm	fr2023_ac_s.html	dcc73c991b7a58bec24a90b574f202fdf38c35715ec913f492435abeaec33b6f
+New York Fed study, Staff Report 1096, p. 29	https://www.newyorkfed.org/research/staff_reports/sr1096	nyfed_sr1096.txt	927707d54a75c5388b58d8510d232701f680a15fdf0a932ebeece33206e021f5
+Yole Group, in Financial News, Seoul, newspaper	https://en.fnnews.com/news/202609071457314017	fnn_yole.html	7919023db6118cce5a86fb74369e695eb4c9f7d64df6ba18caa343c976570240
+CSET, Georgetown, Inside Beijing's Chipmaking Offensive	https://cset.georgetown.edu/article/inside-beijings-chipmaking-offensive/	cset_offensive.html	041e8b3456c8f0c3c6e9b15cb99688f41be3cbfc87f7dc4ef2389a066775fc76
+Congressional Research Service, IF12958	https://www.congress.gov/crs-product/IF12958	crs_IF12958.html	57561b78bf04f10db0dba6479ef1c301b11df61a23ae06624130c65ffdaaf29a
+Institute for Progress, How to Increase America's AI Lead Over China	https://ifp.org/how-to-increase-americas-ai-lead-over-china/	ifp_ailead.html	940681f9a6fc6d46e4d6556d7cc3b3713db2bfc63e5be5881c37309b83798c78
+David Feith, Senate Banking Committee, testimony	https://www.banking.senate.gov/imo/media/doc/feith_testimony_6-11-26.pdf	feith_testimony.txt	fe010aa5cb128cfe8be420b06376f5ec0c4828028335979ab9f455ac7f9c478c
+World Bank study, Policy Research Working Paper 10950	https://documents.worldbank.org/	worldbank_entitylist.txt	2e1d0fb8b2bfce24e865c9db01682c2fb34229f73e8295613afa2430cb8a52f4
+World Bank, yuan for a dollar, yearly averages	https://api.worldbank.org/v2/country/CHN/indicator/PA.NUS.FCRF?format=json&date=2018:2025	wb_fx.json	1c16e7f482e8682de396e03a703e97ceed6bac8e9f022bfce62b2e7e5f497165
+Sugon, data service	https://datacenter.eastmoney.com	em_603019.json	930889aacb2387e8df2ff8657ca6596098cbf6b483996de1057c3fb00465a4bb
+Hygon, data service	https://datacenter.eastmoney.com	em_688041.json	696abeb6edc514eb67407d2054a9d4703c704c2eda679728b6ea4c05d4db463f
+SMIC, data service	https://datacenter.eastmoney.com	em_688981.json	6147f3b49c91645d3c3e320d7059fb690e9e45bf2157d31ab5cd97bd7175775d
+Goke, data service	https://datacenter.eastmoney.com	em_300672.json	c9fbb160bdc7e614dc32b5e16b1baaa44a16d944c8abd8378d8580c7eecf19e5
+Jingjia, data service	https://datacenter.eastmoney.com	em_300474.json	6bda7b673281b29861dc54ca29d6aebea78476be52c1be002708887aee1e4a94
+Cambricon, data service	https://datacenter.eastmoney.com	em_688256.json	383cdc6f9bbb8168f2d605ba05a709dfbb8e91c0e897dc38bca6567571fa55ec
+Loongson, data service	https://datacenter.eastmoney.com	em_688047.json	4b26fa2899b41b22063810411153d24a9d4ccdf52a3e9da1388490983af22a7f
+Centec, data service	https://datacenter.eastmoney.com	em_688702.json	d1813b6a433679558ac3650fc58f3d98b9020d155b1e41b1b4258775e5a4adee
+Moore Threads, data service	https://datacenter.eastmoney.com	em_688795.json	077b885b14b1d4923e40e361246e15b8e7248f9195e7c25b9c87d5c08f790902
+Naura, data service	https://datacenter.eastmoney.com	em_002371.json	97aa5df5c967fa8a3d3da789812ed9a36c38ddfd2fdcc51c933a32a5c46ed4c5
+Piotech, data service	https://datacenter.eastmoney.com	em_688072.json	6b76e83a004d7157f8a777590f86eb4c67080818602cf8f1927c65e2d51262a0
+ACM Shanghai, data service	https://datacenter.eastmoney.com	em_688082.json	3bc7b94fad53f91963fd214051cc1e92b9328fbdb1e22ca4355bc96c9e650dfc
+Hwatsing, data service	https://datacenter.eastmoney.com	em_688120.json	67ccf6d478ba39403d8c3060df338b18cc2d6cb98e801350eed23fc29f33c379
+Skyverse, data service	https://datacenter.eastmoney.com	em_688361.json	eb774f35e7bc4ad1820a9b5493152150f2aa925267dc821b24a86f7c29eeecbe
+Kingsemi, data service	https://datacenter.eastmoney.com	em_688037.json	4d9cde20717c87b4c9394a9fd7d86371a6e099878f687ffaf8fd731396d17d55
+E-Town, data service	https://datacenter.eastmoney.com	em_688729.json	6adf5ee3f01de02d53891ff6c548d31095ff901d38dfd36bc849a95fea4895a6
+Huafeng, data service	https://datacenter.eastmoney.com	em_688200.json	ffb432eaed76deb2e08ed3267883741e4aa038838caf5819ed8891c932ea4210
+PNC, data service	https://datacenter.eastmoney.com	em_603690.json	537b5669024fbb436e085626357fa7d8afb4da64b4801fd9c870ff9baddfdbba
+Nata, data service	https://datacenter.eastmoney.com	em_300346.json	d3dbaf17ad03d053a56635a3917ea8bb6f7fc16fa54ceb879b942208438df130
+Empyrean, data service	https://datacenter.eastmoney.com	em_301269.json	200f964bf73a934c5298697b3123de6152387e2e18ae1bcbe4d58be94cb8ac69
+Wingtech, data service	https://datacenter.eastmoney.com	em_600745.json	d987d0fc64d00d5d3cdd4ad0b40a101ac449360190bb27ea31a77a86b17284c0
+SJ Semiconductor, data service	https://datacenter.eastmoney.com	em_688820.json	d3a117ba177b811295e2da94acb8d7fb24549919f7c6df8619de8abbe1b339b7
+AMEC, data service	https://datacenter.eastmoney.com	em_688012.json	47c9209d03795e7c73fc4b916144964f02ab0ef382d8cca10c301075245386c2
+AMEC, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688012&id=12046107	rep_688012_2025.html	d2a5078b8b0ae03c1b75b98ddcc8910c7a02259f2a4eebcb8d367ff31fdd3736
+Entity List rule, 2022-08-24	https://www.govinfo.gov/content/pkg/FR-2022-08-24/html/2022-18268.htm	fr2022_aug.html	8c520ee3ea577a648fda03ebfd1a2611565097cf39752d3679e36505e8f93386
+Entity List rule, 2024-05-09	https://www.govinfo.gov/content/pkg/FR-2024-05-14/html/2024-10485.htm	fr2024_may.html	c4ddde687ae7b93876ced892e73a5193fc23d944cdb58862437fa9185715be5c
+Entity List rule, 2018-08-01	https://www.govinfo.gov/content/pkg/FR-2018-08-01/html/2018-16474.htm	fr2018_aug.html	84fb4e24d319da94887cf23fd5171508a996c9f4f098d3253d85571e6c74701c
+Entity List rule, 2020-06-05	https://www.govinfo.gov/content/pkg/FR-2020-06-05/html/2020-10868.htm	fr2020_june.html	29b9fee7c9ef65f2707804baf89d2a1da7c05df6d22a05db0c0505977d90fbea
+Entity List rule, 2021-04-08	https://www.govinfo.gov/content/pkg/FR-2021-04-09/html/2021-07400.htm	fr2021_phytium.html	f20c370faafb654dbf29c3d21919d13a7764879241bec0920a4c89c56e936105
+Orbita, yearly report 2021	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300053&id=8250411	rep_300053_2021.html	a9f7944620db316025bbf4afd20a19276e95323156ad2693b7671c9c2008e50b
+Orbita, yearly report 2025	https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300053&id=12075398	rep_300053_2025.html	70f92877511ee6c4ae4c842b2ca342da975d5eacffa58f4b5a961b37733329b7
+BDStar, yearly report 2023	https://pdf.dfcfw.com/pdf/H2_AN202403271628307671_1.pdf	bdstar_ar2023.txt	0b26d072c1f9e533baa35122954cab26b28ca0cec7e3f76d45615c9a7e7c889c
+BDStar, yearly report 2025	https://pdf.dfcfw.com/pdf/H2_AN202603251820746463_1.pdf	bdstar_ar2025.txt	bbf60a16314afcc17161f632cf3fb45a47a1deaae91b626551f145442e3e6424
+SMIT, yearly report 2025	https://www.hkexnews.hk/listedco/listconews/sehk/2026/0415/2026041500362.pdf	smit_ar2025.txt	7821a633bc68d74b2239864f45f17cef88a547df071c7cf7c46509d44761e111
+Sinopack, prospectus 2020	https://pdf.dfcfw.com/pdf/H2_AN202012201442283613_1.pdf	sinopack_prospectus.txt	ec83ead13762e6a4c7a259fcf16cc7440c23925e6768154e491995100bca10c0
+Sinopack, yearly report 2025	https://pdf.dfcfw.com/pdf/H2_AN202604281821670119_1.pdf	sinopack_ar2025.txt	ec21d4c8437b06cf59421d122a33ad2b25abea44e7dbbd72f8f1ea12593182ee
+Intellifusion, prospectus 2021	https://pdf.dfcfw.com/pdf/H2_AN202109101515439680_1.pdf	intellifusion_prospectus.txt	ca49173a019412ab6e3a78e4e4715052757633b9edb3c85b5cfa13a84396e90c
+Intellifusion, yearly report 2025	https://pdf.dfcfw.com/pdf/H2_AN202604281821695041_1.pdf	intellifusion_ar2025.txt	50297ff5b0043cc0d5d216750bb54bd315631a4f0ffee3fca01ae5e5f3d32dec
+Phytium, in China Great Wall, yearly report 2020	https://pdf.dfcfw.com/pdf/H2_AN202104291488640917_1.pdf	greatwall_ar2020.txt	5fc93ffc2b0413a64d9f1337dd7459e1f03a4a657c99ac46788bf300da2ec0d6
+Phytium, in China Great Wall, yearly report 2022 (prints 2021)	https://pdf.dfcfw.com/pdf/H2_AN202304281586100465_1.pdf	greatwall_ar2022.txt	bf24907a7b6593fbf34e3dd8e7bddbf7d54565a6ba273c6d19c0eebd78abfd67
+Phytium, in China Great Wall, yearly report 2025	https://pdf.dfcfw.com/pdf/H2_AN202604281821700585_1.pdf	greatwall_ar2025.txt	48f28b84f3672f8fe4afc5bd8b8c408414e867532cc85a4ff42ff3e15e8d5deb
+CETC Chips, yearly report 2025	https://pdf.dfcfw.com/pdf/H2_AN202604281821680827_1.pdf	cetc_chips_ar2025.txt	a2af9754407efb259d7b1a65517796f3c60953c1fff53f63f048a3d79dc00c96
+UniStrong, yearly report 2025	https://pdf.dfcfw.com/pdf/H2_AN202604221821460524_1.pdf	unistrong_ar2025.txt	b0a40d0e1c45c0277c4c1080c6eb5187506a0384387d79f93d2cdc0c1ede8ec8
+Tom's Hardware, on numbers by DigiTimes and Bloomberg	https://www.tomshardware.com/news/china-increases-localization-of-chipmaking-tools-but-still-lags-behind	toms_localization_2023.html	32f27f41b0c8a612c59296b96716080691cefb11ad12e8a275add0671c2c25ef
+Orbita, data service	https://datacenter.eastmoney.com	em_300053.json	1c69c6fa20c5f0c3388f6508a8a04fe72893eba6a83428582ec072e4eb554f78
+BDStar, data service	https://datacenter.eastmoney.com	em_002151.json	07c32fea167527de7728a84135f5b0610d54cfb453ee52234ed677cf82e41c23
+Sinopack, data service	https://datacenter.eastmoney.com	em_003031.json	8d504c216906e3d6e82ecfa37f89dde2bd208c50eb67f2c24afcc27d16ef1746
+Intellifusion, data service	https://datacenter.eastmoney.com	em_688343.json	b04838ded78756a8e6fe77f4a86fc06fa5313f4f978526bfee30111f9f4a2564

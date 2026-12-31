@@ -1,0 +1,4 @@
+Title: 25 of 30 blacklisted Chinese chip companies now sell more. Under it: Sales in 2025 against the last full year before Washington listed them. One bar for each company, from a line at 1x, which means the same as before.
+Up, 25: Biren 2,073x, Hygon 298x, Moore Threads 33x, Cambricon 9.0x, Sinopack 8.4x, SJ Semiconductor 8.2x and Intellifusion 5.8x, these seven bars cut open; YMTC 3.4x, SMIC 3.1x, Goke 2.5x, Piotech 2.4x, Skyverse 2.3x, Phytium 2.0x, Huafeng 1.9x, Hwatsing 1.9x, Naura 1.8x, ACM Shanghai 1.7x, Sugon 1.7x, Nata 1.5x, Centec 1.5x, Empyrean 1.3x, E-Town 1.3x, Huawei 1.2x, Kingsemi 1.1x, Jingjia 1.1x.
+Down, 5, in gray: PNC 0.9x, Loongson 0.9x, BDStar 0.5x, Wingtech 0.5x, Orbita 0.4x.
+Foot: YMTC against 2023, the first year it printed, just after its listing. Biren had almost no sales before. The chart doesn't say that the listing caused the growth: AMEC, a toolmaker not on the list, grew 2.0x from 2023 to 2025. China's own chip plan dates from 2014.
