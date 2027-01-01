@@ -3,15 +3,15 @@
   "asked": "Who’s protected from being fired in his bill?",
   "foot": [
    "The letter was about a commission with several members. Schiff calls the monitors",
-   "independent, not the Director. A no is only about severe harm, it has to be in writing,",
-   "and a company can go to court. Other laws may still protect the Director a little. By",
-   "December 14 the bill hadn’t been voted on."
+   "independent, not the Director. The test of a model is only about severe harm, a no has",
+   "to be in writing, and a company can go to court. Other laws may still protect the",
+   "Director a little. By December 14 the bill hadn’t been voted on."
   ],
   "high": 2810,
   "kind": "emptyrow",
   "papers": [
    [
-    "March 20, 2025, a letter he signed",
+    "March 19, 2025, a letter he signed",
     "In the words of the Supreme Court of 1935"
    ],
    [
@@ -197,36 +197,36 @@
   {
    "box": [
     130,
-    2642,
-    1459,
+    2628,
+    2040,
     2695
    ],
-   "text": "December 14 the bill hadn’t been voted on."
+   "text": "Director a little. By December 14 the bill hadn’t been voted on."
   },
   {
    "box": [
     130,
-    2548,
-    2684,
-    2616
+    2534,
+    2595,
+    2602
    ],
-   "text": "and a company can go to court. Other laws may still protect the Director a little. By"
+   "text": "to be in writing, and a company can go to court. Other laws may still protect the"
   },
   {
    "box": [
     130,
-    2455,
-    2725,
-    2522
+    2441,
+    2789,
+    2508
    ],
-   "text": "independent, not the Director. A no is only about severe harm, it has to be in writing,"
+   "text": "independent, not the Director. The test of a model is only about severe harm, a no has"
   },
   {
    "box": [
     130,
-    2375,
+    2361,
     2696,
-    2429
+    2415
    ],
    "text": "The letter was about a commission with several members. Schiff calls the monitors"
   },
@@ -234,10 +234,10 @@
    "box": [
     130,
     567,
-    1094,
+    1079,
     626
    ],
-   "text": "March 20, 2025, a letter he signed"
+   "text": "March 19, 2025, a letter he signed"
   },
   {
    "box": [
