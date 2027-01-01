@@ -66,7 +66,7 @@ So the report would have looked at whether the controls helped China to build a 
 
 > Stanton Amendment #75 (not adopted, 19Y-25N)
 
-By [the voting board](http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote019-20260422.pdf) all 19 yes votes came from Democrats and all 25 no votes from Republicans. No paper that we have says why, or which of the two parts they didn't want. The question isn't gone from the report, either: for every control it still has to say what the control did to China's own chip industry (below, point iv).
+By [the voting board](http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote019-20260422.pdf) all 19 yes votes came from Democrats and all 25 no votes from Republicans. No paper that we have says why, or which of the two parts they didn't want. The question isn't gone from the report, either: for every control it should still say what the control did to China's own chip industry (below, point iv).
 
 His other amendment, [#74](http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-119-8287-S001211-Amdt-74.pdf), passed without a count. It added materials and suppliers and the words "as well as other participants in the semiconductor supply chain".
 
@@ -88,7 +88,7 @@ Stanton voted no on it. The release on the day:
 
 Stanton's bill never got a vote of its own in the House. [Its status file](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8287.xml) ends on April 22. In June he offered the text for [the defense bill](https://amendments-rules.house.gov/amendments/STANAZ_110_xml260618112014570.pdf), too. Then it went into the chip bill, [S. 6088](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm), as section 5(e). The House passed that bill on December 21, 2026, [331 to 0](https://clerk.house.gov/evs/2026/roll382.xml), and 101 members didn't vote.
 
-Word by word it's the committee's text. Section 3 of April has 641 words, section 5(e) of December has 680, and 564 of them are the same in the same order. The words of amendment #74 are in it. The ones of #75 aren't:
+Most of it is the committee's text, word by word. Section 3 of April has 641 words, section 5(e) of December has 680, and 564 of them are the same in the same order. The words of amendment #74 are in it. The ones of #75 aren't:
 
 | Words | April, section 3 as filed | Amendment #75, voted down | December, section 5(e) |
 |---|---:|---:|---:|
