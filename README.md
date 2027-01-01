@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### 165 of 242 comments told Washington: Leave AI models open
+
+![242 dots, one for each comment from a person: 165 leave them open, 55 on neither side, 22 a binding rule. Below, a sentence of comment 0299: "AI needs to be free and open source, not some prisoner in a corporate jail."](figures/165_of_242_comments_told_washington_leave_ai_models_open/CARD.png)
+
+What 242 people told the Commerce Department in 2024 about powerful AI models that anybody can download: 165 said to leave them open, 22 asked for a binding rule, 55 took neither side, one row a comment. Of 40 groups, eight asked for a rule or for thinking about one. What speaks against a big reading: people who write in are no poll, many came within one day, and the older page here counts 243, 169 and 19 because it still has four second copies in and three researchers out.
+
+Folder: [figures/165_of_242_comments_told_washington_leave_ai_models_open/](figures/165_of_242_comments_told_washington_leave_ai_models_open/) · [LIMITS](figures/165_of_242_comments_told_washington_leave_ai_models_open/LIMITS.md)
+
 ### 24 of 29 blacklisted Chinese chip companies now sell more
 
 ![One bar for each of 29 companies: sales in 2025 against the last full year before the listing. 24 are up, from Jingjia at 1.1 times to Biren at 2,073 times. PNC, Loongson, BDStar, Wingtech and Orbita are down.](figures/25_of_30_blacklisted_chinese_chip_companies_sell_more/CARD.png)

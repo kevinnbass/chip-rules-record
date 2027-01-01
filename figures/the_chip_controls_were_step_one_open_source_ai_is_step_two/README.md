@@ -69,7 +69,7 @@ In February 2024 the Commerce Department asked the public about limits on powerf
 | Groups and research centers | 43 | 13 | 11 | 2 | 17 |
 | Companies | 42 | 19 | 4 | 7 | 12 |
 
-[Every comment with its answer, the sentence that decides and its address](tables/the_334_comments.tsv). Three comments came twice and count once there. In July 2024 the government advised against limits "at this time" and wanted to stay ready for them.
+[Every comment with its answer, the sentence that decides and its address](tables/the_334_comments.tsv). Three comments came twice and count once there. A newer count of the people alone leaves out four more second copies and adds three researchers who wrote in their own names: 165 of 242 for leaving them open, 22 for a binding rule, on [its own page](https://github.com/kevinnbass/chip-rules-record/tree/main/figures/165_of_242_comments_told_washington_leave_ai_models_open). In July 2024 the government advised against limits "at this time" and wanted to stay ready for them.
 
 ## What speaks against a big reading
 
