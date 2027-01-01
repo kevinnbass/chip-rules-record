@@ -94,7 +94,7 @@ The supplement gives eight benefits. The first one is better rules, because ever
 
 [The group itself](https://www.aifutures.org/about): "Our funding comes primarily from the Survival and Flourishing Fund and a major individual donor, along with other smaller charitable donations and grants." The donor has no name there.
 
-The Survival and Flourishing Fund hands out the money of several givers. On its lists the money for the AI Futures Project is Jaan Tallinn's each time:
+The Survival and Flourishing Fund recommends grants from the money of several givers. On its lists the money for the AI Futures Project is Jaan Tallinn's each time:
 
 | Year | Recommended | Of it a match |
 |---|---:|---:|

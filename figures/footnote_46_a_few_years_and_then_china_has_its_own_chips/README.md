@@ -98,7 +98,7 @@ China's own chips came up in [the debate](https://www.govinfo.gov/content/pkg/CR
 
 > a report on the impact and effectiveness of United States semiconductor export controls on the PRC.
 
-For every single control it has to say, among other things:
+For every single control it should say, among other things:
 
 > the impact of the control on the broader PRC indigenous semiconductor industry, its revenue, and global market share;
 
