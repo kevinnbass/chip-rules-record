@@ -1,0 +1,28 @@
+{
+ "top": "More chip controls start on day 0.\nDo they work? Day 360",
+ "below": "The chip bill’s own deadlines, in days after it becomes law",
+ "foot": "China stands for China and other “countries of concern”. The report covers older chip controls, too. The internet license starts at an amount of computing still to be set. The machine controls can be put off once, by up to 90 days. The bill gives the smuggling check one year. Not shown, among others: the same controls on allies’ machines, higher fines, other reports, and the part on copying AI models. Source: S. 6088 as passed on December 21, 2026, pages 1, 3, 7, 8, 16, 22, 25.",
+ "rows": [
+  {
+   "step": "License for advanced chips to China",
+   "label": "License needed to send China advanced chips"
+  },
+  {
+   "step": "License for China to use them over the internet",
+   "label": "License needed for China to use them over the internet"
+  },
+  {
+   "step": "Controls on machines that make chips",
+   "label": "Controls on machines that make chips"
+  },
+  {
+   "step": "Report: do the controls work?",
+   "label": "Report: do the controls work?",
+   "point": true
+  },
+  {
+   "step": "Smuggling check on exported chips",
+   "label": "Smuggling check on exported chips"
+  }
+ ]
+}

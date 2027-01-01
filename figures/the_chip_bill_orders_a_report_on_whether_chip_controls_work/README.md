@@ -9,6 +9,27 @@
 | April 22, 2026 | the committee | [more controls on the machines that make chips (H.R. 8170)](http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote022-20260422.pdf) | 36 | 8 |
 | December 21, 2026 | the House | [the chip bill, with more controls and with the report (S. 6088)](https://clerk.house.gov/evs/2026/roll382.xml) | 331 | 0 |
 
+## The order in the same bill: first more controls, then the report
+
+![More chip controls start on day 0. Do they work? Day 360. The chip bill’s own deadlines, in days after it becomes law, one bar each: License needed to send China advanced chips day 0; License needed for China to use them over the internet day 60; Controls on machines that make chips day 150; Report: do the controls work? Day 360; Smuggling check on exported chips day 365. The bar of the report is orange. China stands for China and other “countries of concern”. The report covers older chip controls, too. The internet license starts at an amount of computing still to be set. The machine controls can be put off once, by up to 90 days. The bill gives the smuggling check one year. Not shown, among others: the same controls on allies’ machines, higher fines, other reports, and the part on copying AI models. Source: S. 6088 as passed on December 21, 2026, pages 1, 3, 7, 8, 16, 22, 25.](CARD__v2.png)
+
+The chip bill starts new controls on China on the day it becomes law. Its report on whether the chip controls work is due by day 360. Every row is from [the bill itself](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf):
+
+| Latest day | What | The bill's own words | Page |
+|---:|---|---|---:|
+| 0 | License for advanced chips to China | "Beginning on the date of the enactment of this section" | 1 |
+| 60 | License for China to use them over the internet | "No later than 60 days after the date of the enactment of this section" | 3 |
+| 150 | Controls on machines that make chips | "Not later than 150 days after the date of the enactment" | 7 |
+| **360** | **Report: do the controls work?** | "Not later than 360 days after the date of the enactment of this Act" | 25 |
+| 365 | Smuggling check on exported chips | "Not later than one year after the date of the enactment of this Act" | 16 |
+
+- **One control comes after the report:** the check against smuggling. The bill gives it "one year", and the card draws that as 365 days.
+- **The license for use over the internet** starts "at an aggregate compute threshold determined by the Under Secretary", an amount that is still to be set.
+- **The controls on machines** can be put off once. The bill allows "a one-time waiver to extend the 150-day deadline", "by not more than 90 days".
+- **"China" on the card** is short for the bill's "country of concern". Raja Krishnamoorthi, a Democrat from Illinois, said in [the debate](https://www.govinfo.gov/content/pkg/CREC-2026-12-21/pdf/CREC-2026-12-21.pdf) of a part of the bill that it "restricts exports of advanced chips to China and other countries of concern".
+
+[The five days as a table, with the whole passages](tables/days_in_the_bill.tsv) · [this card in words](ALT__v2.txt) · [what it does not show](LIMITS.md)
+
 ## April 22: the bill to find out if the controls work
 
 Greg Stanton is a Democrat from Arizona in the House. On April 15, 2026 he and Darrell Issa, a Republican from California, filed [H.R. 8287](https://www.govinfo.gov/content/pkg/BILLS-119hr8287ih/html/BILLS-119hr8287ih.htm), the "Semiconductor Controls Effectiveness Act of 2026". It orders a report on every chip control on China. One week later the House Committee on Foreign Affairs voted on it. [The committee's summary](http://docs.house.gov/meetings/FA/FA00/20260422/119191/HMKP-119-FA00-20260422-SD002.pdf):
@@ -190,7 +211,7 @@ The 360 days begin when the bill becomes law. On December 25, 2026 the last line
 
 ## What is in this folder
 
-- **The tables:** [the four votes](tables/the_votes.tsv), [the 44 members](tables/the_44_members.tsv), [the words in April and December](tables/the_words.tsv), [every quotation](tables/quotations.tsv).
+- **The tables:** [the four votes](tables/the_votes.tsv), [the 44 members](tables/the_44_members.tsv), [the words in April and December](tables/the_words.tsv), [the five days in the bill](tables/days_in_the_bill.tsv), [every quotation](tables/quotations.tsv).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
 - **What this page does not show:** [LIMITS.md](LIMITS.md).
 
@@ -205,6 +226,14 @@ python3 -I data/recount.py FOLDER
 
 The first program holds this page against its tables. Its last line is `count: PASS`. `--papers FOLDER` looks up every quotation in your own copies of the sources. The second one takes the same folder, adds up the votes, looks up every member in the roll call of December 21 again and counts the words in both bills. Its last line is `recount: PASS`. It needs pdftotext.
 
+The days of the second card are read out of the bill's PDF again with
+
+```sh
+python3 -I data/days.py S6088_enrolled.pdf
+```
+
+The file is source S18 in [sources.tsv](sources.tsv). The program finds each passage on its page and takes the day from the passage. Its last line is `days: PASS`.
+
 ## Draw the card again
 
 ```sh
@@ -213,3 +242,11 @@ python3 -IB build/draw_card.py
 ```
 
 It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The three bars are drawn on one scale from [the_votes.tsv](tables/the_votes.tsv), a bar is as long as its votes. A committee has about 50 members and the House 435, so the first two are short. The program adds the committee's votes up again out of [the_44_members.tsv](tables/the_44_members.tsv) and the vote of December name by name out of the clerk's file, and it holds both against the committee's own summary. The print is three lines of the amendment's PDF, nothing is set anew, the broken word is broken there, too, and the yellow is ours. PRC stands for the People's Republic of China. The third vote of the committee on that day, 36 to 8, stands on this page and not on the card. The `.json` beside the print has its source, its hash and its places.
+
+The second card is drawn from [its table](tables/days_in_the_bill.tsv) with
+
+```sh
+python3 -IB build/draw_card__v2.py OUT.png
+```
+
+The last line is `card v2: PASS`. A bar is as long as its days. Day 0 is a thin line.
