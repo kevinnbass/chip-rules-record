@@ -43,7 +43,7 @@ def wrap(s,f):
         else: L.append(w)
     return L
 y=115
-for l in ("Bernie Sanders' bill stops new AI data centers",'here and AI chips to countries without laws like his'): T_(X,y,l,F('inter',118,700),INK); y+=138
+for l in ("Bernie Sanders' bill stops new AI data centers",'here and chips for them in countries without laws like his'): T_(X,y,l,F('inter',106,700),INK); y+=130
 y+=18; T_(X,y,'Private data center construction in America, yearly pace, each month since 2014',F('inter',62,400),SUB); y+=125
 H=735; top=105186*1.0; base=y+H; n=len(S); bw=W/n; px=[]
 for i,(m,v) in enumerate(S):
@@ -69,7 +69,7 @@ def box(paths,y,head):
     return y+h_
 h2=F('inter',68,700)
 y=box([a],y,['Page 8: no new','AI data centers until','Congress passes','a list of laws'])+48
-y=box([b,c],y,['Pages 12 and 13:','no AI chips for any','country without','laws like that'])+48
+y=box([b,c],y,['Pages 12 and 13:','no chips for AI data','centers in any country','without laws like that'])+48
 f=F('inter',50,400)
 for l in wrap("The chart counts all private data centers, the bill stops the ones for AI. The money is for construction, servers are not in it. U.S. Census Bureau, seasonally adjusted, December 1, 2026, October preliminary. S. 4214 by Senator Sanders, March 25, 2026, in committee. The list of laws runs from page 8 to page 10.",f): T_(X,y,l,f,GR); y+=68
 for s_,q in boxes:

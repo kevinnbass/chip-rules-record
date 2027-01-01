@@ -602,11 +602,11 @@ The chip bill that the House passed 331 to 0 says on page 15 that its section on
 
 Folder: [figures/foster_next_bill_a_license_to_operate_a_gpu/](figures/foster_next_bill_a_license_to_operate_a_gpu/) · [LIMITS](figures/foster_next_bill_a_license_to_operate_a_gpu/LIMITS.md)
 
-### One bill, both halves: no new AI data centers in America, and no AI chips for any country without comparable laws
+### One bill, both halves: no new AI data centers in America, and no chips for AI data centers or large-scale AI in any country without comparable laws
 
-![One bill, both halves: no new AI data centers in America, and no AI chips for any country without comparable laws](figures/one_bill_stops_data_centers_and_chip_exports/CARD.png)
+![One bill, both halves: no new AI data centers in America, and no chips for AI data centers or large-scale AI in any country without comparable laws](figures/one_bill_stops_data_centers_and_chip_exports/CARD.png)
 
-The Artificial Intelligence Data Center Moratorium Act of Senator Bernie Sanders and Representative Alexandria Ocasio-Cortez is 13 pages long. Section 3 stops the building of AI data centers in the United States until laws are passed, the first of them for government approval of AI products before release. Section 4 stops the export of AI chips to every country without comparable laws. 21 House Democrats and Senator Sanders have their names on it. It has had no vote. The page has both halves in the printed words, the 22 names, and the sentence of the sponsors on what the chip half is for.
+The Artificial Intelligence Data Center Moratorium Act of Senator Bernie Sanders and Representative Alexandria Ocasio-Cortez is 13 pages long. Section 3 stops the building of AI data centers in the United States until laws are passed, the first of them for government approval of AI products before release. Section 4 stops the export of chips for AI data centers and large-scale AI to every country without comparable laws. 21 House Democrats and Senator Sanders have their names on it. It has had no vote. The page has both halves in the printed words, the 22 names, and the sentence of the sponsors on what the chip half is for.
 
 Folder: [figures/one_bill_stops_data_centers_and_chip_exports/](figures/one_bill_stops_data_centers_and_chip_exports/) · [LIMITS](figures/one_bill_stops_data_centers_and_chip_exports/LIMITS.md)
 

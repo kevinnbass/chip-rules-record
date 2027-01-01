@@ -116,8 +116,8 @@
       "says": "to or in any country that does not have in effect statutes or regulations that are comparable to the laws described in section 3(b)(1)"
      }
     ],
-    "does": "No AI chips for any country without laws like that",
-    "more": "",
+    "does": "No chips for AI data centers or large-scale AI",
+    "more": "in any country without laws like that",
     "section": "Section 4, pages 12 and 13"
    }
   ],
@@ -195,20 +195,29 @@
   {
    "box": [
     130,
-    1517,
+    1451,
     913,
-    1579
+    1513
    ],
    "text": "Section 4, pages 12 and 13"
   },
   {
    "box": [
     130,
-    1605,
-    2803,
-    1717
+    1539,
+    2576,
+    1652
    ],
-   "text": "No AI chips for any country without laws like that"
+   "text": "No chips for AI data centers or large-scale AI"
+  },
+  {
+   "box": [
+    130,
+    1684,
+    1333,
+    1757
+   ],
+   "text": "in any country without laws like that"
   }
  ],
  "marks": [
@@ -224,18 +233,18 @@
   {
    "box": [
     130,
-    1757,
+    1797,
     2869,
-    1923
+    1963
    ],
    "name": "CUT_prohibit"
   },
   {
    "box": [
     130,
-    1946,
+    1986,
     2651,
-    2517
+    2557
    ],
    "name": "CUT_country"
   }
