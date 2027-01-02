@@ -4,6 +4,18 @@
 
 The limit was for computers that go to about 50 countries, China among them. In October 2022 Joe Biden was president, and his government brought in new limits, this time for AI chips.
 
+## Two years later a Mac was over it
+
+![The title says, A Mac outran Congress’s speed limit for computers in two years. Five bars on one scale, in millions of operations a second. November 1997: the limit Congress wrote into law, 2,000. October 1999: the G4 chip in Apple’s Power Mac, 400 MHz, 2,469, in red and the longest. AMD Athlon, 700 MHz, 2,130. Intel Pentium III, 733 MHz, 1,710. Intel Pentium III Xeon, 550 MHz, 1,283. Under the title: The limit was for computers sold to countries like China. The other bars are all four chips that government auditors listed as on the market in October 1999. In millions of operations a second. The foot says: No ban: above the limit, a seller to any of 50 countries had to tell the government first, and needed a license if an agency objected. In January 2000 the limit went up to 6,500. Speeds are the makers’ estimates for a computer with one chip. Source: Public Law 105-85, section 1211; General Accounting Office, November 1999 and February 2000; Apple, Power Mac G4 specifications.](CARD__v2.png)
+
+The top bar is the limit in the law of November 1997. The other four are all the chips that [the government's auditors](https://www.govinfo.gov/content/pkg/GAOREPORTS-NSIAD-00-45/html/GAOREPORTS-NSIAD-00-45.htm) listed as available in October 1999, each in a computer with one chip. The G4 was the fastest of them, 23 percent over the limit. AMD's Athlon was over it, too, and the two Intel chips were under it. The auditors wrote in November 1999:
+
+> Single processors introduced in 1999 by Motorola and Advanced Micro Devices (AMD) already exceed the export licensing control threshold of 2,000 MTOPS for tier 3 countries.
+
+MTOPS are millions of theoretical operations a second, and "tier 3" are the 50 countries, China among them. The auditors' table says "Motorola G4" and not Mac. [Apple's own page on the Power Mac G4](https://support.apple.com/kb/SP122) has that chip in it: "G4, 350, 400MHz". And it has the day: "Introduced: 9/15/1999".
+
+[This card in words](ALT__v2.txt) · [its five numbers as a table](tables/limit_and_chips.tsv) · [what it does not show](LIMITS.md)
+
 ## The number that kept running away
 
 The limit was counted in MTOPS, millions of theoretical operations a second.
@@ -96,7 +108,7 @@ Chuck Schumer, [on September 17, 2026](https://www.democrats.senate.gov/newsroom
 
 ## What is in this folder
 
-- **The tables:** [the numbers](tables/the_numbers.tsv), [the votes](tables/the_votes.tsv), [every quotation](tables/quotations.tsv).
+- **The tables:** [the numbers](tables/the_numbers.tsv), [the limit and the four chips](tables/limit_and_chips.tsv), [the votes](tables/the_votes.tsv), [every quotation](tables/quotations.tsv).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
 - **What this page does not show:** [LIMITS.md](LIMITS.md).
 
@@ -107,15 +119,19 @@ Chuck Schumer, [on September 17, 2026](https://www.democrats.senate.gov/newsroom
 ```sh
 python3 -IB build/count.py --check
 python3 -I data/recount.py FOLDER
+python3 -I data/recount_chips.py FOLDER
 ```
 
-The first program holds this page against its tables. Its last line is `count: PASS`. `--papers FOLDER` looks up every quotation in your own copies of the sources. The second one takes the same folder, reads the vote again, senator by senator, and works out how much the number grew. Its last line is `recount: PASS`.
+The first program holds this page against its tables. Its last line is `count: PASS`. `--papers FOLDER` looks up every quotation in your own copies of the sources. The second one takes the same folder, reads the vote again, senator by senator, and works out how much the number grew. Its last line is `recount: PASS`. The third one reads the law, the auditors' table and Apple's page again for the card with the Mac. Its last line is `recount_chips: PASS`.
 
-## Draw the card again
+## Draw the cards again
 
 ```sh
 python3 -m pip install -r build/requirements.txt
 python3 -IB build/draw_card.py
+python3 -IB build/draw_card__v2.py OUT.png
 ```
 
-It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The six bars are drawn from [the_numbers.tsv](tables/the_numbers.tsv) on one scale, and the program finds each number in its paper. The three prints are lines of the Senate's own list of the vote, nothing is set anew, and the yellow is ours. The program counts that list again, senator by senator: 85 yes, 14 no, one not voting. The `.json` beside each print has its source, its hash and its places.
+The second program draws the card with the Mac from [its table](tables/limit_and_chips.tsv) and compares it with this one, pixel for pixel. Its last line is `card v2: PASS`.
+
+The first one checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The six bars are drawn from [the_numbers.tsv](tables/the_numbers.tsv) on one scale, and the program finds each number in its paper. The three prints are lines of the Senate's own list of the vote, nothing is set anew, and the yellow is ours. The program counts that list again, senator by senator: 85 yes, 14 no, one not voting. The `.json` beside each print has its source, its hash and its places.
