@@ -148,7 +148,7 @@ The report
 
 > shall be submitted in unclassified form and posted on the Department's website. The Under Secretary may include a classified annex as appropriate.
 
-The 360 days begin when the bill becomes law. On December 25, 2026 the last line in [the government's status file](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml) was "Presented to President."
+The 360 days began when the bill became law, on January 2, 2027. On December 25, 2026 the last line in [the government's status file](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml) was "Presented to President."
 
 ## The 44 who voted in April, and what they did in December
 

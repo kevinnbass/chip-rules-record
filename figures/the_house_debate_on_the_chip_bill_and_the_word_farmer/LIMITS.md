@@ -18,4 +18,4 @@
 
 **The president's post itself.** It was read as Fox Business prints it, not at Truth Social.
 
-**What becomes of the bill.** On December 29, 2026 it had passed both houses, had gone to the president and wasn't law.
+**What becomes of the bill.** It became law on January 2, 2027, after this page was made.

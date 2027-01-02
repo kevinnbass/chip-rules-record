@@ -8,7 +8,7 @@
 
 **That the essay asks for nothing else.** It has more wishes, on liability, on state laws and on remote access to data centers. The eight are the five elements it lists for a law and the three acts it names.
 
-**That the eight became law.** On December 29, 2026 none of these bills was law. Both houses of Congress had passed the three chip bills, in a bill of their own.
+**That the eight became law.** On December 29, 2026 none of these bills was law. Both houses of Congress had passed the three chip bills, in a bill of their own, which became law on January 2, 2027.
 
 **That Jaan Tallinn’s money paid for these bills.** The award was for general support, and most of the Secure AI Project’s donors have no name in the papers found.
 

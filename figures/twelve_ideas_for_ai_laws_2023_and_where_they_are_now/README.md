@@ -12,7 +12,7 @@ Luke Muehlhauser worked at Open Philanthropy, the charity that is called Coeffic
 
 ## The twelve and where they stand
 
-As of December 23, 2026. The chip bill, S. 6088, has passed both houses of Congress and is not signed.
+As of December 23, 2026. The chip bill, S. 6088, had passed both houses of Congress. It became law on January 2, 2027.
 
 | | The idea | Where it stands | What is different |
 | ---: | --- | --- | --- |

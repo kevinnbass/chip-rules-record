@@ -58,7 +58,7 @@ In these two statements the sponsors don't speak of AI safety, either. Senator J
 
 In the lobbying report the line reads "H.R.5885 - GAIN AI Act of 2025; all provisions". The Reuters story has it that the bill "is also backed by AI startup Anthropic, the report said". And Anthropic's own release of November 18: "Anthropic is scaling its rapidly-growing Claude AI model on Microsoft Azure, powered by NVIDIA", and: "Anthropic has committed to purchase $30 billion of Azure compute capacity and to contract additional compute capacity up to one gigawatt."
 
-The bill isn't law. It isn't in [the defense act for 2026](https://www.govinfo.gov/content/pkg/BILLS-119s1071enr/html/BILLS-119s1071enr.htm) that passed in December 2025, either. One piece of it is in the chip bill of December 2026, S. 6088, which was with the President when this page was made: a seller has to certify that the export "would not result in any delay in fulfilling any existing or new orders of covered integrated circuits from customers in the United States" ([the bill](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm)).
+The bill isn't law. It isn't in [the defense act for 2026](https://www.govinfo.gov/content/pkg/BILLS-119s1071enr/html/BILLS-119s1071enr.htm) that passed in December 2025, either. One piece of it is in the chip bill of December 2026, S. 6088, which became law on January 2, 2027: a seller has to certify that the export "would not result in any delay in fulfilling any existing or new orders of covered integrated circuits from customers in the United States" ([the bill](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm)).
 
 ## What Anthropic tells investors and the public
 

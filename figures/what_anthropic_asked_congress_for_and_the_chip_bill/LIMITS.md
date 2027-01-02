@@ -8,4 +8,4 @@
 - **The numbers on Alibaba are Anthropic's.** They have not been tested in court. What Alibaba says to them is not on this page.
 - **The letter is read in a copy.** The news site Music Business Worldwide published it, and the Internet Archive kept it on July 28, 2026. The site itself did not open for our programs. The evidence that the letter calls confidential is not in it.
 - **The count of three is the letter's own:** "First", "Second", "Third" on page 3. A press report counts five things in the same letter.
-- **The bill was not yet law** when this page was made, on December 22, 2026.
+- **The bill became law on January 2, 2027.** This page was made on December 22, 2026.

@@ -101,7 +101,7 @@ Some words counted, in the whole transcript, the host's words included, and in t
 
 The bill doesn't order any American company to slow down. It's about what gets sold abroad, about machines for making chips, about tracking chips and about copying AI models.
 
-On December 25, 2026 [the government's file on the bill](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml) had "Presented to President." as its last entry. No signature was on the lists of the White House at 7:23 AM Central that day.
+On December 25, 2026 [the government's file on the bill](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml) had "Presented to President." as its last entry. The bill became law on January 2, 2027.
 
 ## What speaks for her
 

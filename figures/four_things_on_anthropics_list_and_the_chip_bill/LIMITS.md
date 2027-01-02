@@ -2,7 +2,7 @@
 
 - **That Anthropic or Public First Action wrote the bill or brought about the vote.** Members of both parties introduced the three bills.
 - **What the states have done on the other three points.** They have passed laws of their own, for example California. For Congress we read the 84 public laws since February 12, 2026 that the government's site has and the 194 bills that both houses had passed by December 27 and that weren't among them ([all of them, with their addresses](tables/laws_and_bills_read.tsv)). Apart from S. 6088 none sets rules for the companies that build AI models.
-- **That the bill is law.** The status file ends on December 21, 2026 with "Presented to President."
+- **The bill as a law.** It became law on January 2, 2027, after this page was made.
 - **That the chip bill is exactly what the list meant.** The list names no bill. Anthropic's CEO asked for the three by name on November 30.
 - **That the vote was about AI rules.** Meeks made that link on the floor. In the part of the debate that we searched, nobody named Amodei or the "buffer".
 - **Whose money paid for the ads.** No filing says whose money paid for the ads. Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. It says that its money can't be used to influence elections.

@@ -56,7 +56,7 @@ for name,t in (('README',R),('LIMITS',LM)):
             if w.rstrip('.') not in re.sub(r'"US boosting"','US boosting',allw) and w not in ('tentative','Most of the policies','Export control','export control','China','Weakly','weakly','No law found','no federal program found','purposely not mentioned','more analysis could flip me back'): bad(f'{name}: not among the quotations: {w[:70]}')
 WC={r['word']:int(r['times']) for r in rows('tables/words_in_the_post.tsv')}
 if WC['China'] or f'stands there {WC["export control"]} times' not in R: bad('word count')
-NUM={'April 17, 2023','September 29, 2024','October 2023','February 2023','January 2025','May 2025','June 2026','May 2024','August 2026','December 23, 2026','December 2025','December 2026'}
+NUM={'April 17, 2023','September 29, 2024','October 2023','February 2023','January 2025','May 2025','June 2026','May 2024','August 2026','December 23, 2026','January 2, 2027','December 2025','December 2026'}
 for d in re.findall(r'(?:January|February|March|April|May|June|July|August|September|October|November|December)(?: \d{1,2},)? 20\d\d',R):
     if d not in NUM and d not in ('April 2023','August 2024'): bad('README date '+d)
 if '$10.9 million' not in q['Q91']['words'] or '$10.9 million' not in R: bad('10.9')

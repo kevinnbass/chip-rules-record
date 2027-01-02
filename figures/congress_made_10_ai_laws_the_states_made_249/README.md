@@ -52,7 +52,7 @@ The original review covered all 164 numbered public laws of this Congress and th
 | [S. 3923](https://www.govinfo.gov/content/pkg/BILLS-119s3923enr/html/BILLS-119s3923enr.htm) | not yet on Dec. 28, 2026 |
 | [S. 4668](https://www.govinfo.gov/content/pkg/BILLS-119s4668enr/html/BILLS-119s4668enr.htm) | not yet on Dec. 28, 2026 |
 
-S. 6088 is the chip export bill. If all ten become law, Congress has 20.
+S. 6088 is the chip export bill. It became law on January 2, 2027. If all ten become law, Congress has 20.
 
 Are these all of them? govinfo.gov's index ([2025](https://www.govinfo.gov/sitemap/BILLS_2025_sitemap.xml), [2026](https://www.govinfo.gov/sitemap/BILLS_2026_sitemap.xml)) has 389 texts of this Congress as finally passed. 167 are the laws above. We read the other 222, too, and the words stand in these ten alone. One more bill, H.R. 4499, had gone to the president without such a text in the index. As the House passed it, it doesn't say the words. [Every text, with how often it says them](tables/every_other_enrolled_text_read.tsv).
 

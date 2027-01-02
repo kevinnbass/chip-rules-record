@@ -10,4 +10,4 @@
 - **The bill lets the Commerce Department change the numbers later.** After 18 months the Under Secretary "may add or modify technical parameters for the definition of 'covered integrated circuit'" (pages 4 and 5). We read "technical parameters" as numbers for speed and memory, not as the exclusion. Somebody else may read it otherwise.
 - **One word differs on page 14.** Section 4 defines a "covered integrated circuit product", and its exclusion names a "covered integrated circuit". The sentence before it and page 15 say the same thing without that word.
 - **We did not work out how strong a Jetson is by the bill's measure.** The exclusion holds for any strength.
-- **The bill was not yet law.** The official status file, opened on December 22, 2026, ends with the vote of the House on December 21. If the President signs or vetoes it, this page does not change what the text says.
+- **The bill became law on January 2, 2027,** after this page was made. That does not change what the text says.

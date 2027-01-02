@@ -2,11 +2,11 @@
 
 ![A veto on New Year's Day leaves the Senate 15 minutes. A calendar from December 21 to January 3, ten days filled, the tenth is January 1. If he does nothing, it is law on January 2. If he vetoes it on day ten, the Senate's last planned meeting is fifteen minutes long, from 11:45 AM until this Congress ends at noon. Below, two bills that he vetoed on day ten, the defense bill of 2020 and the Epstein bill of 2026, and a housing bill that became law in July without his signature.](CARD.png)
 
-The chip bill is [S. 6088](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml), the Export Controls Modernization Act of 2026. The Senate passed it on December 20, 2026, the House on December 21, 331 to 0. It got to him on the day the House passed it.
+The chip bill is [S. 6088](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml), the Export Controls Modernization Act of 2026. The Senate passed it on December 20, 2026, the House on December 21, 331 to 0. It got to him on the day the House passed it. It became law on January 2, 2027, without his signature ([Reuters in The Daily Star, January 2, 2027](https://www.thedailystar.net/business/news/us-restricts-chinas-access-ai-chips-following-nvidia-scandal-4375651)).
 
 - **The tables:** [the ten days](tables/ten_days.tsv), [the two vetoes](tables/vetoes.tsv), [the Senate's last meetings](tables/senate_meetings.tsv), [if it had come later](tables/if_it_had_come_later.tsv), [every quotation](tables/quotations.tsv).
 - **The sources:** addresses and hashes in [sources.tsv](sources.tsv), the saved pages in [data](data).
-- **What it does not show:** what the President will do. See [LIMITS.md](LIMITS.md).
+- **What it does not show:** see [LIMITS.md](LIMITS.md).
 
 ## The count
 

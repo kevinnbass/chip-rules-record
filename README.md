@@ -492,7 +492,7 @@ Folder: [figures/the_ai_chip_that_blows_itself_up/](figures/the_ai_chip_that_blo
 
 ![A veto on New Year's Day leaves the Senate 15 minutes. A calendar from December 21 to January 3, ten days filled, the tenth is January 1. If he does nothing, it is law on January 2. If he vetoes it on day ten, the Senate's last planned meeting is fifteen minutes long, from 11:45 AM until this Congress ends at noon. Below, two bills that he vetoed on day ten, the defense bill of 2020 and the Epstein bill of 2026, and a housing bill that became law in July without his signature.](figures/the_chip_bill_and_the_ten_days/CARD.png)
 
-The chip bill, S. 6088, was presented to President Trump on December 21, 2026. The page counts the ten days that the Constitution gives a president, without Sundays, and holds the count against four older bills. It has the Senate's own order for its last meetings, the two vetoes that came on the tenth day, and what is said for and against a pocket veto. It does not say what the president will do.
+The chip bill, S. 6088, was presented to President Trump on December 21, 2026. The page counts the ten days that the Constitution gives a president, without Sundays, and holds the count against four older bills. It has the Senate's own order for its last meetings, the two vetoes that came on the tenth day, and what is said for and against a pocket veto. The bill became law on January 2, 2027.
 
 Folder: [figures/the_chip_bill_and_the_ten_days/](figures/the_chip_bill_and_the_ten_days/) · [LIMITS](figures/the_chip_bill_and_the_ten_days/LIMITS.md)
 

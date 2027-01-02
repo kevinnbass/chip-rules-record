@@ -1,6 +1,6 @@
 # Limits
 
-- **What the President will do.** He has named reasons against the bill and has not said that he will veto it. Two vetoes on the tenth day are two vetoes, and other vetoes of his did not take ten days. He can also send it back on an earlier day, and then there are more meetings on the calendar.
+- **This page was made before the bill became law on January 2, 2027.** By December 23, 2026 the President had named reasons against the bill and had not said that he would veto it. Two vetoes on the tenth day are two vetoes, and other vetoes of his did not take ten days. He could also have sent it back on an earlier day, with more meetings left on the calendar.
 - **The 15 minutes are the calendar's.** They are the last meeting in the Senate's order of December 19. The leaders can call both houses back before, and members can stay in town. In 2020 Congress came back between Christmas and New Year's and overruled him on January 1.
 - **A veto needs both houses.** This page looks at the Senate, because it comes first. The House would have to vote as well, before the same noon. Its meetings after December 24 were not on its page on December 23.
 - **The votes would be there on paper.** 331 to 0 is more than two thirds of those who voted, and nobody in the Senate objected. 101 members of the House did not vote.

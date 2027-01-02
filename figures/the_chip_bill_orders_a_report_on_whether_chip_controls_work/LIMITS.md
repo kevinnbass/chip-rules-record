@@ -13,7 +13,7 @@
 
 - **That these are the first chip controls on China.** There were others before. The report covers those, too.
 - **When each step really comes.** All days except day 0 are the latest ones. The rules and the report may come sooner, or late.
-- **When day 0 is.** The days count from the day the bill becomes law.
+- **Day 0.** The days count from the day the bill became law, January 2, 2027.
 - **That a license means a yes.** For the strongest chips, the "restricted" ones, the bill says that Commerce "shall deny all licenses" to countries of concern (page 3).
 - **That the report must answer for every control.** The bill says "For each such control, the report should detail the following:" (page 25). Whether the control "has been and remains effective" is on that list (page 26).
 - **Everything in the bill.** Left out are, among others, the same controls on machines from allied countries (page 8), higher fines (page 22), other reports and the part on copying AI models (from page 27).

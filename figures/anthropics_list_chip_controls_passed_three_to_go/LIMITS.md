@@ -4,7 +4,7 @@
 
 **That Anthropic or Public First Action brought the vote about,** or wrote the bill.
 
-**That the bill is law.** The record of December 28, 2026 ends with "Presented to President."
+**The bill as a law.** It became law on January 2, 2027, after this page was made.
 
 **Every bill on points 1, 2 and 4.** The bills named are examples. A rule for AI companies can stand in a bill with another title. H.R. 9925 would also stop states from making new rules of the same kind, which goes against point 2.
 

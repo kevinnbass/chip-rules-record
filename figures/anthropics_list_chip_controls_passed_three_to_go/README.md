@@ -20,7 +20,7 @@ Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and an
 | --- | --- | --- | --- |
 | 1 | AI companies show how they handle risk | [H.R. 9925](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9925.xml), in committee since July 23, 2026 | California, New York (from January 1, 2027), Illinois (the Act from January 1, 2027, the published framework from 2028) |
 | 2 | a federal framework, and no override of state laws without stronger rules | [H.R. 9363](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9363.xml), a federal center that tests AI by voluntary agreement: a full committee’s yes, 29 to 0, June 25, 2026. [S. 2938](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2938.xml), tests as a duty: a hearing on September 30, 2026 | no state can do it |
-| 3 | export controls on AI chips | [S. 6088](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml), **passed both houses, December 20 and 21, 2026**, with the President since December 21 | no state can do it |
+| 3 | export controls on AI chips | [S. 6088](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml), **passed both houses, December 20 and 21, 2026**, became law on January 2, 2027 | no state can do it |
 | 4 | biological weapons and cyberattacks | [H.R. 3029](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3029.xml), standards for the screening of DNA orders, [with words on AI](https://www.govinfo.gov/content/pkg/BILLS-119hr3029rfs/html/BILLS-119hr3029rfs.htm): passed the House on July 20, 2026. [S. 3741](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3741.xml), screening as a duty for the sellers: out of committee since November 18, 2026, no vote of the Senate | California, on DNA orders |
 
 The bills are examples, not all. H.R. 9363 and S. 2938 say nothing on the second half of point 2, the states’ laws. H.R. 9925 would even stop the states from making new rules of the same kind.
@@ -57,7 +57,7 @@ Five people who wanted the chip controls, [with the whole sentences](tables/what
 3. **Buchanan wants the controls anyway.** [Asked on November 9, 2026](https://www.buzzsprout.com/2615320/episodes/20100322-biden-s-ai-policy-czar-on-the-past-present-and-future-of-ai-and-national-security) about a world without powerful AI: "would you control advanced computing chips to China? I would still say yes unambiguously".
 4. **Others had other reasons.** In the House debate members spoke of China’s military, of smuggling and of winning the race.
 5. **A point on a list isn’t a bill.** The list says "smart export controls" and names no bill. That the point is done is our reading.
-6. **On December 28, 2026 the record has the bill with the President,** not yet as a law.
+6. **The bill became law on January 2, 2027,** after this page was made.
 
 ## Next
 

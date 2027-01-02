@@ -11,5 +11,5 @@
 - **331 to 0 is not the whole House.** 101 members did not vote. The Senate passed S. 6088 by unanimous consent, so there is no count for it.
 - **The bill does less than the essay asks for on two points.** Remote use of the chips needs a license above a size that Commerce sets, and is not blocked. For the security of the AI labs themselves no rule was found in the bill.
 - **The shares of wording are a measure and no proof by themselves.** They compare the acts as introduced, and the texts were rewritten since. A bill on another subject, S. 4214, reached at most 2% in any section. The names were given on the floor of the House.
-- **By the status file of S. 6088, read on December 22, 2026, no signature is recorded.**
+- **S. 6088 became law on January 2, 2027,** after this page was made.
 - The record prints the names without party. The parties come from a list of members.

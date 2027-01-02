@@ -9,7 +9,7 @@
 - **What Rep. Foster's next bill will say.** There is no text yet. The words on it are those of a reporter. The talk of May 2025 is older than that plan.
 - **Who first had the idea of tracking chips.** We name some others who wrote about it, or about licenses for computing, by June 2023. We didn't search for the first one, and we didn't search how the clause got into the bill.
 - **What Anthropic says about the clause on page 21 today.** We didn't search for that.
-- **Whether the bill has been signed.** The status file that we read is of December 24, 2026 and has no signature. Look at the address for today's.
+- **The bill as a law.** It became law on January 2, 2027, after this page was made.
 - **The day of Anthropic's comment.** The government's docket has it as received on June 7 and posted on June 15, 2023, so we write "June 2023". Our copy of the comment comes from [an open copy of the docket](https://mirrulations.s3.amazonaws.com/raw-data/NTIA/NTIA-2023-0005/binary-NTIA-2023-0005/comments_attachments/NTIA-2023-0005-0640_attachment_1.pdf), and so does that of the Center for AI Safety.
 - **Yonadav Shavit's paper in its first form.** We read the version of May 30, 2023.
 - No transcript made by a machine is used here.
