@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### Anthropic's CEO expected China to slow its own AI down, because AI is a threat to the Party
+
+![Dario Amodei's post of December 6, 2026, with one sentence marked: "China slows itself down a bit because AI is a mundane political threat to the CCP (similar to how their tech industry was)."](figures/amodei_expected_china_to_slow_its_own_ai_down/CARD.png)
+
+On December 6, 2026, Dario Amodei of Anthropic expected China to slow its own AI down "a bit because AI is a mundane political threat to the CCP"; the draft AI law that China released on December 31 forbids AI content that "incites subversion of State power or the overthrow of the socialist system". What speaks against a big reading: it was an expectation, Amodei also wants China held back by chip controls, and the draft has rules on safety, too.
+
+Folder: [figures/amodei_expected_china_to_slow_its_own_ai_down/](figures/amodei_expected_china_to_slow_its_own_ai_down/) · [LIMITS](figures/amodei_expected_china_to_slow_its_own_ai_down/LIMITS.md)
+
 ### A think tank lent Biden a man to draft chip limits. One billionaire's group awarded that think tank $56 million.
 
 ![Two passages from a center's own page: the man from RAND, at the Commerce Department from 2024 to 2025, "designing export controls on advanced AI chips"; Saif Khan, in Biden's White House from 2021 to 2023, "designed the technical and regulatory architecture of export controls on advanced AI chips". Below, the awards of Dustin Moskovitz's group to RAND for work on advanced AI by year, $56 million](figures/the_chip_rule_drafter_from_rand_and_the_56_million_dollars/CARD.png)
