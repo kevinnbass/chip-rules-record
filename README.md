@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### Joe Biden lost the chip war with China the day it began
+
+![Title: Joe Biden lost the chip war with China the day it began. Bars: sales of AMEC, a Shanghai company that builds machines for making chips, in billion yuan: 2019 1.95, 2020 2.27, 2021 3.11, 2022 4.74, 2023 6.26, 2024 9.07, 2025 12.38. A line marks Washington's chip rule of October 2022: 2.4 times from 2019 to 2022, 2.6 times from 2022 to 2025. Below: of the six Americans on its core technical team of 2022, still on the team at the end of each year: 2021 6, 2022 6, 2023 3, 2024 1, 2025 1, Gerald Yin. Two lines of AMEC's reports in Chinese: for 2022 the founder, Gerald Yin, is American, for 2024 Chinese. Foot: AMEC's notices don't name the rule as a reason; the five stayed with the company; an American joined in 2023; in 2025 none of the core team's eight was listed as American.](figures/washington_lost_the_chip_war_with_china_the_day_it_began/CARD.png)
+
+In October 2022 Washington told Americans that they need a license for certain work for China's most advanced chip plants. All six people on the core technical team of AMEC, a Shanghai toolmaker, were American. Five left the team, the founder, Gerald Yin, once at Intel, is listed as a Chinese citizen again, and sales went from 4.74 to 12.38 billion yuan. What speaks against a big reading: AMEC named no rule as a reason, the five stayed with the company, an American joined in 2023, sales had grown just as fast before the rule, Lam Research sold more to China in 2024 than in 2022, and it is one company.
+
+Folder: [figures/washington_lost_the_chip_war_with_china_the_day_it_began/](figures/washington_lost_the_chip_war_with_china_the_day_it_began/) · [LIMITS](figures/washington_lost_the_chip_war_with_china_the_day_it_began/LIMITS.md)
+
 ### 165 of 242 comments told Washington: Leave AI models open
 
 ![242 dots, one for each comment from a person: 165 leave them open, 55 on neither side, 22 a binding rule. Below, a sentence of comment 0299: "AI needs to be free and open source, not some prisoner in a corporate jail."](figures/165_of_242_comments_told_washington_leave_ai_models_open/CARD.png)
