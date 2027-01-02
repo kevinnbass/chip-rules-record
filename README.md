@@ -12,6 +12,14 @@ Figures on the U.S. export controls on chips and chipmaking tools, China's contr
 
 ## Figures
 
+### A think tank lent Biden a man to draft chip limits. One billionaire's group awarded that think tank $56 million.
+
+![Two passages from a center's own page: the man from RAND, at the Commerce Department from 2024 to 2025, "designing export controls on advanced AI chips"; Saif Khan, in Biden's White House from 2021 to 2023, "designed the technical and regulatory architecture of export controls on advanced AI chips". Below, the awards of Dustin Moskovitz's group to RAND for work on advanced AI by year, $56 million](figures/the_chip_rule_drafter_from_rand_and_the_56_million_dollars/CARD.png)
+
+In 2024 Joe Biden's Commerce Department brought in a RAND analyst to work on "designing export controls on advanced AI chips"; from 2020 to 2025 the group of Dustin Moskovitz, one of Anthropic's first investors, awarded RAND $56,030,751 for work on advanced AI, and the analyst is now a cofounder of a center founded by Saif Khan, who designed the architecture of Biden's limits on AI chips. What speaks against a big reading: most of RAND's money is the government's ($323 million of federal money spent in the year to September 2025), agencies often borrow people from think tanks, and nothing here says who paid the analyst or that a draft became a rule.
+
+Folder: [figures/the_chip_rule_drafter_from_rand_and_the_56_million_dollars/](figures/the_chip_rule_drafter_from_rand_and_the_56_million_dollars/) · [LIMITS](figures/the_chip_rule_drafter_from_rand_and_the_56_million_dollars/LIMITS.md)
+
 ### Joe Biden lost the chip war with China the day it began
 
 ![Title: Joe Biden lost the chip war with China the day it began. Bars: sales of AMEC, a Shanghai company that builds machines for making chips, in billion yuan: 2019 1.95, 2020 2.27, 2021 3.11, 2022 4.74, 2023 6.26, 2024 9.07, 2025 12.38. A line marks Washington's chip rule of October 2022: 2.4 times from 2019 to 2022, 2.6 times from 2022 to 2025. Below: of the six Americans on its core technical team of 2022, still on the team at the end of each year: 2021 6, 2022 6, 2023 3, 2024 1, 2025 1, Gerald Yin. Two lines of AMEC's reports in Chinese: for 2022 the founder, Gerald Yin, is American, for 2024 Chinese. Foot: AMEC's notices don't name the rule as a reason; the five stayed with the company; an American joined in 2023; in 2025 none of the core team's eight was listed as American.](figures/washington_lost_the_chip_war_with_china_the_day_it_began/CARD.png)

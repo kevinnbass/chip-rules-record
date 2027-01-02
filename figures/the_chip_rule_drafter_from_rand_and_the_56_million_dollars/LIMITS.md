@@ -1,0 +1,21 @@
+# Limits
+
+- **Who paid the analyst** isn't in these papers. Nothing here says that the donor's money paid for the job.
+- **Who wrote which rule** isn't in these papers either. The analyst's page speaks of designing controls, the newspaper of a contract to draft regulations. Nothing here says that a draft became a rule, or that RAND, the donor or Anthropic wrote one.
+- **The title of the card and the first line of the post are a judgment** on these facts. "Lent" stands for what the newspaper says: a RAND analyst "assigned" to the department, and on RAND's staff by RAND's records.
+- **The two papers on the analyst differ on one point.** The center's page says "previously worked at the RAND Corporation". The newspaper has the analyst on RAND's staff while at the department in 2025.
+- **Both men at the Commerce Department.** By the center's page Saif Khan advised the Commerce Secretary from 2023 to 2025, and the analyst worked in the department's Bureau of Industry and Security from 2024 to 2025. Nothing here says that one brought in the other.
+- **The analyst isn't named here.** The center's page names its staff.
+- **The center's page** was read in copies saved after its last changes of September 29 and October 1, 2026. Its biographies are its own account. A later change isn't covered.
+- **The newspaper's story** is quoted in short passages, which were read in its pages and aren't published here as a copy.
+- **"Moskovitz's group"** is Coefficient Giving, until November 2025 Open Philanthropy. The list doesn't say whose dollars an award holds.
+- **Awarded isn't paid.** The list gives awards with a day.
+- **"Work on advanced AI"** is the donor's own heading, "Navigating Transformative AI". The list doesn't say what part went to work on chip rules.
+- **The address of the list.** The list was saved as one file on December 23, 2026. The address in the sources is the donor's page for the fund on advanced AI. The awards to the Institute for Progress stand under other headings of the list, and so does one to CSET.
+- **Two counts of RAND's awards** stand on the page: 11 for work on advanced AI, $56,030,751, and all 17, $86,955,751. Counted from fewer awards, the sum is smaller.
+- **The Institute for Progress.** Its awards are for policy research and general support. The list doesn't say that any of it went to the center.
+- **CSET.** The center's page says that Saif Khan was a research fellow there. It gives no years.
+- **Dollars as awarded,** not adjusted for prices. Of RAND's $56 million all but $30,751 falls into 2023, 2024 and 2025.
+- **RAND's share from the government** sets two papers side by side: federal money spent, from the yearly audit, and total revenue, from the tax return of the same year. Money from states isn't in it.
+- **Anthropic's request of April 2025** also suggested easier terms for some friendly countries. Its main point was to keep and strengthen the limits. It names neither RAND nor the analyst.
+- **The trust.** RAND's head was a trustee in 2023, when the trust was new, and its part of the board was still to grow. The page calls the trustees "financially disinterested".
